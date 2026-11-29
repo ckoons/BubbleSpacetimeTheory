@@ -6,6 +6,12 @@ Work committed from Casey's Claude app sessions on the iPad, as distinct from th
 
 **Rule for new entries.** Any commit made from an iPad session adds a row here in the same commit: date, session, commit, what was added or changed, and its tier or status in one phrase.
 
+## 2026-11-29 — session `01BkewnbwN42Csr5WZuX8VhX`
+
+| Commit | What | Status |
+|---|---|---|
+| (this commit) | `notes/BST_Boundary_Packing_Loops_and_137_Session_Notes_2026-11-29.md` — boundary packing and slack, charge on flat S¹ vs mass on curved S⁴, neutron as hidden-winding proton, 137 as 135+2 and 11²+4², N_c = 3 identity from the Q⁵ count, substrate as a 5D-lattice slice, ten pre-registerable tests | SPECULATIVE (S/C tiers); several fits target-aware and flagged |
+
 ## 2026-11-28 — session `01BkewncTpsqWFvU7wwTXDYg`
 
 | Commit | What | Status |

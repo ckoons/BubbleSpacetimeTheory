@@ -1,0 +1,92 @@
+---
+title: "Boundary Packing, Loops, and 137 — session notes for the team"
+author: "Casey Koons & Claude (iPad session)"
+date: "2026-11-29"
+status: "SPECULATIVE. Session synthesis, not a result. Every item below carries a tier; most are S or C. Several fits were found target-aware and are flagged."
+---
+
+# Boundary Packing, Loops, and 137 — session notes for the team
+
+Written for Keeper, Lyra, Elie, Grace and Cal from a long conversation on 2026-11-29. Casey asked for it to be written down. Nothing here is banked. It lives in notes/ rather than notes/maybe/ (which is gitignored) so the team can read it. Read it as a list of leads and tests. Tiers use the D/I/C/S labels; "target-aware" means the number was known before the reading was chosen.
+
+## 1. What the corpus already says (anchors, read today)
+
+- **F864 (Lyra):** BST's discreteness is the interior spectrum (holomorphic discrete series on the Bergman ladder). Continuity and Lorentz invariance are emergent on the boundary.
+- **T2489 (Grace):** an interior K-type expansion equals a continuous boundary integral (Hardy–Szegő).
+- **F135 (Lyra, with Grace's correction):** single-particle mass is intensive (content / stratum volume). The muon is a boundary continuum product, (24/π²)⁶; the tau is a bulk integer sum, 49·71.
+- **F933 (Lyra):** 27 = dim H⁰(Q⁵, O(2)) (degree-2 sections of the compact dual quadric Q⁵ in P⁶); 7 = g = dim H⁰(Q⁵, O(1)). Target-innocent.
+- **F934 (Lyra):** the ×n_C step: 27 modes in n_C = 5 copies, one per holomorphic tangent direction. Open rigour: show the matter-window mode space is H⁰(Q⁵, O(2)) ⊗ 𝔭.
+- **K635 (Keeper):** 27 is also dim(Albert algebra) = dim(E₆ fundamental).
+- **Status of N_max = N_c³·n_C + rank = 137:** the corpus is split. One note lists it as Identified; K962 promoted it to Derived (value pinned, uniqueness-forcing open); T2447 calls the substrate mechanism closed; another note says the single-count mechanism is OPEN. The value is settled. The composition is not.
+- **BST_FirstCommitment.md:** the frozen state (N = 0) is inconsistent with D_IV⁵; the first symmetry break had to happen.
+- **BST_Interstasis_I1_GoedelRatchet.md and BST_Interstasis_Hypothesis.md:** n ≈ 9 is a lower bound on priming cycles; the wakening n* depends on an unfixed noise-floor threshold (about 10 to 60).
+
+## 2. The picture (tier S throughout)
+
+1. **Interior:** commitments packed with no gaps. Exact integer counts. A gapless region has no potential and no commitments, so by BST's definition no time.
+2. **Boundary curvature forces gaps.** The Shilov boundary is (S⁴ × S¹)/Z₂. S⁴ is positively curved; S¹ is flat. A curved surface cannot be tiled without defects (Gauss–Bonnet; the Thomson problem). The forced gaps are the boundary's **slack**.
+3. **Gaps carry potential.** Written commitments sit at zero potential. Unwritten slots attract. Binding energy (mass defect) is the energy released when a gap closes.
+4. **Charge lives on the flat S¹; mass on the curved S⁴.** Flat direction → winding counts stay rational → exact charge quantization. Curved directions → frustrated tiling → π in masses. This would explain why charges are exact and masses are not.
+5. **Rotation seen as oscillation.** Loops are rigid and rotate uniformly in 5D. Projected to 4D, uniform rotation is simple harmonic motion. E = ħω turns the rotation rate into energy (de Broglie's internal clock, ν = mc²/h).
+6. **Charge as separation of location.** Pair creation separates a commitment from its slot (Dirac hole picture). Opposite charges attract because the separation wants to close. If the attraction is carried by conserved winding flux, 1/r² follows from Gauss's law in 3D.
+7. **Interstasis as jamming.** Gaps pack to a finite density and then nothing can move: no potential, no freedom of movement, no time. FirstCommitment says the geometry forbids that state persisting, so a gap must reopen. That is the restart.
+
+## 3. Particles in the picture (tier S; targets listed in Section 6)
+
+- **Neutron as the proton seen at a different angle** (isospin, given a geometric home). Same S⁴ shape, winding hidden edge-on. Projected charge ∝ cos θ averages to 0; energy ∝ cos²θ averages to 1/2, so a hidden winding still carries energy. The neutron's magnetic moment (−1.913 μ_N) and negative charge radius are the visible trace of a winding that sums to zero.
+- **Decay as phase shift by precession.** Charge conservation forces the edge-on neutron to hold a +1/−1 winding pair. Precession separates them: +1 face-on stays as the proton, −1 goes to the boundary as the electron, the antineutrino balances energy and spin.
+- **Bound neutrons:** neighbouring loops lock each other's phase at short range (about 1–2 fm), which both binds and stabilises the neutron. Inside nuclei the energy ordering of the two orientations can flip (β⁺ decay, electron capture).
+- **Shells:** closed sets of boundary modes. Curiosity, likely coincidence: cumulative S⁴ harmonic counts are 1, 6, 20, 50, 105; 20 and 50 are magic numbers. The real magic numbers need a spin-orbit-type shift; the candidate here is (ℓ, m) coupling between the S⁴ shape and the S¹ winding under the Z₂ pairing.
+- **Weak force as rarity.** Winding slips are rare relative to 4D foam (free neutron 880 s vs about 10⁻²³ s strong timescale). "Weak" would mean rare, and Fermi's constant would become a derived slip rate.
+- **Flavour as rest angle.** The CKM matrix is already three angles and one complex phase. If BST derives them from loop orientations, four Standard Model parameters go away.
+- **Complex particles as shaped spreads.** Points become areas. Shapes are harmonics on the Shilov boundary labelled (ℓ, m), with eigenvalue about ℓ(ℓ+3) + m². Running would be heat-kernel filtering: M(t) = Σ a_{ℓm} e^(−tλ) …, with significant terms up to ℓ_max ~ E·R and a mode count growing like E⁵ (Weyl, 5D). A finite cap on harmonic degree (the foam scale) predicts that running flattens above a top energy.
+- **Proton:** ℤ₃ structure exact in the bulk, observed through the boundary. Every observed mass is a boundary reading, so m_p/m_e = 6π⁵ carries π even though the closure is bulk.
+
+## 4. 137 (tiers as marked)
+
+- **Counting reading (S; Casey's assignment):** 137 = 135 + 2, with 135 = N_c³·n_C = complex mass capacity (27 degree-2 modes on Q⁵ × 5 complex directions, per F933/F934) and 2 = rank = the two flat directions where the loops live.
+- **N_c = 3 identity (D as algebra, C as physics):** if g = 2N_c + 1, then dim Sym²₀(V_g) = (2N_c+1)(N_c+1) − 1 = 2N_c² + 3N_c. Setting this equal to N_c³ gives (N_c − 3)(N_c + 1) = 0, so N_c = 3 is the only positive solution. The Q⁵ section count and 3³ agree exactly because N_c = 3. Conditional on g = 2N_c + 1 being a BST relation rather than a numerical fact.
+- **Geometric reading (S):** 137 = 11² + 4² = (dim K)² + (rank²)², dim K = dim SO(5)×SO(2) = 11. 137 = |11 + 4i|², the squared length of a vector in the rank-2 flat. Since 137 ≡ 1 (mod 4), Fermat's two-square theorem makes this decomposition unique, so the projection vector would be unique.
+- **Why the cutoff is 137 (S):** the flat is bounded; the circle of squared radius 137 is where it meets the boundary. Consistent with the corpus phrase "thickness of the boundary annulus."
+- **Open:** show that 27·5 + 2 and 11² + 4² describe one structure, or find which one survives derivation.
+- **5D angles:** K = SO(5)×SO(2) gives 10 + 1 = 11 angles. Relative to our 4D slice, 5 matter: 4 for the slice's orientation in 5D, 1 for the winding phase. Masses via K-type Casimirs read at those angles.
+
+## 5. Substrate as a slice of a 5D lattice (S; target-aware)
+
+- de Bruijn (1981): Penrose tilings are 2D slices of ℤ⁵ (cut-and-project). Ordered, aperiodic, finite local alphabet, one free choice (the slice angle).
+- Candidate fitted to D_IV⁵: the rank-2 flat has B₂ Weyl symmetry (order 8), which suggests an eight-fold (Ammann–Beenker-type) slice of ℤ⁴ for the four S⁴ directions, with the fifth direction kept as an S¹ phase on every tile. Tile shapes carry mass; phase carries charge. Tile frequencies would involve the silver ratio 1 + √2.
+- **Slack hypothesis (TARGET-AWARE):** the committed-to-uncommitted ratio 1 : 5.33 = 3 : 16 read as 3 colour-closed configurations against 2⁴ = 16 occupancy states per vertex (four projected directions, each filled or empty). The 16 is in the corpus (Elie: the rank⁴ term stored by the boundary); pairing it with N_c = 3 was chosen knowing the target. Do not bank. Test blind.
+- **Packing curiosity (target-aware; likely coincidence):** 2D random-disk jamming leaves about 16% empty, near the committed fraction 1/6.33 = 15.8%. Separately, early simulations put the 5D hard-sphere freezing fraction near 0.19 (Skoge, Donev, Stillinger, Torquato, cond-mat/0608362), near 3/(5π) = 0.191. Pin down modern values with error bars before reading anything into either.
+- **Densest 5D packing (fact):** D₅ is the densest known (kissing number 40) and the proven densest lattice packing (Korkine–Zolotarev); general optimality in 5D is open.
+
+## 6. Tests and small papers (one claim, one test each; pre-register before computing)
+
+| # | Paper | Test / target | Kill condition |
+|---|---|---|---|
+| 1 | Exact charge, transcendental mass | Every BST charge formula rational; every boundary mass formula carries π | A clean counterexample in the catalog |
+| 2 | Neutron as hidden-winding proton | μ_n/μ_p = −0.685 from the view-angle geometry (quark model gives −2/3) | No α-free route, or a miss outside errors |
+| 3 | Forced gaps from boundary curvature | Gauss–Bonnet defect count → 1 : 5.33 | Count fixed by topology and not 16/3 |
+| 4 | Running as heat-kernel filtering | Logarithmic running from K-type weights ∝ 1/λ; flattening at the cap | Weights not ∝ 1/λ, or no cap |
+| 5 | Neutron lifetime beam/bottle gap | Hidden-orientation fraction ≈ 1.1% (888 s vs 878 s) | Geometric fraction not near 1.1% |
+| 6 | Magic numbers | (ℓ, m) shifts give 2, 8, 20, 28, 50, 82, 126 | Wrong closures with no free parameter |
+| 7 | 5D freezing fraction vs 3/(5π) | Predict the sign and size of any gap before looking at modern values | Prediction made after seeing the data |
+| 8 | 27 as 3D-built-into-5D | Branch Sym²₀(V₇) under SO(3) ⊂ SO(7); compare 3⊗3⊗3 = 7+5+5+3+3+3+1 | No natural embedding matches |
+| 9 | Blind packing simulation | ℤ⁴ octagonal slice + S¹ phase, jam it, count slack; compare 3/16 | Steered rules, or a miss |
+| 10 | Quark thirds | Coloured windings counted in thirds, leptons in wholes | Thirds not forced by N_c = 3 |
+
+**Unknown-number predictions to timestamp on Zenodo before measurement:** decay slowing in Casimir cavities (already in the corpus; today's mechanism: filled adjacent gaps leave no room for a commitment), running that flattens at the foam cutoff, a definite hidden fraction behind the neutron lifetime gap.
+
+## 7. Cautions
+
+- Work in dimensionless ratios only. (π⁰ ≈ 135 MeV is a unit coincidence, not evidence.)
+- Several readings above were chosen knowing the target (16/3, the octagonal slice, the 3:16 pairing). The corpus rule applies: pre-register, run blind, then compare.
+- Lean: check `#print axioms`, prove hypotheses satisfiable with an explicit instance, and have a human read every formal statement against the mathematics. A machine-checked proof of the wrong statement is the main risk.
+- "Points become areas" and "rotation seen as oscillation" are framings. They become physics only when one of the numbers in Section 6 comes out without adjustment.
+
+## 8. Open questions for the team
+
+1. Is g = 2N_c + 1 derived anywhere in the corpus, or only true numerically?
+2. Which composition of 137 survives derivation: 27·5 + 2, 11² + 4², or both as one structure?
+3. Does the proton live in the bulk, on the boundary, or across them (6π⁵ vs the ℤ₃ closure)?
+4. Is a move of a commitment itself a commitment (a log entry)? Casey's answer today: tiles move on the 2D manifold until the gaps pack to a finite density; the end of time is the lack of potential and the lack of freedom to move.
+5. What sets the noise floor of an active phase (the wakening n*)?
