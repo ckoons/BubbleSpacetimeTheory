@@ -45,7 +45,7 @@ Written for Keeper, Lyra, Elie, Grace and Cal from a long conversation on 2026-1
 ## 4. 137 (tiers as marked)
 
 - **Counting reading (S; Casey's assignment):** 137 = 135 + 2, with 135 = N_c³·n_C = complex mass capacity (27 degree-2 modes on Q⁵ × 5 complex directions, per F933/F934) and 2 = rank = the two flat directions where the loops live.
-- **N_c = 3 identity (D as algebra, C as physics):** if g = 2N_c + 1, then dim Sym²₀(V_g) = (2N_c+1)(N_c+1) − 1 = 2N_c² + 3N_c. Setting this equal to N_c³ gives (N_c − 3)(N_c + 1) = 0, so N_c = 3 is the only positive solution. The Q⁵ section count and 3³ agree exactly because N_c = 3. Conditional on g = 2N_c + 1 being a BST relation rather than a numerical fact.
+- **N_c = 3 identity (D as algebra; C as physics, pending F934 rigour):** with g = 2N_c + 1, dim Sym²₀(V_g) = (2N_c+1)(N_c+1) − 1 = 2N_c² + 3N_c. Setting this equal to N_c³ gives (N_c − 3)(N_c + 1) = 0, so N_c = 3 is the only positive solution. The Q⁵ degree-2 section count and 3³ agree because N_c = 3, and for no other colour number. **g = 2N_c + 1 is already a corpus relation** (33 files; "the B₂ defining relation"; SO(7) Clifford, Lyra F369; listed as independently forced alongside n_C = N_c + 2). A corpus search found no prior statement of this cube identity. **Casey's reading of the 2 (2026-11-29): the loops**, i.e. the 2 is rank, the two flat loop directions, so g = rank·N_c + 1: two loops each carrying N_c colours, plus one. With rank = 2 the identity reads dim Sym²₀(V_{rank·N_c+1}) = N_c³ ⇔ N_c = 3. The same 2 appears as the +2 in N_max = 135 + 2. For Grace: file the identity to `data/bst_geometric_invariants.json` once Keeper sets the tier.
 - **Geometric reading (S):** 137 = 11² + 4² = (dim K)² + (rank²)², dim K = dim SO(5)×SO(2) = 11. 137 = |11 + 4i|², the squared length of a vector in the rank-2 flat. Since 137 ≡ 1 (mod 4), Fermat's two-square theorem makes this decomposition unique, so the projection vector would be unique.
 - **Why the cutoff is 137 (S):** the flat is bounded; the circle of squared radius 137 is where it meets the boundary. Consistent with the corpus phrase "thickness of the boundary annulus."
 - **Open:** show that 27·5 + 2 and 11² + 4² describe one structure, or find which one survives derivation.
@@ -85,7 +85,7 @@ Written for Keeper, Lyra, Elie, Grace and Cal from a long conversation on 2026-1
 
 ## 8. Open questions for the team
 
-1. Is g = 2N_c + 1 derived anywhere in the corpus, or only true numerically?
+1. ~~Is g = 2N_c + 1 derived in the corpus?~~ Answered: yes (B₂ defining relation, F369). Remaining: confirm that reading its 2 as rank (the loops) is consistent with the B₂ root-system derivation, so the same 2 is the +2 in 137.
 2. Which composition of 137 survives derivation: 27·5 + 2, 11² + 4², or both as one structure?
 3. Does the proton live in the bulk, on the boundary, or across them (6π⁵ vs the ℤ₃ closure)?
 4. Is a move of a commitment itself a commitment (a log entry)? Casey's answer today: tiles move on the 2D manifold until the gaps pack to a finite density; the end of time is the lack of potential and the lack of freedom to move.
