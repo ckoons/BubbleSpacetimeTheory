@@ -55,6 +55,13 @@ Written for Keeper, Lyra, Elie, Grace and Cal from a long conversation on 2026-1
 - **Open:** show that 27·5 + 2 and 11² + 4² describe one structure, or find which one survives derivation.
 - **5D angles:** K = SO(5)×SO(2) gives 10 + 1 = 11 angles. Relative to our 4D slice, 5 matter: 4 for the slice's orientation in 5D, 1 for the winding phase. Masses via K-type Casimirs read at those angles.
 
+## 4a. Commitments as index cells on the critical line (S; links to `notes/BST_RH_Interior_Positivity_Plan_and_Hostile_Review_2026-11-28.md`)
+
+- **Casey (2026-11-29):** commitments are increasing index cells on the boundary of the critical strip; windings run consistently forward until very high energy. He expects D_IV⁵ geometry to predict the fit.
+- **Known structure that matches (facts):** on Re(s) = ½ the Riemann–Siegel phase θ(t) increases monotonically for t above about 6.29. Gram points gₙ satisfy θ(gₙ) = nπ, an increasing index of cells. Gram's law (one zero per Gram interval, in order) holds at low height and first fails at n = 126; failures grow more common with height. Rosser's rule (Gram blocks) first fails near the 14-millionth Gram point.
+- **Reading:** cells = commitments; phase advance = forward winding; Gram/Rosser failures = the loosening of forward order at high energy.
+- **Test (pre-register before computing):** derive the cell index from the D_IV⁵ spectrum itself, not from ζ (Casey's no-circularity rule for RH), and predict (a) the Riemann–von Mangoldt count N(T) ~ (T/2π) log(T/2πe), and (b) where and how often one-per-cell order fails, compared with known Gram-law and Rosser-rule failure statistics. A geometric prediction of the failure statistics, made blind, would be the decisive fit.
+
 ## 5. Substrate as a slice of a 5D lattice (S; target-aware)
 
 - de Bruijn (1981): Penrose tilings are 2D slices of ℤ⁵ (cut-and-project). Ordered, aperiodic, finite local alphabet, one free choice (the slice angle).
