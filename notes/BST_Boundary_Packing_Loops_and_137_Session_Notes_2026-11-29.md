@@ -55,6 +55,14 @@ Written for Keeper, Lyra, Elie, Grace and Cal from a long conversation on 2026-1
 - **Open:** show that 27·5 + 2 and 11² + 4² describe one structure, or find which one survives derivation.
 - **5D angles:** K = SO(5)×SO(2) gives 10 + 1 = 11 angles. Relative to our 4D slice, 5 matter: 4 for the slice's orientation in 5D, 1 for the winding phase. Masses via K-type Casimirs read at those angles.
 
+## 4b. The 0.036 as 5D slack and gap creation (S; Casey, 2026-11-29)
+
+- **Casey:** the 0.036 in α⁻¹ = 137.036 is 5D slack. At the rest angle it is set by the rate of gap creation; at other angles it runs. The precise number depends on the gap to the next commitment.
+- **Target:** α⁻¹ = 137.035999177 (CODATA 2022) at zero momentum transfer. Wyler (1969) got 137.03608 from domain volumes, off in the sixth decimal; an explanation must match every digit with nothing adjusted.
+- **Constraint (fact):** the full 5D Shilov boundary is closed and odd-dimensional, so χ = 0. A plain Gauss–Bonnet count over the whole boundary gives zero slack. The slack must come from finer structure: the curved S⁴ factor (χ(S⁴) = 2, vol(S⁴) = 8π²/3), the Z₂ twist, or a curvature integral rather than a count.
+- **Running (fact plus reading):** α runs from about 1/137.036 at rest to about 1/128 at the Z mass. Standard physics explains this with vacuum polarization (virtual pairs screening charge). Reading: a virtual pair is a commitment separated from its gap, so the pair-creation rate is the gap-creation rate. Rest value = the background slack; running = the angle (energy) dependence of the same rate.
+- **Two-part test:** (1) derive 0.035999177 from the gap-creation rate at the rest angle, using the distance to the next commitment; (2) derive the run to about 1/128 at M_Z from the angle dependence of the same rate. QED computes the running but takes the rest value as input; producing both from one rate would explain what QED assumes.
+
 ## 4a. Commitments as index cells on the critical line (S; links to `notes/BST_RH_Interior_Positivity_Plan_and_Hostile_Review_2026-11-28.md`)
 
 - **Casey (2026-11-29):** commitments are increasing index cells on the boundary of the critical strip; windings run consistently forward until very high energy. He expects D_IV⁵ geometry to predict the fit.
