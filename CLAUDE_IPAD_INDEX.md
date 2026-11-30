@@ -12,6 +12,8 @@ Work committed from Casey's Claude app sessions on the iPad, as distinct from th
 |---|---|---|
 | (this commit) | `notes/BST_Boundary_Packing_Loops_and_137_Session_Notes_2026-11-29.md` — boundary packing and slack, charge on flat S¹ vs mass on curved S⁴, neutron as hidden-winding proton, 137 as 135+2 and 11²+4², N_c = 3 identity from the Q⁵ count, substrate as a 5D-lattice slice, ten pre-registerable tests | SPECULATIVE (S/C tiers); several fits target-aware and flagged |
 
+| (2026-11-30) | `notes/BST_RH_Applied_Math_Packet_DRAFT_2026-11-30.md` — two-page Weil-style RH packet for an applied-math reader: established results, Paper 103 Theorems A–D (corpus tier), Conjecture 6.1 as the one gap, three proposed computations, nine caveats with owners | DRAFT for team caveat check; not a proof |
+
 ## 2026-11-28 — session `01BkewncTpsqWFvU7wwTXDYg`
 
 | Commit | What | Status |
