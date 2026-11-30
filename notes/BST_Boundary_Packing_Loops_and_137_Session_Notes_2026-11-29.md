@@ -57,6 +57,9 @@ Written for Keeper, Lyra, Elie, Grace and Cal from a long conversation on 2026-1
 
 ## 4b. The 0.036 as 5D slack and gap creation (S; Casey, 2026-11-29)
 
+- **Prior corpus readings to reconcile (added 2026-11-30):** K675 reads the 0.036 as the boundary's curvature per capacity, n_C/N_max = 5/137 = 0.03650 (measured 0.035999, about 1.4% off). K1953 pins Q* = m_e for the running test and predicts, before computing, that the QED-running reading misses by orders of magnitude. The gap-creation and jitter readings below must be squared with both.
+- **Gravity's weakness checked (2026-11-30):** the corpus ladder m_e = 6π⁵α¹²·m_Pl with measured α gives m_e/m_Pl = 4.1868×10⁻²³ (measured 4.1855×10⁻²³, +0.032%), electron gravity/EM 1.7529×10⁻⁴⁵ (1.7518×10⁻⁴⁵), proton 5.910×10⁻³⁹ (5.906×10⁻³⁹). The residual implies G off by about 0.064%, versus G's measured uncertainty of about 0.002%, so the residual itself needs a term. Casey's reading: mass is the Planck-point concentration spread over the forming circle, each of twelve stages diluting by 1/137 (α¹²; 12 = 2·C₂ the obvious candidate), gravity going as the square.
+
 - **Casey:** the 0.036 in α⁻¹ = 137.036 is 5D slack. At the rest angle it is set by the rate of gap creation; at other angles it runs. The precise number depends on the gap to the next commitment.
 - **Target:** α⁻¹ = 137.035999177 (CODATA 2022) at zero momentum transfer. Wyler (1969) got 137.03608 from domain volumes, off in the sixth decimal; an explanation must match every digit with nothing adjusted.
 - **Constraint (fact):** the full 5D Shilov boundary is closed and odd-dimensional, so χ = 0. A plain Gauss–Bonnet count over the whole boundary gives zero slack. The slack must come from finer structure: the curved S⁴ factor (χ(S⁴) = 2, vol(S⁴) = 8π²/3), the Z₂ twist, or a curvature integral rather than a count.
