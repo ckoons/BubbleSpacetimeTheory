@@ -126,6 +126,25 @@ So the chain is D_IV⁵ → (restriction) → D_IV¹ = H → (λ = s(1 − s), i
 - **Riemann as a derivative projection (Casey: "our edge grows discretely and finitely, so Riemann is a derivative projection").** Standard, and exact: the prime count ψ(x) is a finite staircase; its derivative is a train of spikes at prime powers; Riemann's explicit formula (Riemann 1859; von Mangoldt 1895) writes that derivative as dψ/dx = 1 − Σ_ρ x^{ρ−1} − (trivial-zero terms). **The zeros are the frequencies of the derivative of the discrete count.** RH is the statement that every such oscillation has amplitude x^{−1/2}, i.e. Re ρ = ½: the √ envelope from flattening. The geometry's task is to show that the discrete growth of the edge forces that common envelope, uniformly.
 - First computation over ℚ: list the Gram failures up to n = 10⁴ (from published zero tables) and compare with the geometric side's predicted exceptional points over the same height. Any unmatched failure on either side falsifies the identification.
 
+### 4b. How to attack Conjecture 6.1 (plan agreed with Casey, 2026-11-30)
+
+Proof-outline status: Euler product (proved) → functional equation (proved) → ζ in the geometry via Langlands constant term on the D_IV¹ slice (proved) → invertibility λ = s(1 − s) on Re s ≥ ½ (proved) → √ scale as y^ρ (proved) → finite skins, Weil/Deligne (proved) → **uniform rank-2 positivity over the tower = Conjecture 6.1 (open)** → RH via Weil's criterion (proved given 6.1). This is a proof of "6.1 ⇒ RH," not yet of RH.
+
+Part by part:
+- **(i) Wall restriction recovers g. Constructive, probably doable.** Inverse spherical transform of ĥ(ν₁, ν₂) = ĝ(wall direction) × fixed bump, symmetrized over the B₂ Weyl group (8 elements); Helgason Paley–Wiener gives a compactly supported bi-K-invariant h_g. Care: the symmetrization swaps ν₁ and ν₂, adding terms on the wall that must be tracked.
+- **(ii) Positive-definiteness. Nearly free.** Weil test functions are g = φ ∗ φ̃; take h = f ∗ f*, so ĥ = |f̂|² ≥ 0 on the tempered spectrum. Theorem A (temperedness) makes this cover the whole discrete spectrum.
+- **(iii) Eisenstein term = W(g) + corrections. Long but standard.** Arthur–Selberg trace formula for Γ\SO₀(5,2); the continuous term along P₂ is the log-derivative of the constant term (Langlands ξ-ratios); a contour shift gives the sum over zeros = Weil's distribution. Corrections from the other roots, the other parabolics, and the bad primes (including 137). Comparable explicit work exists for GSp(4).
+- **(iv) Definite signs of the corrections. The real content (the RH part).** The trace formula is an identity (discrete + continuous = geometric); the discrete side is ≥ 0 by (ii), but the geometric side contains the prime sum, itself part of W(g). Every trace-formula attack has stopped here because the needed positivity turned out equivalent to RH. The proof must locate an independent source of sign; the rank-2 parameter ν₂ is the candidate.
+
+**Order of work:**
+1. **Validate the method where the answer is known:** run the same construction over a function field (a curve over F_q), where Weil's RH is proved. If it reproduces Weil's positivity, the mechanism is validated; if not, it is flawed, learned cheaply. (Most important test.)
+2. **One Gaussian instance numerically** (Section 5, item 3): compute (i)–(iii) and inspect the actual signs in (iv).
+3. Only then attempt the general sign argument.
+
+Assessment: (i) and (ii) within reach; (iii) months of careful work; (iv) is RH restated, and test 1 decides whether the construction is worth the months.
+
+**Pending (session stopped here, Casey 2026-11-30 11:59 CST):** toy number needed from `play/.next_toy` (not in the cloud clone; gitignored) before building the genus-2 finite-field Gram toy; building-spectrum computation waits on the B₃/B₂ type check for the chosen ℚ-form.
+
 ## 5. The computation we propose to show
 
 1. **Sato–Tate from the geometry.** Project the flat rank-2 slice of D_IV⁵ onto its boundary; a uniformly filled disk projects to the semicircle √(R² − x²). Show that this yields the Sato–Tate measure for a natural "commitment-step Frobenius," and identify its Katz–Sarnak symmetry class.
