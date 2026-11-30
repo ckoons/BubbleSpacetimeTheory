@@ -74,6 +74,23 @@ Paper 103, **Conjecture 6.1 (test-function correspondence):** there is a family 
 
 With Theorems A–C, Conjecture 6.1 gives RH through Weil's positivity criterion (Paper 103, Theorem 6.2, conditional). No computation yet verifies (i)–(iv) for any specific g. **This is the whole gap.** In the language of Section 2: it is the step that makes the zeros of ζ appear as spectrum of the geometry.
 
+### 4a. Recast: a packing limit as a positivity bound (Casey, 2026-11-30)
+
+Casey: "We don't care where zeros are; it's a geometric packing limit." RH is, by definition, a statement about zero locations, so a packing argument proves RH only if it forces them. It does not need to track any individual zero. Several global criteria are equivalent to RH and locate no zero:
+- **Weil positivity:** RH holds if and only if W(g * g̃) ≥ 0 for all test functions g (a quadratic form over primes and the archimedean place).
+- **Nyman–Beurling:** RH holds if and only if simple dilated fractional-part functions are dense in L²(0,1), an approximation (filling) statement.
+- **Li's criterion:** RH holds if and only if λₙ ≥ 0 for all n ≥ 1.
+
+**The claim, in the form a referee would accept:** the packing limit of commitments in D_IV⁵ is a positivity statement, and that positivity is Weil's criterion. Conjecture 6.1 (ii)–(iv) is precisely this identification: positive geometry (h_g positive-definite, corrections of definite sign) yields W(g) ≥ 0. Zero locations are then a consequence, never an input.
+
+**Invertibility back to the Riemann s-plane, and the half-plane (Casey: "the half plane in Riemann is the approximation to our commitment filling").** This part is standard mathematics.
+1. The rank-1 sub-domain D_IV¹ is the upper half-plane H. On H the Laplacian eigenvalue is λ = s(1 − s), the spectral parameter of Riemann's s.
+2. The map s ↦ s(1 − s) is two-to-one and invariant under s ↔ 1 − s, which is exactly ζ's functional-equation symmetry. Invertibility therefore holds on the half-plane Re s ≥ ½, with the line Re s = ½ as the fold, where λ = ¼ + t² is real and ≥ ¼.
+3. ζ already lives on H: the Eisenstein series E(z, s) for SL(2,ℤ) has constant term y^s + [ξ(2s − 1)/ξ(2s)] y^{1−s}, so ζ's zeros enter H's spectral theory directly (Selberg; Langlands).
+4. Region dictionary (reading, tier S): Re s > 1, where the Euler product converges absolutely, is "every skin accounted for." The strip 0 < Re s < 1 is incomplete filling. The fold Re s = ½ is the packing limit.
+
+So the chain is D_IV⁵ → (restriction) → D_IV¹ = H → (λ = s(1 − s), inverted on Re s ≥ ½) → the s-plane. The second arrow is invertible exactly up to the fold. **The first arrow is where the work sits:** the rank-2 spectrum (ν₁, ν₂) must restrict to the rank-1 parameter s without losing positivity. That restriction step is Conjecture 6.1 (i). In this sense the half-plane is the rank-1 shadow, the approximation, of the rank-2 filling.
+
 ## 5. The computation we propose to show
 
 1. **Sato–Tate from the geometry.** Project the flat rank-2 slice of D_IV⁵ onto its boundary; a uniformly filled disk projects to the semicircle √(R² − x²). Show that this yields the Sato–Tate measure for a natural "commitment-step Frobenius," and identify its Katz–Sarnak symmetry class.
