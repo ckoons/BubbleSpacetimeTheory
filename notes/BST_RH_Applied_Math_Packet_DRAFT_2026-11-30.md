@@ -51,6 +51,8 @@ With Theorems A–C, Conjecture 6.1 gives RH through Weil's positivity criterion
 2. **Counting cells on the critical line.** Derive a cell index from the D_IV⁵ spectrum (not from ζ), and compare its predicted failures of one-zero-per-cell order with the known statistics of Gram points (Gram's law first fails at n = 126; Rosser's rule near the 14-millionth Gram point).
 3. **One instance of Conjecture 6.1.** Build h_g for a single Gaussian g by inverse Helgason transform on B₂ and compute items (i)–(iv). One verified instance would change the status of the whole programme.
 
+**Proposed route for the global step: lifting (Casey: "the dimensional lift is Wiles").** Weil's RH is local, one prime at a time. The model for passing from finite-field objects to global ones is Wiles's modularity lifting: a Galois representation known to be modular mod p (a finite-field object) is shown modular for its full p-adic lift (the tower ℤ/pⁿ), via Taylor–Wiles patching. In representation theory the corresponding tools are Langlands-functorial lifts, theta lifts in particular, for which orthogonal groups SO(n,2) are a standard setting (cf. the theta-lift method in the Alpöge RH claim already discussed in the corpus). Proposal: construct the global spectral statement on Γ(137)\D_IV⁵ as a lift from finite-field data, so that Conjecture 6.1's correspondence is obtained by lifting rather than by direct analytic computation. (Aside, not evidence: Wiles's proof switches between the primes 3 and 5; these are N_c and n_C.)
+
 ## 6. Caveats the team should check before this leaves the repo
 
 | # | Caveat | Suggested owner |
@@ -64,3 +66,4 @@ With Theorems A–C, Conjecture 6.1 gives RH through Weil's positivity criterion
 | 7 | The "commitment step as archimedean Frobenius" is a hypothesis; no operator has been written down. | Keeper |
 | 8 | Paper 103 uses the Selberg trace formula and Weil's positivity criterion; Casey prefers counting to trace formulas. State plainly which steps use which. | Casey/Keeper |
 | 9 | The cube identity assumes g = 2N_c + 1 (the corpus B₂ relation, F369); state that dependency. | Grace |
+| 10 | The lifting route (Wiles / theta lifts) is a proposal: no lift from finite-field data to Γ(137)\D_IV⁵ has been constructed, and Alpöge's claim itself has not been verified by the community. | Lyra |
