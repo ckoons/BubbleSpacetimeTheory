@@ -10,6 +10,28 @@ sources: "notes/BST_Boundary_Packing_Loops_and_137_Session_Notes_2026-11-29.md (
 
 *Two-page summary for an applied-mathematics reader. Draft; one conjecture remains open and is stated exactly.*
 
+## 0. The whole picture as one subroutine (Casey, 2026-11-30), with a critical review
+
+```c
+for (;;) {
+    while (skin_has_gap(skin))   /* fill the current skin             */
+        write_commitment(skin);  /* composites built from skins       */
+    phase *= I;                  /* jammed: flip (90° turn, sign of Z
+                                    changes, twistor / Weil lift)     */
+    skin = new_skin(skin);       /* the next layer                    */
+    write_commitment(skin);
+}
+```
+
+**What is right.** The arithmetic half is exactly the sieve: every integer between consecutive primes p and p′ factors into primes ≤ p, so "fill with composites of existing skins until no composite is available, then a new skin is forced" generates the primes correctly. The flip as a sign change matches Hardy's Z(t), which is real on the line and changes sign at each simple zero there; Turing's method verifies RH up to height T by counting those sign changes against N(T).
+
+**What is wrong as written (three corrections):**
+1. **Primes and zeros are not one-for-one.** Up to height T there are about (T/2π) log(T/2π) zeros; up to x there are about x/log x primes. A single loop cannot give "one new skin = one prime" and "one flip = one zero" at once. The two are Fourier-dual, linked by the explicit formula ψ(x) = x − Σ_ρ x^ρ/ρ − … (a transform in log x), not counted against each other. The honest form is two loops, an arithmetic loop (skins, sieve) and a spectral loop (flips, zeros), coupled through the explicit formula.
+2. **A fixed ×i per pass is too regular.** i⁴ = 1 makes the phase periodic of period 4, which would make Gram's law exact. Gram's law fails (first at n = 126). The flip needs the jitter of Section 4b of the session notes, not a fixed quarter-turn.
+3. **The sieve alone carries no RH content.** It produces the primes but says nothing about the size of their fluctuations. RH is the quantitative statement that those fluctuations are O(√x log x), and that must come from the spectral loop: the flips must all land on the fold. That is still Conjecture 6.1 (Section 4).
+
+**Revised one-line summary:** the geometry runs two coupled counts, skins (primes) and flips (zeros), dual to each other through the explicit formula; RH is the claim that every flip lands on the fold, and the open step is proving the flip loop is the zeta operator.
+
 ## 1. The idea in one paragraph
 
 The Riemann Hypothesis (RH) is a theorem for curves over finite fields (Weil 1948; Deligne 1974; an elementary counting proof by Stepanov and Bombieri). That proof counts points with the Frobenius map and forces every Frobenius eigenvalue to have absolute value exactly √q. What has always blocked the same argument for the ordinary zeta function ζ(s) is the **archimedean place**, the "infinite prime" (the real numbers), which has no Frobenius. We work on one fixed geometry, the bounded symmetric domain D_IV⁵ = SO₀(5,2)/[SO(5)×SO(2)], in which that place is never reached: in the domain's own (Bergman) metric the boundary is infinitely far away. The proposal is that inside such a geometry the integers behave like a finite-field object, and RH follows Weil's pattern.
