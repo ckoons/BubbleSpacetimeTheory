@@ -134,6 +134,13 @@ Written for Keeper, Lyra, Elie, Grace and Cal from a long conversation on 2026-1
 - **Casey: the transition from one embedded geometry to the next is the physics.** Chain: 2D substrate (rank-2 flat) → lift into 3D (90° turn, spinor twist) → 4D spacetime (Shilov boundary, SO(4,2)) → 5D boundary (S⁴ × S¹) → D_IV⁵. Each transition carries a piece of physics: flat to curved gives mass and π; the ℤ₂ twist gives spin; the S¹ gives charge; closure gives confinement; jamming gives interstasis; the receding boundary gives gravity; the projection is what we observe. In group terms, the corpus descent SO(5,2) → SO(4,2) → SO(3,1) (T2545), with branching rules as the physics. Precedent: Klein's Erlangen programme (1872, the same year as Lie), geometry defined by a group and its subgroups.
 - **Test:** compute the branching of the lowest (λ₁, λ₂; m) cells down SO(5,2) → SO(4,2) → SO(3,1) and check that the resulting 4D content (spin, charge, multiplicity) matches the observed particle content at each step.
 
+- **Sub-domains that may carry their own physics (facts about the domains; physics readings S):** D_IV⁵ contains totally geodesic copies of the lower type IV domains, and the low members coincide with famous spaces through classical isomorphisms of Lie algebras:
+  - D_IV¹ ≅ the disk / upper half-plane (so(1,2) ≅ sl(2,ℝ)): home of classical modular forms and of ζ's modular relatives. A direct bridge from D_IV⁵ to the Riemann thread (Section 4a).
+  - D_IV² ≅ the bidisk H × H (so(2,2) ≅ sl₂ ⊕ sl₂): Hilbert modular surfaces; also the rank-2 polydisk that, by the polydisk theorem, passes through every point of D_IV⁵ (the complexified commitment flat).
+  - D_IV³ ≅ the Siegel upper half-space of genus 2 (so(3,2) ≅ sp(4,ℝ)): Siegel modular forms.
+  - D_IV⁴ ≅ the SU(2,2) domain (so(4,2) ≅ su(2,2)): the twistor domain; its Shilov boundary (S³ × S¹)/ℤ₂ is compactified 4D Minkowski space, the home of 4D conformal physics.
+  Reading: the chain D_IV¹ ⊂ … ⊂ D_IV⁵ runs from the upper half-plane (ζ, modular forms) to BST's domain, with ordinary 4D spacetime at D_IV⁴. Tests: (1) whether the BST spectrum restricted to D_IV¹ reproduces the cell index of Section 4a (a route to the critical line without starting from ζ); (2) whether restricting to D_IV⁴ recovers standard 4D field content, consistent with the T2545 descent.
+
 ## 4a. Commitments as index cells on the critical line (S; links to `notes/BST_RH_Interior_Positivity_Plan_and_Hostile_Review_2026-11-28.md`)
 
 - **Casey (2026-11-29):** commitments are increasing index cells on the boundary of the critical strip; windings run consistently forward until very high energy. He expects D_IV⁵ geometry to predict the fit.
