@@ -91,6 +91,23 @@ Casey: "We don't care where zeros are; it's a geometric packing limit." RH is, b
 
 So the chain is D_IV⁵ → (restriction) → D_IV¹ = H → (λ = s(1 − s), inverted on Re s ≥ ½) → the s-plane. The second arrow is invertible exactly up to the fold. **The first arrow is where the work sits:** the rank-2 spectrum (ν₁, ν₂) must restrict to the rank-1 parameter s without losing positivity. That restriction step is Conjecture 6.1 (i). In this sense the half-plane is the rank-1 shadow, the approximation, of the rank-2 filling.
 
+**The strong chain (Casey: "showing invertibility for each step gives a strong-chain proof").** Each link must be (1) invertible, so nothing is lost or invented, and (2) positivity-preserving, so Weil's inequality survives.
+
+| Link | Invertible? | Positivity | Status |
+|---|---|---|---|
+| Test functions on SO₀(5,2) → flat rank-2 slice (spherical/Abel transform) | Yes, for bi-K-invariant functions (Helgason Paley–Wiener) | Positive-definite functions known | Standard |
+| Rank-2 slice → half-plane by restriction | **No**: a projection drops ν₂ | Not shown | **Open: 6.1 (i), (iii)** |
+| Bulk → boundary (Poisson transform; Casey: "like holography") | Yes, for generic parameters (Helgason conjecture, proved by Kashiwara–Kowata–Minemura–Okamoto–Oshima–Tanaka 1978) | To be checked | Proposed replacement for the restriction link |
+| λ = s(1 − s) → s-plane | Yes on Re s ≥ ½; fold at Re s = ½ | λ real, ≥ ¼ on the line | Standard |
+
+**The scattering-matrix link (Casey: "dimensional flattening is a derivative").** Flattening an eigenfunction onto the boundary leaves two coefficients, y^s and y^{1−s} on the half-plane. The map between them (the boundary derivative, a Dirichlet-to-Neumann map) is the scattering matrix, which for SL(2,ℤ) is exactly φ(s) = ξ(2s − 1)/ξ(2s). So ζ is the derivative of the flattening, not merely near it. In rank 2 the analogous object is built from the Harish-Chandra c-function of B₂ and the constant terms of Eisenstein series along the parabolics. **Prior work a referee will expect:** Lax–Phillips, *Scattering Theory for Automorphic Functions* (1976), found ζ's zeros as scattering resonances but did not obtain RH. The new ingredient must be what rank 2 adds: the second parameter ν₂ and the positivity it carries.
+
+**The Gram test, sharpened (Casey: "the failures need to be one for one").** Where the boundary map fails to be one-to-one (the reducibility points of the Poisson transform), the prediction is a one-for-one correspondence with the failures of Gram's law. This is a hard falsifiable test.
+- Gram's law fails infinitely often, and both good and bad Gram intervals occur in positive proportion (Titchmarsh; Trudgian). The failures are irregular and spread out as t grows.
+- The reducibility points of SO(5,2) itself form a fixed, regular set fixed by the root data. They cannot match an infinite irregular set one for one.
+- **Therefore the geometric failure set must come from the arithmetic quotient Γ(N)\D_IV⁵** (its discrete and continuous spectrum), not from the group alone. Stating this requirement in advance is what makes the test honest.
+- First computation: list the Gram failures up to n = 10⁴ (from published zero tables) and compare with the geometric side's predicted exceptional points over the same height. Any unmatched failure on either side falsifies the identification.
+
 ## 5. The computation we propose to show
 
 1. **Sato–Tate from the geometry.** Project the flat rank-2 slice of D_IV⁵ onto its boundary; a uniformly filled disk projects to the semicircle √(R² − x²). Show that this yields the Sato–Tate measure for a natural "commitment-step Frobenius," and identify its Katz–Sarnak symmetry class.
