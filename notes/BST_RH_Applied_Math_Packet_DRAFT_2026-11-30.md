@@ -10,6 +10,10 @@ sources: "notes/BST_Boundary_Packing_Loops_and_137_Session_Notes_2026-11-29.md (
 
 *Two-page summary for an applied-mathematics reader. Draft; one conjecture remains open and is stated exactly.*
 
+> **Thesis.** The Riemann zeta function is the derivative projection of D_IV⁵ onto its rank-1 slice. Flattening an Eisenstein series of SO₀(5,2) at the boundary (its constant term along a parabolic) gives, by Langlands's constant-term formula (1976), a sum over the Weyl group (|W| = 8 for B₂) of products of factors ξ(⟨λ, α^∨⟩)/ξ(⟨λ, α^∨⟩ + 1), one per positive root. Projecting onto the D_IV¹ slice attached to one root isolates a single factor: Riemann's ξ, as the half-plane's scattering factor. The zeros of ζ are the frequencies of that projection. RH asserts that these frequencies share one √ envelope. The claim of this work is that the full rank-2 geometry (two loops: skin and layer; a uniformly finite tower of skins) forces that envelope, while the slice alone (Lax–Phillips, rank 1) does not.
+>
+> *Audience note (Casey, 2026-11-30: "we are mapping a geometric physics process to an overly flattened zeta function").* Write for geometric number theorists in their own terms (Langlands constant terms, Weil positivity, Selberg class, Ramanujan over the tower). The physics reading motivates; the number-theoretic statements carry the argument.
+
 ## 0. The whole picture as one subroutine (Casey, 2026-11-30), with a critical review
 
 ```c
