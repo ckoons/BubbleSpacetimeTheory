@@ -370,6 +370,14 @@ for n in sorted(shells):
   2. **Universality check:** the electron's write is the same in every beta decay. Any beta-decay half-life measured to < 1% inside a multi-tesla field (Penning-trap ions; the KATRIN tritium source at a few T) and found equal to the field-free value counts against this, unless BST shows why free neutrons (uncommitted protons, 5D precession) are special.
   3. Standard physics: μ_n·B at 4.6 T ≈ 0.3 µeV against the 782 keV decay (~10⁻¹²). A 1% effect is entirely BST-specific.
 
+### 16.3 Universality check: literature search result and proposed experiment (2026-12-08 13:14 CST)
+
+**Search result (web, 2026-12-08; not exhaustive):** no published beta-decay half-life measured to ≲ 1% inside a **steady multi-tesla** field and compared with the field-free value was found. Closest: an undergraduate study (Valparaiso, 2011) with inhomogeneous 0.45–0.75 T fields, noting that conclusive modern evidence was absent from the literature; Penning-trap half-life methods inside superconducting magnets at ~5% precision (Moroch et al., Phys. Rev. Research 7, 033226 (2025)); storage-ring half-lives with only intermittent dipole fields. Standard theory expects field effects on neutron decay only near 10¹³ G. **So no contradicting data was found, and the check is open.** A proper literature review is still owed.
+
+**Proposed decisive experiment:** measure a beta emitter whose half-life is already known to 0.01–0.1% (e.g. a superallowed V_ud emitter) inside a 5–9 T magnet, field on vs off, nothing else changed. Field damping predicts a ≈ 1% lengthening at ~5 T (exact size owed from the B* derivation). No shift at < 0.1% kills field damping for nuclei; BST must then show why free neutrons (uncommitted protons, 5D precession) are special, or drop field damping.
+
+**Casey:** "just geometry meeting physics in 3D."
+
 ## 17. PRE-REGISTRATION: a₀(z) = cH(z)/√30 against MUSE-DARK (written 2026-12-08 ~13:00 CST)
 
 **Casey:** a₀ has always varied with time. BST form: a₀(z) = cH(z)/√30, i.e. exponent γ = 1 in a₀ ∝ H(z)^γ. Planck ΛCDM H(z) (Ω_m = 0.315), a₀(0) = 1.195 × 10⁻¹⁰ m/s²:
