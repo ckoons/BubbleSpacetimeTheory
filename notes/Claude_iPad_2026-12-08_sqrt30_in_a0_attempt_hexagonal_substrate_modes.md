@@ -322,3 +322,35 @@ for n in sorted(shells):
         vs-=o; orbits+=1
     cum+=len(shells[n]); print(n,len(shells[n]),orbits,cum)
 ```
+
+## 16. PRE-REGISTRATION: neutron = uncommitted proton; beam vs bottle (written 2026-12-08 ~13:00 CST)
+
+**Casey's line in the sand:** neutrons are uncommitted protons; the 5D precession is front and center. The ~1% beam–bottle difference is a partial degree-of-freedom alignment; polarization in 4D is close to 3D; **the constraint is the forward trajectory.**
+
+**Data (2026-12-08):** beam (NIST BL1, protons appearing, 4.6 T trap field, v ≈ 1000 m/s) τ ≈ 887.7 ± 2.2 s; magnetic bottle (UCNτ, fully spin-polarized) 877.75 ± 0.35 s; material bottles (unpolarized) ≈ 878–880 s. τ_beam/τ_bottle − 1 = **1.13% ± 0.26%**. J-PARC beam (electrons counted, no strong trap field) 898 ± 10 (+15/−18) s, not yet decisive.
+
+**Already excluded by data:** spin orientation as the lever. Polarized and unpolarized bottles agree at ~0.1%, consistent with "4D polarization ≈ 3D", so 3D spin alignment barely moves the commitment state.
+
+**Hypotheses, fixed now:**
+| Hypothesis | Improved J-PARC (beam, no strong field) | NIST BL3 (beam, strong field) |
+|---|---|---|
+| **H_traj (Casey): forward trajectory aligns the partial DOF** | ≈ 888 s (beam value) | ≈ 888 s |
+| H_field: the fixed strong field aligns it | ≈ 878 s (bottle value) | ≈ 888 s |
+| H_null: beam–bottle is a systematic | ≈ 878 s | ≈ 878 s |
+
+**Kill lines:** BL3 at ≈ 878 s kills both H_traj and H_field (the discrepancy was systematic). Improved J-PARC at ≈ 878 s with BL3 at ≈ 888 s kills H_traj and favors H_field.
+**Owed before any comparison of size:** derive the fraction (target 1.13% ± 0.26%) from the geometry. Simple numbers fit easily at this precision (α = 0.73% is 1.5σ low), so none is claimed.
+**Hard constraint, stated now:** a rest-frame decay rate that depends on the trajectory looks like Lorentz violation. Muon lifetimes in storage rings match time dilation to ~0.1% (CERN, γ ≈ 29), so H_traj must apply to neutrons only (the 5D precession of an uncommitted proton), not to leptons, and BST must say why.
+**Consistency requirement:** charge and baryon number conserved; the "missing" ~1% must be protons produced but uncounted, or a channel that still carries baryon number under BST's ΔB ≡ 0 (mod 3) rule.
+
+## 17. PRE-REGISTRATION: a₀(z) = cH(z)/√30 against MUSE-DARK (written 2026-12-08 ~13:00 CST)
+
+**Casey:** a₀ has always varied with time. BST form: a₀(z) = cH(z)/√30, i.e. exponent γ = 1 in a₀ ∝ H(z)^γ. Planck ΛCDM H(z) (Ω_m = 0.315), a₀(0) = 1.195 × 10⁻¹⁰ m/s²:
+
+| z | 0 | 0.5 | 0.9 | 1.0 | 1.1 | 1.4 | 2.0 |
+|---|---|---|---|---|---|---|---|
+| a₀ (10⁻¹⁰ m/s²) | 1.20 | 1.58 | 2.02 | 2.14 | 2.27 | 2.68 | 3.62 |
+
+**Data found 2026-12-08 (not previously in the corpus):** MUSE-DARK III (Ciocan et al., A&A 2026; arXiv 2604.22613): a₀ at z ~ 1 = 2.38 (+0.12/−0.10) × 10⁻¹⁰, rising systematically with z. Follow-up (arXiv 2609.38796): effective γ ≈ 0.8 ± 0.15 over 0.3 ≲ z ≲ 1.4. BST's γ = 1 is 1.3σ from that. The z ~ 1 point is ~10% above BST (≈2σ) if the effective z is 1.0, inside 1σ if it is 1.1; per-bin values and effective redshifts are needed before scoring.
+**Kill lines:** γ measured < 0.5 or > 1.5 at > 3σ; or per-bin a₀ inconsistent with the table at > 3σ after the survey's effective redshifts are applied. Milgrom (2017) disfavoured ~4a₀ at z ~ 2; BST predicts 3.0a₀ there, so higher-z kinematics are the hard test.
+**Caveat:** ΛCDM can produce an apparent rising a₀ through compactness and halo response (Ciocan et al. 2026b). A rise alone does not single out BST; the exact H(z) shape with the √30 normalization does.
