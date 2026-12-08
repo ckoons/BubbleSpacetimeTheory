@@ -343,6 +343,19 @@ for n in sorted(shells):
 **Hard constraint, stated now:** a rest-frame decay rate that depends on the trajectory looks like Lorentz violation. Muon lifetimes in storage rings match time dilation to ~0.1% (CERN, γ ≈ 29), so H_traj must apply to neutrons only (the 5D precession of an uncommitted proton), not to leptons, and BST must say why.
 **Consistency requirement:** charge and baryon number conserved; the "missing" ~1% must be protons produced but uncounted, or a channel that still carries baryon number under BST's ΔB ≡ 0 (mod 3) rule.
 
+### 16.1 Mechanism refined (Casey, 13:00–13:06 CST, before any new data)
+
+- Not 3D spin (excluded by UCNτ = material bottles) and not the trajectory as such: **the 5D precession axis aligns**. It responds to radial motion (changes of direction), not to straight-line travel.
+- Analogy (Casey): like temperature. Random motion (bottles) averages out, so 878 s is the undisturbed rate. Coherent straight-line motion (beams) partly aligns the 5D axis; **alignment adds energy and delays commitment**, so the beam lifetime is longer (888 s). Sign matches the data.
+- **Speed matters only at high energies.** In the cold/thermal range the effect is **saturated**: a partial degree of freedom, once aligned, gives a fixed shift.
+
+**Sharpened predictions (supersede the H_traj row's mechanism; the J-PARC/BL3 outcomes are unchanged):**
+1. Beam lifetime ≈ 888 s for any straight-line beam, **independent of neutron speed** in the cold–thermal range. J-PARC's time-of-flight lets its data be sliced by velocity: the slices should be flat.
+2. Randomized motion (bottles, any geometry) gives ≈ 878 s.
+3. Kill lines: a velocity trend in J-PARC slices in the cold–thermal range; or J-PARC overall ≈ 878 s; or BL3 ≈ 878 s.
+4. Still owed: the saturated fraction (1.13% ± 0.26%) from the 5D axis geometry, derived before comparison. Standard physics gives ~10⁻⁸ for meV kinetic-energy effects on a 782 keV decay, so the coupling of motion to the 5D axis is the bold, BST-specific claim.
+5. Note for data checks: neutron guides deliver beams by grazing reflections, so "straight" beams carry small direction changes. If alignment needs an uninterrupted straight flight, guide geometry is a secondary variable.
+
 ## 17. PRE-REGISTRATION: a₀(z) = cH(z)/√30 against MUSE-DARK (written 2026-12-08 ~13:00 CST)
 
 **Casey:** a₀ has always varied with time. BST form: a₀(z) = cH(z)/√30, i.e. exponent γ = 1 in a₀ ∝ H(z)^γ. Planck ΛCDM H(z) (Ω_m = 0.315), a₀(0) = 1.195 × 10⁻¹⁰ m/s²:
