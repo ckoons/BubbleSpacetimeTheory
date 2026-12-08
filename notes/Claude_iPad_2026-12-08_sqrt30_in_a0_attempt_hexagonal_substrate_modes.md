@@ -356,6 +356,20 @@ for n in sorted(shells):
 4. Still owed: the saturated fraction (1.13% ± 0.26%) from the 5D axis geometry, derived before comparison. Standard physics gives ~10⁻⁸ for meV kinetic-energy effects on a 782 keV decay, so the coupling of motion to the 5D axis is the bold, BST-specific claim.
 5. Note for data checks: neutron guides deliver beams by grazing reflections, so "straight" beams carry small direction changes. If alignment needs an uninterrupted straight flight, guide geometry is a secondary variable.
 
+### 16.2 BST's primary call changed to FIELD DAMPING (Casey, 13:07–13:09 CST, before any new data)
+
+- **Casey:** a field that is too strong damps commitment. **The local electron needs a flat environment.** In a strong field **it might need to push deeper.**
+- Mechanism (ties to Sec. 12): before a write, the electron's own field flattens a patch of membrane and the gap opens. A strong external field interferes with that local flattening, so the electron must push deeper, and the write is delayed. Beam (steady 4.6 T): decays held back, τ ≈ 888 s. Bottles (UCNτ mostly 0.006–0.013 T holding field with brief ~1 T kicks near the magnets; material bottles ~0): flat enough, τ ≈ 878 s.
+- **Primary prediction now (supersedes 16.1's J-PARC call; alignment kept as the recorded alternative):**
+  - **Improved J-PARC (beam, no strong field): ≈ 878 s** (bottle value).
+  - **NIST BL3 (strong field): ≈ 888 s.**
+  - Lifetime rises with the steady field at the decay point above a threshold B*. Data already bound it: UCNτ = material bottles to ~0.1% means the shift is < 0.1% at ~0.01 T.
+  - **Direct test to propose:** run a beam experiment at two trap fields. The shift should track the field.
+- **Owed before external use:**
+  1. Derive B* and the shape (linear, quadratic or threshold) from the push depth: field pressure against the constant membrane tension (Sec. 11 peel law). Target: ≈ 1.1% at 4.6 T, < 0.1% at 0.01 T.
+  2. **Universality check:** the electron's write is the same in every beta decay. Any beta-decay half-life measured to < 1% inside a multi-tesla field (Penning-trap ions; the KATRIN tritium source at a few T) and found equal to the field-free value counts against this, unless BST shows why free neutrons (uncommitted protons, 5D precession) are special.
+  3. Standard physics: μ_n·B at 4.6 T ≈ 0.3 µeV against the 782 keV decay (~10⁻¹²). A 1% effect is entirely BST-specific.
+
 ## 17. PRE-REGISTRATION: a₀(z) = cH(z)/√30 against MUSE-DARK (written 2026-12-08 ~13:00 CST)
 
 **Casey:** a₀ has always varied with time. BST form: a₀(z) = cH(z)/√30, i.e. exponent γ = 1 in a₀ ∝ H(z)^γ. Planck ΛCDM H(z) (Ω_m = 0.315), a₀(0) = 1.195 × 10⁻¹⁰ m/s²:
