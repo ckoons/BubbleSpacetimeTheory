@@ -403,6 +403,17 @@ for n in sorted(shells):
   - "Continuous tail": the continuous beta spectrum is exactly why Pauli proposed the neutrino (1930). Simultaneous emission matches measured correlations (a ≈ −0.104, Fierz term ≈ 0). Corpus: the neutrino carries no permanent record (K1732); Majorana; m₁ = 0.
 - **Copy-time suggestion (Claude, not ruled):** if strong fields slow the write and some copies do not complete cleanly, beam experiments (counting protons) could miss decays that bottles (counting disappearances) register, the observed direction of the beam–bottle split. Lead only.
 
+### 16.6 The barb, the catch, plentiful holes, and space tests (Casey, 21:37–21:54 CST)
+
+- **5D image (Casey):** a 4-sphere with an orientation, **like a barb sticking out**. Symmetry SO(5) → SO(4); barb directions form S⁴ (the tolerance cap). A one-ended barb (unlike an axis, whose orientations are RP⁴) distinguishes forward from back: room for handedness, and for a reversed barb ↔ reversed windings (antimatter). Candidate identification: the barb is where the charge winding binds to the substrate loop.
+- **Constraint and prediction, neutron EDM:** a charge-separating barb would be an electric dipole; |d_n| < 1.8 × 10⁻²⁶ e·cm. The barb's 3D shadow must average to zero (random 5D precession, or the barb points into hidden directions). **BST predicts a static neutron EDM of exactly zero**, tested as experiments push toward 10⁻²⁷–10⁻²⁸ e·cm.
+- **What aligns the barb (Casey):** the charge winding is **caught by a hole already peeled and ready** for commitment. **Holes are plentiful: we are deep in a gravitational field; lots and lots of information to commit.** So hole availability is saturated in every lab container, which is why material and magnetic bottles agree (~0.3%); the bottleneck is barb alignment.
+- **Casey: it is hard to align the barb along the direction of travel.** This re-raises the trajectory mechanism beside field damping (Sec. 16.2); both give a longer beam lifetime. Discriminators:
+  - improved J-PARC (beam, no strong field): ≈ 888 s → trajectory; ≈ 878 s → field damping;
+  - **space-based lifetimes:** neutrons fly ballistically over kilometres with no magnet. Trajectory → ≈ 888 s; field damping → ≈ 878 s. Data: Lunar Prospector 887 s (± ~16 s; Wilson et al., Phys. Rev. C 104, 045501 (2021)); MESSENGER ~780 ± 90 s. Not yet decisive; a dedicated ~1 s mission would decide.
+- **Possible new observable (needs Casey's ruling: does the electron leave along the barb?):** if so, unpolarized beam neutrons would rarely emit the electron forward along the beam axis (in the neutron frame). Standard physics: isotropic for unpolarized neutrons. Beam correlation experiments (aCORN, Nab) may already constrain this.
+- **Gravity-depth caveat:** if hole supply depends on gravitational depth, note that our potential is dominated by the galaxy, so lab vs lunar orbit barely differ; if it depends on local field strength, deep-space neutrons would live longer. Unruled.
+
 ## 17. PRE-REGISTRATION: a₀(z) = cH(z)/√30 against MUSE-DARK (written 2026-12-08 ~13:00 CST)
 
 **Casey:** a₀ has always varied with time. BST form: a₀(z) = cH(z)/√30, i.e. exponent γ = 1 in a₀ ∝ H(z)^γ. Planck ΛCDM H(z) (Ω_m = 0.315), a₀(0) = 1.195 × 10⁻¹⁰ m/s²:
