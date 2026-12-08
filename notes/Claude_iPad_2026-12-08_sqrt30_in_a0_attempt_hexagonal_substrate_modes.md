@@ -378,6 +378,18 @@ for n in sorted(shells):
 
 **Casey:** "just geometry meeting physics in 3D."
 
+### 16.4 Random slow precession, narrow tolerance, and a geometric Sargent rule (Casey, 17:57–21:11 CST) — LEAD
+
+- **Casey:** the precession is **slow and random** (phase random per neutron). **The pole alignment must have a narrow tolerance or the loops don't close.** Time-varying fields that induce currents in loops could interfere with commitment (resonance at the loop's base frequency).
+- Two timescales: the write itself lasts ~ħ/Q ≈ 10⁻²¹ s (electron Compton time h/m_ec² ≈ 8 × 10⁻²¹ s); the 880 s is the **waiting time** for a successful alignment. Electron and antineutrino emission are simultaneous within that window, as measured correlations require (a ≈ −0.104; Fierz term consistent with zero).
+- Data constraints already met: bottle survival curves are smooth exponentials, so phases are random (or p per alignment is small); UCNτ's pulsed ~1 T, ~100 T/s fields agree with field-free bottles to ~0.3%, so field changes off any resonance do not interfere at the 1% level.
+- Precedent, unresolved: GSI (2008) saw a ~7 s modulation (~20% amplitude) in single-ion EC decays in a storage ring (ions synchronized at injection, circulating in a magnetic field); a Berkeley search with neutral implanted atoms and a ¹⁴²Eu reanalysis saw none.
+- **Tolerance cap on S⁴** (the sphere factor of the Shilov boundary S⁴ × S¹): a cap of angular radius ε covers **3ε⁴/16** of S⁴ (π²ε⁴/2 over 8π²/3).
+- **Lead: Sargent's Q⁵ rule from the geometry.** If (1) attempts occur at a rate ∝ Q (energy = frequency) and (2) the tolerance widens as ε ∝ Q, then Γ ∝ Q · Q⁴ = **Q⁵**. On S² the same construction gives Q³ (wrong), so the 5D sphere gives the observed exponent.
+  - Assumption (2) is posited, not derived.
+  - Standard physics gets Q⁵ from the electron–antineutrino phase space (also 4 + 1 powers). This may be a geometric restatement of the same count; it becomes new only if it predicts something phase space does not.
+  - Must reproduce the full Fermi function (Coulomb correction, m_e; the neutron's Q = 782 keV is near m_e) and the universality of superallowed corrected Ft values (~0.01%).
+
 ## 17. PRE-REGISTRATION: a₀(z) = cH(z)/√30 against MUSE-DARK (written 2026-12-08 ~13:00 CST)
 
 **Casey:** a₀ has always varied with time. BST form: a₀(z) = cH(z)/√30, i.e. exponent γ = 1 in a₀ ∝ H(z)^γ. Planck ΛCDM H(z) (Ω_m = 0.315), a₀(0) = 1.195 × 10⁻¹⁰ m/s²:
