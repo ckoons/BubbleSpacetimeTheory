@@ -6,6 +6,13 @@ Work committed from Casey's Claude app sessions on the iPad, as distinct from th
 
 **Rule for new entries.** Any commit made from an iPad session adds a row here in the same commit: date, session, commit, what was added or changed, and its tier or status in one phrase.
 
+## 2026-12-08 — session `01Bkewnau2st49QBFGiinPXE`
+
+| Commit | What | Status |
+|---|---|---|
+| (this commit) | `notes/Claude_iPad_2026-12-08_retire_Mercury_42_and_deflection_7_4_preregister_PPN_gamma_beta.md` — retire the registry's Mercury 42″ and deflection 7/4″ integer entries (contingent orbital/solar values); pre-register PPN γ = 1, β = 1 from the boundary; Sec. 3: 1/r from a closed flat torus substrate (zero mode exact Newton; Yukawa range L/2π) | Retirements PROPOSED for Keeper; γ/β and torus are PRE-REGISTERED targets |
+| (this commit) | `notes/Claude_iPad_2026-12-08_sqrt30_in_a0_attempt_hexagonal_substrate_modes.md` — √30 in a₀ (hexagonal torus: 30 = 5 C₆ orbits × 6, square torus never 30); first-chiral-shell cutoff 7 (split prime in ℤ[ω], √7 = 2 ⊥ √3); two failed settling simulations (v1, v2, recorded); peel law cos φ = 1 − G/T; emission as two-point bridge / loop closure; G vs Λ as attenuation vs dilution (4π lead, H₀-dependent); **Sec. 14: pre-registered JUNO fork sin²θ₁₂ = 0.3134 (H1) vs 0.3066 (H2)**; Sec. 15: 135 and 108 decomposed under Lorentz. Scripts in `notes/claude_ipad_2026-12-08_scripts/` | ATTEMPT / LEADS, post-hoc items flagged; Sec. 14 is a dated PRE-REGISTRATION |
+
 ## 2026-11-29 — session `01BkewnbwN42Csr5WZuX8VhX`
 
 | Commit | What | Status |
