@@ -390,6 +390,19 @@ for n in sorted(shells):
   - Standard physics gets Q⁵ from the electron–antineutrino phase space (also 4 + 1 powers). This may be a geometric restatement of the same count; it becomes new only if it predicts something phase space does not.
   - Must reproduce the full Fermi function (Coulomb correction, m_e; the neutron's Q = 782 keV is near m_e) and the universality of superallowed corrected Ft values (~0.01%).
 
+### 16.5 The neutron decay sequence as stated by Casey (21:11–21:24 CST)
+
+- **5D image:** axial (has a pole), not a round 5D sphere; its orientations form S⁴, where the tolerance cap sits. In 3D a spin-½ particle can show no electric quadrupole, so the pole is hidden; only the radial charge profile (positive core, negative exterior, ⟨r²⟩_n ≈ −0.116 fm²) is visible.
+- **The negative exterior is a 2D topological charge:** one winding circulating the negative charge, **bound to the substrate loop** (charge = linking number with the loop). Not a pre-existing electron, so the 1930s confinement objection (~200 MeV to localize an electron in ~1 fm) does not apply.
+- **Sequence:** random slow precession → pole alignment within a narrow tolerance → write (~10⁻²¹ s) → the negative link leaves as the free electron, **the proton fits the hole** (keeps the positive link), and **the antineutrino, the 3D continuous tail, is shed at the same time as the electron.**
+- **Consistency with standard physics:**
+  - Charge as winding on a compact circle is the Kaluza–Klein mechanism; the circle is the S¹ of the Shilov boundary S⁴ × S¹ (corpus: electron as S¹ winding mode, March 2026).
+  - Linking numbers give exact quantization and exact proton–electron charge equality (measured to ~10⁻²¹); BST predicts the neutron's and neutral atoms' net charges are exactly zero.
+  - In 2D, topological charges can be fractional (fractional quantum Hall excitations carry exactly e/3), a natural route to quark thirds (cf. Cal S1037).
+  - The 2 in 137 = 135 + 2: the substrate loops. Charge = linking with them; the photon = an unlinked excitation of the loops (neutral; two helicities = two circulations).
+  - "Continuous tail": the continuous beta spectrum is exactly why Pauli proposed the neutrino (1930). Simultaneous emission matches measured correlations (a ≈ −0.104, Fierz term ≈ 0). Corpus: the neutrino carries no permanent record (K1732); Majorana; m₁ = 0.
+- **Copy-time suggestion (Claude, not ruled):** if strong fields slow the write and some copies do not complete cleanly, beam experiments (counting protons) could miss decays that bottles (counting disappearances) register, the observed direction of the beam–bottle split. Lead only.
+
 ## 17. PRE-REGISTRATION: a₀(z) = cH(z)/√30 against MUSE-DARK (written 2026-12-08 ~13:00 CST)
 
 **Casey:** a₀ has always varied with time. BST form: a₀(z) = cH(z)/√30, i.e. exponent γ = 1 in a₀ ∝ H(z)^γ. Planck ΛCDM H(z) (Ω_m = 0.315), a₀(0) = 1.195 × 10⁻¹⁰ m/s²:
