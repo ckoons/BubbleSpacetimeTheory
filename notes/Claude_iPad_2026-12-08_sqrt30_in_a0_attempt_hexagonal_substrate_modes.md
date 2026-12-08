@@ -414,6 +414,18 @@ for n in sorted(shells):
 - **Possible new observable (needs Casey's ruling: does the electron leave along the barb?):** if so, unpolarized beam neutrons would rarely emit the electron forward along the beam axis (in the neutron frame). Standard physics: isotropic for unpolarized neutrons. Beam correlation experiments (aCORN, Nab) may already constrain this.
 - **Gravity-depth caveat:** if hole supply depends on gravitational depth, note that our potential is dominated by the galaxy, so lab vs lunar orbit barely differ; if it depends on local field strength, deep-space neutrons would live longer. Unruled.
 
+### 16.7 Unified framing: one base process, environmental orientation preference (Casey, 21:57–22:11 CST) — supersedes the four-mechanism list
+
+- **Casey:** the precession is the long period. **The variations are that some environments prefer a geometry.** (Also: free space without a magnetic field has fewer holes; the beam spins the sphere, but less in the direction of travel.)
+- **Base rate:** slow random precession × narrow tolerance cap on S⁴ → τ₀ ≈ 880 s.
+- **Variations:** an environment biases the orientation distribution of the barb on S⁴ (weight w(n̂)); rate ∝ precession rate × ∫_cap w. Motion, fields and gravitational depth are environments with preferences; none is a separate mechanism.
+- **Predictions of the framing:**
+  1. Environmental shifts are small and bounded (percent level), never large factors: consistent with the ~1% beam–bottle split.
+  2. The preference does not act through 3D spin (polarized UCNτ = unpolarized bottles).
+  3. The extreme case is the bound neutron: the nucleus holds the barb out of the cap. **Constraint:** this must switch off decay exactly where the energy balance does (Q < 0), and barely bound or unbound nuclei must decay at their measured rates.
+- **Tests, one environment at a time:** trajectory (improved J-PARC, beam without strong field); field (beta half-life with a 5–9 T magnet on/off); fewer holes in free space (dedicated space lifetime at ~1 s; BST: longer than the beam value); barb rarely along travel (forward–backward electron asymmetry in unpolarized beam decays, if the electron leaves along the barb).
+- **Owed:** each environment's preference w(n̂) derived before comparison; otherwise several preferences together will always fit one 1% number.
+
 ## 17. PRE-REGISTRATION: a₀(z) = cH(z)/√30 against MUSE-DARK (written 2026-12-08 ~13:00 CST)
 
 **Casey:** a₀ has always varied with time. BST form: a₀(z) = cH(z)/√30, i.e. exponent γ = 1 in a₀ ∝ H(z)^γ. Planck ΛCDM H(z) (Ω_m = 0.315), a₀(0) = 1.195 × 10⁻¹⁰ m/s²:
