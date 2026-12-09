@@ -297,3 +297,26 @@ So **α = (one winding's cost per boundary orbit)² × (bulk capacity)^{1/4} ÷ 
 2. **The √2 running rule does not help the masses:** any running to Q > 0 makes α stronger, but removing the +325 ppm in m_e would need α **weaker** than α(0) by ~27 ppm (1/α ≈ 137.040). Wrong direction. So the √2 rule is **not supported** by the electron mass.
 3. **m_p/m_e cannot test the √2 rule:** it has no α. Its −18.8 ppm residual needs a separate correction.
 4. The +325 ppm in m_e (G's uncertainty contributes only ~11 ppm via m_Pl ∝ G^{−1/2}) is a real residual of the ladder, recorded here for the team.
+
+## 15. One coupling, a dimensional climb: which reading of the 12 steps? (Casey, 12:00–12:02 CST)
+
+**Casey:** compute masses after the interior Standard Model values; one coupling across the boundary, probably a dimensional climb. Run the three readings of 12; if one matches, read the formula as a law.
+
+**Structure already in the corpus:** m_e = 6π⁵ α¹² m_Pl; v = (6π⁵)³ α¹² m_Pl / g; m_p/m_e = 6π⁵ (no α). Same α¹² for both mass scales; particle-specific content in interior factors; the step uses the exterior α (Sec. 14.3).
+
+**The three readings of 12, and what each predicts for the next scale (the corpus's Λ, F765: Λℓ_P² = (ln 138/50) α⁵⁶ e⁻²):**
+
+| Reading | 12 = | Next exponent | Gives 56 for Λ (= twice 28 for √Λ)? |
+|---|---|---|---|
+| R1 spectral tower | 2λ₁, λ_k = k(k+5) = 6, 14, 24, 36 | √Λ: 2λ₂ = 28; Λ: 4λ₂ = 56 | **yes** |
+| R2 dimension count | 2n_C + rank = 10 + 2 | no tower; no second value | no |
+| R3 gap shell | 6 + 6 (hexagonal chiral pair) | shell / cumulative counts 6, 12, 18, 30, 36, 42, 54, … (multiples of 6) | no (28 and 56 are not attainable) |
+
+**Numerical check of the R1 extension:** Λ (Planck 2018, H₀ = 67.36, Ω_Λ = 0.6847) gives Λℓ_P² = 2.845 × 10⁻¹²²; the corpus formula gives 2.899 × 10⁻¹²²: **ratio 1.019 (1.9%)**.
+
+**Candidate law (R1):** a mass scale at level k of the Bergman spectral tower sits at **m_k = (interior factor) × α^{2λ_k} × m_Pl**, λ_k = k(k + 5): the electron (and the electroweak VEV) at k = 1 (12 steps), the vacuum scale √Λ at k = 2 (28 steps).
+
+**Honest tier (I/C, not D):**
+- R1 is the corpus's own reading, and F765 assigned 56 = 4λ₂ using R1's logic (target-innocent with respect to the observed 281 = ln 10¹²², but not independent of R1). So R1 "wins" partly by construction; R2 and R3 lose because they have no second level at all.
+- The Λ prefactor (ln 138/50)·e⁻² carries its own identification; the 1.9% match depends on it. Elie's "two-tower crack" (base-α for masses vs base-e for Λ, a factor 87) is recorded in the corpus and not resolved here.
+- **What would make it a law:** a third scale predicted before comparison. k = 3 gives 2λ₃ = 48 steps (≈ 10⁻¹⁰³ m_Pl). Is there a physical scale there? If BST can name one in advance (or show why none exists), the tower is tested a third time.
