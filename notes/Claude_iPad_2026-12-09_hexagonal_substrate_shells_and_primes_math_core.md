@@ -409,3 +409,9 @@ The interior ladder appeared to be cut mid-step (Sec. 15.3). Measured in S³ she
 1. derive why the S³ count stops at j = 3 inside level 5. Note 3 = N_c and 5 = n_C: "level n_C, S³ shells up to N_c."
 2. check that 135 = Σ_{m≤4} d_m + d_3 matches N_c³n_C = 135 for a reason, not by arithmetic alone. In this form 135 = d_0 + … + d_4 + d_3.
 3. say what the +2 in shell j = 4 are, physically. The paper outline says they are the 2 massless loops; here they are the first two modes past the S³ bound.
+
+**15.4 addendum (Casey, 12:36 CST):** "Those 2 modes/loops are EM in all 5D." On this reading, the two modes past the S³ bound are not confined to S³. They are the electromagnetic loops, which extend through all five dimensions. That would explain why they are massless (they pay no S³ mass cost) and why they fall outside the S³ shell count. It also fits "gravity is the global mode, EM is local" (2026-12-08). EM reaches every dimension, but only at points or loops. (Tier C.)
+
+**Owed / tension (Claude):**
+1. Shell j = 4 of level 5 holds 25 modes, and the reading takes 2 of them. Which 2, and why that shell?
+2. A massless vector in D spacetime dimensions has D − 2 polarizations: 2 in 4D, 3 in 5D, 4 in 6D. The count 2 matches the 3+1D photon. If the two loops are EM "in all 5D", the count needs another source. Candidates: rank = 2, the two SO(2) windings (±, forward and reversed), or two helicities as seen from 3D. Not yet settled.
