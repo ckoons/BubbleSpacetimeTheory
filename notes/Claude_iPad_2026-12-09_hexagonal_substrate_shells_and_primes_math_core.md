@@ -282,3 +282,18 @@ So **α = (one winding's cost per boundary orbit)² × (bulk capacity)^{1/4} ÷ 
 
 **Tier:** this assembles the prefactor from three pre-existing corpus rules rather than choosing it freely, which raises it above a pure fit. It was still assembled after the target was known, so it stays **C (conditional)** until one of these rules is shown to *require* this combination, or the same rule predicts a second quantity not used in building it.
 **Consistency note:** the formula gives **137.036 directly**, while the corpus reads **137 as the interior capacity** and **.036 as boundary distortion**. On this reading the Wyler-type formula is the **exterior** coupling (one winding's cost as seen from 3D), and N_max = 137 is the interior capacity. The two must be shown to agree, i.e. the boundary refraction must equal the ratio of the formula's value to 137.
+
+### 14.3 Which α does the mass ladder use? (Casey: try the √2 rule on the proton mass; "but α is in the formula", 11:50 CST)
+
+**Corpus first:** K1954 (2026-10-09) tested "0.036 = QED running from an interior 137 at Q* = m_e": **MISS** (solve at Q = 1.429 m_e, outside the hashed ±10%); direction (interior stronger) and the curvature term n_C/N_max = 0.0365 survive. Casey's reading today: the residual is curvature, **√2 applied over 2D** (√2 m_e = 1.414 m_e vs 1.429 m_e needed; covers ~95% of the 0.036, and was named after the miss, so it cannot be credited on that number).
+
+**Computed (CODATA m_Pl = 1.220890 × 10¹⁹ GeV, m_e = 0.51099895 MeV):**
+- m_e = 6π⁵ α¹² m_Pl with **exterior α = 1/137.035999**: 0.511165 MeV, **+325 ppm**.
+- same with **interior α = 1/137**: 0.512779 MeV, **+3484 ppm** ((137.036/137)¹² = 1.00316).
+- m_p/m_e = 6π⁵ = 1836.11811 vs 1836.15267: **−18.8 ppm**, and it contains **no α**.
+
+**Findings:**
+1. **The mass ladder requires the exterior α** (0.03% vs 0.35%). On the "137 inside, 137.036 outside" picture, the electron's 12-step crossing is paid in the exterior coupling: masses are 3D quantities.
+2. **The √2 running rule does not help the masses:** any running to Q > 0 makes α stronger, but removing the +325 ppm in m_e would need α **weaker** than α(0) by ~27 ppm (1/α ≈ 137.040). Wrong direction. So the √2 rule is **not supported** by the electron mass.
+3. **m_p/m_e cannot test the √2 rule:** it has no α. Its −18.8 ppm residual needs a separate correction.
+4. The +325 ppm in m_e (G's uncertainty contributes only ~11 ppm via m_Pl ∝ G^{−1/2}) is a real residual of the ladder, recorded here for the team.
