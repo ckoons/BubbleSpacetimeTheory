@@ -382,3 +382,30 @@ So **α = (one winding's cost per boundary orbit)² × (bulk capacity)^{1/4} ÷ 
 **135 cuts the m = 5 step: 30 of its 91 modes.** Levels m = 0–4 hold 105 modes, and the remaining 135 − 105 = 30 equals d₃ exactly. That is a coincidence to check, not a result. Casey's reading stands: the mode count is a staircase, and the cap does not fall on a step edge.
 
 **Not ours to edit, flagged for the team:** BST_AC0_Geometry.md Theorem 1 (lines 73–88) still states that λ_k = k(k+n) are the Q^n Laplacian eigenvalues, with degeneracies kω₁ from spherical representations. The 2026-08-08 correction lower in the same file contradicts this, and so does Sec. 15.2 (A) here: kω₁ is not spherical for odd k. The theorem statement needs the same correction as line 156.
+
+### 15.4 The cap seen from S³: 135 lands on a shell edge (12:26–12:32 CST)
+
+**Casey:** "Can we explain the cap as the 3D limit?" … "The interior values map all dimensions, but actual dimensions have physical limits, and those that don't are imaginary and part of higher dimensions. The 'domain is bounded' needs to find bounds for S³." … "The substrate information projects into every higher manifold of D_IV⁵; we are seeing S³ with some intersections in higher dimensions, like flatlanders."
+
+**Identity (tier D, standard).** Degree-m harmonics on S⁴ (the Wallach level m, Sec. 15.3) restricted to S³ split into S³ harmonics of every degree j = 0…m, each with (j+1)² modes:
+
+d_m = Σ_{j=0}^{m} (j+1)² = (m+1)(m+2)(2m+3)/6 = 1, 5, 14, 30, 55, 91, 140 (computed both ways; they agree).
+
+**Each Wallach level is a stack of S³ shells.**
+
+**The cap in S³ shells:**
+- Full levels m = 0–4: 105 modes.
+- Level m = 5, S³ shells j = 0–3: 1 + 4 + 9 + 16 = 30.
+- **105 + 30 = 135, exactly at the end of a shell.**
+- 137 = 135 + 2 runs past the edge: 2 modes in shell j = 4 (which holds 25).
+
+The interior ladder appeared to be cut mid-step (Sec. 15.3). Measured in S³ shells, the cut falls on an edge. The "135 − 105 = 30 = d₃" coincidence of Sec. 15.3 is explained: d₃ is the S³ shells j ≤ 3. **The 135 massive modes form complete S³ shells, and the +2 are the only modes that do not.**
+
+**Casey's reading (tier C).** The substrate's information projects into every higher manifold of D_IV⁵. The interior ladder carries all of them. A physical dimension has a limit, and we see S³ with some intersections into the higher dimensions, like flatlanders. The domain's boundedness should therefore show up as a bound counted on S³, and 135 is that bound. The modes of level 5 beyond j = 3 (61 of 91), and everything above, are "imaginary" from 3D: they are present in the interior and in higher dimensions but not resolvable here (compare the Heisenberg point, paper outline Area A).
+
+**Honest weight.** Level m = 5 contains six S³-shell edges (106, 110, 119, 135, 160, 196). A number drawn at random from that step would hit one about 6–7% of the time. Notable, not proof.
+
+**What would raise it:**
+1. derive why the S³ count stops at j = 3 inside level 5. Note 3 = N_c and 5 = n_C: "level n_C, S³ shells up to N_c."
+2. check that 135 = Σ_{m≤4} d_m + d_3 matches N_c³n_C = 135 for a reason, not by arithmetic alone. In this form 135 = d_0 + … + d_4 + d_3.
+3. say what the +2 in shell j = 4 are, physically. The paper outline says they are the 2 massless loops; here they are the first two modes past the S³ bound.
