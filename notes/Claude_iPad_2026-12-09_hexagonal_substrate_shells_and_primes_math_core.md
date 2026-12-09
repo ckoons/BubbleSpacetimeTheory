@@ -359,3 +359,26 @@ So **α = (one winding's cost per boundary orbit)² × (bulk capacity)^{1/4} ÷ 
 - The eigenvalues 14, 24 and 36 occur in both (A) and (B).
 
 **Still owed:** (i) read how the corpus derives λ_k (searches were blocked this session) and confirm it means (B); (ii) why the cut falls where it does, and what a partly filled step means physically; (iii) the Sec. 15.1 test, which is still open: get the interior factors 6π⁵, (6π⁵)³/g and Λ's factor from the 135.
+
+### 15.3 Second correction: the tower is the Bergman-side Wallach ladder, not O(k) (12:23 CST)
+
+**Casey:** "Check again, isn't λ_k a standard Bergman value?" **Yes. The corpus already settled this, and Sec. 15.2 got it wrong.**
+
+**Corpus (BST_AC0_Geometry.md line 156, CORRECTED 2026-08-08; BST_AC0_Topology.md line 291, CLOSED K1299/K1300, Elie operator-ID):** λ_k = k(k+5) is the **SO(5,2) discrete-series (conformal) Casimir**. It equals the S⁴ boundary Laplacian k(k+3) shifted by 2k, and the "+5" is the conformal dimension n_C. Its degeneracies are the **Wallach K-type dimensions** d_m = (2m+3)(m+1)(m+2)/6 = **1, 5, 14, 30, 55, 91, 140**. These are SO(5) harmonics on S⁴. They are **not** S⁶'s (or O(k)'s) 1, 7, 27, 77, 182. The operator is **not** the Q⁵ Laplacian. So the tower lives on the Bergman (holomorphic discrete series) side of D_IV⁵, which fits "mass in 3D couplings" (Sec. 15.2) better than line bundles on the compact dual.
+
+**Retracted from 15.1–15.2:** the multiplicities 1, 7, 27, 77 for the tower; the line-bundle identification (B); the remark "27 is a whole level of the tower." 27 is still a level of scalar functions on Q⁵ (spectrum A), but it is not a level of the tower. The scalar-function spectrum (A) and its grid are correct as mathematics, but they are not the corpus's operator.
+
+**The Wallach staircase:**
+
+| m | λ_m = m(m+5) | d_m | cumulative |
+|---|---|---|---|
+| 0 | 0 | 1 | 1 |
+| 1 | 6 | 5 | 6 |
+| 2 | 14 | 14 | 20 |
+| 3 | 24 | 30 | 50 |
+| 4 | 36 | 55 | 105 |
+| 5 | 50 | 91 | 196 |
+
+**135 cuts the m = 5 step: 30 of its 91 modes.** Levels m = 0–4 hold 105 modes, and the remaining 135 − 105 = 30 equals d₃ exactly. That is a coincidence to check, not a result. Casey's reading stands: the mode count is a staircase, and the cap does not fall on a step edge.
+
+**Not ours to edit, flagged for the team:** BST_AC0_Geometry.md Theorem 1 (lines 73–88) still states that λ_k = k(k+n) are the Q^n Laplacian eigenvalues, with degeneracies kω₁ from spherical representations. The 2026-08-08 correction lower in the same file contradicts this, and so does Sec. 15.2 (A) here: kω₁ is not spherical for odd k. The theorem statement needs the same correction as line 156.
