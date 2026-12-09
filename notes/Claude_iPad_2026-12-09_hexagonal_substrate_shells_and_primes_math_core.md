@@ -419,3 +419,12 @@ The interior ladder appeared to be cut mid-step (Sec. 15.3). Measured in S³ she
 **15.4 second addendum (Casey, 12:38 CST):** "Yes, it's windings, which go down to 2D but 'exist' in 5D. The substrate seems to contain the fundamental information of all D_IV⁵." The +2 are the two windings, forward and reversed. Each is a closed loop that projects down to the 2D substrate but lives in all five dimensions, so its count does not depend on the D − 2 polarization rule (open item 2 above, answered by Casey). The broader claim, tier C: the 2D substrate carries the fundamental information of the whole domain, and the higher manifolds, S³ included, are its projections.
 
 **What this commits us to:** the 2D substrate must be able to reconstruct D_IV⁵. The holography paper outline already has a candidate mechanism: Cauchy–Szegő reconstruction from the Shilov boundary (10 real dimensions from 5). The substrate claim goes further, down to 2D, which is the rank of D_IV⁵. Open: does a rank-2 slice (the KAK polydisc, Sec. 8) carry enough data, given the K-orbits, to reconstruct the domain? That is the precise mathematical form of "the substrate contains everything."
+
+**15.4 third addendum (Casey, 12:40 CST):** "Recovery is possible, but it needs to be reconstructed for every higher manifold, like S³." The substrate does not hand back the whole domain at once. Each higher manifold (S³, S⁴, the Shilov boundary, the interior) needs its own reconstruction from the substrate.
+
+**The mathematics agrees with this, and makes it precise (Claude, tier D for the math, C for the reading):**
+- Values on the 2D KAK slice alone determine only the **K-invariant (spherical) functions**, which are the radial part. Everything that depends on direction lives in the K-orbits and is carried by the K-types.
+- Recovery therefore goes **level by level**. Each manifold uses its own harmonic expansion: K-types on the interior, the Szegő expansion on the Shilov boundary, S⁴ harmonics, and S³ shells.
+- The branching chain SO(5) ⊃ SO(4) ⊃ SO(3) is the sequence of those reconstructions. **Sec. 15.4's S³ shells are exactly one such step:** the S⁴ level m rebuilt on S³ as shells j = 0…m.
+
+So "the substrate contains everything" can be stated sharply: **the 2D slice carries the spectral data, the K-types carry the directional data, and each manifold is recovered by its own branching step.** A paper item would write down the chain of reconstruction maps and show that each one is lossless up to the cap. That is where the 135 bound on S³ enters.
