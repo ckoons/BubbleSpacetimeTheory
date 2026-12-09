@@ -51,6 +51,13 @@ with S(z, w) = c · h(z, w)^{−n/2}, n = 5, where h(z, w) = 1 − 2⟨z, w̄⟩
 
 ## 4. Proposed paper structure
 
+**Section template (Casey, 2026-12-09, 12:50 CST).** Every section and every item answers two questions, in this order:
+
+1. **What does the geometry do?** One plain sentence about the physics, readable by a fifth-grader. (BST: what the geometry *does*.)
+2. **Why does that make sense? Show me the math.** The derivation or toy, with its tier label (D/I/C/S), readable by a referee. (Ties back to APG: what the geometry *is*.)
+
+Test: if a section cannot answer (1) in one sentence, it is not yet understood. If it cannot answer (2), it is not finished. The argument runs top down (prove and analyze); the evidence runs bottom up (build and verify). Each section should be followable in either direction and arrive at the same place.
+
 1. **Introduction** — one geometry; holography from the complex structure; the "supports vs forces" standard.
 2. **D_IV⁵ and its kernels** — generic norm, Bergman and Szegő kernels, Shilov boundary, orbit structure (items 1–3).
 3. **Holographic reconstruction** — the Cauchy–Szegő formula as holography with a half-dimensional screen; the holomorphic projection rule.
