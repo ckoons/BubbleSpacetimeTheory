@@ -243,3 +243,29 @@ Brute force: q = 3 → 364, q = 5 → 3906, both equal to the formula.
 Under the current identification, α(n) peaks at **n = 7**, not n = 5. So **the Maximum-Alpha / Shannon-capacity selection, as written, does not survive the corpus's own current N_c identification.** I found no ruling that addresses this conflict.
 
 **Options (for Keeper/Cal):** (a) motivate N_c = (n + 1)/2 independently for the selection argument (but it then conflicts with N_c = d); (b) keep N_c = d and find a different information cost whose extremum is at n = 5 (e.g. a capacity per dimension, or a cost with the Shannon–Bergman bridge, BST_Bergman_Shannon_Bridge.md: entropy = log Bergman volume); (c) retire the "zero inputs" claim (CLAUDE.md already states α is identified, not derived). Casey's selection idea stands as a direction; this specific realization needs repair.
+
+### 14.1 RESULT: cost comparisons and a repair (Casey approved running them, 11:42 CST; script `selection_costs.py`)
+
+**Pre-stated list (all reported, none dropped):** C1 = corpus Max-Alpha formula with N_c = d = n − 2; C2 = same formula with prefactor (C₂/rank)², C₂ = λ₁ = n + 1 (Bergman Casimir), rank = 2; R1 = Shannon rate log₂N_max(n)/dim_ℝ = log₂N_max/2n; R2 = log₂N_max(n)/dim SO(n,2); S = consistency check d = n − 2 versus C₂/rank = (n + 1)/2.
+
+| n | C1 1/α | C2 1/α | R1 | R2 | d vs C₂/rank |
+|---|---|---|---|---|---|
+| 3 | 730.94 | 182.73 | 0.387 | 0.232 | 1 vs 2 |
+| 4 | 230.84 | 147.74 | 0.636 | 0.339 | 2 vs 2.5 |
+| **5** | 137.04 | **137.036** | 0.710 | 0.338 | **3 vs 3 (equal)** |
+| 6 | 107.76 | 140.75 | 0.716 | 0.307 | 4 vs 3.5 |
+| 7 | **100.21** | 156.57 | 0.698 | 0.272 | 5 vs 4 |
+| 8 | 104.54 | 185.84 | 0.672 | 0.239 | 6 vs 4.5 |
+
+(n = 1 … 15 computed; the extrema below hold over that whole range, and C2 decays monotonically on both sides.)
+
+**Results:**
+- **C1 (current N_c):** maximum coupling at **n = 7**. The original principle fails under the current identification (Sec. 14).
+- **R1, R2 (plain Shannon rates):** maxima at **n = 6** and **n = 4**. Neither selects n = 5, and the answer depends on the choice of denominator. **Not recommended** as a selection cost.
+- **C2 (repair):** with the prefactor read as (C₂/rank)², a purely kernel quantity (no colour input), the coupling has its **unique global maximum at n = 5** over all n = 1 … 15, with 1/α = 137.036. Even n included (n = 4: 147.74; n = 6: 140.75).
+- **S (new, exact):** **the colour multiplicity d = n − 2 equals C₂/rank = (n + 1)/2 only at n = 5** (2n − 4 = n + 1). So the March paper's N_c = (n + 1)/2 and the current N_c = d are two readings of the colour count that agree at exactly one member of the family, D_IV⁵.
+
+**Honest tier:**
+- **C2 is a post-hoc repair:** it was chosen knowing it restores n = 5. It becomes a selection principle only if (C₂/rank)² is independently the right prefactor (C₂ = λ₁ = n + 1 is canonical; why divide by rank and square needs an argument from the Wyler/Bergman normalization). Until then: repair candidate, tier C/S.
+- **S is genuine but elementary:** "colour as multiplicity" = "colour as Casimir per rank" holds only at n = 5. It is a consistency selector: the two natural readings of N_c coincide only for D_IV⁵. Proposed as a candidate second leg for the uniqueness theorem (Area C), for Keeper/Cal.
+- The Wyler-type formula itself remains **identified, not derived** (CLAUDE.md).
