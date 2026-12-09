@@ -53,3 +53,33 @@ In chat I said the *fluctuations of the mode count* are governed by the zeros of
 python3 -I notes/claude_ipad_2026-12-09_scripts/eisenstein_shells.py
 ```
 Runs in a few seconds; prints checks (1)–(4).
+
+## 7. The two readings of 137 are one formula: an exact identity (2026-12-09, 10:19 CST)
+
+**Question (Casey):** does 137's coincidence (N_max = N_c³·n_C + rank, and 137 = 11² + 4² with the second square = rank²) occur for any smaller prime?
+
+**Narrow version:** primes below 137 of the form a² + 4² exist: **17, 41, 97**. So "second square = 4" alone is not special.
+
+**The D_IV^n family** (rank 2, n_C = n, N_c = n − 2): N(n) = (n − 2)³·n + 2.
+
+| n | N(n) | prime | sum of two squares |
+|---|---|---|---|
+| 3 | 5 | yes | 1² + 2² |
+| 4 | 34 | no | 5² + 3² |
+| 5 | **137** | yes | **11² + 4²** |
+| 6 | 386 | no | 19² + 5² |
+| 7 | 877 | yes | 29² + 6² |
+| 8 | 1730 | no | 41² + 7² |
+| 9 | 3089 | yes | 55² + 8² |
+
+**Identity (exact, all n):**
+
+(n − 2)³·n + 2 = (n² − 3n + 1)² + (n − 1)²
+
+Both sides expand to n⁴ − 6n³ + 12n² − 8n + 2.
+
+**Consequences:**
+- The Gaussian decomposition 137 = 11² + 4² is **not independent evidence**: it is the N_max formula rearranged (11 = n² − 3n + 1, 4 = n − 1 at n = 5). The corpus line "unique Gaussian prime above 137 has imaginary part = rank², forced by the geometry" should be restated as this identity, or retired as a separate claim (proposed for Keeper/Cal).
+- The only n-specific fact in it is **n − 1 = rank² = 4**, which holds only at n = 5 (rank is always 2). Whether n_C − 1 = rank² has a geometric meaning is the real question.
+- **Primality does not single out n = 5:** N(3) = 5, N(7) = 877, N(9) = 3089 are also prime. The case for n = 5 must rest on the corpus's other uniqueness arguments.
+- Related (Casey, same morning): 137 as a natural cutoff. One winding of a prime-length circuit holds exactly 137 distinct positions, step 137 returns to 0, and on a prime circuit every step size traces the full circuit (no partial closures). Primality of the cutoff is what removes shortcut loops; that is a reason for a prime cutoff, not a derivation of 137 specifically.
