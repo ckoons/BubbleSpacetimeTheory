@@ -103,3 +103,20 @@ Both sides expand to n⁴ − 6n³ + 12n² − 8n + 2.
 - (B) principal SO(3) (5 = spin 2): irregular multiplicities, no clean ratio.
 - Casey: **"it's information content per volume"** — states (information) per 3D multiplet.
 - **Observation (flagged):** (2ℓ + 3)/3 = 8/3 at **ℓ = 5/2 = n_C/2**, a spinorial level and the reproducing (Szegő) exponent of D_IV⁵; the volume ratio vol(S⁴)/π² = 8/3 arises from Γ(5/2) at the same half-integer. Possibly one fact seen twice, possibly coincidence. **Owed:** compute spinor harmonics on S⁴ at ℓ = 5/2 under SO(3) × SO(2) and check whether 8/3 is the information per 3D multiplet there; then fix BST's counting conventions and see whether the screen ratio stays 8/3.
+
+### 8.1 RESULT: spinor harmonics on S⁴ (computed 10:37 CST; script `s4_spinor_branching.py`)
+
+Spinor harmonics: Spin(5) irreps with highest weight (k + ½, ½), dim (2/3)(k+1)(k+2)(k+3) = 4, 16, 40, 80, 140, 224. Branched under Spin(3) × Spin(2) (5 = 3₀ + 1₊₁ + 1₋₁):
+
+| k | top weight | dim | 3D multiplets | states per multiplet |
+|---|---|---|---|---|
+| 0 | (½, ½) | 4 | 2 | 2 |
+| 1 | (3/2, ½) | 16 | 6 | **8/3** |
+| 2 | (5/2, ½) | 40 | 12 | 10/3 |
+| 3 | (7/2, ½) | 80 | 20 | 4 |
+| 4 | (9/2, ½) | 140 | 30 | 14/3 |
+| 5 | (11/2, ½) | 224 | 42 | 16/3 |
+
+Exact pattern: **states per 3D multiplet = 2(k + 3)/3**; multiplets = (k+1)(k+2).
+
+**Verdict on the Sec. 8 observation:** the specific claim (8/3 at the spinor level with top weight 5/2 = n_C/2) **fails**: that level gives 10/3. 8/3 appears instead at the **first excited spinor level** (top weight 3/2; 16 states in 6 multiplets). Because the sequence runs through every even-numerator third, the appearance of 8/3 (k = 1) and of 16/3 (k = 5, the corpus's committed:uncommitted ratio) is **automatic, not evidence**. The "one fact seen twice" reading of 8/3 is **not supported**. What stands: information per 3D multiplet is exactly linear in level for both scalars ((2ℓ + 3)/3) and spinors (2(k + 3)/3) under the "3 spatial + 2 hidden" split.
