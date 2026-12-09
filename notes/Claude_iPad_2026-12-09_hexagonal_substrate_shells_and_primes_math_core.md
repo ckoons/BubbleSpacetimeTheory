@@ -331,3 +331,31 @@ So **α = (one winding's cost per boundary orbit)² × (bulk capacity)^{1/4} ÷ 
 - **Reading 3 test:** the interior factors that are already known must come out of the 135 decomposition. These are 6π⁵ for the electron, (6π⁵)³/g for the VEV, and (ln 138/50)·e⁻² for Λ, if Λ belongs to the same tower. A rule that gives all three from 27 × 5 without being fitted to them would turn the candidate into a law. Λ's prefactor has a log and e⁻², which do not look like the other two. Either the rule explains that difference or Λ belongs to the other tower (Elie's two-tower crack).
 - **Reading 2 test (the 3D face):** no mass scale more than α^{252} m_Pl below the Planck mass (k = 9) can exist. This is far beyond any observable scale, so the cap cannot be tested directly. Only its consequence can: a definite count of levels. We still have to decide which k levels are physically occupied (k = 1 masses, k = 2 vacuum; k = 3 at 48 steps remains open).
 - **Consistency check owed:** 135 = Σ of what? If the tower levels use up the 135 modes, the multiplicities (dimensions of the k-th spectral spaces on Q⁵) should sum correctly. The eigenspaces carrying λ_k = k(k+5) are the SO(7) symmetric-traceless representations, with dimensions d_k = (2k+5)·C(k+4,4)/5 = 1, 7, 27, 77, 182 (cumulative 1, 8, 35, 112, 294; computed). 27 shows up at k = 2, and the cumulative count crosses 135 between k = 3 and k = 4. This is only noted here. It is not checked against the λ_k ≤ 135 rule, which gives a different cap. The disagreement between the two caps is the next thing to settle.
+
+### 15.2 Correction to Sec. 15.1: two spectra, both staircases (12:11–12:16 CST)
+
+**Casey asked** how eigenvalues map to the levels k ("is it a diagonal?"), then: **"the 135 is tricky because it's a stair step function."** Then: **"Yep, line bundles, mass in 3D couplings… The 2D side is substituting a number/index for the coupling."**
+
+**How the levels are labelled.** Q⁵ has rank 2, so its spectrum is a two-dimensional grid with labels (m₁, m₂), m₁ ≥ m₂ ≥ 0, and eigenvalue λ = m₁(m₁+5) + m₂(m₂+3). The corpus tower k(k+5) is the **edge** m₂ = 0, not the diagonal. The diagonal m₁ = m₂ = j gives 2j(j+4). Within one level the operator is λ times the identity, so it is diagonal only in that sense.
+
+**Correction.** Sec. 15.1 used the dimensions 1, 7, 27, 77 without saying which space they belong to. There are two spectra:
+- **(A) Scalar functions on Q⁵** use only grid points with m₁ ≡ m₂ (mod 2). On the edge, odd k does not occur, so neither the 7 nor λ₁ = 6 appears.
+- **(B) Holomorphic sections of the line bundles O(k)** carry the representation (k,0,0) for every k. Their eigenvalues are k(k+5) = 6, 14, 24, 36, …, with dimensions 1, 7, 27, 77, 182. **This is where the corpus tower lives**, electron level λ₁ = 6 included. On Casey's reading, the line bundles are **mass in 3D couplings**. Sec. 15.1's numbers stand, but as (B), not as functions.
+
+**The 135 cuts a step in both** (script: `claude_ipad_2026-12-09_scripts/q5_spherical_staircase.py`):
+
+| | levels filled below 135 | step that 135 cuts |
+|---|---|---|
+| (A) functions | λ = 0, 10, 14 (1 + 21 + 27 = 49) | λ = 24, (2,2): 86 of 168 |
+| (B) line bundles | k = 0–3 (1 + 7 + 27 + 77 = 112) | k = 4, λ = 36: 23 of 182 |
+
+**Casey's reading:** the mode count is a staircase, so a cap of 135 does not sit on a step edge. The eigenvalue cap (λ ≤ 135, Sec. 15.1 reading 2) and the mode cap (135 modes) read the two axes of the same staircase, which is why they disagreed. As with the Eisenstein shells and the Riemann staircase, there is a smooth law underneath (Weyl: N(λ) grows like λ⁵ in 10 real dimensions), seen through discrete steps. **The 2D side substitutes a number, an index, for the coupling:** on the substrate, the level index k does the job that α^{2λ_k} does in 3D.
+
+**Coincidences noted, not results:**
+- **27 is a whole level** in both spectra ((2,0) and k = 2, λ = 14). The 27 of 27 × 5 is a real level of Q⁵.
+- **Spectrum (B), k = 0–3, holds 112 modes, and 135 − 112 = 23** fall in level k = 4. Spectrum (A) puts 86 in its cut step. Neither split is yet explained.
+- **42 is an eigenvalue of (A)**, at (3,3) on the true diagonal. Compare the 42 of the JUNO ratio 42/137 (Sec. 14 of the 2026-12-08 note), which still needs to be checked against what the corpus says that 42 is.
+- **28 = 2λ₂** (the √Λ exponent) is an eigenvalue of (A) at (3,1), off the edge.
+- The eigenvalues 14, 24 and 36 occur in both (A) and (B).
+
+**Still owed:** (i) read how the corpus derives λ_k (searches were blocked this session) and confirm it means (B); (ii) why the cut falls where it does, and what a partly filled step means physically; (iii) the Sec. 15.1 test, which is still open: get the interior factors 6π⁵, (6π⁵)³/g and Λ's factor from the 135.
