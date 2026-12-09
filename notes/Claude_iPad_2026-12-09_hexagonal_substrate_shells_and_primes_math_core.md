@@ -182,3 +182,18 @@ Brute force: q = 3 → 364, q = 5 → 3906, both equal to the formula.
 - **α:** one step on the fiber = 1/137 of its positions (Casey, 2026-10-07: α as units over the cutoff).
 
 **So the structure exists in standard F₁ terms:** the polynomial [6]_q at q = 1 (F₁: 6 = C₂, interior), q = −1 (0 = χ(Shilov boundary)), and **q = 137 ↔ F_{1^{136}}, the fiber's circuit with its centre**. Status: the identifications are exact as mathematics; reading the fiber's 137 positions as F₁₃₇ is the BST interpretation (Area A), and why the fiber's field is F₁₃₇ remains the open question.
+
+## 12. Trying F₁₃₇: what the field itself contains (Casey: "please try F137", 11:31 CST)
+
+**Aim:** see whether the arithmetic of F₁₃₇ singles out 137, or at least ties to the geometry, before claiming anything.
+
+**Computed facts:**
+- F₁₃₇^× = μ₁₃₆, and **136 = 2³ · 17**, so F₁₃₇^× ≅ μ₈ × μ₁₇.
+- **−1 is a square:** i ∈ F₁₃₇ (137 ≡ 1 mod 4; matches 137 = 11² + 4² in ℤ[i], where 137 splits).
+- **2 is a square:** √2 ∈ F₁₃₇ (137 ≡ 1 mod 8). The **8th roots of unity** are in the field: {1, 10, 37, 41, 96, 100, 127, 136}. A rotation by 2π/8 = **45°** is a field element.
+- **−3 is not a square:** no primitive cube root of unity (cube roots of unity: only 1). A rotation by 2π/6 = **60°** is **not** a field element, and **137 is inert in ℤ[ω]** (137 ≡ 2 mod 3): it is not a shell norm of the hexagonal substrate (Sec. 1).
+- Also: 3 and 5 are non-squares; 17 is a square.
+
+**Reading (suggestive, flagged):** the fiber field F₁₃₇ carries **square/octagonal** structure (i, √2, exact 45° rotations) and lacks **hexagonal** structure (no ω, no exact 60°). The substrate is hexagonal (densest packing); the fiber is octagonal. This matches Casey's geometry from 2026-12-08: **45° in the interior (commitment tilt), 60° as the reading after flattening onto the hexagonal layer.** Also, 137 itself is a gap of the hexagonal substrate (an inert prime), which fits "commitments organized in the prime gaps."
+
+**Honest limit — this does not single out 137:** primes with i and √2 but no ω are exactly those ≡ 17 (mod 24): 17, 41, 89, 113, **137**, 233, 257, … (infinitely many, by Dirichlet). 137 is the fifth. The field's arithmetic is *consistent with* the geometry but does not select 137. The selection still has to come from D_IV⁵'s integers (N_max = N_c³·n_C + rank). Possible sharpening (owed): does BST require, in addition, μ₁₇ (17 = the other factor of 136; 17 = 4² + 1², Fermat prime 2⁴ + 1) or another condition that leaves 137 as the first or only member consistent with N(n)? In the D_IV^n family, the prime values are N(3) = 5, N(5) = 137, N(7) = 877, N(9) = 3089; of these, ≡ 17 mod 24: 5? no (5 ≡ 5); 137 yes; 877 ≡ 13; 3089 ≡ 17. So within the family, 137 and 3089 pass this filter; n = 5 is the first.
