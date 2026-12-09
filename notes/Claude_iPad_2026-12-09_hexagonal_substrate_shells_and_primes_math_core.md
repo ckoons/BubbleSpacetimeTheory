@@ -269,3 +269,16 @@ Under the current identification, α(n) peaks at **n = 7**, not n = 5. So **the 
 - **C2 is a post-hoc repair:** it was chosen knowing it restores n = 5. It becomes a selection principle only if (C₂/rank)² is independently the right prefactor (C₂ = λ₁ = n + 1 is canonical; why divide by rank and square needs an argument from the Wyler/Bergman normalization). Until then: repair candidate, tier C/S.
 - **S is genuine but elementary:** "colour as multiplicity" = "colour as Casimir per rank" holds only at n = 5. It is a consistency selector: the two natural readings of N_c coincide only for D_IV⁵. Proposed as a candidate second leg for the uniqueness theorem (Area C), for Keeper/Cal.
 - The Wyler-type formula itself remains **identified, not derived** (CLAUDE.md).
+
+### 14.2 Casey: "α is one winding's cost" — a motivation for the C2 prefactor (11:44 CST)
+
+Reading the repaired formula α(n) = (C₂/rank)² · V(n)^{1/4} / (8π⁴) with each factor taken from a rule that already exists in the corpus:
+- **C₂ = λ₁ = n + 1:** the Bergman spectral gap, the cost of the lowest excitation, i.e. **one winding** (corpus: "C₂ = λ₁ = n + 1 holds by definition for all n", BST_22_Uniqueness_Conditions).
+- **÷ rank:** shared over the rank = 2 boundary orbits (the boundary has exactly rank orbits): **cost per boundary orbit**.
+- **Squared:** amplitude × conjugate, the corpus's rule that a physical weight is |amplitude|² (F916: the ×2 is bra × ket).
+- **V(n)^{1/4} / 8π⁴:** bulk capacity (Hua-normalized Bergman volume) over the Shilov-boundary normalization, as in the March paper.
+
+So **α = (one winding's cost per boundary orbit)² × (bulk capacity)^{1/4} ÷ (boundary normalization)**, unique maximum at n = 5, value 1/137.036.
+
+**Tier:** this assembles the prefactor from three pre-existing corpus rules rather than choosing it freely, which raises it above a pure fit. It was still assembled after the target was known, so it stays **C (conditional)** until one of these rules is shown to *require* this combination, or the same rule predicts a second quantity not used in building it.
+**Consistency note:** the formula gives **137.036 directly**, while the corpus reads **137 as the interior capacity** and **.036 as boundary distortion**. On this reading the Wyler-type formula is the **exterior** coupling (one winding's cost as seen from 3D), and N_max = 137 is the interior capacity. The two must be shown to agree, i.e. the boundary refraction must equal the ratio of the formula's value to 137.
