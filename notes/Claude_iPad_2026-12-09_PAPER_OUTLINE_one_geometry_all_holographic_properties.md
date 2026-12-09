@@ -61,9 +61,15 @@ with S(z, w) = c · h(z, w)^{−n/2}, n = 5, where h(z, w) = 1 − 2⟨z, w̄⟩
 8. **What the geometry forces (tests)** — dated predictions this structure supports: JUNO θ₁₂ fork (0.3134 vs 0.3066); neutron EDM = 0; exact neutrality; a₀(z) = cH(z)/√30; neutron beam vs bottle (J-PARC, BL3, space).
 9. **Appendices** — scripts (eisenstein_shells.py, s4_branching.py, s4_spinor_branching.py) and reproduction instructions.
 
-## 5. Next derivations owed
+## 5. Open research areas, and our work to date (Casey: present them as areas of research, and our work)
 
-1. Item 5: does the bounded domain cut the Bergman expansion at exactly 137 K-types? Derive or record as conjecture.
-2. Item 6: a physical normalization for the screen count fixed by BST (commitment area; radius vs diameter = ℓ_P) before any comparison with holographic bounds.
-3. Item 7: a physical reason the boundary rotations must be rank-2 quaternionic.
-4. Section 6: show the S¹ winding of the Szegő kernel's boundary restriction carries the charge quantum.
+| Area | Question | Our work so far |
+|---|---|---|
+| **A. The spectral cap** | Does the bounded domain cut the Bergman expansion at exactly 137 K-types? | Identity (n−2)³n + 2 = (n²−3n+1)² + (n−1)² (math-core Sec. 7); prime-circuit argument for why a cap should be prime (no shortcut loops); corpus T186/T1384 |
+| **B. Screen information** | What normalization does BST fix for counting the screen (commitment area; radius vs diameter = ℓ_P)? | Exact branching: (2ℓ+3)/3 scalars, 2(k+3)/3 spinors (Secs. 8, 8.1); Planck counts 2.27 × 10¹²² (2D) and the S⁴ 4-volume; convention dependence of 8/3 documented |
+| **C. Why n = 5** | Does physics require the boundary rotations to be rank-2 quaternionic (Spin(5) = Sp(2); n_C − 1 = rank²)? | Group identity and family table (Sec. 8); corpus uniqueness arguments |
+| **D. Charge on the boundary** | Does the Szegő kernel's S¹ winding carry the charge quantum? | Linking-number reading, exact neutrality prediction, KK lineage (2026-12-08 note Sec. 16.5) |
+| **E. Substrate arithmetic** | Commitments organized by primes on the hexagonal substrate | Math core: shell criterion, r(n) = 6 Σ χ₋₃(d), N/√ln N thinning, Eisenstein circle problem, all checked to 2 × 10⁵ |
+| **F. The F₁ bridge** | Are D_IV⁵'s F₁-points the Weyl group W, with F(4) as the q = −1 partner? | Grace's F₁ inventory (April 2026); K434 |
+
+Each area is presented as a research direction with its current status; none is claimed as complete.
