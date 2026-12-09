@@ -120,3 +120,22 @@ Spinor harmonics: Spin(5) irreps with highest weight (k + ½, ½), dim (2/3)(k+1
 Exact pattern: **states per 3D multiplet = 2(k + 3)/3**; multiplets = (k+1)(k+2).
 
 **Verdict on the Sec. 8 observation:** the specific claim (8/3 at the spinor level with top weight 5/2 = n_C/2) **fails**: that level gives 10/3. 8/3 appears instead at the **first excited spinor level** (top weight 3/2; 16 states in 6 multiplets). Because the sequence runs through every even-numerator third, the appearance of 8/3 (k = 1) and of 16/3 (k = 5, the corpus's committed:uncommitted ratio) is **automatic, not evidence**. The "one fact seen twice" reading of 8/3 is **not supported**. What stands: information per 3D multiplet is exactly linear in level for both scalars ((2ℓ + 3)/3) and spinors (2(k + 3)/3) under the "3 spatial + 2 hidden" split.
+
+## 9. The F₁ bridge: Q⁵ over F_q at q = 1 and q = −1 (10:46–10:50 CST)
+
+**Corpus read first:** Grace's BST_F1_Manin_Connections.md already has |Q⁵(F₁)| = χ(Q⁵) = C₂ = 6 (T1385, Toy 1351); K434 reads F₁ and F(4) as one object at two roots of unity (q = 1 unsigned, q = −1 signed/super). New here: a concrete computation of the q = −1 side.
+
+**Point count (verified by brute force, script `q5_point_counts.py`):** the compact dual Q⁵ (a nondegenerate quadric in P⁶) has
+|Q⁵(F_q)| = [6]_q = 1 + q + q² + q³ + q⁴ + q⁵ = (q⁶ − 1)/(q − 1).
+Brute force: q = 3 → 364, q = 5 → 3906, both equal to the formula.
+
+**The two roots of unity:**
+- **q = 1:** [6]₁ = 6 = χ(Q⁵) = C₂ = number of Schubert cells = |W(B₃)/W(B₂)| = 48/8. This is the F₁-point count (corpus T1385). The stabilizer W(B₂), order 8, is of the same type (B₂ ≅ C₂, dihedral of order 8) as D_IV⁵'s restricted Weyl group, the corpus's exact label W.
+- **q = −1:** [6]₋₁ = 0. **The Shilov boundary (S⁴ × S¹)/ℤ₂ is exactly the real locus of the signature-(5,2) quadric** (the conformal compactification of 4+1 Minkowski space), and its Euler characteristic is 0 (S¹ factor). So the q = −1 evaluation matches χ(Shilov boundary). Caveat: the general theorem "count at q = −1 = χ of real points" is for split cellular varieties; the (5,2) form is not split (the split form (4,3) also gives χ = 0). Here the agreement is checked directly, not invoked.
+- **Reading:** K434's "same object at two roots of unity" gets a concrete instance: **q = 1 counts the compact dual (interior side, 6 = C₂ absolute points); q = −1 counts the Shilov boundary (χ = 0).** Interior and boundary as the two evaluations of one polynomial.
+
+**Observation, flagged (coincidence-prone):** sdim F(4) = dim(even) − dim(odd) = (21 + 3) − 16 = 8 = |W(B₂)|. If F(4) is the q = −1 face, its signed dimension equals the order of the Weyl group that the q = 1 face uses as stabilizer. Small numbers; recorded, not claimed.
+
+**Not deep:** [6]_q = (1 + q)(1 + q + q²)(1 − q + q²) gives 6 = 2 · 3 at q = 1, but only because Φ_p(1) = p; this is 6 = 2 × 3, not a BST fact.
+
+**Next (owed):** (1) the same two evaluations for the full group: |SO₇(F_q)| and its q → 1 limit (|W(B₃)| = 48) and q = −1 value; (2) whether a q-count of the Bergman K-type tower (a q-analog of the 137-mode truncation, Area A) exists whose q = 1 value is 137. That would tie the spectral cap to the F₁ picture.
