@@ -197,3 +197,27 @@ Brute force: q = 3 → 364, q = 5 → 3906, both equal to the formula.
 **Reading (suggestive, flagged):** the fiber field F₁₃₇ carries **square/octagonal** structure (i, √2, exact 45° rotations) and lacks **hexagonal** structure (no ω, no exact 60°). The substrate is hexagonal (densest packing); the fiber is octagonal. This matches Casey's geometry from 2026-12-08: **45° in the interior (commitment tilt), 60° as the reading after flattening onto the hexagonal layer.** Also, 137 itself is a gap of the hexagonal substrate (an inert prime), which fits "commitments organized in the prime gaps."
 
 **Honest limit — this does not single out 137:** primes with i and √2 but no ω are exactly those ≡ 17 (mod 24): 17, 41, 89, 113, **137**, 233, 257, … (infinitely many, by Dirichlet). 137 is the fifth. The field's arithmetic is *consistent with* the geometry but does not select 137. The selection still has to come from D_IV⁵'s integers (N_max = N_c³·n_C + rank). Possible sharpening (owed): does BST require, in addition, μ₁₇ (17 = the other factor of 136; 17 = 4² + 1², Fermat prime 2⁴ + 1) or another condition that leaves 137 as the first or only member consistent with N(n)? In the D_IV^n family, the prime values are N(3) = 5, N(5) = 137, N(7) = 877, N(9) = 3089; of these, ≡ 17 mod 24: 5? no (5 ≡ 5); 137 yes; 877 ≡ 13; 3089 ≡ 17. So within the family, 137 and 3089 pass this filter; n = 5 is the first.
+
+## 13. The 17 and the S⁴ (Casey: "it feels natural for the S⁴ sphere", 11:34 CST)
+
+**Exact facts:**
+- **136 = 2³ · 17 is the corpus polynomial.** T1384 reads 137 = x⁷ + x³ + 1 at x = 2. Then 137 − 1 = x³(x⁴ + 1) = **2³ · (2⁴ + 1) = 8 · 17**. In BST integers: 137 = 2^g + 2^{N_c} + 1 = **2^{N_c} · (2^{rank²} + 1) + 1**, using g − N_c = 4 = rank² = n_C − 1 (Sec. 7–8).
+- So the fiber circuit F₁₃₇^× ≅ μ₈ × μ₁₇ splits as **μ_{2^{N_c}} (octagonal, 45°) × μ_{2^{dim S⁴}+1}**.
+- **17 = 2⁴ + 1 = 2^{dim S⁴} + 1**, the Fermat prime F₂ (= 2^{2^rank} + 1; note rank² = 2^rank only at rank 2).
+- **Why 17 is "natural for S⁴" in a precise sense:** Gal(ℚ(ζ₁₇)/ℚ) ≅ (ℤ/17)^× ≅ ℤ/16 = ℤ/2⁴ (cyclic, generator 3). The 17th roots of unity are reached by **exactly four successive square roots** (Gauss's 17-gon): one quadratic step per dimension of S⁴. (Interpretation of "per dimension" is the BST reading; the four-step tower is a theorem.)
+
+**Selection test (stated, then computed):** in the D_IV^n family, compare N(n) = (n−2)³n + 2 with B(n) = 2^{n−2}(2^{n−1} + 1) + 1 = 2^{N_c}(2^{dim S^{n−1}} + 1) + 1:
+
+| n | N(n) | B(n) | equal |
+|---|---|---|---|
+| 3 | 5 | 11 | no |
+| 4 | 34 | 37 | no |
+| **5** | **137** | **137** | **yes** |
+| 6 | 386 | 529 = 23² | no |
+| 7 | 877 | 2081 | no |
+| 8 | 1730 | 8257 | no |
+| 9 | 3089 | 32897 | no |
+
+**The two readings of 137 agree only at n = 5** (B grows exponentially, N polynomially; they meet once for n ≥ 3). So "the fiber circuit factors as octagonal × Fermat(2^{dim S⁴} + 1)" holds in the family only for D_IV⁵.
+
+**Honest tier:** this is the corpus's binary reading (T1384) re-expressed through the S⁴ and the fiber; the uniqueness is that two formulas meet at n = 5. It becomes a selector only if B(n) is independently required by the geometry (why 2^{N_c} octagonal positions, and why the Fermat factor 2^{dim S⁴} + 1). Candidate motivation (open): 45° interior tilt ↔ μ₈; the S⁴ ↔ the 4-step quadratic tower of μ₁₇. Recorded as a lead for Area A.
