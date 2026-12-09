@@ -11,6 +11,7 @@ Work committed from Casey's Claude app sessions on the iPad, as distinct from th
 | Commit | What | Status |
 |---|---|---|
 | (this commit) | `notes/Claude_iPad_2026-12-09_hexagonal_substrate_shells_and_primes_math_core.md` — hexagonal substrate shells: prime criterion, r(n) = 6 Σ χ₋₃(d), Landau–Ramanujan thinning N/√ln N, Eisenstein circle-problem error; BST reading kept separate; correction of a chat claim (zeros enter through the primes, not the count's wobble). Script `notes/claude_ipad_2026-12-09_scripts/eisenstein_shells.py` | MATH CORE v0.1 (classical statements, checked to 2 × 10⁵) |
+| (this commit) | `notes/Claude_iPad_2026-12-09_PAPER_OUTLINE_one_geometry_all_holographic_properties.md` — paper outline: every holographic property as a functional of the Szegő/Bergman kernel of D_IV⁵; Cauchy–Szegő reconstruction from the 5D Shilov boundary; item-by-item status (theorem / corpus / open); what not to claim; structure; owed derivations | OUTLINE v0.1 |
 
 ## 2026-12-08 — session `01Bkewnau2st49QBFGiinPXE`
 
