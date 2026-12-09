@@ -83,3 +83,23 @@ Both sides expand to n⁴ − 6n³ + 12n² − 8n + 2.
 - The only n-specific fact in it is **n − 1 = rank² = 4**, which holds only at n = 5 (rank is always 2). Whether n_C − 1 = rank² has a geometric meaning is the real question.
 - **Primality does not single out n = 5:** N(3) = 5, N(7) = 877, N(9) = 3089 are also prime. The case for n = 5 must rest on the corpus's other uniqueness arguments.
 - Related (Casey, same morning): 137 as a natural cutoff. One winding of a prime-length circuit holds exactly 137 distinct positions, step 137 returns to 0, and on a prime circuit every step size traces the full circuit (no partial closures). Primality of the cutoff is what removes shortcut loops; that is a reason for a prime cutoff, not a derivation of 137 specifically.
+
+## 8. Holography and n_C − 1 = rank² (Casey + Claude, 10:24–10:34 CST) — LEADS
+
+**Casey:** rank counts the boundary (2 boundary orbits); n is the "first enclosing dimension under all rotations", giving a full boundary under all rotations; **the holographic properties relate to rank² = n_C − 1**; a new theorem will likely bring in **F₁**; 8/3 may be the **octonion tower in 3 colors**, i.e. a group decomposition / holographic reduction to 3D; this will help pin mass.
+
+**Exact facts:**
+- Boundary of a rank-r bounded symmetric domain = r orbits; D_IV⁵: 2 (intermediate + Shilov). With the interior, the 3 orbits of F589.
+- Shilov boundary of the polydisc is a torus T²; K = SO(5) × SO(2) sweeps it onto the whole Shilov boundary (all n).
+- **n-specific:** the boundary sphere's rotation group Spin(n) is Sp(2) (rank-2 quaternionic) **only at n = 5** (Spin(3) = Sp(1), Spin(4) = SU(2)², Spin(6) = SU(4)); S⁴ = HP¹; dim_ℝ HP^{r−1} = 4(r − 1) = r² only at r = 2.
+- SO(5,2) = isometry of AdS₆ = conformal group of 4+1 spacetime (AdS₆/CFT₅). The unique 5D superconformal algebra is the exceptional **F(4)**, bosonic part SO(5,2) × SU(2) (Nahm). Corpus: K434 already reads F₁ and F(4) as one object at q = 1 / q = −1; Grace's BST_F1_Manin_Connections.md (April 2026). Hook for a theorem: in F₁ geometry the "F₁-points" of a Chevalley group are its Weyl group; D_IV⁵'s restricted Weyl group (order 8) is the corpus's exact label W.
+
+**Planck counts (Planck H₀ = 67.36; L = c/H₀ = 8.50 × 10⁶⁰ ℓ_P):** 2D holographic capacity A/4ℓ_P² = 2.27 × 10¹²²; S⁴ screen 4-volume (8π²/3)(L/ℓ_P)⁴ = 1.37 × 10²⁴⁵ = **exactly (8/3) × (2D count)²**; Casey's record 10¹²⁰ = 0.44% of the 2D capacity. Caveats: r⁴ = (r²)² is dimensional; 8/3 = vol(S⁴)/π² comes from Γ(5/2) and **depends on counting conventions** (Bekenstein ¼, radius vs diameter), so it is not yet an invariant.
+
+**8/3 as a group ratio:** 8/3 = (N_c² − 1)/N_c = 2C_F (gluons per color). Family check (screen S^{n−1}, N_c = n − 2): n = 3: 4 vs 0; **n = 5: 8/3 vs 8/3**; n = 7: 16/15 vs 24/5. Matches only at n = 5 (special, or coincidence). Octonion–color lineage is real (Günaydin–Gürsey 1973: G₂ ⊃ SU(3), 8 = 1 + 1 + 3 + 3̄).
+
+**Branching of S⁴ harmonics (computed; script `s4_branching.py`):** degree-ℓ harmonics, dim (ℓ+1)(ℓ+2)(2ℓ+3)/6.
+- (A) SO(3) × SO(2) ("3 spatial + 2 hidden", 5 = 3₀ + 1₊₁ + 1₋₁): number of SO(3) multiplets = (ℓ+1)(ℓ+2)/2 = number of SO(2)-neutral states; **states per 3D multiplet = (2ℓ + 3)/3** exactly (1, 5/3, 7/3, 3, 11/3, …).
+- (B) principal SO(3) (5 = spin 2): irregular multiplicities, no clean ratio.
+- Casey: **"it's information content per volume"** — states (information) per 3D multiplet.
+- **Observation (flagged):** (2ℓ + 3)/3 = 8/3 at **ℓ = 5/2 = n_C/2**, a spinorial level and the reproducing (Szegő) exponent of D_IV⁵; the volume ratio vol(S⁴)/π² = 8/3 arises from Γ(5/2) at the same half-integer. Possibly one fact seen twice, possibly coincidence. **Owed:** compute spinor harmonics on S⁴ at ℓ = 5/2 under SO(3) × SO(2) and check whether 8/3 is the information per 3D multiplet there; then fix BST's counting conventions and see whether the screen ratio stays 8/3.
