@@ -139,3 +139,15 @@ Brute force: q = 3 → 364, q = 5 → 3906, both equal to the formula.
 **Not deep:** [6]_q = (1 + q)(1 + q + q²)(1 − q + q²) gives 6 = 2 · 3 at q = 1, but only because Φ_p(1) = p; this is 6 = 2 × 3, not a BST fact.
 
 **Next (owed):** (1) the same two evaluations for the full group: |SO₇(F_q)| and its q → 1 limit (|W(B₃)| = 48) and q = −1 value; (2) whether a q-count of the Bergman K-type tower (a q-analog of the 137-mode truncation, Area A) exists whose q = 1 value is 137. That would tie the spectral cap to the F₁ picture.
+
+### 9.1 RESULT: is there a natural q-count with value 137 at q = 1? (10:50–10:53 CST; script `q_mode_count_search.py`)
+
+**Pre-stated candidates** (no others tried): Euler characteristics (F₁-point counts) of homogeneous spaces G/P for D_IV⁵'s group and its relatives; cumulative K-type counts; holomorphic polynomial dimensions on ℂ⁵; cumulative S⁴ harmonic and spinor-harmonic dimensions; [6]_q at small q.
+
+**Result: none gives 137.**
+- **Structural negative (theorem-level):** χ(G/P) = |W|/|W_P| divides |W|. The Weyl groups involved have orders 8 (B₂), 12 (G₂), 24 (A₃), 48 (B₃, C₃), 192 (D₄); 137 is prime and divides none. So **137 cannot be the F₁-point count of any flag variety of SO(7) or its relatives**, nor of products of them (χ is multiplicative and 137 is prime). An F₁-point count equal to 137 would need a Weyl group of order divisible by 137 (e.g. type A₁₃₆).
+- Cumulative counts: K-types 1, 2, 4, 6, 9, 12, 16, 20, 25, 30, …, 132, 144; polynomials 1, 6, 21, 56, 126, 252, …; S⁴ harmonics 1, 6, 20, 50, 105, 196, …; spinor harmonics 4, 20, 60, 140, 280, …; [6]_q (q = 1…5) 6, 63, 364, 1365, 3906. **137 never occurs.**
+
+**Conclusion: 137 belongs on the q side, not the count side.** In the polynomial [6]_q: q = 1 → 6 = C₂ (F₁ points, interior side); q = −1 → 0 = χ(Shilov boundary); **q = 137 → the field size**, i.e. the resolution at which the geometry is counted (|Q⁵(F₁₃₇)| = 48,616,590,078, no claim attached). This agrees with (i) the corpus's arithmetic quotient Γ(137)\D_IV⁵ (Selberg zeta, Grace's F₁ table), where 137 is the congruence level, and (ii) this morning's cutoff picture, where 137 is the size of one winding circuit (a finite field), not a number of objects.
+
+**Implication for Area A (spectral cap):** look for the cap as a field size / level (why GF(137), why Γ(137)), not as an F₁ point count. The F₁ route to "137 = number of modes" is closed for homogeneous spaces.
