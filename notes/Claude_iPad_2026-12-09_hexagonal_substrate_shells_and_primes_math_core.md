@@ -221,3 +221,25 @@ Brute force: q = 3 → 364, q = 5 → 3906, both equal to the formula.
 **The two readings of 137 agree only at n = 5** (B grows exponentially, N polynomially; they meet once for n ≥ 3). So "the fiber circuit factors as octagonal × Fermat(2^{dim S⁴} + 1)" holds in the family only for D_IV⁵.
 
 **Honest tier:** this is the corpus's binary reading (T1384) re-expressed through the S⁴ and the fiber; the uniqueness is that two formulas meet at n = 5. It becomes a selector only if B(n) is independently required by the geometry (why 2^{N_c} octagonal positions, and why the Fermat factor 2^{dim S⁴} + 1). Candidate motivation (open): 45° interior tilt ↔ μ₈; the S⁴ ↔ the 4-step quadratic tower of μ₁₇. Recorded as a lead for Area A.
+
+## 14. The Shannon cost in the corpus, re-run under the current N_c identification (11:40–11:45 CST) — FLAG FOR KEEPER/CAL
+
+**Casey:** the selection cost is information-theoretic, a simple Shannon cost, already in the corpus; D_IV⁵ as the minimal-resource "stable state reached after the big bang."
+
+**Found:** `BST_ZeroInputs_MaxAlpha.md` (Casey & Claude, March 2026), "The Maximum-Alpha Selection Principle". α(n) = N_c² (π^n/(n! 2^{n−1}))^{1/4}/(8π⁴) over D_IV^n; maximal at n = 5 (1/α = 137.04). Sec. 9 reads α as the Shannon code rate of the S¹ fiber channel ("the universe operates at Shannon capacity"); Sec. 10 is the self-starting argument: at the first commitment the dimension with the largest α activates first and saturates the degrees of freedom. This is exactly Casey's "stable state after the big bang." Cited by BST_22_Uniqueness_Conditions.md.
+
+**Issue found (recomputed today):** that paper uses **N_c = (n + 1)/2** (odd n only). The corpus's current identification (CLAUDE.md; Round 140) is **colour count = characteristic multiplicity, N_c = d = n − 2**. Both give N_c = 3 at n = 5, but the family differs, and the maximum moves:
+
+| n | 1/α with N_c = (n+1)/2 | 1/α with N_c = n − 2 |
+|---|---|---|
+| 3 | 182.73 | 730.94 |
+| 4 | 147.74 | 230.84 |
+| 5 | **137.04** | 137.04 |
+| 6 | 140.75 | 107.76 |
+| 7 | 156.57 | **100.21** |
+| 8 | 185.84 | 104.54 |
+| 9 | 232.90 | 118.82 |
+
+Under the current identification, α(n) peaks at **n = 7**, not n = 5. So **the Maximum-Alpha / Shannon-capacity selection, as written, does not survive the corpus's own current N_c identification.** I found no ruling that addresses this conflict.
+
+**Options (for Keeper/Cal):** (a) motivate N_c = (n + 1)/2 independently for the selection argument (but it then conflicts with N_c = d); (b) keep N_c = d and find a different information cost whose extremum is at n = 5 (e.g. a capacity per dimension, or a cost with the Shannon–Bergman bridge, BST_Bergman_Shannon_Bridge.md: entropy = log Bergman volume); (c) retire the "zero inputs" claim (CLAUDE.md already states α is identified, not derived). Casey's selection idea stands as a direction; this specific realization needs repair.
