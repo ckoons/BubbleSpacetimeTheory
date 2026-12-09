@@ -151,3 +151,20 @@ Brute force: q = 3 → 364, q = 5 → 3906, both equal to the formula.
 **Conclusion: 137 belongs on the q side, not the count side.** In the polynomial [6]_q: q = 1 → 6 = C₂ (F₁ points, interior side); q = −1 → 0 = χ(Shilov boundary); **q = 137 → the field size**, i.e. the resolution at which the geometry is counted (|Q⁵(F₁₃₇)| = 48,616,590,078, no claim attached). This agrees with (i) the corpus's arithmetic quotient Γ(137)\D_IV⁵ (Selberg zeta, Grace's F₁ table), where 137 is the congruence level, and (ii) this morning's cutoff picture, where 137 is the size of one winding circuit (a finite field), not a number of objects.
 
 **Implication for Area A (spectral cap):** look for the cap as a field size / level (why GF(137), why Γ(137)), not as an F₁ point count. The F₁ route to "137 = number of modes" is closed for homogeneous spaces.
+
+## 10. Counted but not resolved: uncertainty on a prime circuit (Casey's question, 10:54 CST)
+
+**Question (Casey):** can Heisenberg resolution count commitments but not resolve them in 3D?
+
+**Setting:** one fiber circuit = ℤ/p with p = 137 positions (the fiber capacity). A state is a function f on the positions; its dual description (winding/count label) is the discrete Fourier transform f̂. Position and count are conjugate, as phase and number are.
+
+**Theorems (classical, exact):**
+- **Donoho–Stark (1989):** on ℤ/N, |supp f| · |supp f̂| ≥ N.
+- **Tao (2005), via Chebotarev's theorem** that every minor of the prime-order DFT matrix is nonzero: for N = p prime, **|supp f| + |supp f̂| ≥ p + 1**, and this is sharp. (T. Tao, "An uncertainty principle for cyclic groups of prime order", Math. Res. Lett. 12 (2005).)
+
+**Consequence at p = 137:** if the count is sharp (|supp f̂| = 1: an exact winding/commitment label), then |supp f| ≥ 137: **the state is spread over every position of the fiber.** The commitment is counted exactly and its position cannot be resolved at all. Any partial localization must pay: the two supports always total at least 138.
+
+**Why primality is essential:** for composite N, functions can sit on a subgroup and its dual (e.g. N = 136: a state on the 17-element subgroup has a transform on 8 points, 17 × 8 = 136, total only 25). Partial resolution becomes possible. On a prime circuit there are no subgroups, so no such escape: **the prime capacity is exactly what forbids resolving the positions while keeping the count.** This is the uncertainty-principle form of "a prime circuit has no shortcut loops."
+
+**Physical reading (interpretation):** charge/commitment counts are exact (sharp count label), so their fiber positions are completely delocalized. What 3D can observe is the delocalized, position-like side, which looks uniform and continuous. That is consistent with the SQUID / Aharonov–Bohm constraint (no observable 1/137 steps in 3D phase) while the 137-step structure still governs counting.
+**Owed:** connect the discrete Fourier pair on ℤ/137 to the actual phase variable of the S¹ fiber (the continuum limit and the projection 137 → 137.036), so the reading is derived rather than analogical.
