@@ -69,3 +69,19 @@ Casey (stated): "A² is the BST boundary"; "Masses are on the boundary."
   - Caveat: quark masses are scheme-dependent running parameters, so this check is suggestive, not decisive.
 - Owed: the mechanism that makes the three lepton √masses one element of D_IV³'s Jordan algebra (why this vector, why this form). Without it the route is a restatement.
 - Further test: a hadron triple (e.g. a baryon family) should land on the boundary if it is a committed record of the same kind. Choosing the triple must be fixed in advance (no search over triples, which would find a match by chance).
+
+## 8. Addendum (14:48–14:57): hadron and quark tests — two pre-registered FAILURES and one known observation
+- Casey: hadron index rises with rest mass. Triple fixed BEFORE computing by rule: one ud unit stepping one quark up, i.e. Λ (uds), Λ_c (udc), Λ_b (udb).
+  - Raw: **Q = 0.370**. FAIL (near the cone axis, deep interior).
+  - Envelope removed, the envelope fixed in advance as BST's derived m_p = 6π⁵ m_e = 938.25 MeV: residuals 177.4, 1348.2, 4681.4 MeV, **Q = 0.442**. FAIL.
+  - Stopped there deliberately: a search over envelopes would find a match by chance.
+  - Reading (not tested): a baryon is not a single record; most of its mass is the shared envelope.
+- Glue and Higgs (corpus chain, checked): m_p = 6π⁵ m_e (derived, 0.002%); v = m_p²/(g m_e) = 246.1 GeV (0.04%). In BST the Higgs scale is built FROM the glue, not the reverse. In standard physics about 99% of the proton mass is binding, not Higgs.
+- Casey: the cells may need all 5 coordinates. Generalisation (tier D): the boundary of the n-coordinate cone (one axis, n−1 perpendicular) ⇔ Q = Σm/(Σ√m)² = 2/n. So n = 3 gives 2/3 (D_IV³ cone, the leptons); n = 5 gives **2/5** (D_IV⁵ cone). A 5-member family would need to be chosen by rule in advance. NOT run.
+- Casey: quarks are 1D records; a cell = 3 real + an angle + another angle.
+  - KNOWN observation, not ours (Rivero ~2011, "Koide waterfall"): consecutive-mass quark triples with a sign (phase π) on the lightest come near 2/3. (c,b,t) Q = 0.669; (−s,c,b) Q = 0.675; (s,c,b) unsigned Q = 0.459.
+  - CAVEATS: it was found by search (look-elsewhere); quark masses are scheme- and scale-dependent (several % shifts). Weak evidence compared with the leptons.
+  - To become a test: derive from the staircase, in advance, which quark carries the π and what the second angle is, then predict all consecutive triples at one stated mass convention.
+- Casey (14:56): sampling the substrate would give the composite angles needed to complete the tensor.
+  - Note (Claude): the measured mixing angles (CKM, PMNS) ARE composite angles between up- and down-type records. They are the available "samples".
+  - The Cabibbo angle (13.04°) sits near the Koide phase (12.73°), a 2.4% gap. This is a known near-coincidence and is NOT claimed.
