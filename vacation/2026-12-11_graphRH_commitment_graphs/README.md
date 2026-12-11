@@ -12,6 +12,7 @@
 | NOTE_Hadrons_as_Lie_Contact_and_Completeness_2026-12-11.md | Mesons = Lie contact (q,q̄ touch; q,q cannot), baryons = 3D completeness; visible particles on the equatorial S^3, i.e. the SO(4,2) / D_IV^4 slice |
 | NOTE_Gamma_from_the_Tower_2026-12-11.md | Gamma from the tower D_IV^1 in D_IV^3 in D_IV^4 in D_IV^5: substrate forces (2,3,7) over Q(cos 2pi/7); lifted form (5,2)/(7,0) verified; cocompact Gamma; 'only real terms express' = Galois-fixed, zeta_K = zeta L(chi) L(chibar) verified; QED-lane cusp conflict flagged |
 | NOTE_Tensor_Map_Generations_and_Koide_as_Null_Vector_2026-12-11.md | 27 x 5 tensor map (Peirce 1+3+1, colour = axis slot); generations from the frame, not the 27; Koide as third-turn rotations; Q=2/3 is a null vector in signature (1,2) (verified); corpus status of delta = 2/9 (gate open) |
+| NOTE_Evening_Windings_Polar_Records_and_2D_Rendering_2026-12-11.md | Evening: polar records + winding sign; windings in thirds unify colour and charge (Z6 lock); Skyrme precedent; S^3 = SU(2) + Hopf; substrate momentum as couplings (graphene/Dirac points, 1+w+w^2=0); 2D rendering and RH >= 2 |
 | code/ | All scripts and JSON results. Python 3 with numpy, scipy, cypari2 |
 
 ## Tiers (D/I/C/S)
