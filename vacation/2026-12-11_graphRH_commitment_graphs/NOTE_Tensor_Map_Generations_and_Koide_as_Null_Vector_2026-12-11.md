@@ -52,3 +52,20 @@ Decompose the 3D vector s = (√m_e, √m_μ, √m_τ) into its component along 
 2. δ = 2/9 as a position on the null circle, from the tower (e.g. a rank/N_c² = 2/9 mechanism, which is presently numerology).
 3. The scale μ² (≈ 313.84 MeV ≈ m_p/3, a 0.35% near-identity per BST_TauMass_Koide.md), from the same tower.
 With 1–3 derived, all three charged-lepton masses follow from one rule: the door named in Lecture 6.
+
+## 7. Addendum (14:44–14:48): "masses are on the boundary" — a new route to GATE-KOIDE
+Casey (stated): "A² is the BST boundary"; "Masses are on the boundary."
+- Corpus definition (unchanged): A² = the squared amplitude in Q = (1 + A²/2)/N_gen. A² = rank is OPEN. Failed so far: the stratum positions (A² ≈ 1.19), the formal degree (falsified), the degenerate-rep norms (F514). Hoped for: a Bergman overlap norm.
+- Geometry (tier D): signature (1,2) is the Jordan determinant of the rank-2 spin factor behind D_IV³ (the substrate slice). det(s) = |s_∥|² − |s_⊥|².
+  - A² < 2: det > 0, interior, rank-2 element.
+  - **A² = 2: det = 0, boundary of the symmetric cone, rank-1 element.**
+  - A² > 2: outside the cone.
+- Route (C, conjecture): records are made at the boundary (Lecture 5: no state without a boundary value is committed). If masses are boundary records, then the √mass vector has det = 0, so A² = 2, so Q = 2/3. This does not presuppose rank in its notation (the corpus's objection to "rank/N_c").
+- Consistency check (computed now): only COMMITTED objects should satisfy it. Quarks are not records on their own (3D-completeness: only hadrons commit).
+  - Leptons (e, μ, τ): Q = 0.666661 (on the boundary).
+  - Up quarks (u, c, t): Q = 0.849.
+  - Down quarks (d, s, b): Q = 0.731.
+  - Neither quark triple is on the boundary, as the route requires.
+  - Caveat: quark masses are scheme-dependent running parameters, so this check is suggestive, not decisive.
+- Owed: the mechanism that makes the three lepton √masses one element of D_IV³'s Jordan algebra (why this vector, why this form). Without it the route is a restatement.
+- Further test: a hadron triple (e.g. a baryon family) should land on the boundary if it is a committed record of the same kind. Choosing the triple must be fixed in advance (no search over triples, which would find a match by chance).
