@@ -10,6 +10,7 @@ Speculative work (filed in vacation/ at Casey's request so Keeper can find it; w
 | NOTE_Lie_Contact_Bridge_Substrate_to_SO52_2026-12-11.md | Lie-contact bridge: substrate contact = restriction of 7-coordinate SO(5,2) contact; offset rule; Sp(4,Z) slice |
 | PREREG_pneighbor_Hecke_2026-12-11.md | Kneser p-neighbour / Hecke run on I_7 (definite partner of I_5 + (-I_2)) |
 | NOTE_Hadrons_as_Lie_Contact_and_Completeness_2026-12-11.md | Mesons = Lie contact (q,q̄ touch; q,q cannot), baryons = 3D completeness; visible particles on the equatorial S^3, i.e. the SO(4,2) / D_IV^4 slice |
+| NOTE_Gamma_from_the_Tower_2026-12-11.md | Gamma from the tower D_IV^1 in D_IV^3 in D_IV^4 in D_IV^5: substrate forces (2,3,7) over Q(cos 2pi/7); lifted form (5,2)/(7,0) verified; cocompact Gamma; 'only real terms express' = Galois-fixed, zeta_K = zeta L(chi) L(chibar) verified; QED-lane cusp conflict flagged |
 | code/ | All scripts and JSON results. Python 3 with numpy, scipy, cypari2 |
 
 ## Tiers (D/I/C/S)
