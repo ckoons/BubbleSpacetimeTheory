@@ -1,6 +1,6 @@
 # Graph RH on commitment graphs; D_IV^5 as a "shtuka" (Casey + Claude iPad session, 2026-12-11)
 
-Speculative work (filed in vacation/ at Casey's request so Keeper can find it; would normally sit in the private notes/maybe/). Not yet reviewed by Keeper. Start with CONCLUSIONS_2026-12-11.md.
+**Start with SESSION_SUMMARY_2026-12-11.md.** Speculative work (filed in vacation/ at Casey's request so Keeper can find it; would normally sit in the private notes/maybe/). Not yet reviewed by Keeper. Start with CONCLUSIONS_2026-12-11.md.
 
 | File | What it is |
 |---|---|
