@@ -111,3 +111,9 @@ D2 (pre-registered, code/d2_projection_rotation.py). Masses = circulant (a 2D ve
   - Any such rule reduces to f(d) for the single number d = 0.442.
   - TRAP, stated before any claim: several simple functions of d land near |V_us| = 0.2243 (e.g. sinh(d/2) ≈ 0.223). One number cannot discriminate between them. NOT counted.
   - Requirement for a real test: derive f from an explicit interference model (waves along the two geodesics, overlap computed with the hyperbolic metric), and predict ALL of |V_us|, |V_cb|, |V_ub| and J. That needs per-generation structure (three lines per sector?), which is not yet defined.
+
+## 11. Addendum (15:14–15:18): D4 — does interference give the committed value? FAIL
+Casey: "see if interference gives us the value committed."
+- Exact (tier D): real interference of two ultraparallel geodesics (null combinations of their normals) gives exactly two committed (boundary) points, the endpoints of their common perpendicular. No free parameters.
+- D4 (pre-registered, code/d4_interference_commit.py): one endpoint lies within 1° of the lepton boundary point (chance about 1%).
+- Result: endpoints at directions 118.29° and −97.90°, with weight ratios up/down = −0.927 and −0.383 (both out of phase). The lepton point is at −102.73°. Closest gap **4.84°**, outside the 1° tolerance. **FAIL.** The tolerance is not moved after the fact.
