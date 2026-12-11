@@ -164,3 +164,19 @@ Quantity: the hyperbolic angle between generations i and j, η_ij = ½ ln(m_j/m_
 - To make it a test (pre-registered now):
   (1) robustness: recompute at another common scale from a sourced table (e.g. 1 TeV, Xing–Zhang–Zhou / Huang–Zhou). The progression must survive within 1%.
   (2) if robust, fix the 2–3 coupling of the adjacency texture from η₂₃ = √2^k (k = 0, 1, 2 for e, d, u) with the i-rule phases, and run ONCE for V_cb. No other changes.
+
+## 16. Addendum (15:42–15:50): "higher-dimensional trig" — η₂₃ = √d with d = 2, 4, 8; robustness check
+Casey: "It's just higher dimensional trig"; "less post hoc, just test the obvious, then use known solutions; trig is geometry with numbers."
+- Reading: √d is the diagonal of a unit d-cube. d = 2, 4, 8 are the dimensions of ℂ, ℍ, 𝕆 (the normed division algebras). Corpus link: Lecture 5 (charge block complex, weak spinor quaternionic); the octonion/Fano structure is in the corpus. Not derived.
+- Chance estimate (rough, honest): three sectors each within 1% of a cube diagonal AND forming the 2, 4, 8 doubling ≈ 1% by luck, allowing for the choice of quantity and pair. Notable, not proof.
+- Robustness (pre-registered: survive within 1% at another common scale). Masses from Huang & Zhou 2020 Tables 2–3 (M_Z, M_t, 10⁵ GeV):
+  | scale | leptons vs √2 | down vs 2 | up vs √8 |
+  |---|---|---|---|
+  | M_Z | +0.14% | −0.55% | −0.94% |
+  | M_t | +0.14% | −0.70% | −0.86% |
+  | 10⁵ GeV | +0.15% | **−1.74%** | −0.11% |
+  - At M_t: PASSES (all within 1%).
+  - At 10⁵ GeV: down misses the 1% bar (−1.74%); up improves to −0.11%.
+  - IMPORTANT: the 1% bar is tighter than the data. m_s carries ±8.7% (53.16 ± 4.61 MeV at M_Z), which gives η₂₃(down) ±0.044, i.e. ±2.2%. So the down-quark value is consistent with 2 at every scale within its own uncertainty. For up, m_c ±2.7% gives about ±0.5%.
+  - Leptons: √2 at 0.14%, scale-independent (lepton running is tiny), and the most precise of the three.
+- Status: survives at M_t, marginal at 100 TeV only through the down sector, whose error bar exceeds the miss. Not killed. Next pre-registered step unchanged: fix the 2–3 coupling from η₂₃ = √d (d = 2, 4, 8) in the adjacency texture with the i-rule, run once for V_cb.
