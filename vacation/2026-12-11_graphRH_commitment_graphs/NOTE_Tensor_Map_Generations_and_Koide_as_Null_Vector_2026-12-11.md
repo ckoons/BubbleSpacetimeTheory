@@ -85,3 +85,20 @@ Casey (stated): "A² is the BST boundary"; "Masses are on the boundary."
 - Casey (14:56): sampling the substrate would give the composite angles needed to complete the tensor.
   - Note (Claude): the measured mixing angles (CKM, PMNS) ARE composite angles between up- and down-type records. They are the available "samples".
   - The Cabibbo angle (13.04°) sits near the Koide phase (12.73°), a 2.4% gap. This is a known near-coincidence and is NOT claimed.
+
+## 9. Addendum (15:00–15:08): D2 demonstration FAILED; Q = 2/3 is the 45° tilt; depth from curvature
+D2 (pre-registered, code/d2_projection_rotation.py). Masses = circulant (a 2D vector rotated by δ, projected on three 120° substrate axes; Koide boundary ⇔ |b|² = a²/2). Mixing = out-of-plane tilt.
+- D2-strict: fails by construction. Eigenvalues are tilt-invariant, and quark Q ≠ 2/3 for any sign pattern (up 0.85–1.21, down 0.73–1.53).
+- D2-relaxed: one relative tilt (τ, ψ) vs 4 CKM observables. **FAIL, structurally:**
+  - |V_cb| = |V_ub| is forced (measured 0.041 vs 0.0038);
+  - J = 0 exactly (measured 3.08 × 10⁻⁵);
+  - best fit |V_us| +86%, |V_ub| ×180.
+  - Lesson: the mixing must know the masses. Known working relation (Gatto–Sartori–Tonin): sin θ_C ≈ √(m_d/m_s) = 0.2236 vs |V_us| = 0.2243 (0.3%).
+- Casey: "is the 2/3 just the 45° orientation of the commitment circle?" YES (tier D). cos²θ = 1/(3Q), where θ is the angle between the √mass vector and (1,1,1). Q = 2/3 ⇔ θ = 45°. In n coordinates, Q = 2/n ⇔ 45°. Boundary = null = 45° = the light-cone angle (Casey's commitment tilt).
+  Leptons 45.000°; down quarks 47.5°; up quarks 51.2°; Λ baryons 18.3°.
+- Casey: "now we probably get depth from curvature." Reading (tier D geometry, S identification): projectively, the √mass direction in signature (1,2) is a point of the SUBSTRATE'S HYPERBOLIC PLANE (Klein model, radius ρ = tan θ).
+  - ρ < 1, interior point at depth artanh(ρ) (curvature units). **Λ baryons: depth 0.344**, composite and in the bulk.
+  - ρ = 1, ideal boundary at infinity. **Leptons**: committed records on the boundary circle, with δ their position on it.
+  - ρ > 1, ultra-ideal point = DUAL TO A GEODESIC (a 1D object). **Quarks**: down's geodesic at distance 1.558, up's at 1.110. This matches Casey's "quarks are one-dimensional records".
+  - Classification: baryons in the bulk (timelike); leptons on the boundary (null); quarks as lines (spacelike).
+- D3 candidate (NOT yet specified or run): mixing from the relative geometry of the up and down geodesics (their angle and distance in the hyperbolic plane), which depend on masses. That is consistent with the lesson from D2. Conventions (the in-plane orientation from the generation ordering) must be fixed before computing.
