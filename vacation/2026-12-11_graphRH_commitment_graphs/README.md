@@ -9,6 +9,7 @@ Speculative work (filed in vacation/ at Casey's request so Keeper can find it; w
 | PREREG_Ihara_Commitment_Graph_2026-12-11.md | Every pre-registration and every result, in order (Sec. 5b to Sec. 5x), including kills and post-hoc labels |
 | NOTE_Lie_Contact_Bridge_Substrate_to_SO52_2026-12-11.md | Lie-contact bridge: substrate contact = restriction of 7-coordinate SO(5,2) contact; offset rule; Sp(4,Z) slice |
 | PREREG_pneighbor_Hecke_2026-12-11.md | Kneser p-neighbour / Hecke run on I_7 (definite partner of I_5 + (-I_2)) |
+| NOTE_Hadrons_as_Lie_Contact_and_Completeness_2026-12-11.md | Mesons = Lie contact (q,q̄ touch; q,q cannot), baryons = 3D completeness; visible particles on the equatorial S^3, i.e. the SO(4,2) / D_IV^4 slice |
 | code/ | All scripts and JSON results. Python 3 with numpy, scipy, cypari2 |
 
 ## Tiers (D/I/C/S)
