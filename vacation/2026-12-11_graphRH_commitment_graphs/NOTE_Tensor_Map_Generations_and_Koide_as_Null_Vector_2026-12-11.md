@@ -146,3 +146,21 @@ Casey: "rotate by i is 90 degrees into the next dimension." Phases restricted to
 - **FAIL** as pre-registered (V_cb +20% > 10%). The common-scale correction moved V_cb from +26% to +20%. The mixed scales explained part of the miss, not all of it.
 - Standing: adjacency (four-zero) plus one i-rotation reproduces V_us, V_ub and J within ~10% from 2 free numbers. V_cb is too large by ~20%. The adjacency STRUCTURE is the most successful mixing idea of the day; the phase/V_cb gap is unresolved.
 - Trial count for mixing: D2, D3, D4, D5, D5b, and D5/D5b at M_Z. All failed the pre-registered bar.
+
+## 15. Addendum (15:40–15:45): Casey — "look at generations 2 and 3 ... probably a complex hyperbolic value". POST-HOC OBSERVATION
+Quantity: the hyperbolic angle between generations i and j, η_ij = ½ ln(m_j/m_i), so that √(m_j/m_i) = e^η (the magnitude of a complex hyperbolic value e^(η+iφ)).
+| sector | η₁₂ | η₂₃ |
+|---|---|---|
+| leptons (at M_Z) | 2.675 | **1.416** |
+| down quarks (M_Z) | 1.496 | **1.989** |
+| up quarks (M_Z) | 3.111 | **2.802** |
+| Λ baryons | 0.359 | 0.450 |
+- η₂₃ forms a progression 1 : √2 : 2 across leptons → down → up. Ratios: down/lepton = 1.404, up/down = 1.409 (√2 = 1.414), up/lepton = 1.978. Lepton η₂₃ = 1.416 ≈ √2 (0.15%), which is the Koide amplitude A = √2.
+- η₁₂ shows no such pattern.
+- CAVEATS (strong):
+  - post-hoc: the quantity and the 2–3 pair were chosen after looking;
+  - quark ratios are scale-dependent (m_t/m_c runs strongly), so the pattern is stated at M_Z only;
+  - with the freedom used (quantity, pair, target constants √2 / 2 / φ / …) a chance hit of this quality is perhaps 1 in a few hundred. Suggestive, NOT evidence.
+- To make it a test (pre-registered now):
+  (1) robustness: recompute at another common scale from a sourced table (e.g. 1 TeV, Xing–Zhang–Zhou / Huang–Zhou). The progression must survive within 1%.
+  (2) if robust, fix the 2–3 coupling of the adjacency texture from η₂₃ = √2^k (k = 0, 1, 2 for e, d, u) with the i-rule phases, and run ONCE for V_cb. No other changes.
