@@ -1,0 +1,7 @@
+# vacation/ — work done away from the home machine (Casey + Claude, iPad/cloud sessions)
+
+Filed here at Casey's request (2026-12-11) so Keeper can find it. Everything here is SPECULATIVE until Keeper reviews it. It would normally live in the private notes/maybe/, which is gitignored.
+
+| Folder | Date | Topic | Start with |
+|---|---|---|---|
+| 2026-12-11_graphRH_commitment_graphs/ | 2026-12-11 | Graph RH (Ihara zeta) on commitment graphs; D_IV^5 as the infinity shadow of Q^5 over Z; Lie-contact bridge; RH-demonstration spec | CONCLUSIONS_2026-12-11.md |

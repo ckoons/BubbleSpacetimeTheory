@@ -1,0 +1,77 @@
+{
+ "I7 (BST partner)": {
+  "det": 1,
+  "class_number": 1,
+  "aut_orders": [
+   645120
+  ],
+  "mass_sum": "1/645120",
+  "T3_rowsum": 364,
+  "T3_charpoly_factored": "Mat([x - 364, 1])",
+  "T5_rowsum": 3906,
+  "T5_charpoly_factored": "Mat([x - 3906, 1])",
+  "T7_rowsum": 19608,
+  "T7_charpoly_factored": "Mat([x - 19608, 1])",
+  "seconds": 11.6
+ },
+ "E7": {
+  "det": 2,
+  "class_number": 1,
+  "aut_orders": [
+   2903040
+  ],
+  "mass_sum": "1/2903040",
+  "T3_rowsum": 364,
+  "T3_charpoly_factored": "Mat([x - 364, 1])",
+  "T5_rowsum": 3906,
+  "T5_charpoly_factored": "Mat([x - 3906, 1])",
+  "T7_rowsum": 19608,
+  "T7_charpoly_factored": "Mat([x - 19608, 1])",
+  "seconds": 23.2
+ },
+ "A7": {
+  "det": 8,
+  "class_number": 1,
+  "aut_orders": [
+   80640
+  ],
+  "mass_sum": "1/80640",
+  "T3_rowsum": 364,
+  "T3_charpoly_factored": "Mat([x - 364, 1])",
+  "T5_rowsum": 3906,
+  "T5_charpoly_factored": "Mat([x - 3906, 1])",
+  "T7_rowsum": 19608,
+  "T7_charpoly_factored": "Mat([x - 19608, 1])",
+  "seconds": 15.9
+ },
+ "D7": {
+  "det": 4,
+  "class_number": 1,
+  "aut_orders": [
+   645120
+  ],
+  "mass_sum": "1/645120",
+  "T3_rowsum": 364,
+  "T3_charpoly_factored": "Mat([x - 364, 1])",
+  "T5_rowsum": 3906,
+  "T5_charpoly_factored": "Mat([x - 3906, 1])",
+  "T7_rowsum": 19608,
+  "T7_charpoly_factored": "Mat([x - 19608, 1])",
+  "seconds": 18.7
+ },
+ "A1^7": {
+  "det": 128,
+  "class_number": 1,
+  "aut_orders": [
+   645120
+  ],
+  "mass_sum": "1/645120",
+  "T3_rowsum": 364,
+  "T3_charpoly_factored": "Mat([x - 364, 1])",
+  "T5_rowsum": 3906,
+  "T5_charpoly_factored": "Mat([x - 3906, 1])",
+  "T7_rowsum": 19608,
+  "T7_charpoly_factored": "Mat([x - 19608, 1])",
+  "seconds": 10.9
+ }
+}

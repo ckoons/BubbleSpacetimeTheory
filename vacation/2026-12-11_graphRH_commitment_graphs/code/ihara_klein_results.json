@@ -1,0 +1,245 @@
+[
+ {
+  "p": 7,
+  "V": 24,
+  "E_darts/2": 84,
+  "F": 56,
+  "genus": 3,
+  "simple_edges": 84,
+  "loops": 0,
+  "aut_order": 168,
+  "rho": 6.000000000000007,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000024,
+  "deg_hist": {
+   "7": 24
+  }
+ },
+ {
+  "p": 13,
+  "V": 156,
+  "E_darts/2": 546,
+  "F": 364,
+  "genus": 14,
+  "simple_edges": 546,
+  "loops": 0,
+  "aut_order": 1092,
+  "rho": 6.000000000000018,
+  "frac_violators": 0.03858520900321544,
+  "n_violators": 12,
+  "max_ratio": 1.4963890502764632,
+  "deg_hist": {
+   "7": 156
+  }
+ },
+ {
+  "p": 29,
+  "V": 1740,
+  "E_darts/2": 6090,
+  "F": 4060,
+  "genus": 146,
+  "simple_edges": 6090,
+  "loops": 0,
+  "aut_order": 12180,
+  "rho": 6.000000000000014,
+  "frac_violators": 0.02960620868065536,
+  "n_violators": 103,
+  "max_ratio": 1.946412967020739,
+  "deg_hist": {
+   "7": 1740
+  }
+ },
+ {
+  "V": 48,
+  "E": 168,
+  "rho": 6.000000000000008,
+  "sqrt_rho": 2.4494897427831797,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000038,
+  "cycle_rank": 121,
+  "deg_hist": {
+   "7": 48
+  },
+  "kind": "random_lift",
+  "n": 2,
+  "seed": 0
+ },
+ {
+  "V": 48,
+  "E": 168,
+  "rho": 6.0000000000000036,
+  "sqrt_rho": 2.4494897427831788,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000047,
+  "cycle_rank": 121,
+  "deg_hist": {
+   "7": 48
+  },
+  "kind": "random_lift",
+  "n": 2,
+  "seed": 1
+ },
+ {
+  "V": 48,
+  "E": 168,
+  "rho": 6.0000000000000036,
+  "sqrt_rho": 2.4494897427831788,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000038,
+  "cycle_rank": 121,
+  "deg_hist": {
+   "7": 48
+  },
+  "kind": "random_lift",
+  "n": 2,
+  "seed": 2
+ },
+ {
+  "V": 192,
+  "E": 672,
+  "rho": 6.0000000000000115,
+  "sqrt_rho": 2.4494897427831805,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000124,
+  "cycle_rank": 481,
+  "deg_hist": {
+   "7": 192
+  },
+  "kind": "random_lift",
+  "n": 8,
+  "seed": 0
+ },
+ {
+  "V": 192,
+  "E": 672,
+  "rho": 6.000000000000007,
+  "sqrt_rho": 2.4494897427831797,
+  "frac_violators": 0.0026109660574412533,
+  "n_violators": 1,
+  "max_ratio": 1.1064403141245749,
+  "cycle_rank": 481,
+  "deg_hist": {
+   "7": 192
+  },
+  "kind": "random_lift",
+  "n": 8,
+  "seed": 1
+ },
+ {
+  "V": 192,
+  "E": 672,
+  "rho": 6.000000000000006,
+  "sqrt_rho": 2.449489742783179,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000104,
+  "cycle_rank": 481,
+  "deg_hist": {
+   "7": 192
+  },
+  "kind": "random_lift",
+  "n": 8,
+  "seed": 2
+ },
+ {
+  "V": 768,
+  "E": 2688,
+  "rho": 6.000000000000009,
+  "sqrt_rho": 2.44948974278318,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000577,
+  "cycle_rank": 1921,
+  "deg_hist": {
+   "7": 768
+  },
+  "kind": "random_lift",
+  "n": 32,
+  "seed": 0
+ },
+ {
+  "V": 768,
+  "E": 2688,
+  "rho": 6.000000000000006,
+  "sqrt_rho": 2.449489742783179,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000462,
+  "cycle_rank": 1921,
+  "deg_hist": {
+   "7": 768
+  },
+  "kind": "random_lift",
+  "n": 32,
+  "seed": 1
+ },
+ {
+  "V": 768,
+  "E": 2688,
+  "rho": 5.9999999999999885,
+  "sqrt_rho": 2.4494897427831757,
+  "frac_violators": 0.0006514657980456026,
+  "n_violators": 1,
+  "max_ratio": 1.1204434731852502,
+  "cycle_rank": 1921,
+  "deg_hist": {
+   "7": 768
+  },
+  "kind": "random_lift",
+  "n": 32,
+  "seed": 2
+ },
+ {
+  "V": 1536,
+  "E": 5376,
+  "rho": 6.0000000000000115,
+  "sqrt_rho": 2.4494897427831805,
+  "frac_violators": 0.00032562683165092806,
+  "n_violators": 1,
+  "max_ratio": 1.0049137646981754,
+  "cycle_rank": 3841,
+  "deg_hist": {
+   "7": 1536
+  },
+  "kind": "random_lift",
+  "n": 64,
+  "seed": 0
+ },
+ {
+  "V": 1536,
+  "E": 5376,
+  "rho": 6.000000000000012,
+  "sqrt_rho": 2.4494897427831805,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000804,
+  "cycle_rank": 3841,
+  "deg_hist": {
+   "7": 1536
+  },
+  "kind": "random_lift",
+  "n": 64,
+  "seed": 1
+ },
+ {
+  "V": 1536,
+  "E": 5376,
+  "rho": 6.000000000000011,
+  "sqrt_rho": 2.44948974278318,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000001263,
+  "cycle_rank": 3841,
+  "deg_hist": {
+   "7": 1536
+  },
+  "kind": "random_lift",
+  "n": 64,
+  "seed": 2
+ }
+]

@@ -1,0 +1,336 @@
+[
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 4,
+  "seed": 0,
+  "faces_close": true,
+  "components": 2,
+  "V": 96,
+  "frac_violators": 0.015706806282722512,
+  "n_violators": 3,
+  "max_ratio": 2.4494897427831757,
+  "deg": {
+   "7": 96
+  }
+ },
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 4,
+  "seed": 1,
+  "faces_close": true,
+  "components": 1,
+  "V": 96,
+  "frac_violators": 0.02617801047120419,
+  "n_violators": 5,
+  "max_ratio": 2.2620589419304737,
+  "deg": {
+   "7": 96
+  }
+ },
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 4,
+  "seed": 2,
+  "faces_close": true,
+  "components": 2,
+  "V": 96,
+  "frac_violators": 0.02617801047120419,
+  "n_violators": 5,
+  "max_ratio": 2.44948974278318,
+  "deg": {
+   "7": 96
+  }
+ },
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 16,
+  "seed": 0,
+  "faces_close": true,
+  "components": 1,
+  "V": 384,
+  "frac_violators": 0.028683181225554105,
+  "n_violators": 22,
+  "max_ratio": 2.4007841618241934,
+  "deg": {
+   "7": 384
+  }
+ },
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 16,
+  "seed": 1,
+  "faces_close": true,
+  "components": 1,
+  "V": 384,
+  "frac_violators": 0.028683181225554105,
+  "n_violators": 22,
+  "max_ratio": 2.412299745552307,
+  "deg": {
+   "7": 384
+  }
+ },
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 16,
+  "seed": 2,
+  "faces_close": true,
+  "components": 1,
+  "V": 384,
+  "frac_violators": 0.027379400260756193,
+  "n_violators": 21,
+  "max_ratio": 2.3911542220229465,
+  "deg": {
+   "7": 384
+  }
+ },
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 64,
+  "seed": 0,
+  "faces_close": true,
+  "components": 1,
+  "V": 1536,
+  "frac_violators": 0.02832953435363074,
+  "n_violators": 87,
+  "max_ratio": 2.4154075724364814,
+  "deg": {
+   "7": 1536
+  }
+ },
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 64,
+  "seed": 1,
+  "faces_close": true,
+  "components": 1,
+  "V": 1536,
+  "frac_violators": 0.028655161185281667,
+  "n_violators": 88,
+  "max_ratio": 2.4189584894829315,
+  "deg": {
+   "7": 1536
+  }
+ },
+ {
+  "kind": "surface_cover_handlebody",
+  "n": 64,
+  "seed": 2,
+  "faces_close": true,
+  "components": 1,
+  "V": 1536,
+  "frac_violators": 0.02832953435363074,
+  "n_violators": 87,
+  "max_ratio": 2.407493008000233,
+  "deg": {
+   "7": 1536
+  }
+ },
+ {
+  "kind": "surface_cover_cyclic",
+  "n": 4,
+  "faces_close": true,
+  "components": 1,
+  "V": 96,
+  "frac_violators": 0.020942408376963352,
+  "n_violators": 4,
+  "max_ratio": 2.310130838883998
+ },
+ {
+  "kind": "surface_cover_cyclic",
+  "n": 16,
+  "faces_close": true,
+  "components": 1,
+  "V": 384,
+  "frac_violators": 0.02346805736636245,
+  "n_violators": 18,
+  "max_ratio": 2.440510475832873
+ },
+ {
+  "kind": "surface_cover_cyclic",
+  "n": 64,
+  "faces_close": true,
+  "components": 1,
+  "V": 1536,
+  "frac_violators": 0.02474763920547053,
+  "n_violators": 76,
+  "max_ratio": 2.448927682953617
+ },
+ {
+  "kind": "genus2_all7",
+  "V": 12,
+  "E": 42,
+  "frac_violators": 0.0,
+  "n_violators": 0,
+  "max_ratio": 1.0000000000000027,
+  "edges": [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    0,
+    10
+   ],
+   [
+    0,
+    11
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    4,
+    11
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    6,
+    9
+   ],
+   [
+    6,
+    11
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    7,
+    9
+   ],
+   [
+    8,
+    11
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    11
+   ]
+  ]
+ }
+]
