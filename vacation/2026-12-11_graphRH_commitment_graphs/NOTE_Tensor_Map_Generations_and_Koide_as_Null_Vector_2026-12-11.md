@@ -180,3 +180,20 @@ Casey: "It's just higher dimensional trig"; "less post hoc, just test the obviou
   - IMPORTANT: the 1% bar is tighter than the data. m_s carries ±8.7% (53.16 ± 4.61 MeV at M_Z), which gives η₂₃(down) ±0.044, i.e. ±2.2%. So the down-quark value is consistent with 2 at every scale within its own uncertainty. For up, m_c ±2.7% gives about ±0.5%.
   - Leptons: √2 at 0.14%, scale-independent (lepton running is tiny), and the most precise of the three.
 - Status: survives at M_t, marginal at 100 TeV only through the down sector, whose error bar exceeds the miss. Not killed. Next pre-registered step unchanged: fix the 2–3 coupling from η₂₃ = √d (d = 2, 4, 8) in the adjacency texture with the i-rule, run once for V_cb.
+
+## 17. Addendum (15:51–15:58): generations as excitations; Claude's instinct on mixing (POST-HOC, numerology risk stated)
+Casey: "Up is an excitation"; "this is me recasting physics into D_IV⁵ — each first-generation particle has excitations one step away, and so on."
+- Up as an excitation: √8 = √2 × 2, i.e. the down step (S³) excited by a lepton step (S¹). This stays on the 4D Šilov membrane (S³ × S¹)/ℤ₂ (no S⁷).
+  - Constant-free consequence: η_up = η_lepton × η_down. Checked: M_Z 2.817 vs 2.802 (0.5%); M_t 2.812 vs 2.804 (0.3%); 10⁵ GeV 2.783 vs 2.825 (1.5%).
+- Two kinds of step:
+  - 2→3 geometric (diagonals √2, 2, √8 on S¹, S³, and their product);
+  - 1→2 adjacency (no trig pattern: 2.675, 1.496, 3.111).
+  - The 1→2 down step IS Cabibbo: e^(−η₁₂(down)) = √(m_d/m_s) = 0.2241 vs |V_us| = 0.2243 (Gatto–Sartori–Tonin, known).
+- Claude's instinct (Casey asked for it): all quark mixing is built from the single adjacency step λ = √(m_d/m_s) (Wolfenstein's empirical structure: V_us ≈ λ, V_cb ≈ Aλ², V_ub ≈ Aλ³R_b), with prefactors that are trig values.
+  - Observation: A = √(2/3) = √(Q_Koide), the cosine of the angle between a cube's body diagonal and its face diagonal.
+  - Then **V_cb = √(2/3) · m_d/m_s = 0.04101** (masses at M_Z) vs 0.0410. With the lattice ratio m_s/m_d = 20.0: 0.04082.
+  - The data imply A = 0.8149; PDG's fitted A is 0.826 ± ~0.012; √(2/3) = 0.8165 lies within 1σ.
+- CAVEATS (strong):
+  - A = √(2/3) was spotted AFTER seeing the target: one number, one small constant. The look-elsewhere risk is exactly the "combinations of small numbers" peril (Casey).
+  - V_cb has an inclusive/exclusive tension of a few %, and m_s/m_d is known to ~2.5%. Agreement is within errors, NOT at 0.02%.
+  - NOT derived. It becomes a result only if A = √Q is derived (e.g. mixing inheriting the Koide boundary angle), AND the remaining Wolfenstein parameters (R_b, γ, hence V_ub and J) come out with no new constants.
