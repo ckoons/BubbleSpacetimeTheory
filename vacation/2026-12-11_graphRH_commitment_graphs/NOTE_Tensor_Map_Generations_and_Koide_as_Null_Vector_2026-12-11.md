@@ -197,3 +197,21 @@ Casey: "Up is an excitation"; "this is me recasting physics into D_IV⁵ — eac
   - A = √(2/3) was spotted AFTER seeing the target: one number, one small constant. The look-elsewhere risk is exactly the "combinations of small numbers" peril (Casey).
   - V_cb has an inclusive/exclusive tension of a few %, and m_s/m_d is known to ~2.5%. Agreement is within errors, NOT at 0.02%.
   - NOT derived. It becomes a result only if A = √Q is derived (e.g. mixing inheriting the Koide boundary angle), AND the remaining Wolfenstein parameters (R_b, γ, hence V_ub and J) come out with no new constants.
+
+## 18. Addendum (15:58–16:05): "try, then derive" — all four Wolfenstein parameters from four simple numbers (CANDIDATE, partly post-hoc)
+Postulates:
+- P1: λ = √(m_d/m_s) (the adjacency step; GST);
+- P2: A = √(2/3) = √(Q_Koide) (spotted post-hoc, Sec. 17);
+- P3: unitarity-triangle angle α = 90° (Casey's "one rotation by i"; principled);
+- P4: β = 22.5° = half the 45° boundary angle (a spinor half-angle). **POST-HOC: the measured β ≈ 22° was known when chosen.**
+Consequences (α = 90° ⇒ R_b = sin β, γ = 67.5°): ρ̄ = sin²β·… = 0.1464, η̄ = 1/(2√2) = 0.3536; λ = 0.2241 (M_Z masses); A = 0.8165; J ≈ A²λ⁶η̄ ≈ 2.99 × 10⁻⁵.
+| parameter | here | UTfit 2022 | CKMfitter 2023 |
+|---|---|---|---|
+| λ | 0.2241 | 0.22519(83) (−1.3σ) | — |
+| A | 0.8165 | 0.828(11) (−1.0σ) | — |
+| ρ̄ | 0.1464 | 0.161(10) (−1.5σ) | 0.1562 +0.0112/−0.0040 (−2.4σ) |
+| η̄ | 0.3536 | 0.347(10) (+0.7σ) | 0.3551 +0.0051/−0.0057 (−0.3σ) |
+| J | 2.99e−5 | 3.08e−5 | (−3%) |
+- Reading: four Wolfenstein parameters from {√(m_d/m_s), √(2/3), 90°, 22.5°}. All within ~1–2.5σ; ρ̄ is the weakest.
+- HONEST WEIGHT: P2 and P4 were chosen after seeing the data. Genuinely unseen content: little. This is a CANDIDATE FORMULA SET to be derived, not a result.
+- Derivation targets: (1) why A = √Q (mixing inherits the 45° boundary); (2) why α = 90° (one i-rotation); (3) why β = half the boundary angle (spinor double cover / the Šilov ℤ₂ half-turn — a natural candidate); (4) ρ̄'s 1.5–2.4σ tension must be resolved, or the set is wrong.
