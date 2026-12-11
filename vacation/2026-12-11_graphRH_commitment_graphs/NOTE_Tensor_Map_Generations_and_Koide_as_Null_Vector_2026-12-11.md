@@ -135,3 +135,14 @@ Casey: "rotate by i is 90 degrees into the next dimension." Phases restricted to
 - Compared with D5 (third-turns, best (±120°, 0): +6.4 / +32 / +2.2 / −14%): quarter-turns are uniformly closer, but still fail.
 - **Methodological flaw (stated in the D5 header, now judged material):** the quark masses were at MIXED scales (u, d, s at 2 GeV; c, b at their own mass; t pole). Mass-ratio textures should use ONE common scale (e.g. M_Z). The ratio m_c/m_t roughly halves between conventions, and V_cb depends on √(m_c/m_t) and √(m_s/m_b). This flaw could account for the V_cb miss, but that is NOT established.
 - Proposed single corrective rerun (decided now, before any result): D5 and D5b at a common scale, with properly sourced running masses (must be looked up, not recalled). Same criteria, all combinations reported. Trial count so far for mixing: D2, D3, D4, D5, D5b, all failed.
+
+## 14. Addendum (15:31–15:40): corrective rerun at a COMMON SCALE (M_Z). Still FAIL; V_cb improves
+- Masses: Huang & Zhou 2020 (arXiv:2009.04851, Table 2), all MS-bar at M_Z: u 1.23, d 2.67, s 53.16 MeV; c 0.620, b 2.839, t 168.26 GeV. Scripts: code/*_MZ.py, results in d5_adjacency_texture_MZ_results.json and d5b_quarter_turn_MZ_results.json.
+- Casey (15:31): perhaps ONE rotation by i is used, and the 2D object just flips. Rule: φ₁ = ±90°, φ₂ ∈ {0, 180°}. It selects the best rows of D5b; stated before this rerun.
+- Results (all combinations in the JSON):
+  - Third-turns, best (±120°, 0): V_us +7.3%, V_cb +25%, V_ub +2.5%, J −12%.
+  - **i-rule (±90°, 0)**: V_us **−1.3%**, V_cb **+20%**, V_ub **+2.4%**, J **−9.9%**.
+  - i-rule (±90°, 180°): V_cb +42%, V_ub −32% (worse).
+- **FAIL** as pre-registered (V_cb +20% > 10%). The common-scale correction moved V_cb from +26% to +20%. The mixed scales explained part of the miss, not all of it.
+- Standing: adjacency (four-zero) plus one i-rotation reproduces V_us, V_ub and J within ~10% from 2 free numbers. V_cb is too large by ~20%. The adjacency STRUCTURE is the most successful mixing idea of the day; the phase/V_cb gap is unresolved.
+- Trial count for mixing: D2, D3, D4, D5, D5b, and D5/D5b at M_Z. All failed the pre-registered bar.
