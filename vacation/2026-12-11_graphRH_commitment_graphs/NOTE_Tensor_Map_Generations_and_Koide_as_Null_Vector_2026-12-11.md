@@ -127,3 +127,11 @@ Casey: "see if interference gives us the value committed."
   - The rest are worse.
 - Reading: adjacency gets the STRUCTURE (the hierarchy and V_ub come out naturally); the third-turn phase is wrong for mixing.
 - Possible next (NOT run): "imaginary" read literally as i, i.e. a quarter-turn (90°). Known four-zero fits prefer φ near 90°. If run, it is a NEW pre-registration motivated after seeing D5 (post-hoc motivation, disclosed). The look-elsewhere count rises: D2, D3, D4, D5 already failed.
+
+## 13. Addendum (15:23–15:26): D5b (POST-HOC, disclosed) — quarter-turn phases. FAIL
+Casey: "rotate by i is 90 degrees into the next dimension." Phases restricted to powers of i (0, 90, 180, 270°): 16 combinations, all in code/d5b_results.json.
+- **No combination passes.**
+- Best: (±90°, 0): V_us −1.7%, V_cb **+26%**, V_ub +2.3%, J −12%. Three of the four are within ~12%; V_cb is the persistent miss whenever CP violation is present.
+- Compared with D5 (third-turns, best (±120°, 0): +6.4 / +32 / +2.2 / −14%): quarter-turns are uniformly closer, but still fail.
+- **Methodological flaw (stated in the D5 header, now judged material):** the quark masses were at MIXED scales (u, d, s at 2 GeV; c, b at their own mass; t pole). Mass-ratio textures should use ONE common scale (e.g. M_Z). The ratio m_c/m_t roughly halves between conventions, and V_cb depends on √(m_c/m_t) and √(m_s/m_b). This flaw could account for the V_cb miss, but that is NOT established.
+- Proposed single corrective rerun (decided now, before any result): D5 and D5b at a common scale, with properly sourced running masses (must be looked up, not recalled). Same criteria, all combinations reported. Trial count so far for mixing: D2, D3, D4, D5, D5b, all failed.
