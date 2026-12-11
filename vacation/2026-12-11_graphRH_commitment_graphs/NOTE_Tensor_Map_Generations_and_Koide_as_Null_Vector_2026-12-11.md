@@ -102,3 +102,12 @@ D2 (pre-registered, code/d2_projection_rotation.py). Masses = circulant (a 2D ve
   - ρ > 1, ultra-ideal point = DUAL TO A GEODESIC (a 1D object). **Quarks**: down's geodesic at distance 1.558, up's at 1.110. This matches Casey's "quarks are one-dimensional records".
   - Classification: baryons in the bulk (timelike); leptons on the boundary (null); quarks as lines (spacelike).
 - D3 candidate (NOT yet specified or run): mixing from the relative geometry of the up and down geodesics (their angle and distance in the hyperbolic plane), which depend on masses. That is consistent with the lesson from D2. Conventions (the in-plane orientation from the generation ordering) must be fixed before computing.
+
+## 10. Addendum (15:10–15:14): D3 FAILED; directions; the interference proposal and its trap
+- Casey: the axis order is red, green, blue by frequency (light → middle → heavy). This is the SAME cyclic orientation the leptons require (δ = +2/9); a 50/50 consistency check, passed.
+- D3 (pre-registered, code/d3_geodesic_mixing.py): the Cabibbo angle = the crossing angle of the up and down geodesics. **FAIL**: the geodesics are ultraparallel (they do not cross), at hyperbolic distance d = 0.4421.
+- Same frame: the lepton point lies at direction −90° − 12.733°, i.e. δ = 2/9 is read off directly. Phase offsets: leptons 12.73°, down 6.31°, up 4.26°. All three sectors point within ~8.5° of each other. This is an open structural lead (a shared δ deformed by depth?). Not claimed.
+- Casey (15:12): mixing occurs per commitment as interference between the two parallel (ultraparallel) geodesics.
+  - Any such rule reduces to f(d) for the single number d = 0.442.
+  - TRAP, stated before any claim: several simple functions of d land near |V_us| = 0.2243 (e.g. sinh(d/2) ≈ 0.223). One number cannot discriminate between them. NOT counted.
+  - Requirement for a real test: derive f from an explicit interference model (waves along the two geodesics, overlap computed with the hyperbolic metric), and predict ALL of |V_us|, |V_cb|, |V_ub| and J. That needs per-generation structure (three lines per sector?), which is not yet defined.
