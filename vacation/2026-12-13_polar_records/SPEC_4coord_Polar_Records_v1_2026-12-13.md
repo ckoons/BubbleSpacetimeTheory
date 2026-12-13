@@ -148,3 +148,25 @@ T3 restated:
   6. Bulk = wiring (records, geodesics, holonomy); boundary = realization (what is observed and committed). This is the same split as holography (energy ∝ 1/z) and BST's Šilov boundary.
 - Status: a PICTURE, not a result. New content would be the specific heights (cube-diagonal gaps) of the quark and lepton records.
 - Next (open): derive A as a vertical distance on the 2→3 step (replacing the post-hoc √(2/3)); T2 awaits data; the lepton CP prediction stands.
+
+## 14. A from the projection (16:25)
+Casey (16:18): "mass is sort of inverse to how quickly the lines intersect; the length to the boundary is longer for heavier particles; the lines carry mass; like how hard it is to accelerate massive particles."
+- Reading: heavier means longer vertical line before it closes at infinity (√m = 1/z).
+
+Derivation sketch:
+- A is a LENGTH, so in the projection it is a ratio of heights.
+- Q is a ratio of squared lengths, so √Q is a length ratio.
+- The two distinguished slices: full extension (Q = 1, the top, the longest line) and the realized/null boundary slice (Q = 2/3, Koide; where records commit).
+- A = √(Q_null/Q_full) = √(2/3) = the fraction of the fully extended line that is realized on the boundary slice.
+- Same ingredient as φ₁ = 22.5° (full extension). So β and A both come from the top's fully extended record.
+
+Honesty:
+- √(2/3) was a post-hoc pick on Dec 11. This gives it a reason; it is NOT a blind derivation.
+- The value is also cos(face diagonal, body diagonal) of the colour cube, a second reading with the same number (small-number peril).
+
+Zero-free-parameter CKM (masses at M_Z + geometry):
+- λ = 0.22411 (−1.3σ vs UTfit 0.22519 ± 0.00083)
+- A = 0.8165 (−1.0σ vs 0.828 ± 0.011)
+- |V_td/V_ts| = 0.2075 (+0.7σ vs 0.2052 ± 0.0033; independent of A)
+- V_cb = 0.04101, V_ub = 0.00361, J = 2.94e-5
+- Script: a_and_ckm_check.py
