@@ -61,3 +61,31 @@ All detail is in SPEC_4coord_Polar_Records_v1_2026-12-13.md (Secs. 1–14), NOTE
   - Q⁴ is the Klein quadric, whose middle cohomology has TWO classes (the α- and β-planes of twistor theory, i.e. self-dual / anti-self-dual, the two handednesses of 4D).
   - In Q⁵ they fuse into ONE class.
   - Reading (S, speculative): the visible slice (D_IV⁴, SO(4,2)) carries both handednesses; the full D_IV⁵ admits only one. Compare Casey's "only one traversal order".
+
+## Addendum 16:40 — Tests 1 + 2 (neutrinos). Formula fixed by Casey BEFORE computing. neutrino_overshoot.py
+Casey (16:31):
+- Neutrinos are bookkeeping: the real-number residue that cannot commit.
+- The angle is how far the lines diverge on the other side of the boundary (the "overshoot").
+- Guess: the angle is 45° (commitment circle / light cone).
+- Lightest mass "probably 0.1" (eV assumed by Claude; unit to confirm).
+- (Also a 3/5 vs 5/3 small/big intuition, not used.)
+
+Frozen rule: real x₄ → real rotation, tan φ_ν = √(2 − 3Q_ν), compared with the atmospheric angle θ₂₃. Splittings from NuFIT 6.0 NO.
+
+Results:
+| m₁ (eV) | φ_ν | Σm (eV) |
+|---|---|---|
+| 0 | 26.25° | 0.059 |
+| 0.005 | 40.76° | 0.066 |
+| 0.0233 | 44.36° | 0.104 |
+| 0.1 | 44.99° | 0.312 |
+
+- Casey's two guesses are mutually CONSISTENT: 45° ⇔ quasi-degenerate ⇔ m₁ ≈ 0.1 eV gives 44.99°.
+- But Σ ≈ 0.31 eV is EXCLUDED by cosmology in ΛCDM (DESI DR2 + CMB: < 0.064 eV, < 0.112 eV with NuFIT); KATRIN (< 1.35 eV) allows it. Verdict for "m₁ = 0.1 eV": disfavoured.
+- Inverting with the measured θ₂₃ = 43.28° (sin² = 0.470):
+  - m = (0.0126, 0.0153, 0.0519) eV, Σm = 0.080 eV;
+  - ±1° in θ₂₃ gives Σ 0.072–0.100 eV.
+- PREDICTION (I/C): Σm_ν ≈ 0.08 eV (0.07–0.10), normal ordering, m₁ ≈ 0.013 eV.
+  - Above DESI's ΛCDM baseline (< 0.064), which itself sits below the oscillation minimum (0.059) in tension.
+  - Inside DESI+CMB+NuFIT (< 0.112) and DESI's m_l < 0.023 eV.
+  - Decisive: next DESI / Euclid / CMB-S4 releases; Project 8 (long-term).
