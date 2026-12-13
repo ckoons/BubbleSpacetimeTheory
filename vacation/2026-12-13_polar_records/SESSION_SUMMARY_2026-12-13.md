@@ -128,3 +128,12 @@ Claude did not read data/bst_predictions.json before the afternoon neutrino work
   - n/p = f ⇔ p/n = 5π/3 = 5.24 ⇔ equilibrium freeze-out e^{−Q/T} at T = 0.781 MeV (Q = 1.2933 MeV). Textbook freeze-out is ~0.7–0.8 MeV.
   - Alternative n/p = f/(1−f) = 0.236 gives T = 0.895 MeV.
   - Caveat: freeze-out is gradual. The full-calculation frozen ratio is lower (~0.15–0.16 before decay; ~1/7 at BBN after decay). Which "moment of commitment" is meant decides the match. NOT a result; S-tier observation.
+
+## Addendum 17:05 — Neutrino "rest angle" (Casey, S)
+"A neutrino in its rest angle has 0 mass. They oscillate, show different faces, and hence shift mass."
+- This agrees with pred_003 (m₁ = 0) and reconciles the overshoot picture: the rest angle is the one record that closes exactly, so it is massless.
+- Standard-physics precision: the mass values (m₁ = 0, m₂, m₃) are fixed; the FACES are the flavour states (ν_e, ν_μ, ν_τ), each a mixture of them. What "shifts" is the effective mass a face shows.
+- In the projection picture, the real x₄ rotation (Sec. 7 / tests 1–2) IS this face rotation: the PMNS mixing.
+- Effective masses with m₁ = 0 and corpus PMNS (sin²θ₁₂ = 42/137, sin²θ₁₃ = 1/45):
+  - β-decay face m_β = 8.9 meV (not found as a corpus row; candidate to file);
+  - 0νββ m_ββ ∈ [1.52, 3.70] meV is already pred_127.
