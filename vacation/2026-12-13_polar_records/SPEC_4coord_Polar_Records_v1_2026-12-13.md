@@ -41,3 +41,20 @@ Discipline:
 2. Does the 4th coordinate belong to the SECTOR record (as above), or does each generation have its own x₄?
 3. Combination rule for C3: when quarks combine into a committed hadron, how do their imaginary x₄ cancel (sum? product of phases?)?
 4. Which primary observable (Sec. 4)?
+
+## 6. Casey's answers (15:35) → SPEC v1.1
+1. √mass is right: the coordinates are PROJECTED (2D perspective). √mass is a RADIUS, so mass is an area. The √ relation to 135 + 2 feels like a radius relation, as if a central coordinate were implied.
+2. x₄ per sector: try it (as drafted).
+3. Combination: arithmetic first. Inside the 2D substrate the coordinates obey ADDITION; multiplication belongs to 3D and probably begins at the boundary. So C3 uses the SUM of x₄.
+   - Flag: a naive sum does not cancel for π⁺ = u d̄ (v_u − v_d ≠ 0). But mesons commit by CONTACT, not completeness (2026-12-11), so C3 must be stated separately for the two commit routes. OPEN.
+4. PRIMARY observable = (a): CP violation arises from the imaginary 4th coordinate.
+
+## 7. Pre-registered prediction from 4(a) + the null rule: NO CP violation in the lepton sector
+- Neutrino records: Q = Σm/(Σ√m)² < 2/3 for EVERY allowed absolute mass. Normal ordering: 0.586 (m₁ = 0) down to 0.336 (m₁ = 0.05 eV). Inverted: 0.500 down to 0.335. So the neutrino x₄ is REAL, with no imaginary part. Charged leptons have x₄ = 0.
+- Rule 4(a): an irremovable CP phase needs an imaginary record coordinate. The quark records (up and down both imaginary) carry CKM CP violation ✓. The lepton mixing involves only real or zero x₄.
+- **PREDICTION: δ_CP(PMNS) ∈ {0°, 180°}; no leptonic Dirac CP violation.**
+- Status (NuFIT 6.0, arXiv:2410.05380):
+  - normal ordering (preferred, Δχ² = 6.1 with SK atmospheric): δ_CP = 212 +26 −41°, consistent with 180° within ~1σ;
+  - inverted ordering: 274 +22 −25°, CP conservation disfavoured > 3.6σ.
+  - So the prediction SURVIVES in normal ordering, and implies normal ordering. A decisive test: DUNE / Hyper-K. If they establish δ_CP ≠ 0, 180°, rule 4(a) (or the null-record rule) is falsified.
+- Recorded 2026-12-13 15:40, before any further neutrino data.
