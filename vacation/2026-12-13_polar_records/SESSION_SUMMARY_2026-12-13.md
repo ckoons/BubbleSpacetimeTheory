@@ -105,3 +105,17 @@ Results:
 - Matches standard physics: a mass term is exactly a left–right (chirality) coupling, and massless fermions have fixed handedness.
 - Consequence (I/C): every non-committing record overshoots, so the LIGHTEST NEUTRINO IS NOT MASSLESS (m₁ ≈ 0.009–0.013 eV in today's candidates).
   - Observable via Σm_ν > 0.059 eV (the normal-ordering floor with m₁ = 0); today's candidates give 0.073–0.080 eV.
+
+## Addendum 16:55 — CORPUS CHECK (should have been done before the neutrino tests). FLAG FOR KEEPER.
+Claude did not read data/bst_predictions.json before the afternoon neutrino work, against Casey's standing order. Findings:
+1. pred_017 (tier ABSOLUTE, K1700): proton exactly stable, τ_p = ∞, by EXACT INTEGER BARYON WINDING (T1922/T296).
+   - Casey's "protons don't decay" is the corpus position.
+   - Claude's "open, not shown" in chat was wrong about the corpus. Its "three-record completeness as an unbreakable winding" is the corpus mechanism.
+2. pred_003 (tier S, untested): m_ν1 = 0 EXACTLY, normal ordering, Σ = 0.0588–0.0590 eV.
+   - **CONFLICT:** today's 16:40–16:50 neutrino results (m₁ ≈ 0.009–0.013 eV, Σ ≈ 0.073–0.080 eV, "lightest neutrino is massive") contradict pred_003.
+   - Per the corpus record (2026-11-07): DESI DR2 + Lyα FS + CMB (ΛCDM) gives Σ < 0.0592 eV (arXiv:2607.27410), which FAVOURS pred_003 and DISFAVOURS today's 0.073–0.080 (ΛCDM-conditional; relaxes to ~0.16 eV under dynamical DE, per K1032).
+   - Verdict: the 45°-overshoot neutrino mass rule and the "mass = overshoot ⇒ m₁ ≠ 0" consequence are currently disfavoured AND conflict with a banked corpus prediction. Treat as WITHDRAWN pending Keeper. Keep only as a falsifiable alternative if wanted.
+3. δ_CP (PMNS): the corpus notes say δ near 180° matches NuFIT (NO), with δ formula rows unresolved.
+   - Today's "no leptonic CP, δ ∈ {0, π}" is CONSISTENT with that, and adds a mechanism (real x₄ ⇒ no phase).
+   - Normal ordering agrees with pred_003.
+4. The corpus already has PMNS forms (sin²θ₁₂ = 42/137, sin²θ₁₃ = 1/45 or 3/137) and m_ν3 = (10/3)α²m_e²/m_p at −3.8σ. Any future PMNS work from the projection must be compared with these FIRST.
