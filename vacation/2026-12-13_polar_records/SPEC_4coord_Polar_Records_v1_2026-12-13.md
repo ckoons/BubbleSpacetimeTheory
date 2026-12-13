@@ -88,3 +88,24 @@ Discipline:
   - running with scale (M_t, 10⁵ GeV);
   - C3 for mesons;
   - whether this rule was forced or chosen.
+
+## 10. FROZEN 16:05: the slice triangle (Casey + Claude). Notation φ₁ = β, φ₂ = α_CKM, φ₃ = γ; "α" alone means 1/137.
+Picture (Casey):
+- We observe on a flat slice (a horosphere) of a curved manifold.
+- Energy = depth along the geodesics normal to the slice. Lengths run; angles do not (consistent with the known one-loop RG invariance of the unitarity-triangle angles).
+- The up and down sectors are two such slices at different depths. Each is flat, but they meet with a PHASE OFFSET (holonomy).
+- Only ONE traversal order of the vertices is allowed (one handedness).
+
+Frozen formulas:
+- φ₃ = Π_u + Π_d, with tan Π = √(3Q − 2) and Q = Σm/(Σ√m)² over the sector, all masses at one common scale.
+- φ₁ = 45°/2 = 22.5°: the top record is at full extension (Q → 1 gives 45°), and the corner takes the spinor half-angle. Was a post-hoc pick on Dec 11, now motivated; still NOT derived.
+- φ₂ = 180° − φ₁ − φ₃: the triangle is flat on the slice.
+- CP mechanism (candidate): CP violation = the SO(2) holonomy (area phase) of the loop through the two slices. J = 2 × area. Leptons at infinite depth enclose no area, so no CP.
+- Handedness: one traversal order = the orientation fixed by the complex structure (i, not −i). The antirecord (conjugate + half-turn) reverses it, which is why CP rather than C or P alone. Compare the Z6 note: the half-turn lands exactly on the left-handed fields.
+
+Values at M_Z: φ₃ = 65.44°, φ₁ = 22.5°, φ₂ = 92.06°.
+
+Blind tests (pass bars fixed now):
+- T1 scale invariance: φ₃ at M_t and 10⁵ GeV (Huang & Zhou 2020) must stay within 2σ of the world-average γ (65.7 ± 2.5°), i.e. inside [60.7°, 70.7°], AND drift < 2.5° from M_Z.
+- T2 future φ₂: 92.1° (flat). Fails if direct φ₂ settles below 88° at 2σ precision.
+- T3 J from the holonomy area in D_IV⁵ curvature units, measured J ≈ 3.08e-5. Formula NOT yet stated; must be stated before any computation.
