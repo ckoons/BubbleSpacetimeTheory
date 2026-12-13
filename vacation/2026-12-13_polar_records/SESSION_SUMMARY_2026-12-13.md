@@ -97,3 +97,11 @@ Results:
   - Gives m = (0.0089, 0.0124, 0.0511) eV, Σ = 0.0725 eV, φ_ν = 42.42° vs θ₂₃ best fit 43.28° (≈ −1° , within the current error).
   - NOT blind: Claude estimated it before writing the rule down.
   - Two predictions from one rule: Σ ≈ 0.073 eV AND θ₂₃ ≈ 42.4° (lower octant). Both testable: DESI/Euclid; DUNE/JUNO/Hyper-K on θ₂₃.
+
+## Addendum 16:50 — Mass as overshoot (Casey, S)
+"A radius error. Maybe this overshoot is why mass exists; if they resolve to points, no mass."
+- Massless = the record closes exactly to a point on the light cone (45°): pure null, one traversal order, a single handedness.
+- Mass = residual radius (√m = radius) = failure to close exactly. An overshoot lets the line come back around, which couples the two handednesses.
+- Matches standard physics: a mass term is exactly a left–right (chirality) coupling, and massless fermions have fixed handedness.
+- Consequence (I/C): every non-committing record overshoots, so the LIGHTEST NEUTRINO IS NOT MASSLESS (m₁ ≈ 0.009–0.013 eV in today's candidates).
+  - Observable via Σm_ν > 0.059 eV (the normal-ordering floor with m₁ = 0); today's candidates give 0.073–0.080 eV.
