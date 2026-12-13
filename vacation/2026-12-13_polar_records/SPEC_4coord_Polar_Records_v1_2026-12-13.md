@@ -121,3 +121,18 @@ HONEST WEIGHT:
 - T1 is WEAK. Q depends only on mass RATIOS, which run slowly, so nearly any ratio-based formula passes a 2.5° bar. T1 would have caught a wrong scale convention, nothing more.
 - Sharper version (not yet pre-registered): compare our −0.48° drift with the SM one-loop drift of γ over the same range, which the literature (Luo & Xing 2010) reports as very small. If the SM drift is ≪ 0.5°, our formula runs too fast.
 - Script: t1_scale_invariance.py / .json
+
+## 12. Casey 16:06, which RESTATES T3
+"Any two planes fix the third. Scale isn't important; it's a trick of flat/not-flat. Energy is lengths. The endpoints only close at infinity."
+
+Reading:
+- The SHAPE is scale-free and fully fixed by two angles plus flat closure.
+- The vertex trajectories (as energy varies) are the normal geodesics, which meet only at the slices' common boundary point (infinity).
+- So the scale-free CP content is the NORMALIZED triangle (ρ̄, η̄), already determined by the frozen φ₁ and φ₃. No new formula is needed.
+- The absolute J = A²λ⁶η̄ carries lengths (λ, A) and is therefore a SEPARATE problem: the lengths/energy side.
+
+T3 restated:
+- T3a: (ρ̄, η̄) from the frozen angles gives ρ̄ = 0.159, η̄ = 0.348, against HFLAV CKM2025 ρ̄ = 0.141 ± 0.015 (+1.2σ) and η̄ = 0.359 ± 0.009 (−1.2σ).
+  - NOT independent of φ₁/φ₃; a consistency check only.
+- T3b: J needs λ and A from lengths. The candidate λ = √(m_d/m_s) and A = √(2/3) (A post-hoc, Dec 11) gives J = 2.94e-5 vs ≈ 3.1e-5 measured.
+  - Deriving A is the open lengths problem.
