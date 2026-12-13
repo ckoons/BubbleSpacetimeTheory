@@ -5,4 +5,4 @@ Filed here at Casey's request (2026-12-11) so Keeper can find it. Everything her
 | Folder | Date | Topic | Start with |
 |---|---|---|---|
 | 2026-12-11_graphRH_commitment_graphs/ | 2026-12-11 | Graph RH (Ihara zeta) on commitment graphs; D_IV^5 as the infinity shadow of Q^5 over Z; Lie-contact bridge; RH-demonstration spec | CONCLUSIONS_2026-12-11.md |
-| 2026-12-13_polar_records/ | 2026-12-13 | Polar/winding records: Z6 colour-charge lock reproduced (thirds x half-turn sign) | NOTE_Z6_Lock_from_Polar_Windings_2026-12-13.md |
+| 2026-12-13_polar_records/ | 2026-12-13 | Z6 lock; 4-coord null records; PREDICTION no leptonic CP (normal ordering); gamma = Pi_u+Pi_d = 65.4 deg; slice triangle; A = sqrt(2/3); flat-to-not-flat projection | SESSION_SUMMARY_2026-12-13.md |
