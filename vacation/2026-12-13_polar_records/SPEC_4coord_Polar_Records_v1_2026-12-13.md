@@ -72,3 +72,19 @@ Discipline:
   (2) Sum vs difference was not fixed in advance. The additive rule with the antiquark conjugate (C3) points to the DIFFERENCE, which fails.
   (3) The scale dependence of v/a∥ has not been checked.
 - Status: suggestive, not a pass. A sign/combination rule must be derived for C3 BEFORE this counts.
+
+## 9. CORRECTION to Sec. 2 / Sec. 8 inputs (logged 15:55)
+- From the null rule in this spec: v/a∥ = √(3Q − 2) exactly, where Q = Σm/(Σ√m)². So tan φ = √(3Q − 2).
+- The values 0.441 / 0.740 in Sec. 2 were carried over from the Dec 11 Klein-radius work. They reproduce PDG MIXED-SCALE masses, the same error already fixed on Dec 11 for D5.
+- At a common scale, M_Z (Huang & Zhou 2020):
+  - Q_d = 0.7481 → φ_d = 26.30°
+  - Q_u = 0.8876 → φ_u = 39.15°
+  - SUM = 65.44°
+- Sensitivity (each mass ±10%): m_s gives ±1.0°, m_b ±1.3°, everything else < 0.4°.
+- Against measurement: world average 65.7 ± 2.5° (−0.1σ); LHCb Nov 2026 63.2 (+2.3/−2.2)° (+1.0σ).
+- WARNING: this correction moves the number TOWARD the measurement. The common-scale rule predates today (Dec 11), but that is exactly the pattern to be suspicious of. The test is still not blind.
+- Combination rule (Casey, 15:43): "up and anti-down differ by a phase." Candidate: the antirecord = conjugate PLUS the half-turn (the sign s of Sec. 1), i.e. e^{iφ} → −e^{−iφ} = e^{i(π−φ)}. Then the relative angle is φ_u − (π − φ_d) ≡ φ_u + φ_d (mod π), and γ is defined mod 180°. Consistency checks: leptons (φ = 0) → 0 mod π, no CP, matching Sec. 7.
+- Open:
+  - running with scale (M_t, 10⁵ GeV);
+  - C3 for mesons;
+  - whether this rule was forced or chosen.
