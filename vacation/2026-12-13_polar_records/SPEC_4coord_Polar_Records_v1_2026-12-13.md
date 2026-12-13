@@ -109,3 +109,15 @@ Blind tests (pass bars fixed now):
 - T1 scale invariance: φ₃ at M_t and 10⁵ GeV (Huang & Zhou 2020) must stay within 2σ of the world-average γ (65.7 ± 2.5°), i.e. inside [60.7°, 70.7°], AND drift < 2.5° from M_Z.
 - T2 future φ₂: 92.1° (flat). Fails if direct φ₂ settles below 88° at 2σ precision.
 - T3 J from the holonomy area in D_IV⁵ curvature units, measured J ≈ 3.08e-5. Formula NOT yet stated; must be stated before any computation.
+
+## 11. T1 RESULT (run 16:12, frozen formula, masses: Huang & Zhou 2020 Table 2): PASS
+| scale | Π_u | Π_d | φ₃ | drift |
+|---|---|---|---|---|
+| M_Z | 39.15 | 26.30 | 65.44 | 0 |
+| M_t | 39.16 | 26.21 | 65.38 | −0.07 |
+| 10⁵ GeV | 39.30 | 25.67 | 64.96 | −0.48 |
+
+HONEST WEIGHT:
+- T1 is WEAK. Q depends only on mass RATIOS, which run slowly, so nearly any ratio-based formula passes a 2.5° bar. T1 would have caught a wrong scale convention, nothing more.
+- Sharper version (not yet pre-registered): compare our −0.48° drift with the SM one-loop drift of γ over the same range, which the literature (Luo & Xing 2010) reports as very small. If the SM drift is ≪ 0.5°, our formula runs too fast.
+- Script: t1_scale_invariance.py / .json
