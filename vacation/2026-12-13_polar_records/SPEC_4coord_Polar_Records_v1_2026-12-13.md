@@ -58,3 +58,17 @@ Discipline:
   - inverted ordering: 274 +22 −25°, CP conservation disfavoured > 3.6σ.
   - So the prediction SURVIVES in normal ordering, and implies normal ordering. A decisive test: DUNE / Hyper-K. If they establish δ_CP ≠ 0, 180°, rule 4(a) (or the null-record rule) is falsified.
 - Recorded 2026-12-13 15:40, before any further neutrino data.
+
+## 8. Quark CP: first look (NOT blind; logged 2026-12-13 15:50)
+- Each quark record's imaginary 4th coordinate gives an angle φ = atan(v/a∥). Because v/a∥ = 1/sinh(d), φ is exactly Lobachevsky's ANGLE OF PARALLELISM Π(d) of the record's depth. (Identity, not a fit.)
+  - down: d = 1.557, Π = 23.80°
+  - up:   d = 1.109, Π = 36.50°
+- Candidate: CKM angle γ = Π_u + Π_d = 60.30°. The difference, 12.70°, is excluded.
+- Measured γ:
+  - LHCb combination 63.2 +2.3 −2.2° (arXiv:2611.26449, Nov 2026) → −1.3σ
+  - world average 65.7 ± 2.5° (ONEDEGGAM/CORDIS) → −2.2σ
+- CAVEATS:
+  (1) Claude computed this before Casey approved the formula, so the test is NOT blind.
+  (2) Sum vs difference was not fixed in advance. The additive rule with the antiquark conjugate (C3) points to the DIFFERENCE, which fails.
+  (3) The scale dependence of v/a∥ has not been checked.
+- Status: suggestive, not a pass. A sign/combination rule must be derived for C3 BEFORE this counts.
