@@ -136,3 +136,15 @@ T3 restated:
   - NOT independent of φ₁/φ₃; a consistency check only.
 - T3b: J needs λ and A from lengths. The candidate λ = √(m_d/m_s) and A = √(2/3) (A post-hoc, Dec 11) gives J = 2.94e-5 vs ≈ 3.1e-5 measured.
   - Deriving A is the open lengths problem.
+
+## 13. Unifying picture, 16:13 (Casey: "flat to not flat"; "the wired geometry is inside the boundary, and on the boundary it is realized")
+- Projection: ds² = (dx² + dz²)/z² (Poincaré/horosphere). It is CONFORMAL: angles are kept, lengths scale by 1/z.
+- Consequences, each already seen in today's numbers:
+  1. Mixing angles do not run, lengths do (unitarity-triangle angles are RG-invariant; T1 drift < 0.5°).
+  2. √m = 1/z: √mass is a length, i.e. a radius (Casey's answer 1). Mass ∝ 1/z² is an area.
+  3. "Where" = the height z; "distance" = ln(z₁/z₂) = ln√(mass ratio) = η. The generation steps η₂₃ ≈ √2, 2, √8 are VERTICAL distances.
+  4. Addition inside (logs/heights), multiplication on the boundary (masses) (Casey's answer 3).
+  5. Vertical geodesics meet only at infinity: "endpoints close only at infinity".
+  6. Bulk = wiring (records, geodesics, holonomy); boundary = realization (what is observed and committed). This is the same split as holography (energy ∝ 1/z) and BST's Šilov boundary.
+- Status: a PICTURE, not a result. New content would be the specific heights (cube-diagonal gaps) of the quark and lepton records.
+- Next (open): derive A as a vertical distance on the 2→3 step (replacing the post-hoc √(2/3)); T2 awaits data; the lepton CP prediction stands.
