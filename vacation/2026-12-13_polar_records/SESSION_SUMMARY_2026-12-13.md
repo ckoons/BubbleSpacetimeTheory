@@ -1,4 +1,4 @@
-# Session summary — 2026-12-13 (Casey + Claude). Entry point for Keeper.
+# Session summary — 2026-12-13 (Casey + Claude). Entry point for Keeper. Tomorrow: PLAN_2026-12-14.md
 
 All detail is in SPEC_4coord_Polar_Records_v1_2026-12-13.md (Secs. 1–14), NOTE_Z6_Lock_from_Polar_Windings_2026-12-13.md, and the scripts in this folder. Tiers per CLAUDE.md.
 
