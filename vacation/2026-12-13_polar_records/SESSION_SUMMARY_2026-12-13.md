@@ -47,3 +47,17 @@ All detail is in SPEC_4coord_Polar_Records_v1_2026-12-13.md (Secs. 1–14), NOTE
 - C3: meson (contact) vs baryon (completeness) combination rule.
 - Tower χ check: p = 1 values across D_IV¹ ⊂ D_IV³ ⊂ D_IV⁴ ⊂ D_IV⁵.
 - Read arXiv:2607.27315 ("Very Nearly Right Theory of Flavor": UT angles ≈ simple fractions of π) before any claim.
+
+## Addendum 16:30 — Test 6 (Euler tower, for fun). euler_tower_check.py
+| | compact dual | χ (p = 1) | p = 2 | p = 3 |
+|---|---|---|---|---|
+| D_IV¹ | Q¹ = P¹ | 2 | 3 | 4 |
+| D_IV³ | Q³ | 4 | 15 | 40 |
+| D_IV⁴ | Q⁴ (Klein quadric) | 6 | 35 | 130 |
+| D_IV⁵ | Q⁵ | 6 | 63 | 364 |
+- Verdict: NO new information. χ(Qⁿ) = n + 1 (n odd) or n + 2 (n even) for any quadric. That 2 = rank at the bottom and 6 = C₂ at the top is identification only. The p = 2 column (3, 15, 35, 63) is exactly the small-number trap; do not use it.
+- One structural (standard-math) observation worth keeping:
+  - χ does NOT grow from D_IV⁴ to D_IV⁵ (6 → 6).
+  - Q⁴ is the Klein quadric, whose middle cohomology has TWO classes (the α- and β-planes of twistor theory, i.e. self-dual / anti-self-dual, the two handednesses of 4D).
+  - In Q⁵ they fuse into ONE class.
+  - Reading (S, speculative): the visible slice (D_IV⁴, SO(4,2)) carries both handednesses; the full D_IV⁵ admits only one. Compare Casey's "only one traversal order".
