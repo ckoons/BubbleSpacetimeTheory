@@ -89,3 +89,11 @@ Results:
   - Above DESI's ΛCDM baseline (< 0.064), which itself sits below the oscillation minimum (0.059) in tension.
   - Inside DESI+CMB+NuFIT (< 0.112) and DESI's m_l < 0.023 eV.
   - Decisive: next DESI / Euclid / CMB-S4 releases; Project 8 (long-term).
+
+## Addendum 16:45 — Are the neutrino overshoots related to √2? (Casey)
+- FIRM: neutrinos CANNOT share the charged-lepton step η₂₃ ≈ √2. Oscillation data cap η₂₃(ν) ≤ 0.880 (reached at m₁ = 0).
+- The inverted point (Σ 0.080 eV) has η₂₃(ν) = 0.611 and √(m₃/m₁) = 2.03. Within ±1° of θ₂₃ the ratios span m₃/m₁ ≈ 2.5–6, so ANY small number fits. No claim.
+- Allowed √2 candidate: half the charged-lepton step, η₂₃(ν) = √2/2 = 1/√2 (overshoot = half step).
+  - Gives m = (0.0089, 0.0124, 0.0511) eV, Σ = 0.0725 eV, φ_ν = 42.42° vs θ₂₃ best fit 43.28° (≈ −1° , within the current error).
+  - NOT blind: Claude estimated it before writing the rule down.
+  - Two predictions from one rule: Σ ≈ 0.073 eV AND θ₂₃ ≈ 42.4° (lower octant). Both testable: DESI/Euclid; DUNE/JUNO/Hyper-K on θ₂₃.
