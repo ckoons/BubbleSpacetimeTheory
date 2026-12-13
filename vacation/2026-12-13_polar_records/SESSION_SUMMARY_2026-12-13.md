@@ -119,3 +119,12 @@ Claude did not read data/bst_predictions.json before the afternoon neutrino work
    - Today's "no leptonic CP, δ ∈ {0, π}" is CONSISTENT with that, and adds a mechanism (real x₄ ⇒ no phase).
    - Normal ordering agrees with pred_003.
 4. The corpus already has PMNS forms (sin²θ₁₂ = 42/137, sin²θ₁₃ = 1/45 or 3/137) and m_ν3 = (10/3)α²m_e²/m_p at −3.8σ. Any future PMNS work from the projection must be compared with these FIRST.
+
+## Addendum 17:00 — corpus items for Keeper + n/p (Casey: "the proton/neutron ratio was the inverse of committed/uncommitted")
+- K1797 (2026-08-22): Wolfenstein A is OPEN in the corpus. The open CKM sector = the un-committed fraction ‖(1−P)χ‖² ≈ 0.0017 (≈ V_cb²); smallness derived via λ² = 1/20.
+  - Today's A = √(2/3) (Sec. 14 of the SPEC) is a CANDIDATE for that open slot. Keeper to adjudicate against the P-projection route.
+  - Note: today used λ = √(m_d/m_s) = 0.2241; the corpus uses λ² = 1/20 (λ = 0.2236).
+- n/p vs the fill fraction f = N_c/(n_C π) = 3/(5π) = 0.1910 (committed share; RealityBudget note):
+  - n/p = f ⇔ p/n = 5π/3 = 5.24 ⇔ equilibrium freeze-out e^{−Q/T} at T = 0.781 MeV (Q = 1.2933 MeV). Textbook freeze-out is ~0.7–0.8 MeV.
+  - Alternative n/p = f/(1−f) = 0.236 gives T = 0.895 MeV.
+  - Caveat: freeze-out is gradual. The full-calculation frozen ratio is lower (~0.15–0.16 before decay; ~1/7 at BBN after decay). Which "moment of commitment" is meant decides the match. NOT a result; S-tier observation.
