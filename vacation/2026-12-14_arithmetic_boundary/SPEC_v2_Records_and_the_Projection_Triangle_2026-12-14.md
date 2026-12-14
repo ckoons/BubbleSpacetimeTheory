@@ -67,3 +67,8 @@ Casey: "Electron, muon, tau. Muon on the inner boundary, electron is the 2D flat
 - REFINEMENT (Casey 12:56): "We see the muon smeared because it's not inside or outside and is distorted. The other two are boundaries we measure directly."
   - So: e and τ = the two BOUNDARIES (unit; rational), μ = IN THE BAND (transcendental, π-distorted by the Bergman curvature).
   - Consistent with the corpus split: the transcendental lives in the band, the boundaries return unit/rational values.
+
+## 9. Direction (Casey 12:59–13:02): the lattice IS physics; the triangle should show the lattice and explain it
+- The inner boundary (fully packed) = the GROUND STATE (vacuum). The muon g−2 hard part is hadronic VACUUM polarisation, i.e. the ground state's effect on the muon. Lattice QCD computes it directly. The tau route (hadronic τ decays measure the same vacuum spectral function) historically sat closer to experiment and lattice than e⁺e⁻ data did. Casey's chain is μ (band) → τ (outer) → ground (inner).
+- Casey: "Here the lattice IS physics. Messy but explanatory. As a Frobenius functional, the triangle will show both the lattice and explain more."
+- Open, testable form: (1) a residual tied to the 137 cutoff that SURVIVES the continuum extrapolation; (2) an explanation of why the τ-based vacuum route tracks the lattice. Check the corpus for an existing 137-residual computation first.
