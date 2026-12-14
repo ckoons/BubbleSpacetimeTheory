@@ -138,3 +138,21 @@ Exact mathematics that matches:
 - Casey 13:31: "It's not 'negative' energy, it's LESS energy. Interesting: positivity is saying it's more than zero."
   - "Negative" Casimir energy is relative to a subtraction point (the outside continuum). With BST's finite cutoff every absolute energy is finite, and the interior is LESS, still > 0.
   - This links positivity to 13:09 ("ground state, but not zero"): the candidate Weil-positivity statement becomes "the substrate's ground (written) energy, measured from true zero, is strictly positive".
+
+## 14. Program: show Weil, then reprove finite positivity (Casey 13:33–13:35)
+Casey: "Show Weil, then reprove finite positivity." "Show why Frobenius is pure 2D boundary. The Frobenius functional maps every flat point to inner and outer 2D boundary pairs."
+
+Exact mathematics that matches (elliptic curve E/F_p as the first case):
+- Frobenius π and ℤ generate a RANK-2 lattice {m + nπ}. deg(m + nπ) = #kernel (a COUNT) = m² + a·mn + p·n² ≥ 0. Positive definite ⇒ a² ≤ 4p (Hasse = RH for E).
+- The eigenvalues of Frobenius: α, ᾱ = (a ± i√(4p − a²))/2, with αᾱ = p.
+- The functional equation pairs α ↔ p/α: INVERSION in the circle |z| = √p, which swaps INSIDE and OUTSIDE.
+- RH ⇔ every inversion pair coincides up to conjugation ⇔ |α| = √p: the inner and outer partners MEET ON THE CIRCLE (the seam; |α| = p^{1/2} ⇔ Re(s) = ½).
+- The circle radius is a SQUARE ROOT (compare √m = projected radius).
+
+Reading (S): the Frobenius functional sends each flat point to an (inner, outer) pair related by inversion; RH says the pair lands on the boundary circle itself. "Frobenius is pure 2D boundary": its spectrum lives ON the circle in the 2D plane, rank 2.
+
+Demonstration plan (approach to be agreed before code):
+1. For p ≤ 137 and a family of curves y² = x³ + Ax + B: count points directly → a_p.
+2. Verify the degree form is positive on the lattice; Hasse; |α| = √p; inversion pairs (α, p/α) coincide with (ᾱ, α).
+3. (NEW, form to agree with Casey) re-express the count as continuum-minus-discrete excess and test against the substrate's neutral energy on a rank-2 flat.
+4. Template for general curves: the Stepanov–Bombieri elementary counting proof.
