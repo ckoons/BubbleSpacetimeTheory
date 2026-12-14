@@ -95,3 +95,20 @@ Checkable: is the corpus's −1/C₂! Euler–Maclaurin term the sawtooth remain
 - Casey 13:09: "The 'error' of linear modes approximating curvature might be a NEUTRAL EM-like energy. Ground state, but not zero. Here the commitments are written."
   - Corpus anchor: zero-point energy ħω/rank per mode (T186). The ground state is nonzero by construction; Casimir is its measurable trace.
   - Reading: the sawtooth zone (inside → inner boundary) is the WRITE ZONE. The vacuum energy is the cost of writing discrete records onto a curved geometry.
+
+## 11. What the neutral (sawtooth) energy might explain (13:13, Casey agreed)
+1. (D-level mathematics, new reading) ζ is built from the sawtooth: ζ(s) = s/(s−1) − s∫₁^∞ {x} x^(−s−1) dx for Re s > 0, i.e. continuum minus the integers' sawtooth misfit.
+   - ζ-regularised values (ζ(−3) = 1/120 in Casimir) are then the PHYSICAL misfit energy, not a trick; "everything is finite" (B12).
+2. (C) Dark energy = the cost of writing: a fixed ground energy per unit of built space does not dilute, giving Λ with w = −1. The corpus already ties Λ to the 137 cutoff and the Reality Budget (Λ·N = 9/5); this supplies a mechanism. Check against the Lyra F755 w = −1 note.
+3. (S) RH as minimal strain: RH ⇔ prime irregularities balanced at the √x scale, i.e. the sawtooth misfit of the integers is as gentle as possible. RH would be a statement about the integers' ground state.
+
+## 12. Re(s) = 1/2 is the seam (Casey 13:16)
+Casey: "Re = 1/2 is the description of the point-like, inner, non-continuous one-dimensional boundary, where commitments are written: where the commitment circle touches the boundary. The inner boundary is points reached by ADDITION; MULTIPLICATION begins immediately after the point-like inner boundary, to carry the projection."
+
+Exact mathematics that matches:
+- Additive measure dx (Lebesgue) vs multiplicative measure dx/x (Haar on ℝ₊).
+- ∫|f|² dx = ∫|x^(1/2) f|² dx/x.
+- The multiplicative "plane waves" that are unitary for the ADDITIVE measure are x^(−1/2+it): exactly Re(s) = 1/2 (Mellin–Plancherel).
+- So the critical line is literally the seam where the additive structure meets the multiplicative one, which is where Casey puts the inner boundary.
+- The weight x^(1/2) is a SQUARE ROOT (area → length): compare √m = projected radius (SPEC v1, Casey answer 1).
+- Status: the identity is standard (D); the reading "critical line = inner boundary where commitments are written" is S.
