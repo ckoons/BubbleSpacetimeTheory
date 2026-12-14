@@ -130,3 +130,8 @@ Exact mathematics that matches:
 - NEXT TARGET (Casey: "soon quantify or relate Casimir to positivity"): identify the substrate's neutral (sawtooth/Casimir) energy with the positive form in Weil's criterion.
   - First hurdle: the plate Casimir energy is NEGATIVE (attractive), while Weil's form must be NON-NEGATIVE. The identification must specify which energy (the misfit itself, its complement, or the energy relative to the unwritten continuum) is the positive one.
 - Casey: "human insight and CI capability"; also material for a "true" sci-fi story.
+- Casey 13:29 resolves the sign framing: "It's the excess on the OUTSIDE of the plates that forces the plates together. Just counting."
+  - Standard reading: between the plates only discrete modes fit; outside, the continuum offers more. The outside excess pushes inward.
+  - The positive quantity is the EXCESS COUNT (continuum − discrete ≥ 0); the negative interior energy is the same fact seen from inside.
+  - Candidate positivity statement: the regularised excess of unwritten (continuum) over written (discrete) modes is non-negative, and this is the form to match against Weil's criterion.
+  - Caveat: the raw excess is infinite; the physical value is its finite (ζ-regularised) part.
