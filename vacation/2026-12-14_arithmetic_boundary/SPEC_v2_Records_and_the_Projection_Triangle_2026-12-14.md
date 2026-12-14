@@ -36,7 +36,7 @@ The unitarity triangle is the projection drawn as a shape:
 - The OUTER vertex turns into a REAL whose formula is PRECISE and does NOT run.
 - Reading: the outer (β) vertex observable is sin 2β, measured from B → J/ψ K_S, the cleanest and most precise CKM angle.
   - Ours: β = π/8, so 2β = 45° = the light-cone / commitment-circle angle, and **sin 2β = 1/√2 = 0.7071 exactly**, scale-free.
-  - Corpus-implied (ρ̄ = 1/(2√10), η̄ = 1/(2√2)): β = 22.78°, sin 2β = 0.7130.
+  - Corpus-implied (ρ̄ = 1/(2√10), η̄ = 1/(2√2)): β = 22.78°, sin 2β = 0.7140.
   - Measured: β = 22.6 (+0.5/−0.4)° (HFLAV CKM 2025); sin 2β ≈ 0.708 (LHCb Run 2 era world average).
-- FORK: 0.7071 vs 0.7130 (Δ = 0.006). Both within today's error; separable as Belle II / LHCb Upgrade push σ(sin 2β) toward ~0.005.
+- FORK: 0.7071 vs 0.7140 (Δ = 0.007). Both within today's error; separable as Belle II / LHCb Upgrade push σ(sin 2β) toward ~0.005.
 - Caveat: β = π/8 was chosen post-hoc on Dec 11. What is new here is the CLAIM that it is exact and non-running (the outer vertex is precise).
