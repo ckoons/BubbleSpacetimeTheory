@@ -116,3 +116,9 @@ Exact mathematics that matches:
   - = an informal statement of RH: |π(x) − Li(x)| ≲ √x·log x (the smoothest deviation allowed).
   - Supporting fact: zeta zeros show GUE spectral rigidity (Montgomery–Dyson), i.e. repulsion that spaces them more evenly than random: "packing as smooth as possible".
   - Nuance: primes do carry local structure (Hardy–Littlewood k-tuple densities, Chebyshev's bias), so "no pattern" should read "no pattern beyond what counting forces".
+- Casey 13:20–13:22: "A prime just doesn't have as many composites supporting the packing. Arithmetic reaches primes, it just has no support, so the distance / effort / work is maximum: the depth of the sawtooth."
+  - Exact counterpart: Chebyshev's ψ(x) = Σ_{n≤x} Λ(n), with Λ(n) = log p at prime powers and 0 elsewhere. A staircase whose ONLY steps are at primes (and their powers), each of height log p.
+  - Composites add nothing to ψ: they are fully supported, log n = Σ_{d|n} Λ(d).
+  - The explicit formula ψ(x) = x − Σ_ρ x^ρ/ρ − log 2π − ½log(1 − x⁻²): the misfit of the staircase against the smooth line x is a sum of waves, one per zeta zero.
+  - RH ⇔ |ψ(x) − x| ≲ √x·log²x.
+  - Reading: the "work" to write a prime = log p = its vertical (log) height in the projection; primes are fresh commitments, composites are combinations; the sawtooth depth at each prime is its log.
