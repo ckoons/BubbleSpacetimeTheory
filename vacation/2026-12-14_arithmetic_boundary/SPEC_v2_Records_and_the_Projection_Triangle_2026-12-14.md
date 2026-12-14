@@ -40,3 +40,16 @@ The unitarity triangle is the projection drawn as a shape:
   - Measured: β = 22.6 (+0.5/−0.4)° (HFLAV CKM 2025); sin 2β ≈ 0.708 (LHCb Run 2 era world average).
 - FORK: 0.7071 vs 0.7140 (Δ = 0.007). Both within today's error; separable as Belle II / LHCb Upgrade push σ(sin 2β) toward ~0.005.
 - Caveat: β = π/8 was chosen post-hoc on Dec 11. What is new here is the CLAIM that it is exact and non-running (the outer vertex is precise).
+
+## 7. Why the triangle closes: it lives in a MAXIMAL FLAT (Casey 12:50–12:52)
+- Casey: "The boundary is like a functional. The bending flat → not flat looks flat when one plane is measured outside to inner."
+- Standard geometry: a rank-r symmetric space contains r-dimensional totally geodesic FLAT subspaces (maximal flats; the A of the Iwasawa decomposition).
+  - D_IV⁵ has rank 2, so it has genuinely Euclidean 2-planes inside a negatively curved space.
+  - Rank 1 (ordinary hyperbolic space) has NONE.
+- Reading (S):
+  - the unitarity triangle lies in a maximal flat, so its angles close at exactly 180° and do not run;
+  - curvature appears only BETWEEN flats (holonomy = CP);
+  - "flat to not flat" = leaving one flat into the curved space around it.
+- The boundary as a FUNCTIONAL: the bulk configuration in, precise reals out (Bergman/Szegő kernels; the holographic generating functional). The outer vertex "turning into a real" (sin 2β = 1/√2) is that evaluation.
+- Casey's name: **the triangle is the "Frobenius functional" of the projection.** It is the object that turns geometry into exact numbers, as Frobenius turns a variety into point counts. Not a standard term; recorded as his.
+- Link to Dec 11 (Casey): "RH at 1D is not provable; only at rank 2 do we have a Frobenius." Rank 2 is exactly the minimum for a flat plane inside the curved geometry. Speculative bridge to 1D RH; note that RH itself now has a formal Lean proof (Alpöge + Claude, 2026-11-20), so any value here is EXPLANATORY.
