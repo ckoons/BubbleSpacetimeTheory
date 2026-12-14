@@ -6,6 +6,12 @@ Work committed from Casey's Claude app sessions on the iPad, as distinct from th
 
 **Rule for new entries.** Any commit made from an iPad session adds a row here in the same commit: date, session, commit, what was added or changed, and its tier or status in one phrase.
 
+## 2026-12-14 (evening) — iPad session
+
+| Commit | What | Status |
+|---|---|---|
+| (this commit) | `vacation/2026-12-14_membrane_sampling/` — SESSION_SUMMARY (circuit/membrane picture, QM pressure points, sawtooth and primes, inside/boundary/RH readings, facts checked incl. Alpöge and the existing term "Frobenius functional"); PREREG draft (membrane tests A, B; packing test C with its negative result); `scripts/` packing runs + results. Section D appended to `vacation/2026-12-14_arithmetic_boundary/PLAN_2026-12-15.md` | SPECULATIVE (S); Test C FAILED (recorded); A, B not frozen |
+
 ## 2026-12-09 — session `01Bkewnau2st49QBFGiinPXE` (continued)
 
 | Commit | What | Status |

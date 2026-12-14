@@ -1,0 +1,12 @@
+theta=45       count=  2132 meangap=  9.33 distinct_gaps=  63 odd_gaps= 0.88 gap2=0.000 prime_hit=0.115 (prime density 0.113)
+theta=0        count= 13149 meangap=  1.52 distinct_gaps=  31 odd_gaps= 0.98 gap2=0.000 prime_hit=0.113 (prime density 0.113)
+theta=random   count=  8471 meangap=  2.35 distinct_gaps=  24 odd_gaps= 0.76 gap2=0.123 prime_hit=0.109 (prime density 0.113)
+primes         count=  2243 meangap=  8.89 distinct_gaps=  22 odd_gaps= 0.00 gap2=0.149 prime_hit=1.000 (prime density 0.113)
+cramer         count=  2240 meangap=  8.89 distinct_gaps=  52 odd_gaps= 0.52 gap2=0.109 prime_hit=0.117 (prime density 0.113)
+
+theta=45     count=  2456 meangap=  8.06 distinct_gaps=   3 odd_gaps= 0.73 gap2=0.000 prime_hit=0.127
+             residues mod 11 used: [1, 6]  (of 11)
+theta=0      count=  4017 meangap=  4.93 distinct_gaps=   7 odd_gaps= 0.73 gap2=0.018 prime_hit=0.117
+             residues mod 11 used: [0, 1, 2, 3, 4, 5, 6, 8, 9, 10]  (of 11)
+primes       count=  2216 meangap=  8.93 distinct_gaps=  22 odd_gaps= 0.00 gap2=0.148 prime_hit=1.000
+             prime density in range: 0.112
