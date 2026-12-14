@@ -53,3 +53,14 @@ The unitarity triangle is the projection drawn as a shape:
 - The boundary as a FUNCTIONAL: the bulk configuration in, precise reals out (Bergman/Szegő kernels; the holographic generating functional). The outer vertex "turning into a real" (sin 2β = 1/√2) is that evaluation.
 - Casey's name: **the triangle is the "Frobenius functional" of the projection.** It is the object that turns geometry into exact numbers, as Frobenius turns a variety into point counts. Not a standard term; recorded as his.
 - Link to Dec 11 (Casey): "RH at 1D is not provable; only at rank 2 do we have a Frobenius." Rank 2 is exactly the minimum for a flat plane inside the curved geometry. Speculative bridge to 1D RH; note that RH itself now has a formal Lean proof (Alpöge + Claude, 2026-11-20), so any value here is EXPLANATORY.
+
+## 8. Leptons on the projection (Casey 12:54) — CHECKED AGAINST CORPUS
+Casey: "Electron, muon, tau. Muon on the inner boundary, electron is the 2D flat vertex, tau is the external boundary."
+| lepton | Casey's place | corpus form | type |
+|---|---|---|---|
+| e | the flat (2D) vertex | m_e = the interior unit every ratio is quoted against (CLAUDE.md, K1953) | reference |
+| μ | INNER boundary | m_μ/m_e = (24/π²)⁶ = (N_c·\|W(B₂)\|/π²)^{C₂} (T190, D, 0.003%) | integer through a TRANSCENDENTAL (π) |
+| τ | OUTER boundary | m_τ/m_e = 49·71 = g²·(2^{C₂} + g) (T2003, ratified, ~0.05%) | RATIONAL / integer |
+- The corpus already records a "tau-RATIONAL vs muon-TRANSCENDENTAL structural distinction" (INV-5224, May/June 2026).
+- Casey's rule (12:32/12:44): an integer through a transcendental fixes the inner vertex; transcendental yields to real/rational at the outer boundary. That rule PREDICTS this split, and it was stated today without reference to T190/T2003.
+- Caveat: the corpus also carries a transcendental tau alternative (const_039: (24/π²)⁶·(7/3)^{10/3}, tier I). The rational T2003 form is the ratified one per INV-5337. Same placement pattern as the quark triangle (γ inner, transcendental arctan√5 / Π-sum; β outer, sin 2β = 1/√2).
