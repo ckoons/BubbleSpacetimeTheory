@@ -164,3 +164,9 @@ Demonstration plan (approach to be agreed before code):
 - Extension check: #E(F_{p²}) predicted from the eigenvalue pair (p² + 1 − (a² − 2p)) matches brute force 33/33.
 - Teaching counterexample (impossible case): a = 24 at p = 137 (just past 2√137 = 23.41) would give REAL roots 14.65 (outside) and 9.35 (inside the circle of radius 11.70), and deg(−12 + π) = −7, a NEGATIVE COUNT. RH fails exactly when a count would have to be negative.
 - Next: step 3 (substrate reading). Form to agree with Casey first.
+
+### 137 on the complex lattice (13:46). Casey: "137 as the field size ('bits') and the complex lattice."
+- 137 = 11² + 4², so in the Gaussian lattice ℤ[i], 137 = (11 + 4i)(11 − 4i).
+- The CM curves y² = x³ ± x over F₁₃₇ have a = −22 and Frobenius α = −11 + 4i: an EXACT LATTICE POINT lying on the circle |z| = √137. A precise vertex location, no approximation.
+- 137 ≡ 2 mod 3, so 137 is inert in the Eisenstein lattice ℤ[ω]. The curves y² = x³ + B are SUPERSINGULAR: a = 0, α = i√137, at exactly 90° on the circle (the pure i-rotation).
+- HONESTY for a reviewer: this does NOT show WHY 137 is the cutoff. Every prime p ≡ 5 (mod 12) (5, 17, 29, 41, 53, 89, 101, 113, 137, …) is split in ℤ[i] and inert in ℤ[ω] in the same way. What it shows is the MECHANISM: at the field size, Frobenius vertices are exact lattice points on the boundary circle. "Why 137" must come from BST (N_max = N_c³·n_C + rank), not from this property.
