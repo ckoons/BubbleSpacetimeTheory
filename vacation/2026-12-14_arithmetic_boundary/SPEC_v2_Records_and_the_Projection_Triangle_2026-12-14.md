@@ -64,3 +64,6 @@ Casey: "Electron, muon, tau. Muon on the inner boundary, electron is the 2D flat
 - The corpus already records a "tau-RATIONAL vs muon-TRANSCENDENTAL structural distinction" (INV-5224, May/June 2026).
 - Casey's rule (12:32/12:44): an integer through a transcendental fixes the inner vertex; transcendental yields to real/rational at the outer boundary. That rule PREDICTS this split, and it was stated today without reference to T190/T2003.
 - Caveat: the corpus also carries a transcendental tau alternative (const_039: (24/π²)⁶·(7/3)^{10/3}, tier I). The rational T2003 form is the ratified one per INV-5337. Same placement pattern as the quark triangle (γ inner, transcendental arctan√5 / Π-sum; β outer, sin 2β = 1/√2).
+- REFINEMENT (Casey 12:56): "We see the muon smeared because it's not inside or outside and is distorted. The other two are boundaries we measure directly."
+  - So: e and τ = the two BOUNDARIES (unit; rational), μ = IN THE BAND (transcendental, π-distorted by the Bergman curvature).
+  - Consistent with the corpus split: the transcendental lives in the band, the boundaries return unit/rational values.
