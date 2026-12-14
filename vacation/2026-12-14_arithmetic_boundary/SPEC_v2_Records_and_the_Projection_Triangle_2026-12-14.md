@@ -112,3 +112,7 @@ Exact mathematics that matches:
 - So the critical line is literally the seam where the additive structure meets the multiplicative one, which is where Casey puts the inner boundary.
 - The weight x^(1/2) is a SQUARE ROOT (area → length): compare √m = projected radius (SPEC v1, Casey answer 1).
 - Status: the identity is standard (D); the reading "critical line = inner boundary where commitments are written" is S.
+- Casey 13:18: "There is no 'pattern' to primes. They pack as smooth as possible; the gap appears in the boundary, and from counting they are as smooth as possible."
+  - = an informal statement of RH: |π(x) − Li(x)| ≲ √x·log x (the smoothest deviation allowed).
+  - Supporting fact: zeta zeros show GUE spectral rigidity (Montgomery–Dyson), i.e. repulsion that spaces them more evenly than random: "packing as smooth as possible".
+  - Nuance: primes do carry local structure (Hardy–Littlewood k-tuple densities, Chebyshev's bias), so "no pattern" should read "no pattern beyond what counting forces".
