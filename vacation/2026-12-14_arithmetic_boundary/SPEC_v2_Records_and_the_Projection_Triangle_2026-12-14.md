@@ -72,3 +72,23 @@ Casey: "Electron, muon, tau. Muon on the inner boundary, electron is the 2D flat
 - The inner boundary (fully packed) = the GROUND STATE (vacuum). The muon g−2 hard part is hadronic VACUUM polarisation, i.e. the ground state's effect on the muon. Lattice QCD computes it directly. The tau route (hadronic τ decays measure the same vacuum spectral function) historically sat closer to experiment and lattice than e⁺e⁻ data did. Casey's chain is μ (band) → τ (outer) → ground (inner).
 - Casey: "Here the lattice IS physics. Messy but explanatory. As a Frobenius functional, the triangle will show both the lattice and explain more."
 - Open, testable form: (1) a residual tied to the 137 cutoff that SURVIVES the continuum extrapolation; (2) an explanation of why the τ-based vacuum route tracks the lattice. Check the corpus for an existing 137-residual computation first.
+
+## 10. The vacuum: sawtooth, Casimir, and the fuzzy inner boundary (Casey 13:05)
+Casey: "Remember the sawtooth action: the little discrete points in curvature between the inside and the inner boundary. I suspect the Casimir is here too, and the fuzzy inner boundary can be explained by points approximating curvature."
+
+Standard mathematics that matches it:
+- Casimir energy = (sum over DISCRETE modes) − (integral over the CONTINUUM).
+- Euler–Maclaurin writes exactly that difference as boundary terms plus a remainder ∫ f′(x)·P₁(x) dx, where **P₁(x) = {x} − 1/2 is the SAWTOOTH function.** Its Fourier series produces the Bernoulli numbers, and hence ζ(−3) = 1/120 and the plate force π²/240.
+- So the vacuum energy is LITERALLY the sawtooth's contribution: discrete points failing to match a smooth continuum.
+
+Corpus anchors (read today):
+- BST_CasimirEffect_CommitmentExclusion.md (Mar 29): Casimir = Haldane-cap channel truncation (≤ 137 per mode).
+- bst_geometric_invariants: first Euler–Maclaurin correction B₂/2!·Q′(1/2) = −1/720 = −1/C₂! (exact, T186); Casimir 240 = rank⁴·N_c·n_C.
+- BST_Mass_is_Confined_Field_Casimir_Energy_Unification_2026-07-03.md: dressed mass = confined-field Casimir energy (quark = boundary condition / plate).
+
+Reading (S):
+- Between the inside (packed, discrete) and the inner boundary (where the Bergman curvature takes over), discrete points approximate a curved surface. The misfit is a sawtooth: the Dec 11 layer sawtooth and the Euler–Maclaurin sawtooth would be the same object.
+- Its energy is the vacuum (Casimir) energy.
+- The inner boundary is FUZZY at the lattice scale, because points cannot draw a curve more sharply than their spacing.
+
+Checkable: is the corpus's −1/C₂! Euler–Maclaurin term the sawtooth remainder for the substrate layering specifically (the Dec 11 three-layer packing)? If the layer spacing sets the sawtooth period, the Casimir coefficient should follow with no new input.
