@@ -135,3 +135,6 @@ Exact mathematics that matches:
   - The positive quantity is the EXCESS COUNT (continuum − discrete ≥ 0); the negative interior energy is the same fact seen from inside.
   - Candidate positivity statement: the regularised excess of unwritten (continuum) over written (discrete) modes is non-negative, and this is the form to match against Weil's criterion.
   - Caveat: the raw excess is infinite; the physical value is its finite (ζ-regularised) part.
+- Casey 13:31: "It's not 'negative' energy, it's LESS energy. Interesting: positivity is saying it's more than zero."
+  - "Negative" Casimir energy is relative to a subtraction point (the outside continuum). With BST's finite cutoff every absolute energy is finite, and the interior is LESS, still > 0.
+  - This links positivity to 13:09 ("ground state, but not zero"): the candidate Weil-positivity statement becomes "the substrate's ground (written) energy, measured from true zero, is strictly positive".
