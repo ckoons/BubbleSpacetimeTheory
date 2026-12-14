@@ -156,3 +156,11 @@ Demonstration plan (approach to be agreed before code):
 2. Verify the degree form is positive on the lattice; Hasse; |α| = √p; inversion pairs (α, p/α) coincide with (ᾱ, α).
 3. (NEW, form to agree with Casey) re-express the count as continuum-minus-discrete excess and test against the substrate's neutral energy on a rank-2 flat.
 4. Template for general curves: the Stepanov–Bombieri elementary counting proof.
+
+### Steps 1–2 RESULT (13:42): PASS (calibration, as expected). weil_step1_2.py / .json
+- 172,768 nonsingular curves y² = x³ + Ax + B, all A, B, all 31 primes 5 ≤ p ≤ 137. Point counts taken directly.
+- Hasse violations: 0. Worst |a|/(2√p) = 0.995 (close to the circle, never past it).
+- For every prime: the degree form m² + a·mn + p·n² is positive on the lattice box (min nonzero value 1); |α| = √p exactly; the inversion partner p/α equals conj(α), i.e. the inner/outer pair coincides on the circle.
+- Extension check: #E(F_{p²}) predicted from the eigenvalue pair (p² + 1 − (a² − 2p)) matches brute force 33/33.
+- Teaching counterexample (impossible case): a = 24 at p = 137 (just past 2√137 = 23.41) would give REAL roots 14.65 (outside) and 9.35 (inside the circle of radius 11.70), and deg(−12 + π) = −7, a NEGATIVE COUNT. RH fails exactly when a count would have to be negative.
+- Next: step 3 (substrate reading). Form to agree with Casey first.
