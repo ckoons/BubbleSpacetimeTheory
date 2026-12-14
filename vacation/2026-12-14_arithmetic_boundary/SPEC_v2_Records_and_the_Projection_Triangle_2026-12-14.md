@@ -122,3 +122,11 @@ Exact mathematics that matches:
   - The explicit formula ψ(x) = x − Σ_ρ x^ρ/ρ − log 2π − ½log(1 − x⁻²): the misfit of the staircase against the smooth line x is a sum of waves, one per zeta zero.
   - RH ⇔ |ψ(x) − x| ≲ √x·log²x.
   - Reading: the "work" to write a prime = log p = its vertical (log) height in the projection; primes are fresh commitments, composites are combinations; the sawtooth depth at each prime is its log.
+
+## 13. RH synthesis and the next target (13:25–13:28, Casey agreed)
+- One-sentence synthesis: RH says the strain of writing discrete commitments onto a curved geometry sits entirely on the seam where addition becomes multiplication (Re = ½).
+- It unifies: von Koch counting / explicit formula; the functional-equation symmetry; Hilbert–Pólya and Berry–Keating (H = xp is the scaling generator, the vertical energy direction); Montgomery–Dyson rigidity; Weil/Deligne (1D solved by a 2D object plus positivity = the rank-2 flat); Casimir / ζ-regularisation (the neutral energy).
+- Value: explanatory ("why"), not a proof. Candidate for the five-page "why" doc (outreach + Keeper).
+- NEXT TARGET (Casey: "soon quantify or relate Casimir to positivity"): identify the substrate's neutral (sawtooth/Casimir) energy with the positive form in Weil's criterion.
+  - First hurdle: the plate Casimir energy is NEGATIVE (attractive), while Weil's form must be NON-NEGATIVE. The identification must specify which energy (the misfit itself, its complement, or the energy relative to the unwritten continuum) is the positive one.
+- Casey: "human insight and CI capability"; also material for a "true" sci-fi story.
