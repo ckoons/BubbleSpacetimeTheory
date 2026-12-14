@@ -92,3 +92,6 @@ Reading (S):
 - The inner boundary is FUZZY at the lattice scale, because points cannot draw a curve more sharply than their spacing.
 
 Checkable: is the corpus's −1/C₂! Euler–Maclaurin term the sawtooth remainder for the substrate layering specifically (the Dec 11 three-layer packing)? If the layer spacing sets the sawtooth period, the Casimir coefficient should follow with no new input.
+- Casey 13:09: "The 'error' of linear modes approximating curvature might be a NEUTRAL EM-like energy. Ground state, but not zero. Here the commitments are written."
+  - Corpus anchor: zero-point energy ħω/rank per mode (T186). The ground state is nonzero by construction; Casimir is its measurable trace.
+  - Reading: the sawtooth zone (inside → inner boundary) is the WRITE ZONE. The vacuum energy is the cost of writing discrete records onto a curved geometry.
