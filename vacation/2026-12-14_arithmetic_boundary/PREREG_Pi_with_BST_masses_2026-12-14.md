@@ -19,3 +19,16 @@ Interpretation:
 - Π_u + Π_d and arctan√5 are distinct candidate formulas ~0.7° apart. Both sit inside the measured γ (65.7 ± 2.5°), so data cannot choose today (LHCb/Belle II target ~1° precision later this decade).
 - The corpus formula is tier I. Π_u + Π_d is a Dec 13 construction (not blind). Neither is privileged by this test.
 - Caveat: flavour-blind scaling across quark thresholds is approximate, but the error is far below 0.7°.
+
+## Hypothesis H-run (12:35, Casey + Claude; S tier, not tested): the triangle deficit RUNS
+- Corpus: the D_IV⁵ Bergman curvature is FIXED (holomorphic sectional −rank/g = −2/7, INV-2943 / T1795; Ricci −n_C).
+- The deficit = |K| × (hyperbolic area). Vertices slide along vertical geodesics that meet only at infinity. Two vertices a flat distance Δx apart on the slice at height z are 2·asinh(Δx/2z) apart hyperbolically.
+  - Toward the meeting point: area → 0, flat.
+  - The other way: area grows, roughly ∝ 1/z² ∝ energy scale (√m = 1/z).
+- Flat slice angles: RG-invariant (as measured). Curved geodesic angles: drift. The deficit is visible only as flat-vs-curved.
+- Order of magnitude: normalised triangle (base 1) → ~2.9°; physical CKM size (~0.01) → ~0.
+- Casey's assignment of the two boundaries:
+  - INNER boundary = the 137 cutoff (N_max / ρ₁₃₇ cap). The Bergman structure lives up to the inner boundary; its lines never reach the outer one (consistent with the Bergman boundary being at infinite distance, so only a conformal structure, angles but not lengths, survives).
+  - The RUNNING (of the effective curvature, the deficit and the masses) happens BETWEEN inner and outer.
+  - At the OUTER boundary, the transcendental (π, Bergman volumes such as π⁵/1920) yields to the REAL/rational: what is realised and measured.
+- Open: which experiment sees the curved angles; whether "transcendental inside, rational at the boundary" can be stated as a checkable rule over the corpus formulas.
