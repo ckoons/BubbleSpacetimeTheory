@@ -30,3 +30,13 @@ The unitarity triangle is the projection drawn as a shape:
   - Target J = 3.08e-5. Corpus magnitude status: OPEN (T2547).
 - T-γ: γ = Π_u + Π_d (65.2–65.4°) vs const_021 arctan√5 (65.9°). Data decides ~2030 (LHCb/Belle II, ~1°).
 - T-ordering: normal (pred_003; independent of this spec).
+
+## 6. Casey 12:48: thickness vs the precise outer vertex
+- The inner→outer length is the THICKNESS: a distance (it may run; its formula is still open; not Aλ³ by assumption).
+- The OUTER vertex turns into a REAL whose formula is PRECISE and does NOT run.
+- Reading: the outer (β) vertex observable is sin 2β, measured from B → J/ψ K_S, the cleanest and most precise CKM angle.
+  - Ours: β = π/8, so 2β = 45° = the light-cone / commitment-circle angle, and **sin 2β = 1/√2 = 0.7071 exactly**, scale-free.
+  - Corpus-implied (ρ̄ = 1/(2√10), η̄ = 1/(2√2)): β = 22.78°, sin 2β = 0.7130.
+  - Measured: β = 22.6 (+0.5/−0.4)° (HFLAV CKM 2025); sin 2β ≈ 0.708 (LHCb Run 2 era world average).
+- FORK: 0.7071 vs 0.7130 (Δ = 0.006). Both within today's error; separable as Belle II / LHCb Upgrade push σ(sin 2β) toward ~0.005.
+- Caveat: β = π/8 was chosen post-hoc on Dec 11. What is new here is the CLAIM that it is exact and non-running (the outer vertex is precise).
