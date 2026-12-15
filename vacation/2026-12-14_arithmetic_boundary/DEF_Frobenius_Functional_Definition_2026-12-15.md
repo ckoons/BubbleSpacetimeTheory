@@ -54,6 +54,17 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 - (S) **The BST postulate the paper must state plainly:** *one mode per commitment.* A classical guide splits power over all modes at once; nothing in waveguide physics picks one. Casey's write model supplies it: writes may start in parallel, but completions are serialized, one at a time, to the log. With that rule, each commitment takes one mode with probability equal to its power fraction: the Born rule. This is also where collapse lives (cf. "collapse may be the confirmation light").
 - (S) **Cause/effect (Casey 10:22):** if completions are serialized, the log order is the causal order. Each commitment is one event, chosen with Born weights from the eligible (propagating) modes. Quantum indeterminacy sits in *which* mode; causal order sits in *the sequence of completions*.
 
+### 5.1 The confirmation light as the bundle acknowledgement (Casey 10:25–10:28)
+- Casey 10:25: "the 'light' response signals all 137 modes were recorded/failed." One signal for the whole bundle, like a single acknowledgement for a window of attempts; it marks the serialized completion of Sec. 5.
+- Casey 10:28: the light carries **just a phase**, "perhaps where the final commitment was recorded, so the final mode may be the signal."
+  - (D) A single phase on ℤ/137 can name a mode exactly: mode k ↔ e^{2πik/137}, a 137th root of unity. One phase is enough to say which of the 137 modes took the commitment.
+  - (S) The thin return wire carries only this phase (consistent with the 2026-12-14 circuit: "phase or a completion signal").
+- **Success/fail in the polarization** (Casey has long suspected this): "success probably adds up to a 1 and failure is below/not 1."
+  - (D) Sec. 5's power fractions over the eligible modes sum to exactly 1 for a lossless (unitary) guide; any leak to evanescent modes or loss makes the sum < 1.
+  - (S) **Success = closure:** the fractions sum to 1 (amplitude closure), together with the winding phase condition forward + geometric + reflection = 2πn (phase closure, 2026-12-14). **Failure = deficit:** sum < 1, the write does not close (cf. horn closing before completion = a jam). Compare SPEC v2 §13: Casimir as "LESS energy, not negative".
+  - (S) The two circular polarizations (the TE₁₁ pair, the 2 in 137 = 135 + 2) carry the result: one sense = closed (= 1), the other = deficit (< 1). Which sense is which is not yet assigned.
+- (S, Claude's extrapolation, candidate test only) If one mode records and 136 cancel, the confirmation is mostly cancellation ("cold"), with a radiative part of about 1/137 = α, matching the Casimir note's signal fraction (α signal, 136/137 overhead). Not derived; to be pre-registered before any comparison.
+
 ## 6. Notes
 **F₁ as the shadow (D for the map; S for the reading).** The Frobenius seam is the circle |α| = √q. Dividing by √q maps every skin's circle onto the unit circle, where F₁ lives (F_{1^n} = μ_n, Kapranov–Smirnov, Connes–Consani). As q → 1 the circle the functional uses becomes the F₁ circle: F₁ is the triangle collapsed onto its interior vertex, and the √q normalization is the collapse map. The normalized angles are the Sato–Tate angles, which ties Plan item C (Sato–Tate moments on primes ≡ 5 mod 12) to this bridge.
 
@@ -67,3 +78,5 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 3. Whether the S⁴ antipode at the external contact is the "hard right" non-planar turn of the circuit (Sec. 3).
 4. A testable form of the one-mode-per-commitment postulate (Sec. 5). Candidate direction only, nothing frozen: the commitment statistics over the 137 modes should reproduce |c_k|² weights with zero weight on modes past the cutoff.
 5. The q = 2 (GF(128)) ↔ q = n link (Sec. 6).
+6. Which circular polarization is success (sum = 1) and which is failure (< 1); whether handedness ties to the boundary's left-handed parity (Sec. 5.1).
+7. The α-fraction of the confirmation light: derive or drop (Sec. 5.1).
