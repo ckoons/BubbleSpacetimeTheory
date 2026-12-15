@@ -44,6 +44,39 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 - "Committed permanently" = a mode that is trapped and closed: a standing wave (corpus: mass as trapped flow); the thin return wire = the winding closure.
 - Casey marked this "not certain": hypothesis, not claim.
 
+### 4.1 Three mode classes; resonance as mass, inertia and gravity (Casey 10:48–11:04)
+**Casey 10:48:** "the waveguide may dissolve but the mode transfer may resonate and just not propagate."
+
+**(D) The third class.** For an elliptic curve over F_p (p ≥ 5), the Frobenius phase per step θ (cos θ = a/(2√p)):
+- **ordinary:** θ/π is irrational; α/ᾱ is never a root of unity (p splits into distinct primes in ℚ(α), so α and ᾱ can have no equal powers). The mode never returns to itself: **propagating**.
+- **supersingular (a = 0):** θ = 90°, α⁴ = p², real. The mode returns to itself every four steps: **resonant**.
+- **a² > 4p:** forbidden by Hasse: **evanescent**.
+- At 137 (SPEC v2 §14): y² = x³ + B over F₁₃₇ is supersingular, α = i√137 at exactly 90°, the pure i-rotation: a resonant mode at the boundary field. Caveat: every p ≡ 2 mod 3 has this; it does not single out 137.
+- Waveguide counterpart (D): a guide tapering to a closed tip reflects each mode at its cutoff radius, so the taper becomes a resonant cavity; modes coupled to a radiating continuum that still do not radiate are "bound states in the continuum" (von Neumann–Wigner 1929; standard in photonics).
+
+**(S) The three outcomes of a write (Casey 10:57 question; resolved with corpus):**
+| outcome | winding | what holds it | mode class | result |
+|---|---|---|---|---|
+| clean write | closed | nothing (EM release) | propagating | light moves on, contact freed |
+| **matter** | **closed** | **resonance: the mode returns to itself** | **resonant** | **standing wave = mass, retained** |
+| failed write | open | magnetic residue at the open end (Sec. 5.2) | evanescent | sticks, then radiates away |
+- Matter is "light stuck to the boundary" (Casey) by RESONANCE, not by an open end: it has nothing to release because it never leaves the loop. Corpus (Casey, Dec 2026): closed windings make standing waves; partial windings radiate and are ephemeral. A closed winding carries no magnetic charge: no monopoles in matter.
+- Hasse forbidding evanescent modes ↔ the permanent record holds no lasting incomplete windings; they decay out. The neutrino ("uncommittable tail") is the shed residue at decay, not part of stable matter.
+- Casey 11:00: "if a mode only has a real component, we see it; it behaves like matter."
+
+**(D) Mass and inertia from propagation (Casey 11:00: "why does matter couple to gravity/inertia? the wave propagation is likely the reason").**
+1. A standing wave = two counter-propagating waves at c; momenta cancel, energies add: invariant mass m = E/c² (light in a mirrored box).
+2. Inertia: accelerating the resonance Doppler-shifts the two components oppositely; the work required gives exactly m = E/c². Freeze the internal propagation and the inertia vanishes.
+3. Dirac electron: the mass term couples left- and right-handed Weyl components; the electron zig-zags at c, flipping handedness at ~ the Compton frequency (Penrose's zig-zag). Mass = coupling of two counter-moving, opposite-handed waves. (S) Ties to the two circular polarizations, the boundary's handedness, and the Compton oscillation as the time circle (Casey).
+4. Weight: a resonance's energy ħω is redshifted lower in a potential, E(h) = E₀(1 + gh/c²); F = −dE/dh = −mg. **Weight is the gradient of the resonance's redshifted frequency.** All resonances are made of the same light, so all fall alike: the equivalence principle is automatic.
+
+**Sourcing (Casey 11:04): "Energy curves spacetime. The standing wave shifts the boundary potential and the boundary responds to neutralize the distortion; in 3D it looks like extra curvature."**
+- (D anchor) Sakharov induced gravity (1967): gravity as the vacuum's elastic response to matter; 1/G ~ the stiffness of that response. Here the boundary plays the vacuum's role. Corpus: G = the membrane's full 3D transition; standing-wave resistance (membrane stiffness) related but distinct (Casey, Dec 2026).
+- (S) Loop: source (standing wave shifts boundary potential) → response (restoring field, Poisson-type ∇²Φ = 4πGρ, the generic stiff-medium response) → effect (boundary tick rate slowed nearby; other resonances slide toward slower ticks; in 3D, extra curvature).
+- (S) Explains two features EM lacks: **only attractive** (every standing wave carries positive energy and loads the boundary the same way; EM charge, the membrane's ± stickiness, has two signs) and **unscreenable** (a conductor screens charge by responding; here the neutralizing response IS gravity, so nothing is left to screen).
+- (S) Gravitational waves (Casey 10:57): spacetime oscillations = the boundary ringing; local, with an epicenter: "shake two large masses and the space between them flexes." Static gravity = near field (no carrier, consistent with no graviton); waves = boundary oscillation.
+- Open: derive G (and its relation to membrane stiffness) from the boundary's response coefficient.
+
 **Open:** the recurrence works prime by prime (one step per skin). It does not yet give the guide a physical radius, or say why the cutoff sits at 137.
 
 ## 5. Born-rule sorting (Casey 10:20: "the Born rule comes in to sort the modes")
@@ -106,3 +139,5 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 7. The α-fraction of the confirmation light: derive or drop (Sec. 5.1).
 8. Residual magnetic charge of an unclosed winding, counted in units of e/(2α); can a 2D membrane endpoint carry a full Dirac unit? (Sec. 5.2; definition question for Casey.)
 9. Radiation rate of a failed winding vs commitment arrival rate: the jam criterion (Sec. 5.2).
+10. What fraction of commitments resonate rather than propagate? For curves over F_p, supersingular ones are roughly 1/√p; physical meaning, if any, is Casey's call (Sec. 4.1).
+11. Derive G from the boundary's neutralizing response; relate it to membrane stiffness (Sec. 4.1).
