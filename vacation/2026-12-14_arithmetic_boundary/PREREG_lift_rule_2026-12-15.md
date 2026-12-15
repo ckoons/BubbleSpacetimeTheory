@@ -27,3 +27,12 @@ At 12:55 Claude called the circle and sphere sums "the same rule". They were not
 - SIZE: within a factor 2 (right order only)
 - FAIL: otherwise, or wrong sign
 - Look-elsewhere: 2 cells run now (4 planned); a single CLOSE among them carries a ×2 (×4) trials cost.
+
+## AMENDMENT A2 (13:12, before computing): area → volume as topological charge (Casey 13:11)
+Casey: "topological charge. Every lower-dimension object sits on the surface of the current dimension."
+- Reading: the 2D electron is the SURFACE (S²) of its 3D cell; its charge is the flux through that surface, i.e. a degree-1 (unit topological charge) map of the surface onto S².
+- Continuum: the degree-1 map saturates the topological (Belavin–Polyakov) bound, Dirichlet energy = 8π|Q| = 8π exactly. Its topological charge is an exact integer, so all of the overshoot is ENERGY above the topological minimum.
+- Discrete: the 137 commitments at the Thomson-137 sites (best minimum), triangulated. Degree-1 map = the identity on the vertices. Cotangent Dirichlet energy of a piecewise-linear identity = 2 × (mesh area), so d_top(S²) = 1 − A_mesh/(4π).
+- Lower-dimension analogue (circle): winding-1 map on the 137-ring; energy Σ|Δz|² vs continuum (2π)²/N, so d_top(S¹) = 1 − (sin(π/N)/(π/N))².
+- F_top = d_top(S²) − d_top(S¹). Same tiers as above; target +241.8 ppm.
+- Foreseen risk, stated before running: any 137-site discretisation of S² carries ~1/N (≈1%) geometric error, so this cell may fail for the same resolution reason as the first two.

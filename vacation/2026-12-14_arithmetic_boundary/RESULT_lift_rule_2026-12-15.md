@@ -20,3 +20,10 @@
 
 ## Status
 The simplest lift rule (Thomson-137 sphere vs 137-ring, both measures) fails as pre-registered. The electron's ~242 ppm remainder remains unexplained. Open: Casey's definition for area → volume; whether the lift should compare equal RESOLUTION (sites per direction) rather than equal SITE COUNT, which is a new pre-registration and not a retrofit of this one.
+
+## A2 result: area → volume as topological charge (13:13)
+- Topological charge of the Thomson-137 surface (solid angle / 4π) = 1.000000000000: exact, as topology requires.
+- Thomson-137 ground state: exactly 12 five-fold sites, 125 six-fold, no seven-fold (no dislocation scars). The Gauss–Bonnet minimum and nothing else: the corpus's 12-defect picture holds for N = 137 with no extra defects. (137 = 12 + 125 = 12 + 5³ is arithmetic, forced once the 12 are; recorded, not read.)
+- d_top(S²) = 22,126 ppm (mesh area deficit); d_top(S¹) = 175.3 ppm (= 2ζ(2)/N²).
+- **F_top = +21,951 ppm vs target +241.8: FAIL** (right sign, ~91× too large). This is the resolution problem foreseen in A2.
+- Lesson: any quantity that depends on how well 137 points approximate a smooth sphere carries ~1–2% error and cannot produce a 2.4×10⁻⁴ effect. What 137 points on S² DO give exactly are integers: charge 1, 12 defects, 270 faces. A viable lift rule must be built from exact topological integers and N alone, frozen before computing.

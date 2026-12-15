@@ -21,3 +21,9 @@ Thomson-137 distinct minima found: 20; energies [np.float64(8499.5346), np.float
   E=8499.860670 faces=270 lowest eig [1.952  1.9565 1.958  5.6951] | dE(S2)=+11179.4 ppm  F_E=+11091.8 ppm | dA(S2)=-98098.0 ppm  F_A=-97565.2 ppm
   E=8499.864649 faces=270 lowest eig [1.9541 1.9556 1.9568 5.6774] | dE(S2)=+11184.6 ppm  F_E=+11096.9 ppm | dA(S2)=-98169.8 ppm  F_A=-97637.0 ppm
 target F = +241.8 ppm
+
+# A2 topological-charge lift
+Thomson-137 best E=8499.534551; topological charge (solid angle/4pi) = 1.000000000000
+coordination counts: 5-fold 12, 6-fold 125, 7-fold 0
+d_top(S2) = 1 - A_mesh/4pi = 22126.4 ppm ; d_top(S1) = 175.270 ppm
+F_top = +21951.2 ppm   (target +241.8)
