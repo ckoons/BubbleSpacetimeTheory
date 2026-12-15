@@ -89,6 +89,43 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 - **(S) One source for matter and dark matter:** the source is a commitment DEFICIT. Corpus (Casey, Nov 2026): "only the unwritten has attractive energy"; "uncommitted regions also gravitate"; dark matter = uncommitted regions (committed:uncommitted 1:5.33). Matter makes a deficit by holding a resonance; dark matter IS deficit. Same sign → gravity only attracts. Cf. SPEC v2 §13: "less, not negative".
 - **Test (pre-register before computing):** a Poisson-type boundary response gives Newtonian gravity only. "Obeys GR" needs the spatial-curvature part too: light bending 1.75″ at the solar limb (Newtonian 0.87″, factor 2) and Mercury's perihelion advance (~43″/century; note the registry's Mercury 42″ integer entry was ruled incorrect). PASS = the boundary's neutralizing response gives the factor 2; otherwise it is Newton only.
 
+### 4.3 FROZEN (Casey 11:13–11:27): PPN γ test, step 1 — the response model
+Builds on the Dec 8 pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercury_42_and_deflection_7_4_preregister_PPN_gamma_beta.md): targets γ = 1, β = 1; no importing Schwarzschild; no parameter chosen because it reproduces GR.
+
+**Why γ needs more than the clock (D).** Newton fixes only the clock (g_tt). Light bending is (1 + γ)/2 × 1.75″:
+- clock only → γ = 0 → 0.875″;
+- clock and ruler changing in the SAME direction (conformal, Nordström 1913) → γ = −1 → 0″;
+- clock slows AND space stretches, equal and opposite (g_tt·g_rr = −1) → γ = 1 → 1.75″. Measured: Cassini, γ − 1 = (2.1 ± 2.3)×10⁻⁵.
+
+**Casey's model (verbatim, 11:22–11:25):**
+- "The surface of the boundary needs to expand, and partly the matter particle sees the height of the commitment circle rise, reducing freedom of the matter particle."
+- "If a region of the boundary becomes saturated by matter, the boundary increases the height to the degree where the standing wave cannot escape: its wavelength does not span the cavity. The set of standing waves form a lattice."
+- "Height increases to allow more commitment area. Assume the boundary at this scale looks like waves."
+- "Time slows more in the cavities binding matter."
+
+**Structure (D for the mathematics, S for the reading):**
+- Expansion = space stretching: the GR direction. Picture anchor: Flamm's paraboloid (1916), GR's spatial geometry drawn as a surface rising toward the mass.
+- Trap avoided: a single loaded membrane (∇²h ∝ ρ) gives height ∝ 1/r and a slope stretch ∝ 1/r⁴ (γ ≈ 0). Ripples avoid it: the excess area of a rippled surface is ⟨|∇h|²⟩/2 (exact, small amplitude); ripple energy ∝ amplitude²; if the boundary puts the deficit into ripple energy, the excess area ∝ deficit ∝ 1/r: the correct falloff. Ripples in all directions → isotropic stretch.
+- Saturation = horizon: where the slowing cannot be compensated, the standing wave is below cutoff (wavelength does not span the cavity) and cannot escape (g_tt → 0). Consistent with "jams become black holes".
+
+**What is restored, and the resulting γ (with exterior clock slowing ε fixed by Newton/Kepler):**
+| boundary restores commitments per tick × … | γ | deflection |
+|---|---|---|
+| (A) length along the light's path | 1 | 1.75″ |
+| area, driven by the exterior deficit | ½ | 1.31″ |
+| volume | ⅓ | 1.17″ |
+| (B) area, driven by the CAVITY deficit = k × exterior | k/2 | — |
+| A and B both, as two separate compensations (double counting) | 2 | 2.63″ |
+
+**FROZEN HYPOTHESIS H-γ (Casey 11:27, "both"):** A and B are ONE compensation described two ways: along the light's path (A), and over the substrate area driven by the cavity deficit (B).
+- **Prediction:** γ = 1 → 1.75″ deflection at the solar limb; Shapiro delay as GR.
+- **Built-in consistency condition:** A and B agree iff **k = 2**: the cavities binding matter slow time exactly twice as much as the exterior field.
+- **Status of k = 2:** asserted by Casey (11:27); the BST derivation is OWED and must be written down before any computation. Until then the result is NOT bankable: choosing k = 2 because it passes is the construction-guaranteed move the Dec 8 rule forbids. Tempting candidates (the two counter-moving waves of a standing wave; rank 2) are not accepted until derived.
+- **Pre-registered failure readings:** γ = 0 (clock only), −1 (conformal), ½ (area without the cavity factor), 2 (double counting).
+- **Scope:** γ = 1 alone is light bending + Shapiro delay. β = 1 (perihelion) must come out of the deficit's action on itself, not be demanded. "Derives GR" (Casey 11:26) requires the field equations (waves, strong field, horizons) beyond PPN: not claimed here.
+
+**Next (needs Casey's approval of the code approach):** the bottom-up lattice demonstration: a lattice of commitment cells with a central mass, deficit and compensation built in per H-γ, light as the fastest path through the cells; measure the deflection and compare with the frozen readings.
+
 **Open:** the recurrence works prime by prime (one step per skin). It does not yet give the guide a physical radius, or say why the cutoff sits at 137.
 
 ## 5. Born-rule sorting (Casey 10:20: "the Born rule comes in to sort the modes")
@@ -153,4 +190,5 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 9. Radiation rate of a failed winding vs commitment arrival rate: the jam criterion (Sec. 5.2).
 10. What fraction of commitments resonate rather than propagate? For curves over F_p, supersingular ones are roughly 1/√p; physical meaning, if any, is Casey's call (Sec. 4.1).
 11. Derive G from the boundary's neutralizing response; relate it to membrane stiffness (Sec. 4.1).
-12. GR factor-2 test: does the boundary response give the full light bending (1.75″) and Mercury's perihelion, or only Newton? Freeze the response model with Casey first (Sec. 4.2).
+12. GR factor-2 test: does the boundary response give the full light bending (1.75″) and Mercury's perihelion, or only Newton? Response model FROZEN as H-γ (Sec. 4.3).
+13. Derive k = 2 (cavity slowing = 2 × exterior) from BST before any computation (Sec. 4.3). Then β.
