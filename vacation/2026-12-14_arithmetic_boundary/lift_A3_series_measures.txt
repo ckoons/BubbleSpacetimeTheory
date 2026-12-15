@@ -1,0 +1,8 @@
+# Series M = 137k: relaxed (Thomson) and Fibonacci; ppm; C = d*M
+M=  137 relaxed: d_E= 11158.06 d_A= 22126.62 (C_E=1.5287, C_A=3.0313) defects {5: 12, 6: 125} | Fibonacci: d_E= 11525.63 d_A= 22661.42
+M=  274 relaxed: d_E=  5570.22 d_A= 11090.01 (C_E=1.5262, C_A=3.0387) defects {5: 12, 6: 262} | Fibonacci: d_E=  5772.59 d_A= 11370.06
+M=  548 relaxed: d_E=  2785.70 d_A=  5549.70 (C_E=1.5266, C_A=3.0412) defects {5: 28, 6: 504, 7: 16} | Fibonacci: d_E=  2895.12 d_A=  5701.10
+M= 1096 relaxed: d_E=  1388.83 d_A=  2771.95 (C_E=1.5222, C_A=3.0381) defects {5: 30, 6: 1048, 7: 18} | Fibonacci: d_E=  1429.26 d_A=  2838.57
+M= 2192 relaxed: d_E=   694.58 d_A=  1385.94 (C_E=1.5225, C_A=3.0380) defects {5: 76, 6: 2052, 7: 64} | Fibonacci: d_E=   713.72 d_A=  1417.96
+M= 4384 relaxed: d_E=   346.62 d_A=   692.16 (C_E=1.5196, C_A=3.0344) defects {5: 108, 6: 4180, 7: 96} | Fibonacci: d_E=   358.06 d_A=   711.79
+M=18769 Fibonacci (unrelaxed): d_E=83.01 d_A=165.61 sum=248.62 faces 37534

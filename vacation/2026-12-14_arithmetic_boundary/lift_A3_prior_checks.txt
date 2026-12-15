@@ -1,0 +1,11 @@
+# Prior check 1: icosahedron
+  d_A computed 0.238082205507  analytic 0.238082205507  diff 0.0e+00  faces 20
+# Prior check 2: icosphere family (d_E, d_A in ppm)
+  M=    42  d_E=  36683.88  d_A=  71654.68
+  M=   162  d_E=   9478.41  d_A=  18821.82  slope dlog(d_A)/dlog(M) = -0.990, d_E slope -1.003
+  M=   642  d_E=   2387.33  d_A=   4764.93  slope dlog(d_A)/dlog(M) = -0.998, d_E slope -1.001
+  M=  2562  d_E=    597.84  d_A=   1194.99  slope dlog(d_A)/dlog(M) = -0.999, d_E slope -1.000
+  M= 10242  d_E=    149.52  d_A=    298.98  slope dlog(d_A)/dlog(M) = -1.000, d_E slope -1.000
+# Prior check 3: regression at M=137 (today's best Thomson: E=8499.534551, d_E=11157.7, d_A=22126.4 ppm)
+  relaxed from Fibonacci   E=8499.554967  d_E=11158.1  d_A=22126.6  faces 270  degrees {5: 12, 6: 125}
+  Fibonacci unrelaxed      E=8504.240539  d_E=11525.6  d_A=22661.4  faces 270  degrees {5: 26, 6: 97, 7: 14}

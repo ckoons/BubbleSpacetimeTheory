@@ -1,0 +1,6 @@
+M=18769 relaxed (Thomson, 1608 iterations, stop rule met): d_E=81.05 ppm  d_A=161.82 ppm  C_E=1.5212 C_A=3.0372  faces 37534  defects {5: 481, 6: 17819, 7: 469}
+M=18769 Fibonacci (sensitivity):                          d_E=83.01 ppm  d_A=165.61 ppm
+PRIMARY  F_E = -6.59 ppm -> FAIL (wrong sign)   (Fibonacci: -4.63)
+PRIMARY  F_A = -13.45 ppm -> FAIL (wrong sign)   (Fibonacci: -9.66)
+SECONDARY S = d_E + d_A = 242.87 ppm vs 241.8 -> CLOSE (post-hoc form; Fibonacci 248.62 -> CLOSE)
+relaxed vs Fibonacci spread on S: 5.76 ppm
