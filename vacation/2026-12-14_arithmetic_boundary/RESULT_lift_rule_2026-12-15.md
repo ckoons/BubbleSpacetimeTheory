@@ -58,3 +58,16 @@ Reading:
 - P1 makes the proton 14× WORSE. If the electron really carries +243 ppm from its lift, then 6π⁵ cannot be the ratio to the interior electron; it must already use the observed electron, or the proton must carry a matching lift.
 - P2 is consistent with everything but explains nothing: the 18.8 ppm is untouched and remains a separate, proton-specific effect (about 0.23 × the 137²-resolution ε of 81 ppm; not read).
 - So the 3ε rule makes no successful out-of-sample prediction. It remains a post-hoc description of the electron alone, and the proton constrains its sign convention: whatever lifts the electron must also lift the proton, or 6π⁵ is referenced to the observed electron.
+
+## A5 (18:30): quarks lifted 1D → 2D → 3D as a unit (Casey 18:26) — analysis from already-computed numbers
+Casey: "I know a proton is 3D. Our observed electron is a point in 3D with energy/mass. The quarks themselves as a unit might be lifted 1D → 2D → 3D in protons."
+Needed: F_p − F_e = +18.8 ppm (so that 6π⁵ maps to the observed m_p/m_e). All natural readings, using only values computed today (ε₁ = 87.64 ppm on the 137-ring; ε₂ = 81.05 ppm on the 137² sphere; lift differences F_E = −6.59, F_A = −13.45 ppm):
+| reading of the extra 1D → 2D lift | F_p − F_e | verdict |
+|---|---|---|
+| each lift into d costs d·ε₂ (quark 2ε₂ + 3ε₂, electron 3ε₂) | +162.1 ppm | FAIL (8.6× too large) |
+| 1D → 2D lift at the ring's resolution, 2ε₁ | +175.3 ppm | FAIL |
+| lift = difference of deficits (area measure) | −13.45 ppm | FAIL (wrong sign) |
+| lift = difference of deficits (energy measure) | −6.59 ppm | FAIL (wrong sign) |
+- No natural reading gives +18.8 ppm. The extra lift is either an order of magnitude too large or of the wrong sign.
+- Noted, not claimed: 18.8 ppm ≈ 0.23 ε₂, near the 3D bag-model scalar share ¼ (would give 20.3 ppm, 8% off). Too far off at this precision, and fished.
+- Status: the proton's 18.8 ppm is not reached by the lift-counting family. It likely needs a different mechanism (QCD binding / the confined-quark sector), not more lift variants.
