@@ -43,3 +43,21 @@ PASS on size = γ within the lattice's numerical error of 1 (error bar from latt
 
 ## Owed before banking (not before running)
 - BST derivation that the deficit is natively an area quantity with √-projection (k = 2; DEF §4.3, open item 13).
+
+## AMENDMENT A1 (11:45 CST, before any code was written or run)
+**Method (local / adiabatic).** Ripple wavelength λ ≪ impact parameter b, so the delay per unit length at radius r depends only on the local ripple amplitude. Measure the per-unit-length rates on HOMOGENEOUS ripple fields at several amplitudes, then integrate along the ray for the deflection. Avoids the realization noise of a full-field simulation, which would swamp a dT/db difference.
+- Ripple field: isotropic random superposition of J = 48 plane waves of one wavelength λ = 16 cells; mean-square slope s² = ⟨|∇h|²⟩ = 4ε (excess area s²/2 = 2ε, §Model 2).
+- Fastest path: forward-only dynamic programming over a 23-direction stencil (|dx|,|dy| ≤ 4, coprime), path length 4096 cells (256 λ), transverse band 128 cells. Edge cost = surface length integrated in quarter-cell sub-steps, plus the rule's reorientation delay.
+- Reorientation: holes at spacing ℓ along the path; Δθ = angle between surface normals at successive holes. Coefficients fixed by geometry, in units of the hop transfer time ℓ/c:
+  - R2: delay per hop = ℓ·Δθ²/2 (projection loss 1/cos Δθ − 1 ≈ Δθ²/2)
+  - R1: delay per hop = ℓ·|Δθ| (turning at 1 rad per hop time; this coefficient is a convention, flagged as such)
+  - R0: no delay
+- Amplitudes: ε = 0.001, 0.002, 0.004, 0.008.
+- Hole spacing scan: ℓ = 0.5, 1, 2 cells (kℓ = 0.20, 0.39, 0.79).
+- Readout per run: space rate e_s/ε, clock rate e_c/ε, total C = (e_s + e_c)/ε, γ = C − 1; scaling exponent q of each rate with s (rate ∝ s^q, so deflection ∝ b^(−q/2)); straight-line values alongside fastest-path values.
+
+**Gap declared before running.** Casey's rules fix the ripple AREA (2ε) but not the hole spacing ℓ relative to λ. Analytic expectation: the R2 clock rate scales as (kℓ)²·ε, so its SIZE depends on kℓ, which BST has not fixed. The run will therefore report:
+1. the space half (expected ≈ ε along a straight path, from the √ projection of isotropic area 2ε; the fastest path may weave and come in lower: that is a genuine check);
+2. the scaling exponents (shape test; independent of kℓ);
+3. the value kℓ* at which R2's clock half equals ε, i.e. reproduces Newton. γ = 1 then holds only if BST independently fixes kℓ = kℓ*.
+This means γ = 1 will NOT be bankable from this run alone, whatever it shows: it needs kℓ from BST.
