@@ -53,3 +53,10 @@ Casey: "Why wouldn't the cutoff scale with the dimensional lift?" Approved: "com
 **Readouts (frozen):**
 - PRIMARY: F_E = d_E(137²) − 87.639 ppm; F_A = d_A(137²) − 175.270 ppm. Tiers as before vs +241.8 ppm.
 - SECONDARY, flagged in advance: S = d_E(137²) + d_A(137²). WARNING recorded now: this form was chosen AFTER seeing an extrapolation (~243 ppm) at 13:18. Computing it checks the extrapolation; it is NOT an independent test. Even a STRONG hit would count only as "consistent", pending an out-of-sample use (e.g. the proton's 18.8 ppm or quark ratios) with the form frozen.
+
+## AMENDMENT A4 (18:25, before computing): the proton with 3ε (Casey 18:23: "Try the 3 epsilon")
+- Electron lift offset: 3ε = d_E + d_A at 137² = 242.87 ppm (A3, computed), applied as m_e(observed) = m_e(interior)·(1 + 3ε). This is the sign that made μ/e and τ/e consistent.
+- Target: m_p/m_e observed = 1836.15267343 (CODATA); corpus formula 6π⁵ = 1836.118109 (18.8 ppm low).
+- P1 (PRIMARY: corpus, Casey Dec 2026 "the proton rests in 3D"): the proton is already 3D, so it makes no 2D → 3D lift; only the electron carries 3ε. Prediction: m_p/m_e = 6π⁵ / (1 + 3ε).
+- P2 (alternative): the proton is lifted with the same 3ε, so the offsets cancel. Prediction: m_p/m_e = 6π⁵ (residual unchanged).
+- Tiers on |prediction − observed|: STRONG < 1 ppm; CLOSE < 10 ppm; otherwise FAIL.

@@ -47,3 +47,14 @@ The simplest lift rule (Thomson-137 sphere vs 137-ring, both measures) fails as 
 - The secondary sum lands 1.07 ppm from the target, but (i) its form was chosen after an extrapolation predicted ~243 ppm, and the computation only confirms that extrapolation (the d·M constants are stable); (ii) because C_A ≈ 2·C_E on every mesh, S ≈ 3·C_E/N². This is the SAME quantity as the 13:13 "137/3" flag (F_E(137)·3/137 = 3·C_E/137²), so it is one coincidence seen twice, not two hits; (iii) the target itself rests on the post-hoc circle step; (iv) the configuration-dependence (5.8 ppm) exceeds the STRONG width.
 - Status: NOT evidence. Recorded as: "the total discretisation deficit of the lifted (137²-site) sphere equals the electron remainder to ~0.5%". To become evidence it needs (a) a derivation of WHY the lift's overshoot is the sphere's total (frequency + area) deficit, written before any new use, and (b) an out-of-sample test with the form frozen: the proton's 18.8 ppm in 6π⁵, or quark ratios.
 - By-product (D): on relaxed Thomson spheres the lowest-frequency deficit and the area deficit obey C_E ≈ 1.52, C_A ≈ 3.04, C_A/C_E ≈ 2.0, independent of M from 137 to 18,769.
+
+## A4 result: the proton with 3ε (18:26)
+| reading | predicted m_p/m_e | vs 1836.15267 | verdict |
+|---|---|---|---|
+| P1, primary (proton already 3D; only the electron lifted) | 1835.6723 | −261.6 ppm | **FAIL** |
+| P2 (proton lifted too; offsets cancel) | 1836.1181 (= 6π⁵) | −18.8 ppm | **FAIL** (unchanged) |
+
+Reading:
+- P1 makes the proton 14× WORSE. If the electron really carries +243 ppm from its lift, then 6π⁵ cannot be the ratio to the interior electron; it must already use the observed electron, or the proton must carry a matching lift.
+- P2 is consistent with everything but explains nothing: the 18.8 ppm is untouched and remains a separate, proton-specific effect (about 0.23 × the 137²-resolution ε of 81 ppm; not read).
+- So the 3ε rule makes no successful out-of-sample prediction. It remains a post-hoc description of the electron alone, and the proton constrains its sign convention: whatever lifts the electron must also lift the proton, or 6π⁵ is referenced to the observed electron.

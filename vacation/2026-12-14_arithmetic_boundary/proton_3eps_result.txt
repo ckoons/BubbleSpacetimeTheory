@@ -1,0 +1,2 @@
+P1 (proton 3D, no lift): predicted m_p/m_e = 1835.672279  vs 1836.15267343  -> -261.6 ppm  FAIL
+P2 (proton lifted too): predicted m_p/m_e = 1836.118109  vs 1836.15267343  -> -18.8 ppm  FAIL
