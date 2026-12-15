@@ -38,3 +38,18 @@ To turn this into a pre-registered test, fix BEFORE computing:
 2. the circle (137 fiber for all, or one per dimension);
 3. the quantity carried on the circle: √m on the Koide circle (as here) or the energy (Casimir);
 then compute the FULL discrete sum (not just its leading term) and compare against m_μ/m_e (to ~10⁻⁸), m_τ/m_e (to ~5×10⁻⁵) and Koide (to 5×10⁻⁶).
+
+## 6. Circle → sphere, and subtracting the S⁴ part (Casey 12:52–12:57; post hoc, exploration)
+Casey: the amplitude wave spreads over the circle "and a bit beyond"; damping may not be needed (time = commitment interval, so no cosmic drift; quasar bound on Δμ/μ < 10⁻⁷ respected). "The new dimension implies the lower-dimension circle is now a current-dimension sphere."
+Same rule on each space (squared amplitude summed over modes, squared-Green's weight × degeneracy), capped at 137:
+- circle: Σ 1/n² → ζ(2); cap removes 0.0073.
+- S²: Σ_{l=1}^{L} (2l+1)/(l(l+1))² = 1 − 1/(L+1)² EXACTLY (telescopes); at L = 136 the deficit is exactly 1/137² (≈ α² to 0.05%).
+- S⁴: grows logarithmically (no limit); the cap produces a log, the signature of running.
+- Sizes: the Koide offsets (8.6–8.8×10⁻⁵) match the circle (ζ(2)α²), not S² (α², low by ζ(2)).
+
+"If we subtract the S⁴ components" (12:57):
+- A pure log correction (S⁴-like) cannot do it alone: the coefficient needed is 2.10×10⁻⁴ (muon) vs 5.77×10⁻⁵ (tau), a factor 3.65 apart.
+- After the circle correction (ζ(2)/137², radius and phase), the remaining residuals are **+241.8 ppm (muon) and +251.0 ppm (tau): equal within the tau error (1σ = 51 ppm).** A generation-independent remainder = an offset carried by the ELECTRON alone (bulk, ν = 5/2), not by μ (Wallach edge) or τ (Shilov).
+- One electron-only factor, fixed by the muon (+241.79 ppm), then predicts m_τ/m_e = 3477.397 vs 3477.365 measured: **+0.18σ**. Koide of the corrected set: 2/3 − Q = 1.3×10⁻⁶ (within the 5×10⁻⁶ tau-limited bar).
+- FLAG (numerology, not claimed): 241.8 ppm vs α/30 = 243.25 ppm (0.6% apart); 30 = n_C·C₂ also appears in the corpus's MOND √30. Look-elsewhere (Plan D4) applies.
+- Status: the circle step was post hoc and the electron factor is fitted to the muon, so the only out-of-sample item is the tau (+0.18σ) and the tau is the least precise number. Suggestive structure: interior/bulk (electron) and boundary (μ, τ) carry different corrections. To make it evidence: derive the electron's offset from its bulk position (e.g. as the S⁴ component the bulk carries and the boundary leptons do not) BEFORE comparing, then test on something not yet used (Koide is already satisfied; candidates: m_p/m_e's 18.8 ppm if the proton also sits in the bulk, or quark ratios).
