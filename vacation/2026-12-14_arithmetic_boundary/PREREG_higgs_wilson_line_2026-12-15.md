@@ -29,3 +29,9 @@ On a circle of 137 discrete positions, a closed winding's phase is a 137th root 
 - **Tiers:** STRONG within 0.1%; CLOSE within 1%; SIZE within a factor 2; FAIL otherwise.
 - **Look-elsewhere:** up to 8 cells (K × 2 curvatures, A, N; × 2 twists). A single hit pays ×8; a hit counts only if the PRIMARY twist and the geometry Casey names in advance as preferred agree.
 - **Foreseen risk:** flat-like cells give m_H too light; warping (A, N, curved K) is expected to matter.
+
+## AMENDMENT H1 (18:57, still before any computation)
+Casey 18:56: "I suspect the latter: the two directions multiplied by i."
+- PRIMARY twist is now T = i (ℤ₄ quarter-twist) per winding direction; T = −1 becomes SECONDARY. The swap is legitimate because nothing has been run.
+- Reading: each of the two directions picks up i, so the bidirectional (charge) loop as a whole picks up i·i = −1, which is the Shilov ℤ₂. The ℤ₂ is recovered as the product of two quarter-twists.
+- Open precision point (to settle before running): does the reversed direction pick up i (product −1, as read here) or its conjugate −i (product +1, no net flip)? The two give different potentials. Default if unanswered: both directions pick up i.
