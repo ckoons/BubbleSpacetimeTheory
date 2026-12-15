@@ -1,0 +1,6 @@
+# seed 1  stencil 23 dirs  lambda 16  <gx^2>=0.476 <gy^2>=0.453 (unit field; expect ~0.5 each)
+# check: R2 straight line, ell = 2.5465, k*ell = 1.0000
+R2 eps 0.001  e_s/eps 0.9489  e_c/eps 0.8495  C 1.7984
+R2 eps 0.002  e_s/eps 0.9473  e_c/eps 0.8444  C 1.7917
+R2 eps 0.004  e_s/eps 0.9443  e_c/eps 0.8345  C 1.7788
+R2 eps 0.008  e_s/eps 0.9384  e_c/eps 0.8159  C 1.7542

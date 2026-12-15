@@ -124,7 +124,9 @@ Builds on the Dec 8 pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercur
 - **Pre-registered failure readings:** γ = 0 (clock only), −1 (conformal), ½ (area without the cavity factor), 2 (double counting).
 - **Scope:** γ = 1 alone is light bending + Shapiro delay. β = 1 (perihelion) must come out of the deficit's action on itself, not be demanded. "Derives GR" (Casey 11:26) requires the field equations (waves, strong field, horizons) beyond PPN: not claimed here.
 
-**Next (needs Casey's approval of the code approach):** the bottom-up lattice demonstration: a lattice of commitment cells with a central mass, deficit and compensation built in per H-γ, light as the fastest path through the cells; measure the deflection and compare with the frozen readings.
+**RESULT (11:50, RESULT_gamma_lattice_2026-12-15.md):** control unbiased; path stretch = ε exactly in the weak field; R1 ruled out (shape b^(−1/2)); R2 has GR's 1/b shape with C = 1 + (kℓ)², so γ = 1 ⇔ hole spacing ℓ ≈ λ/2π, which Newton's clock pins. Not bankable until BST derives the 2ε area and ℓ ≈ λ/2π.
+
+**Done (approved 11:40):** the bottom-up lattice demonstration: a lattice of commitment cells with a central mass, deficit and compensation built in per H-γ, light as the fastest path through the cells; measure the deflection and compare with the frozen readings.
 
 **Open:** the recurrence works prime by prime (one step per skin). It does not yet give the guide a physical radius, or say why the cutoff sits at 137.
 
@@ -191,4 +193,5 @@ Builds on the Dec 8 pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercur
 10. What fraction of commitments resonate rather than propagate? For curves over F_p, supersingular ones are roughly 1/√p; physical meaning, if any, is Casey's call (Sec. 4.1).
 11. Derive G from the boundary's neutralizing response; relate it to membrane stiffness (Sec. 4.1).
 12. GR factor-2 test: does the boundary response give the full light bending (1.75″) and Mercury's perihelion, or only Newton? Response model FROZEN as H-γ (Sec. 4.3).
-13. Derive k = 2 (cavity slowing = 2 × exterior) from BST before any computation (Sec. 4.3). Then β.
+13. Derive k = 2 (cavity slowing = 2 × exterior) from BST (Sec. 4.3). Then β.
+14. Derive the hole spacing ℓ ≈ λ/2π (one hole per radian of boundary ripple) from BST; the lattice shows γ = (kℓ)² for the reorientation clock (RESULT_gamma_lattice).
