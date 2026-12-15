@@ -173,6 +173,30 @@ Builds on the Dec 8 pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercur
 
 **Coincidence, recorded not claimed:** the RSA jamming limit 0.5471 vs P6's sin²θ₂₃ = 75/137 = 0.5474 (0.07% apart). Different physics; exactly the small-number risk Plan D4's look-elsewhere count exists for. Do not use without a pre-registered reason.
 
+### 5.3 Tiling, defects, Regge interior, and the cycle (Casey 11:52–12:19; S unless marked)
+**Tiling (11:52):** "the surface is tiled but matter/standing waves distort." Light forces small distortions/commitments too (11:54).
+- (D anchors) Regge calculus (1961): GR on a tiling, with flat cells and curvature only as deficit angles at the hinges; Einstein's equations in the continuum limit. **The Regge framing is Casey's** (11:54). Seung–Nelson (1988): defects buckle a tiled sheet (5-fold = cone, 7-fold = saddle, 5–7 pair = dislocation, which buckles beyond a size and makes ripples).
+- (S) Light = 5–7 dislocations: small, net zero curvature, mobile (dislocations glide). Matter = disclinations: real curvature (±60°), essentially immobile ("remains stuck"). Consistent with SPEC v2 §7: curvature only between flats (holonomy).
+- (D) Gauss–Bonnet: a hexagon-tiled sphere needs exactly 12 pentagons (the Thomson 12-defect picture); on the torus substrate the total curvature is 0, so defects balance (5s with 7s).
+- FLAG: BST's consecutive n_C = 5, C₂ = 6, g = 7 = a hexagonal tiling's 6 ± 1. Every hexagonal tiling has these. Casey (11:59): not numerology if the exterior tiling is the Frobenius-functional image of the interior packing. Status: becomes evidence only if the computed map predicts something generic tilings do not (allowed defect types only 5 and 7, abundances, pairing). Plan D4 look-elsewhere applies until then.
+- (D) Caution: a 2D cone does not attract (2+1 gravity: constant deflection, no 1/b). The 1/b must come from the projection into 3D.
+
+**Regge interior (12:02):** "the Regge dynamics ARE the interior in Lorentzian space"; the 3D and 4D manifold dynamics play a preliminary part in conditioning the Shilov boundary and beginning a cycle.
+- Links to Keeper K1949 (2026-10-07): K4 = the "atom of information" = the edge skeleton of a tetrahedron; face-gluing gives a 3D simplicial complex = a Regge triangulation. So the information atoms self-assemble into the Lorentzian interior.
+- (D, prior art pinned per K1949) Causal dynamical triangulations (Ambjørn–Jurkiewicz–Loll) = Lorentzian Regge dynamics: an emergent 4D de Sitter-like "blob", and spectral dimension running from ~4 at large scales to ~2 at the shortest (cf. the 2D substrate). BST cannot claim Lorentzian Regge dynamics as new. What BST could add: (i) the SELECTION (which triangulations are committed: commitment counting / Frobenius map) in place of CDT's sum over all; (ii) the TIME SLICING from the commitment log in place of CDT's imposed foliation.
+- Commitments can move to minimise distance to correlations (Casey, 11:59): the annealing step (dislocation glide), supporting all three exterior Regge modes (5 = +, 6 = flat, 7 = −).
+
+**The cycle (12:07–12:19):**
+1. Unfreezing: higher dimensions align and release the frozen boundary ("the light of a big bang energising the boundary").
+2. Descent cascade: energy passes down the dimensions, 5D → 4D → 3D → 2D.
+3. Freeze-outs: phase changes lock in. **Agreed 12:19: freeze-outs are JAMS** (geometric, rate-independent, as RSA), not Kibble–Zurek (rate-dependent). Consistent with the corpus: the committed fraction is fixed by geometry alone.
+4. Information theory takes over (commitment counting, Born sorting, serialized log).
+- 12:10: "it's exactly neutron decay, even the electron and neutrino." Proton ↔ frozen-in matter; electron ↔ the writer, starting information dynamics; antineutrino ↔ the uncommittable tail (cf. the cosmic neutrino background). **"Every phase transition was a generational energy-regime jam."**
+- (D, observation) Generation mass scales sit near standard transitions: top (173 GeV) ~ electroweak; s, c, μ (0.1–1.3 GeV) ~ QCD (~150 MeV); e (0.5 MeV) ~ e⁺e⁻ annihilation / ν decoupling. In standard cosmology the masses set the transition temperatures.
+- **Causality (12:19):** "Assume a fully cooled universe is a neutron-like object. The mathematical manifolds are all instantiated, but stability reaches up and down to dimension 5 and settles on D_IV⁵. All it takes to initiate a big bang is one commitment, and the entire manifold begins the stable descent. Which came first? They all do, until the first freeze-out. Then the cycle continues."
+  - Reading: before the first freeze-out there is no log and so no time; masses and jam energies are one geometric fixed point, not cause and effect. (D anchor: no time variable in Wheeler–DeWitt; time as correlation, Page–Wootters 1983.) Corpus links: end and beginning of a cycle are one commitment apart; neutron stars at 5D saturation do not commit; nucleation by one pushed commitment.
+  - **Test (= Plan A):** BST must compute the jam energies, hence the masses, from D_IV⁵ without data. Plan A's overshoot cutoff = the jam; the 135 tensor's generation rotations 1 → 2 → 3 = the three jams.
+
 ## 6. Notes
 **F₁ as the shadow (D for the map; S for the reading).** The Frobenius seam is the circle |α| = √q. Dividing by √q maps every skin's circle onto the unit circle, where F₁ lives (F_{1^n} = μ_n, Kapranov–Smirnov, Connes–Consani). As q → 1 the circle the functional uses becomes the F₁ circle: F₁ is the triangle collapsed onto its interior vertex, and the √q normalization is the collapse map. The normalized angles are the Sato–Tate angles, which ties Plan item C (Sato–Tate moments on primes ≡ 5 mod 12) to this bridge.
 
