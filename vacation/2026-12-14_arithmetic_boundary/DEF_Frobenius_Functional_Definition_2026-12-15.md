@@ -1,0 +1,69 @@
+# DEF: the Frobenius functional — definition section (Plan B)
+*Casey + Claude, 2026-12-15 09:59–10:22 CST. Feeds the Plan B paper outline (math paper, APG language).*
+*Tiers: **D** = exact standard mathematics; **S** = BST reading / hypothesis. Casey on the whole picture (10:22): "probably central to cause/effect in a quantum fashion."*
+
+Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_evening (triangle as circuit; n^(−s) evaluation), Claude_iPad_2026-12-09 hexagonal note Secs. 9–11 (F₁ bridge), BST_F1_Manin_Connections.md (GF(128) Frobenius), BST_CasimirEffect_CommitmentExclusion.md (Haldane cap).
+
+---
+
+## 1. The three vertices (Casey 2026-12-14; refined 10:05–10:08)
+| vertex | where | value | F₁ / q reading |
+|---|---|---|---|
+| interior | a point on an interior commitment circle (an S¹ fiber) | the index n (one integer per commitment) | q = 1: 1^(−s) = 1, the bare commitment, F₁ |
+| inner | the **opposite side** of that same commitment circle, where it touches the inner boundary | n under the transcendental operator e^(−s log n) | q = n (prime power: q = p^k); n^(−s) = q^(−s) is where the Frobenius enters an L-function (D) |
+| outer | the external (outer) surface of the Shilov boundary, at the particle's contact | s (complex) | q = −1 (Casey 10:08) |
+
+- Evaluation: the triangle gives n^(−s); summed over the log it gives ζ(s) (D, with the π/Γ completion required at the outer side: truncated sums have zeros off the line, Turán/Montgomery).
+- The inner boundary (the 137 cutoff, SPEC v2 §1) is the **ceiling on q**, not the value of q. Each commitment carries its own q. (Dec 9 §9.1: 137 cannot be an F₁ point count; it belongs on the q side as a field size.)
+
+## 2. The bundle: 137 interior S¹ fibers (Casey 10:11)
+- The S¹ of the triangle is an **interior fiber**, not the S¹ factor of the Shilov boundary. All 137 fibers of the bundle map to the modes of committed information.
+- Corpus has three phrasings of the 137: positions on one fiber (Dec 9 §11, F₁₃₇ = μ₁₃₆ ∪ {0}); ≤137 circuits per fiber mode (Casimir note, Haldane cap); 137 fibers = 137 modes (today).
+- (D) On ℤ/137 the discrete Fourier transform has exactly 137 modes; positions and modes are conjugate, with |supp f| + |supp f̂| ≥ 138 (Tao 2005; Dec 9 §10). So "137 positions on a fiber" and "137 modes, one per fiber" are one ℤ/137 read on the two sides of the transform (S, as identification).
+- **OPEN (Casey to rule):** one mode per fiber, or every fiber carrying all modes with the Haldane cap limiting occupancy?
+
+## 3. The Shilov boundary's two surfaces and the ℤ₂ split (Casey 10:08, 10:14)
+- (D) The Shilov boundary of D_IV⁵ is {e^{iθ}·x : x ∈ S⁴, θ ∈ S¹} = (S⁴ × S¹)/ℤ₂, with (x, θ) ~ (−x, θ + π). S⁴ is the sphere of **directions in ℝ⁵** (5D orientations); θ is a phase.
+- (S) The "two surfaces" (inner/outer) are the two sheets of the double cover S⁴ × S¹; the ℤ₂ glues them into one boundary. The gluing map is multiplication by −1, so **q = −1 is the outer surface**: it gives Dec 9's [6]₋₁ = 0 = χ(Shilov) a geometric location.
+- (S) The ℤ₂ splits across the triangle:
+  - **half-turn on the fiber (θ → θ + π), inside:** interior vertex → its antipode, the inner vertex;
+  - **S⁴ antipode (x → −x), outside:** at the particle's contact on the external boundary, where the 5D orientation must fit the hole / commitment circle (Casey 10:14; cf. the Dec 2026 latch picture).
+  - Neither half alone is a symmetry; only the pair is. The full −1 is carried by the whole triangle.
+- (S, Claude's extrapolation, not corpus) Consequence: a particle can latch with orientation x or −x, if the phase shifts by π. This is the two-to-one structure of a spinor double cover, a candidate entry point for spin into the latch.
+
+## 4. The Frobenius as a guided mode (Casey 10:19: "the Frobenius links the 2D and 3D surface vertices via a tubular waveguide")
+**(D) The identity.** At a prime p the Frobenius satisfies T² − a·T + p = 0: a second-order recurrence, the transfer step of a mode in a guide.
+- **Propagating** iff a² < 4p: complex roots on the circle |α| = √p, advancing by a fixed phase θ per step, cos θ = a/(2√p) (the Sato–Tate angle).
+- **Evanescent** iff a² > 4p: real roots, one growing, one decaying.
+- (a² = 4p cannot occur for prime p and integer a.)
+- **Hasse |a| ≤ 2√p is the cutoff condition: RH for the curve ⇔ every mode propagates.**
+- Worked case (SPEC v2 §14): a = 24 at p = 137 would give real roots 14.65 and 9.35 (an evanescent pair), exactly where deg(−12 + π) = −7 is a negative count. Calibration run: 172,768 curves, 31 primes ≤ 137, zero evanescent modes.
+
+**(S) The tuning.** The two Euclidean/Lorentzian dimensions tune one fiber of the interior bundle so that it commits the information permanently: "it's waveguide physics" (Casey).
+- The tuning 2 is read as the **2 of SO(5,2)**: the negative signature = the rank-2 flat = the TE₁₁ degenerate pair (two circular polarizations), the 2 in 137 = 135 + 2 (evening summary, 2026-12-14). One 2, three views.
+- "Committed permanently" = a mode that is trapped and closed: a standing wave (corpus: mass as trapped flow); the thin return wire = the winding closure.
+- Casey marked this "not certain": hypothesis, not claim.
+
+**Open:** the recurrence works prime by prime (one step per skin). It does not yet give the guide a physical radius, or say why the cutoff sits at 137.
+
+## 5. Born-rule sorting (Casey 10:20: "the Born rule comes in to sort the modes")
+- (D) A field entering a guide splits over the guide's orthogonal modes; the power fraction in mode k is |c_k|² (overlap with that mode), and the fractions sum to 1 (Parseval). On the 137-mode bundle this is a probability distribution over fibers. The **form** of the Born rule follows from orthogonality (the same reason Gleason's theorem forces it in standard QM).
+- (D→S) **Two-stage sort:**
+  1. the cutoff decides eligibility: evanescent modes carry no real power, so probability 0; only modes inside the Frobenius bound can be committed;
+  2. |c_k|² decides frequency among eligible modes.
+- (S) **The BST postulate the paper must state plainly:** *one mode per commitment.* A classical guide splits power over all modes at once; nothing in waveguide physics picks one. Casey's write model supplies it: writes may start in parallel, but completions are serialized, one at a time, to the log. With that rule, each commitment takes one mode with probability equal to its power fraction: the Born rule. This is also where collapse lives (cf. "collapse may be the confirmation light").
+- (S) **Cause/effect (Casey 10:22):** if completions are serialized, the log order is the causal order. Each commitment is one event, chosen with Born weights from the eligible (propagating) modes. Quantum indeterminacy sits in *which* mode; causal order sits in *the sequence of completions*.
+
+## 6. Notes
+**F₁ as the shadow (D for the map; S for the reading).** The Frobenius seam is the circle |α| = √q. Dividing by √q maps every skin's circle onto the unit circle, where F₁ lives (F_{1^n} = μ_n, Kapranov–Smirnov, Connes–Consani). As q → 1 the circle the functional uses becomes the F₁ circle: F₁ is the triangle collapsed onto its interior vertex, and the √q normalization is the collapse map. The normalized angles are the Sato–Tate angles, which ties Plan item C (Sato–Tate moments on primes ≡ 5 mod 12) to this bridge.
+
+**Fork: the other Frobenius (Casey 10:05: "we may connect the two").** Grace's inventory (T1382, T1392) carries x ↦ x² on GF(128) = GF(2⁷), order g = 7, used as the depth operator; there 137 is the binary code of the modulus x⁷ + x³ + 1, not a field size. Candidate (not corpus): q = 2 is the operator acting at the inner vertex ("an integer with a transcendental operator"), q = n ≤ 137 the vertex itself. To connect later, not forced now.
+
+**Name.** "Frobenius functional" is an existing term (Frobenius algebras: a linear form whose kernel contains no nonzero one-sided ideal). The paper must state BST's usage; the justification on record is the nondegenerate Mellin pairing and p^(−s) as the Frobenius entry point.
+
+## 7. Open items (to settle with Casey before any test is frozen)
+1. Bundle: one mode per fiber vs all modes per fiber (Sec. 2).
+2. Physical radius of the guide; why the cutoff is 137 (Sec. 4).
+3. Whether the S⁴ antipode at the external contact is the "hard right" non-planar turn of the circuit (Sec. 3).
+4. A testable form of the one-mode-per-commitment postulate (Sec. 5). Candidate direction only, nothing frozen: the commitment statistics over the 137 modes should reproduce |c_k|² weights with zero weight on modes past the cutoff.
+5. The q = 2 (GF(128)) ↔ q = n link (Sec. 6).
