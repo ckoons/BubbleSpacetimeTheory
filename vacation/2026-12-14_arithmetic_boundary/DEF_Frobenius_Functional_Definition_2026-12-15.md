@@ -62,8 +62,32 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 - **Success/fail in the polarization** (Casey has long suspected this): "success probably adds up to a 1 and failure is below/not 1."
   - (D) Sec. 5's power fractions over the eligible modes sum to exactly 1 for a lossless (unitary) guide; any leak to evanescent modes or loss makes the sum < 1.
   - (S) **Success = closure:** the fractions sum to 1 (amplitude closure), together with the winding phase condition forward + geometric + reflection = 2πn (phase closure, 2026-12-14). **Failure = deficit:** sum < 1, the write does not close (cf. horn closing before completion = a jam). Compare SPEC v2 §13: Casimir as "LESS energy, not negative".
-  - (S) The two circular polarizations (the TE₁₁ pair, the 2 in 137 = 135 + 2) carry the result: one sense = closed (= 1), the other = deficit (< 1). Which sense is which is not yet assigned.
+  - (S) The two circular polarizations (the TE₁₁ pair, the 2 in 137 = 135 + 2) carry the result.
+  - **Complementarity (Casey 10:33):** the light's polarization is not an absolute handedness; it maps *complementarily* to the polarity of the outer contact (the S⁴ orientation x or −x where the particle latched). Success = the light carries the opposite sense, the two cancel, "the circuit completes its cycle, so release."
+  - (D anchor) Angular-momentum conservation in emission: a σ⁺/σ⁻ photon carries exactly the angular momentum balancing the emitter's change (Δm = ±1). Complementary polarization = the selection rule; closure = the conservation sum coming out exact.
+  - So the light carries two things: **the phase** (which mode) and **the helicity relative to the contact** (whether the circuit closed).
 - (S, Claude's extrapolation, candidate test only) If one mode records and 136 cancel, the confirmation is mostly cancellation ("cold"), with a radiative part of about 1/137 = α, matching the Casimir note's signal fraction (α signal, 136/137 overhead). Not derived; to be pre-registered before any comparison.
+
+### 5.2 Failed commitments: open windings, magnetic charge, and jamming (Casey 10:35–10:46; all S unless marked)
+**Sticking (Casey 10:35):** "if failed commitments 'stick' then a jam eliminates receptors on the horizon. Seems biological in an analog" (irreversible ligand binding; catalyst poisoning).
+- (D anchor) Random sequential adsorption (RSA): discs that stick where they land, with no relaxation, jam at coverage 0.547069 (Feder 1980; later refinements), far below the densest (hexagonal) packing 0.9069. Successful commitments relax toward the densest packing (Casey's sand compaction; substrate ruled densest); failed ones that stick drive the surface toward the RSA jam. A jammed horizon has no receptors left = no further commitments = the corpus's "jam becomes a black hole".
+
+**Why they stick (Casey 10:38): an unclosed winding carries excess magnetic charge.**
+- (D anchor) A closed flux loop has zero net magnetic charge; the END of an open flux tube is a monopole (Dirac 1931: monopole = end of a semi-infinite solenoid, the Dirac string).
+- (D) Dirac quantization: minimum magnetic charge g = e/(2α) ≈ 68.5 e; coupling ∝ g², so a magnetic residue binds thousands of times more strongly than an electric one. Sticking is expected, not a puzzle.
+- FLAG (numerology-level, not claimed): e/(2α) = (137/2)·e, half the cutoff; compare the ℤ₂ half-turn of Sec. 3.
+
+**Allowed but not free (Casey 10:42): "the inner commitment circle dissolves back to a point."**
+- (D anchor) Kaluza–Klein monopole (Gross–Perry; Sorkin, 1983): where a circle fiber shrinks to zero size, the point is a magnetic monopole seen from the remaining dimensions; its charge is the integer twist (Chern number) of the circle bundle around it = Dirac quantization as topology. Corpus: Casey earlier proposed S¹ contracts to a point on the membrane.
+- (S) Monopoles are allowed (topology permits them; charge quantization rests on them) but are degeneracies of the fiber geometry ON the membrane, at commitment sites, not particles travelling in 3D. Hence no free magnetic monopoles. Compare spin ice: emergent monopoles at Dirac-string ends, pinned to the lattice.
+- Distinction (Casey 10:46, confirmed): **closed winding dissolving** = flux returned, twist 0, no charge, clean release; **unclosed winding dissolving** = net twist, one Dirac unit, the site holds.
+
+**Conservation (Casey 10:46):** "I see the conservation of charge; the incomplete winding holds the contact open until it radiates away."
+- The charge cannot vanish locally; the contact stays open (stuck) until the residue leaves by radiation. Consistent with corpus: partial windings radiate, have no stable mass, are ephemeral (Dec 2026).
+- (D anchor) This makes the jam a RATE question, not permanent: RSA *with desorption* (the "parking problem with desorption", Krapivsky–Ben-Naim) heals toward dense packing slowly when sites free up, and jams when arrivals outpace departures.
+- (S) Prediction in form: a region jams (→ black hole) only where the commitment arrival rate exceeds the radiation rate of failed windings; elsewhere the horizon self-heals.
+
+**Coincidence, recorded not claimed:** the RSA jamming limit 0.5471 vs P6's sin²θ₂₃ = 75/137 = 0.5474 (0.07% apart). Different physics; exactly the small-number risk Plan D4's look-elsewhere count exists for. Do not use without a pre-registered reason.
 
 ## 6. Notes
 **F₁ as the shadow (D for the map; S for the reading).** The Frobenius seam is the circle |α| = √q. Dividing by √q maps every skin's circle onto the unit circle, where F₁ lives (F_{1^n} = μ_n, Kapranov–Smirnov, Connes–Consani). As q → 1 the circle the functional uses becomes the F₁ circle: F₁ is the triangle collapsed onto its interior vertex, and the √q normalization is the collapse map. The normalized angles are the Sato–Tate angles, which ties Plan item C (Sato–Tate moments on primes ≡ 5 mod 12) to this bridge.
@@ -78,5 +102,7 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 3. Whether the S⁴ antipode at the external contact is the "hard right" non-planar turn of the circuit (Sec. 3).
 4. A testable form of the one-mode-per-commitment postulate (Sec. 5). Candidate direction only, nothing frozen: the commitment statistics over the 137 modes should reproduce |c_k|² weights with zero weight on modes past the cutoff.
 5. The q = 2 (GF(128)) ↔ q = n link (Sec. 6).
-6. Which circular polarization is success (sum = 1) and which is failure (< 1); whether handedness ties to the boundary's left-handed parity (Sec. 5.1).
+6. ~~Which polarization is success~~ RESOLVED 10:33: complementary to the outer contact's polarity (Sec. 5.1). Still open: whether that ties to the boundary's left-handed parity.
 7. The α-fraction of the confirmation light: derive or drop (Sec. 5.1).
+8. Residual magnetic charge of an unclosed winding, counted in units of e/(2α); can a 2D membrane endpoint carry a full Dirac unit? (Sec. 5.2; definition question for Casey.)
+9. Radiation rate of a failed winding vs commitment arrival rate: the jam criterion (Sec. 5.2).
