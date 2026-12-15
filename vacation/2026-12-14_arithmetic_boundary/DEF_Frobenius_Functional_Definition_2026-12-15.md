@@ -77,6 +77,18 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 - (S) Gravitational waves (Casey 10:57): spacetime oscillations = the boundary ringing; local, with an epicenter: "shake two large masses and the space between them flexes." Static gravity = near field (no carrier, consistent with no graviton); waves = boundary oscillation.
 - Open: derive G (and its relation to membrane stiffness) from the boundary's response coefficient.
 
+### 4.2 The matter chain (Casey 11:10, verbatim then structured)
+> "A closed winding commit that has at least one mode that reflects/resonates forms a standing wave; its real component is non-zero and its complex component is zero; in 3D this is matter. Matter shifts the boundary potential because commitments are reduced; the boundary responds to cancel the potential deficit; there is added curvature local to the standing wave; matter remains stuck; and the standing-wave propagation obeys GR."
+
+1. Closed winding + ≥ 1 resonant mode → standing wave; net phase over a cycle = 0 (real) → matter in 3D.
+   - Precision: the supersingular mode α = i√p is purely imaginary per step; it is real only over the full cycle (α⁴ = p²). "Complex component zero" = zero NET phase per cycle.
+2. The site holds its mode instead of releasing → fewer commitments locally → potential DEFICIT.
+3. The boundary responds to cancel the deficit → added curvature local to the standing wave (Sakharov anchor, Sec. 4.1).
+4. Other standing waves move along that curvature (redshift gradient, Sec. 4.1); matter stays stuck (held by resonance).
+- **Not circular:** each step uses only earlier inputs; steps 3–4 feed back into step 2 as matter moves. It is a closed-loop (feedback) system, the same coupling as GR ("matter tells spacetime how to curve; spacetime tells matter how to move").
+- **(S) One source for matter and dark matter:** the source is a commitment DEFICIT. Corpus (Casey, Nov 2026): "only the unwritten has attractive energy"; "uncommitted regions also gravitate"; dark matter = uncommitted regions (committed:uncommitted 1:5.33). Matter makes a deficit by holding a resonance; dark matter IS deficit. Same sign → gravity only attracts. Cf. SPEC v2 §13: "less, not negative".
+- **Test (pre-register before computing):** a Poisson-type boundary response gives Newtonian gravity only. "Obeys GR" needs the spatial-curvature part too: light bending 1.75″ at the solar limb (Newtonian 0.87″, factor 2) and Mercury's perihelion advance (~43″/century; note the registry's Mercury 42″ integer entry was ruled incorrect). PASS = the boundary's neutralizing response gives the factor 2; otherwise it is Newton only.
+
 **Open:** the recurrence works prime by prime (one step per skin). It does not yet give the guide a physical radius, or say why the cutoff sits at 137.
 
 ## 5. Born-rule sorting (Casey 10:20: "the Born rule comes in to sort the modes")
@@ -141,3 +153,4 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 9. Radiation rate of a failed winding vs commitment arrival rate: the jam criterion (Sec. 5.2).
 10. What fraction of commitments resonate rather than propagate? For curves over F_p, supersingular ones are roughly 1/√p; physical meaning, if any, is Casey's call (Sec. 4.1).
 11. Derive G from the boundary's neutralizing response; relate it to membrane stiffness (Sec. 4.1).
+12. GR factor-2 test: does the boundary response give the full light bending (1.75″) and Mercury's perihelion, or only Newton? Freeze the response model with Casey first (Sec. 4.2).
