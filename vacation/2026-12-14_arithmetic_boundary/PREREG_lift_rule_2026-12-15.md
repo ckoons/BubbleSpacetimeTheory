@@ -36,3 +36,20 @@ Casey: "topological charge. Every lower-dimension object sits on the surface of 
 - Lower-dimension analogue (circle): winding-1 map on the 137-ring; energy Σ|Δz|² vs continuum (2π)²/N, so d_top(S¹) = 1 − (sin(π/N)/(π/N))².
 - F_top = d_top(S²) − d_top(S¹). Same tiers as above; target +241.8 ppm.
 - Foreseen risk, stated before running: any 137-site discretisation of S² carries ~1/N (≈1%) geometric error, so this cell may fail for the same resolution reason as the first two.
+
+## AMENDMENT A3 (13:22, before computing): cutoff scales with the lift (Casey 13:18–13:20)
+Casey: "Why wouldn't the cutoff scale with the dimensional lift?" Approved: "compute, safely, with proper prior checks."
+- Principle: the fiber resolves 137 positions per direction. Lifting to a surface keeps 137 per direction, so the sphere carries M = 137² = 18,769 sites (also = the number of S² modes with l ≤ 136).
+- Measures as before: d_E (lowest-frequency deficit, l = 1 triplet, cotangent Laplacian) and d_A = 1 − A_mesh/4π (area / topological-charge measure). Circle values fixed: 87.639 ppm and 175.270 ppm.
+
+**Prior checks (must pass before the real runs count):**
+1. Icosahedron (12 points): mesh-area deficit must equal the analytic 1 − 20·(√3/4)a²/(4π), with a = 4/√(10+2√5).
+2. Icosphere family (geodesic subdivisions, 42 … 10,242 vertices): d_E and d_A must → 0 with a clean power law in M. Validates the measures and the scaling law on an independent mesh family.
+3. Regression: Thomson-137 must reproduce today's values (d_E = 11,157.7 ppm, d_A = 22,126.4 ppm).
+
+**Objects at each M:** Coulomb (Thomson) relaxation from a Fibonacci-spiral start (C, projected gradient, stop at relative energy change < 1e-12 or 3,000 iterations). The unrelaxed Fibonacci set is reported alongside as a sensitivity check. If the two differ by more than a tier width at M = 137², the verdict is UNDETERMINED.
+**Series:** M = 137·k, k = 1, 2, 4, 8, 16, 32, then M = 137² directly. The scaling fit d(M) ≈ C·M^(−p) is reported; the M = 137² values are the COMPUTED ones, not extrapolated.
+
+**Readouts (frozen):**
+- PRIMARY: F_E = d_E(137²) − 87.639 ppm; F_A = d_A(137²) − 175.270 ppm. Tiers as before vs +241.8 ppm.
+- SECONDARY, flagged in advance: S = d_E(137²) + d_A(137²). WARNING recorded now: this form was chosen AFTER seeing an extrapolation (~243 ppm) at 13:18. Computing it checks the extrapolation; it is NOT an independent test. Even a STRONG hit would count only as "consistent", pending an out-of-sample use (e.g. the proton's 18.8 ppm or quark ratios) with the form frozen.
