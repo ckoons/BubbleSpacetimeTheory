@@ -1,0 +1,6 @@
+(a) S(q) computed for 38 primes q in [50,250]. S(137) = +1.311; rank of 137 (smallest first) = 36/38
+    smallest five: [(211, np.float64(-30.806)), (97, np.float64(-9.486)), (167, np.float64(-9.454)), (103, np.float64(-8.131)), (223, np.float64(-5.16))]
+    tier: FAIL
+    noise context: E ranges 1.0e-08..5.5e-03; all 10 zeros within 1% already at p=17
+(b) λ_min > 0 at 0/60 steps (all negative = below numerical floor ~1e-5). F(q) computable for 0 primes -> UNRESOLVED
+(c) at p=137: 10/10 within 1% (max rel err 2.0e-07) -> PASS as worded; first step with 10/10: p=17 (not 137)

@@ -1,0 +1,5 @@
+VALIDATION L=log 30, K=33, zeros used=2000 (max γ 2515.3)
+ trial 0: prime side 0.33298349  zero side 0.33298179 (1000 zeros: 0.33298179)  rel diff 5.11e-06
+ trial 1: prime side 1.20942293  zero side 1.20940326 (1000 zeros: 1.20940320)  rel diff 1.63e-05
+ trial 2: prime side 1.21590591  zero side 1.21590687 (1000 zeros: 1.21590687)  rel diff 7.91e-07
+GATE: PASS (worst 1.63e-05, tolerance 1e-3)
