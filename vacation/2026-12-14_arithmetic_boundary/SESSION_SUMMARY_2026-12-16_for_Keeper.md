@@ -29,3 +29,9 @@ All tests pre-registered before computing unless marked. All commits local (not 
 - d/10 equipartition (3/10): K irreducible on p (10 real dims) ⇒ Schur ⇒ any 3-dim slice gets 3/10; equivalently max-entropy + additivity. Sketch: DERIV_sketch_d_over_10 (this session). Open links: spin as the K-invariant quadratic on p; identification of the 3 legs.
 - Extra symmetry 21 − 10 = 11 (5 conformal + 6 fifth-dimension) enters as broken symmetries whose breaking is mass (trace anomaly). Testable via the proton's trace-anomaly share.
 - Lift = iterated Frobenius (F₁₃₇ → F₁₃₇^k): needs a rule naming the power per dimension.
+
+## Evening addendum (18:13–18:45)
+- D3 (semi-local Weil, 137 cap): validated machinery; Connes–Consani replicated (primes ≤ 7 → first 10 zeros); quad-precision C version (weil_quad.c) recovers zero 1 to 1e-31. Tests (a),(b) UNDETERMINED: precision floor reached by p ≈ 29 (double and quad). Multi-precision run set aside.
+- **Decision (Casey 18:45): 137 is a FIELD LIMIT** — a ceiling on q (field size), not a cutoff on which primes enter ζ. ζ over ℚ has no field-size parameter, so a ζ-side 137 test is nearly uninformative when null. Arithmetic gives the exact MECHANISM at the field size (Gauss/Jacobi = Frobenius, count positivity, iterated lifts) for every prime of the right type; the CHOICE of 137 must come from the geometry (D_IV⁵), via the evidence ledger.
+- Function fields (curves over F_q) kept as an exact testbed for the mechanism (count form, lifts as iterations).
+- Paper draft: T5 prime side as a count of commitments (dictionary).
