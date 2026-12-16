@@ -1,17 +1,17 @@
 # Plan B paper — theorem section (DRAFT, 2026-12-16)
-*Follows DEF_Frobenius_Functional_Definition §§1–4. Everything in §§T1–T3 is standard mathematics restated in the functional's language; the novelty claimed is the reading, not the theorems. §T4 is a conjecture whose form is NOT yet agreed (Casey).*
+*Follows DEF_Frobenius_Functional_Definition Secs. 1–4. Everything in Secs. T1–T3 is standard mathematics restated in the functional's language; the novelty claimed is the reading, not the theorems. Sec. T4 is a conjecture whose form is NOT yet agreed (Casey).*
 
 ## Setting
-E an elliptic curve over F_q, q = p^k. π ∈ End(E) the q-power Frobenius; a = q + 1 − #E(F_q) its trace. The Frobenius functional (DEF §1) places, for each commitment of size q: the interior vertex (q⁰ = 1, the F₁ count), the inner vertex q^(−s), and the outer vertex s. Write α, ᾱ for the eigenvalues of π on the ℓ-adic Tate module: α + ᾱ = a, αᾱ = q.
+E an elliptic curve over F_q, q = p^k. π ∈ End(E) the q-power Frobenius; a = q + 1 − #E(F_q) its trace. The Frobenius functional (DEF Sec. 1) places, for each commitment of size q: the interior vertex (q⁰ = 1, the F₁ count), the inner vertex q^(−s), and the outer vertex s. Write α, ᾱ for the eigenvalues of π on the ℓ-adic Tate module: α + ᾱ = a, αᾱ = q.
 
 ## T1. Positivity places the inner/outer pair on the circle (Hasse 1936, in the functional's language)
 **Theorem.** The following are equivalent and true:
 (i) the degree form Q(m, n) = deg(m − nπ) = m² − a·mn + q·n² on the rank-2 lattice ℤ[π] is positive definite;
 (ii) |a| ≤ 2√q;
-(iii) |α| = |ᾱ| = √q, i.e. the inversion partner q/α (inner ↔ outer, DEF §3) equals ᾱ: the pair meets on the circle |z| = √q;
+(iii) |α| = |ᾱ| = √q, i.e. the inversion partner q/α (inner ↔ outer, DEF Sec. 3) equals ᾱ: the pair meets on the circle |z| = √q;
 (iv) the zeros of ζ_E(s) = Z_E(q^(−s)) lie on Re s = ½.
 *Proof sketch.* deg is a positive definite quadratic form on End(E) (deg φ = #ker φ for separable φ, ≥ 0, and = 0 only for φ = 0). Restricted to ℤ[π] it is Q; positive definiteness ⇔ discriminant a² − 4q ≤ 0 ⇔ (ii). (ii) ⇔ α, ᾱ complex conjugate with product q ⇔ (iii). Z_E(T) = (1 − aT + qT²)/((1 − T)(1 − qT)), so zeros satisfy q^(−s) ∈ {1/α, 1/ᾱ}, hence |q^(−s)| = q^(−½) ⇔ Re s = ½. ∎
-**Reading (S).** A count (#ker) cannot be negative; that single fact forces both partners of the inversion onto the seam. RH for E = "no evanescent mode" (DEF §4): a² > 4q would give real roots, one inside and one outside the circle, and a negative degree for some lattice point (worked case: a = 24, p = 137 gives deg(−12 + π) = −7).
+**Reading (S).** A count (#ker) cannot be negative; that single fact forces both partners of the inversion onto the seam. RH for E = "no evanescent mode" (DEF Sec. 4): a² > 4q would give real roots, one inside and one outside the circle, and a negative degree for some lattice point (worked case: a = 24, p = 137 gives deg(−12 + π) = −7).
 **Numerical calibration.** 172,768 curves y² = x³ + Ax + B, 31 primes 5 ≤ p ≤ 137: 0 violations, worst |a|/(2√p) = 0.995 (weil_step1_2.json).
 
 ## T2. Lifts are iterations of the same functional
@@ -26,7 +26,7 @@ Positivity at level 1 implies it at every level: |α^k| = q^(k/2).
 **Proposition.** Let p ≡ 1 (mod 4), χ₄ a quartic character of F_p^×, J = J(χ₄, χ₄) = Σ_x χ₄(x)χ₄(1 − x), and E: y² = x³ − x. Then |J|² = p, and with π_J the associate of J that is ≡ 1 mod (2 + 2i),
   a_p(E) = 2·Re(π_J),   equivalently   a_p(E) = −χ₄(−1)·2·Re J.
 **Check (this session, jacobi_frobenius_check2.py).** All 147 primes p ≡ 1 (mod 4), 5 ≤ p < 2000: |J|² = p in every case; the normalized relation holds in every case (68 with p ≡ 1 mod 8, 79 with p ≡ 5 mod 8). At p = 137: J = 11 + 4i, a = −22.
-**Reading (S, DEF §5.5).** The multiplicative circle μ₁₃₆ (the closed winding) is silent alone: Σχ = 0 for every nontrivial channel. Contact (the additive character) gives Gauss sums of magnitude exactly √137 in every channel; in the quarter-turn channel the exchange J is the Frobenius eigenvalue (up to the stated unit). So F₁ (μ_{p−1}) and the Frobenius functional are linked by an exact identity, not an analogy.
+**Reading (S, DEF Sec. 5.5).** The multiplicative circle μ₁₃₆ (the closed winding) is silent alone: Σχ = 0 for every nontrivial channel. Contact (the additive character) gives Gauss sums of magnitude exactly √137 in every channel; in the quarter-turn channel the exchange J is the Frobenius eigenvalue (up to the stated unit). So F₁ (μ_{p−1}) and the Frobenius functional are linked by an exact identity, not an analogy.
 **Honesty.** T3 holds for every p ≡ 1 mod 4. It explains the MECHANISM at the field size, not why the field size is 137.
 
 ## T4. Conjecture — positivity is a count (form chosen by Casey 2026-12-16 17:14)

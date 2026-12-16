@@ -2,7 +2,7 @@
 *09:59–18:56 CST. Files in vacation/2026-12-14_arithmetic_boundary/. All commits are LOCAL ONLY: push blocked (repo not attached to this session). Commits 9a7851ab … this file.*
 
 ## 1. Built today (files)
-- DEF_Frobenius_Functional_Definition_2026-12-15.md: definition section for the Plan B paper (§1–§5.4).
+- DEF_Frobenius_Functional_Definition_2026-12-15.md: definition section for the Plan B paper (Sec. 1–Sec. 5.4).
 - PREREG_gamma_lattice + RESULT_gamma_lattice (+ gamma_lattice.c).
 - EXACT_FORMULAS_TABLE (+ exact_formulas_table.py): exact BST mass formulas vs PDG/FLAG 2024.
 - EXPLORE_compaction_circle (post hoc throughout).
@@ -37,7 +37,7 @@
 - The down-type ladder 840 / 42 vs data: at mixed scales 42 is ~7% low and running widens it; the "closed" status needs a common-scale check.
 - Mass definition: exact lepton values sit between pole and running ratios (at 5.8% and 1.6% of the way); K1242's σ-scoring assumes pole masses.
 
-## 7. Casey's positions recorded today (see DEF §§1–5.4)
+## 7. Casey's positions recorded today (see DEF Secs. 1–5.4)
 Frobenius ↔ F₁ as shadows; the 137-fiber bundle; Born sorting; the confirmation light (phase + helicity complementary to the contact); failed windings = magnetic endpoints (KK monopole), radiate away; mass = resonant closed winding; gravity = boundary neutralising a commitment deficit; Regge interior (Casey's framing); the cycle (unfreeze → descent → freeze-out jams → information); big bang ≈ neutron decay; scale invariance; the scalar field at every dimension; Higgs = closed windings (Wilson line), F₁ as the phase algebra; hyperbolic circles = K, A, N.
 
 ## 8. Open items (priority)

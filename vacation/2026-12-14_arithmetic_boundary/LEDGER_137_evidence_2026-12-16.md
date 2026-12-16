@@ -5,11 +5,11 @@
 ## A. Geometry — where the number itself comes from
 | # | item | tier | source | note |
 |---|---|---|---|---|
-| A1 | N_max = N_c³·n_C + rank = 27·5 + 2 = 137 | value settled; mechanism SPLIT in corpus (Identified / Derived K962 / "closed" T2447 / OPEN) | CLAUDE.md; Boundary_Packing notes 2026-11-29 §1 | Keeper ruling needed on ONE status |
+| A1 | N_max = N_c³·n_C + rank = 27·5 + 2 = 137 | value settled; mechanism SPLIT in corpus (Identified / Derived K962 / "closed" T2447 / OPEN) | CLAUDE.md; Boundary_Packing notes 2026-11-29 Sec. 1 | Keeper ruling needed on ONE status |
 | A2 | 27 = dim H⁰(Q⁵, O(2)); 7 = g = dim H⁰(Q⁵, O(1)) | D (target-innocent) | Lyra F933 | Q⁵ = compact dual of D_IV⁵ |
 | A3 | ×n_C step: 27 modes in n_C = 5 copies (one per holomorphic tangent direction) | C (rigour open: mode space = H⁰(Q⁵,O(2)) ⊗ 𝔭) | Lyra F934 | the single open step between A2 and A1 |
 | A4 | 27 = dim Albert algebra = dim E₆ fundamental | D (fact) / S (relevance) | Keeper K635 | second reading of 27 |
-| A5 | "+ rank": the 2 of SO(5,2) (rank-2 flat = two polarizations) | S | evening summary 2026-12-14; DEF §4 | needs a derivation, not three readings |
+| A5 | "+ rank": the 2 of SO(5,2) (rank-2 flat = two polarizations) | S | evening summary 2026-12-14; DEF Sec. 4 | needs a derivation, not three readings |
 | A6 | degree n+2 = h⁰(Q^n, O(1)) | D | K1405 | grounds the n+2 used in the (failed) ladder |
 | A7 | Haldane sphere: 136 flux quanta → 137 states (N_φ + 1) | D (QH fact) / S (identification) | session 2026-12-15 | 136 = |F₁₃₇^×| |
 | A8 | 10 real dims of D_IV⁵ with K irreducible: any K-invariant quadratic gives a d-slice exactly d/10; SO(2) is essential (SO(5) alone: 3 invariant forms) | D (checked) | DERIV_sketch_d_over_10 | not about 137, but the same "the geometry fixes shares" logic |

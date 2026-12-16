@@ -1,5 +1,5 @@
 # EXPLORE: compaction to a point on a circle (Casey 12:39) — first attempt
-*Casey + Claude, 2026-12-15 12:39–12:45 CST. EXPLORATION, not pre-registered. The observation in §2 was noticed while designing, i.e. post hoc.*
+*Casey + Claude, 2026-12-15 12:39–12:45 CST. EXPLORATION, not pre-registered. The observation in Sec. 2 was noticed while designing, i.e. post hoc.*
 
 ## 1. Casey's idea
 "As each dimension is transitioned, we can 'compact' the missing dimension to a point, on a circle." Casey said "try" without fixing (i) which dimension compacts at which generation or (ii) whether every circle is the 137-position fiber. Claude chose the simplest reading and records it here: one circle, the 137-position fiber; the leading discrete-vs-continuum correction of a quantity carried on that circle.
@@ -27,7 +27,7 @@ Apply radius ×(1 + δ) [or ÷(1 − δ)] and phase +δ to the exact values, the
 - It does NOT reproduce the masses at their precision. Mass ratios are very sensitive to the circle parameters, so a 1–2% mismatch in δ leaves ~10⁻⁴ residuals. The four variants (ζ(2)/137² vs ζ(2)α²; r(1+δ) vs r/(1−δ)) differ by < 1 ppm, so the choice is not the issue.
 
 ## 4. Honest status
-- Post hoc: the match in §2 was seen before any rule was frozen. One natural expression of the right size (~10⁻⁴) out of many candidates (α², α²·π²/6, 1/N², …) is weak evidence; Plan D4's look-elsewhere count applies.
+- Post hoc: the match in Sec. 2 was seen before any rule was frozen. One natural expression of the right size (~10⁻⁴) out of many candidates (α², α²·π²/6, 1/N², …) is weak evidence; Plan D4's look-elsewhere count applies.
 - What is suggestive: one parameter-free factor accounts for BOTH circle offsets to ~1%, with the right signs, and it is exactly the leading term of Casey's mechanism (a discrete circle of 137 positions vs the continuum).
 - What fails: precision. If the mechanism is right, δ needs its next-order terms (the full Casimir / Euler–Maclaurin sum on the 137-ring, and which dimensions compact where), and those must be derived, not fitted. Two numbers fitted with a second free coefficient would prove nothing.
 - Proton: the 18.8 ppm in 6π⁵ is 0.21 × δ; no reading attempted.

@@ -14,12 +14,12 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 | outer | the external (outer) surface of the Shilov boundary, at the particle's contact | s (complex) | q = −1 (Casey 10:08) |
 
 - Evaluation: the triangle gives n^(−s); summed over the log it gives ζ(s) (D, with the π/Γ completion required at the outer side: truncated sums have zeros off the line, Turán/Montgomery).
-- The inner boundary (the 137 cutoff, SPEC v2 §1) is the **ceiling on q**, not the value of q. Each commitment carries its own q. (Dec 9 §9.1: 137 cannot be an F₁ point count; it belongs on the q side as a field size.)
+- The inner boundary (the 137 cutoff, SPEC v2 Sec. 1) is the **ceiling on q**, not the value of q. Each commitment carries its own q. (Dec 9 Sec. 9.1: 137 cannot be an F₁ point count; it belongs on the q side as a field size.)
 
 ## 2. The bundle: 137 interior S¹ fibers (Casey 10:11)
 - The S¹ of the triangle is an **interior fiber**, not the S¹ factor of the Shilov boundary. All 137 fibers of the bundle map to the modes of committed information.
-- Corpus has three phrasings of the 137: positions on one fiber (Dec 9 §11, F₁₃₇ = μ₁₃₆ ∪ {0}); ≤137 circuits per fiber mode (Casimir note, Haldane cap); 137 fibers = 137 modes (today).
-- (D) On ℤ/137 the discrete Fourier transform has exactly 137 modes; positions and modes are conjugate, with |supp f| + |supp f̂| ≥ 138 (Tao 2005; Dec 9 §10). So "137 positions on a fiber" and "137 modes, one per fiber" are one ℤ/137 read on the two sides of the transform (S, as identification).
+- Corpus has three phrasings of the 137: positions on one fiber (Dec 9 Sec. 11, F₁₃₇ = μ₁₃₆ ∪ {0}); ≤137 circuits per fiber mode (Casimir note, Haldane cap); 137 fibers = 137 modes (today).
+- (D) On ℤ/137 the discrete Fourier transform has exactly 137 modes; positions and modes are conjugate, with |supp f| + |supp f̂| ≥ 138 (Tao 2005; Dec 9 Sec. 10). So "137 positions on a fiber" and "137 modes, one per fiber" are one ℤ/137 read on the two sides of the transform (S, as identification).
 - **OPEN (Casey to rule):** one mode per fiber, or every fiber carrying all modes with the Haldane cap limiting occupancy?
 
 ## 3. The Shilov boundary's two surfaces and the ℤ₂ split (Casey 10:08, 10:14)
@@ -37,7 +37,7 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 - **Evanescent** iff a² > 4p: real roots, one growing, one decaying.
 - (a² = 4p cannot occur for prime p and integer a.)
 - **Hasse |a| ≤ 2√p is the cutoff condition: RH for the curve ⇔ every mode propagates.**
-- Worked case (SPEC v2 §14): a = 24 at p = 137 would give real roots 14.65 and 9.35 (an evanescent pair), exactly where deg(−12 + π) = −7 is a negative count. Calibration run: 172,768 curves, 31 primes ≤ 137, zero evanescent modes.
+- Worked case (SPEC v2 Sec. 14): a = 24 at p = 137 would give real roots 14.65 and 9.35 (an evanescent pair), exactly where deg(−12 + π) = −7 is a negative count. Calibration run: 172,768 curves, 31 primes ≤ 137, zero evanescent modes.
 
 **(S) The tuning.** The two Euclidean/Lorentzian dimensions tune one fiber of the interior bundle so that it commits the information permanently: "it's waveguide physics" (Casey).
 - The tuning 2 is read as the **2 of SO(5,2)**: the negative signature = the rank-2 flat = the TE₁₁ degenerate pair (two circular polarizations), the 2 in 137 = 135 + 2 (evening summary, 2026-12-14). One 2, three views.
@@ -51,7 +51,7 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 - **ordinary:** θ/π is irrational; α/ᾱ is never a root of unity (p splits into distinct primes in ℚ(α), so α and ᾱ can have no equal powers). The mode never returns to itself: **propagating**.
 - **supersingular (a = 0):** θ = 90°, α⁴ = p², real. The mode returns to itself every four steps: **resonant**.
 - **a² > 4p:** forbidden by Hasse: **evanescent**.
-- At 137 (SPEC v2 §14): y² = x³ + B over F₁₃₇ is supersingular, α = i√137 at exactly 90°, the pure i-rotation: a resonant mode at the boundary field. Caveat: every p ≡ 2 mod 3 has this; it does not single out 137.
+- At 137 (SPEC v2 Sec. 14): y² = x³ + B over F₁₃₇ is supersingular, α = i√137 at exactly 90°, the pure i-rotation: a resonant mode at the boundary field. Caveat: every p ≡ 2 mod 3 has this; it does not single out 137.
 - Waveguide counterpart (D): a guide tapering to a closed tip reflects each mode at its cutoff radius, so the taper becomes a resonant cavity; modes coupled to a radiating continuum that still do not radiate are "bound states in the continuum" (von Neumann–Wigner 1929; standard in photonics).
 
 **(S) The three outcomes of a write (Casey 10:57 question; resolved with corpus):**
@@ -86,7 +86,7 @@ Corpus read first: SPEC_v2 (Secs. 4, 7, 12, 14), SESSION_SUMMARY_2026-12-14_even
 3. The boundary responds to cancel the deficit → added curvature local to the standing wave (Sakharov anchor, Sec. 4.1).
 4. Other standing waves move along that curvature (redshift gradient, Sec. 4.1); matter stays stuck (held by resonance).
 - **Not circular:** each step uses only earlier inputs; steps 3–4 feed back into step 2 as matter moves. It is a closed-loop (feedback) system, the same coupling as GR ("matter tells spacetime how to curve; spacetime tells matter how to move").
-- **(S) One source for matter and dark matter:** the source is a commitment DEFICIT. Corpus (Casey, Nov 2026): "only the unwritten has attractive energy"; "uncommitted regions also gravitate"; dark matter = uncommitted regions (committed:uncommitted 1:5.33). Matter makes a deficit by holding a resonance; dark matter IS deficit. Same sign → gravity only attracts. Cf. SPEC v2 §13: "less, not negative".
+- **(S) One source for matter and dark matter:** the source is a commitment DEFICIT. Corpus (Casey, Nov 2026): "only the unwritten has attractive energy"; "uncommitted regions also gravitate"; dark matter = uncommitted regions (committed:uncommitted 1:5.33). Matter makes a deficit by holding a resonance; dark matter IS deficit. Same sign → gravity only attracts. Cf. SPEC v2 Sec. 13: "less, not negative".
 - **Test (pre-register before computing):** a Poisson-type boundary response gives Newtonian gravity only. "Obeys GR" needs the spatial-curvature part too: light bending 1.75″ at the solar limb (Newtonian 0.87″, factor 2) and Mercury's perihelion advance (~43″/century; note the registry's Mercury 42″ integer entry was ruled incorrect). PASS = the boundary's neutralizing response gives the factor 2; otherwise it is Newton only.
 
 ### 4.3 FROZEN (Casey 11:13–11:27): PPN γ test, step 1 — the response model
@@ -145,7 +145,7 @@ Builds on the Dec 8 pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercur
   - (S) The thin return wire carries only this phase (consistent with the 2026-12-14 circuit: "phase or a completion signal").
 - **Success/fail in the polarization** (Casey has long suspected this): "success probably adds up to a 1 and failure is below/not 1."
   - (D) Sec. 5's power fractions over the eligible modes sum to exactly 1 for a lossless (unitary) guide; any leak to evanescent modes or loss makes the sum < 1.
-  - (S) **Success = closure:** the fractions sum to 1 (amplitude closure), together with the winding phase condition forward + geometric + reflection = 2πn (phase closure, 2026-12-14). **Failure = deficit:** sum < 1, the write does not close (cf. horn closing before completion = a jam). Compare SPEC v2 §13: Casimir as "LESS energy, not negative".
+  - (S) **Success = closure:** the fractions sum to 1 (amplitude closure), together with the winding phase condition forward + geometric + reflection = 2πn (phase closure, 2026-12-14). **Failure = deficit:** sum < 1, the write does not close (cf. horn closing before completion = a jam). Compare SPEC v2 Sec. 13: Casimir as "LESS energy, not negative".
   - (S) The two circular polarizations (the TE₁₁ pair, the 2 in 137 = 135 + 2) carry the result.
   - **Complementarity (Casey 10:33):** the light's polarization is not an absolute handedness; it maps *complementarily* to the polarity of the outer contact (the S⁴ orientation x or −x where the particle latched). Success = the light carries the opposite sense, the two cancel, "the circuit completes its cycle, so release."
   - (D anchor) Angular-momentum conservation in emission: a σ⁺/σ⁻ photon carries exactly the angular momentum balancing the emitter's change (Δm = ±1). Complementary polarization = the selection rule; closure = the conservation sum coming out exact.
@@ -176,7 +176,7 @@ Builds on the Dec 8 pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercur
 ### 5.3 Tiling, defects, Regge interior, and the cycle (Casey 11:52–12:19; S unless marked)
 **Tiling (11:52):** "the surface is tiled but matter/standing waves distort." Light forces small distortions/commitments too (11:54).
 - (D anchors) Regge calculus (1961): GR on a tiling, with flat cells and curvature only as deficit angles at the hinges; Einstein's equations in the continuum limit. **The Regge framing is Casey's** (11:54). Seung–Nelson (1988): defects buckle a tiled sheet (5-fold = cone, 7-fold = saddle, 5–7 pair = dislocation, which buckles beyond a size and makes ripples).
-- (S) Light = 5–7 dislocations: small, net zero curvature, mobile (dislocations glide). Matter = disclinations: real curvature (±60°), essentially immobile ("remains stuck"). Consistent with SPEC v2 §7: curvature only between flats (holonomy).
+- (S) Light = 5–7 dislocations: small, net zero curvature, mobile (dislocations glide). Matter = disclinations: real curvature (±60°), essentially immobile ("remains stuck"). Consistent with SPEC v2 Sec. 7: curvature only between flats (holonomy).
 - (D) Gauss–Bonnet: a hexagon-tiled sphere needs exactly 12 pentagons (the Thomson 12-defect picture); on the torus substrate the total curvature is 0, so defects balance (5s with 7s).
 - FLAG: BST's consecutive n_C = 5, C₂ = 6, g = 7 = a hexagonal tiling's 6 ± 1. Every hexagonal tiling has these. Casey (11:59): not numerology if the exterior tiling is the Frobenius-functional image of the interior packing. Status: becomes evidence only if the computed map predicts something generic tilings do not (allowed defect types only 5 and 7, abundances, pairing). Plan D4 look-elsewhere applies until then.
 - (D) Caution: a 2D cone does not attract (2+1 gravity: constant deflection, no 1/b). The 1/b must come from the projection into 3D.
@@ -213,7 +213,7 @@ Builds on the Dec 8 pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercur
 **Is there a Higgs value per dimension? (Casey's question 18:19; Claude's answer)**
 - (D) The SM has ONE Higgs VEV (v = 246 GeV) but several vacuum condensates, each setting one regime's scale: the Higgs condensate (electroweak, ~10² GeV), the gluon condensate / bag constant (confinement, B^(1/4) ~ 0.15–0.25 GeV), and the quark condensate (chiral symmetry breaking, ~(0.25 GeV)³). In effect, one scalar scale per regime.
 - (D) In compactification theories each compactified dimension leaves a modulus (radion/dilaton) whose value sets that dimension's scale. A scalar value per dimension is standard there; "moduli stabilisation" (what fixes each value) is the hard, open problem.
-- (S) BST reading: a scalar value per dimensional transition, each fixed by geometry at its jam (freeze-outs are jams, §5.3); the Higgs and the bag constant are two of them (corpus: "the Higgs and gluon fields are the seas of projection potential"). Not shown: which regime belongs to which transition, and the values themselves. A test must predict the RATIOS of these scales from D_IV⁵ before comparing (v : B^(1/4) : …).
+- (S) BST reading: a scalar value per dimensional transition, each fixed by geometry at its jam (freeze-outs are jams, Sec. 5.3); the Higgs and the bag constant are two of them (corpus: "the Higgs and gluon fields are the seas of projection potential"). Not shown: which regime belongs to which transition, and the values themselves. A test must predict the RATIOS of these scales from D_IV⁵ before comparing (v : B^(1/4) : …).
 
 **Sampling between dimensions (Casey 18:12).** "At every dimension there is a boundary, and as a 'pole' aligns between two dimensions its lower-dimensional information is leaked/shared, and that sample keeps the books balanced."
 - (D anchors) Sampling theory: a band-limited signal (the 137 cap) sampled at the alignment instants loses nothing (Parseval keeps the books); misaligned sampling aliases (cf. the corpus's approved aliasing / wrong-direction-running test). Anomaly inflow (Callan–Harvey 1985): what a lower-dimensional boundary appears to lose is supplied exactly by current from the higher-dimensional bulk (quantum Hall edge).
@@ -250,7 +250,7 @@ Builds on the Dec 8 pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercur
 **(D) The tension has an exact measure (computed, p = 137, generator 3):**
 - Gauss sums g(χ) = Σ_x χ(x) e^{2πix/137} (χ a multiplicative character on μ₁₃₆, e^{2πix/137} an additive character on the 137 states): |g(χ)| = √137 = 11.7047 for the orders 2, 4 and 8 checked (theorem: for every nontrivial χ). The 136-circle and the 137 states overlap with the SAME magnitude √137 in every channel.
 - The quartic character exists because 4 | 136 (the lift's i). Its Jacobi sum J(χ₄, χ₄) = 11 + 4i, |J|² = 137.
-- Frobenius of the CM-by-i curve y² = x³ − x over F₁₃₇: #E = 160, trace a = −22, eigenvalues α = −11 ± 4i = −J: on the Frobenius circle |α| = √137 (SPEC v2 §14's α = −11 + 4i; 137 = 11² + 4²).
+- Frobenius of the CM-by-i curve y² = x³ − x over F₁₃₇: #E = 160, trace a = −22, eigenvalues α = −11 ± 4i = −J: on the Frobenius circle |α| = √137 (SPEC v2 Sec. 14's α = −11 + 4i; 137 = 11² + 4²).
 - Standard theorem behind this: Weil (1949), Frobenius eigenvalues of Fermat/CM curves are Jacobi sums.
 **(S) What it says about Casey's first question (2026-12-15 09:59, "does the F₁ algebra relate to the Frobenius functional?"):** F₁ is the multiplicative root-of-unity circle μ₁₃₆ (where the lift's i lives); the additive structure carries the 137 states and the contact; their mismatch is measured EXACTLY by Gauss/Jacobi sums, and those sums ARE the Frobenius eigenvalues, on the circle of radius √137. The F₁ algebra and the Frobenius functional are linked by the Gauss sum. The "uncovered tension" Casey calls mass has a canonical size, √137, and (for the quartic/i channel) a canonical phase, arg(11 + 4i) = 19.98°. Phase-angle reading: NOT claimed.
 15. **Lepton flow / quark stage (Casey 2026-12-16 10:42–10:44; interpretation, nothing derived).** Leptons commit to BOTH boundaries: inner (commitment circle) and outer (Shilov) — full realization; "the flow is the real process." Reconciles K880: the three Korányi–Wolf strata (e bulk origin, μ rank-1 edge, τ Shilov) are stages of one flow, not three fixed locations. Quarks are held at the inner boundary: they carry that stage of the transfer and cannot complete the flow alone; only color-neutral combinations close the circuit (confinement = incomplete flow, cf. unclosed winding, Sec. 5.2). Consistent with the corpus split: clean boundary-read lepton masses vs bulk-contaminated quark masses. Needed to be testable: a per-stratum flow quantity (time or path length) that yields μ/e and τ/e from a rule frozen in advance.

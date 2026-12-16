@@ -39,7 +39,7 @@ Casey 18:56: "I suspect the latter: the two directions multiplied by i."
 ## AMENDMENT H2 (19:16, still before any computation)
 Casey 19:14: "The lifts always rotate in the same direction, hence i. And yes, on the 'way back' −i. It's convention really."
 - PRIMARY twist: α = π/2 on a one-way traversal (i outward, −i on the return, i.e. the conjugate). This is the standard twisted boundary condition for a complex field (field picks up e^{iα}, its conjugate e^{−iα}). The labelling of +i vs −i is convention; the conjugate-on-return choice is physics: a round trip carries i·(−i) = +1, no net flip.
-- Consequence: the Shilov ℤ₂ (−1) is NOT produced by the circle's twist. It stays where DEF §3 put it: fiber half-turn plus the S⁴ antipode at the external contact. Chirality: all lifts rotating the same way = a fixed handedness.
+- Consequence: the Shilov ℤ₂ (−1) is NOT produced by the circle's twist. It stays where DEF Sec. 3 put it: fiber half-turn plus the S⁴ antipode at the external contact. Chirality: all lifts rotating the same way = a fixed handedness.
 - Cells now: PRIMARY α = π/2; SECONDARY α = π (the −1 flip); the earlier "i both ways" (net −1) is dropped as superseded. Look-elsewhere count unchanged (2 twists × 4 geometry cells).
 
 ## Casey 19:14 (recorded for the Stage 2 design)

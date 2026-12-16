@@ -19,7 +19,7 @@ All tests pre-registered before computing unless marked. All commits local (not 
 - **Higgs → ℓℓ with BST masses:** pass, non-discriminating (stated before computing).
 - **Octet spin ratios (relativistic legs, MIT bag factors, untuned):** Σ/N 0.935 (+0.1σ), Ξ/N 1.26 (−1.1σ) vs lattice 0.92±0.13, 1.61±0.33. Consistent picture: information baseline 3/10 + kinematic ratios. Ratios cannot test the baseline.
 
-## C. Interpretation recorded (DEF §7 items 15–17; nothing derived)
+## C. Interpretation recorded (DEF Sec. 7 items 15–17; nothing derived)
 - 15: leptons commit to both boundaries (full flow); KW strata e/μ/τ = stages of one flow (reconciles K880); quarks = inner-stage carriers (confinement = incomplete flow).
 - 16: spin = lift coefficient; quantized exactly at the 2D→3D lift (π₁(SO(2)) = ℤ vs π₁(SO(n≥3)) = ℤ₂); ΔΣ = 3/10 read as 3 legs / 10 real directions. Guard: F808 — do not equate spin-½ with the Shilov ℤ₂.
 - 17: a point = 2 radii + 8 orientation (generic stabilizer SO(3)); 2D 1×4 = Hopf (phase × Bloch direction); no preferred frame ⇒ Noether.

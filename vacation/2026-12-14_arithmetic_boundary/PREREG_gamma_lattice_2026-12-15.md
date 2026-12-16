@@ -1,6 +1,6 @@
-# PREREG: PPN γ from a commitment-hole lattice (H-γ, DEF §4.3)
+# PREREG: PPN γ from a commitment-hole lattice (H-γ, DEF Sec. 4.3)
 *Casey + Claude, 2026-12-15 11:13–11:39 CST. Written BEFORE any code. Rules below are frozen; the run may not change them.*
-*Parent: DEF_Frobenius_Functional_Definition_2026-12-15.md §4.3; Dec 8 PPN pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercury_42_and_deflection_7_4_preregister_PPN_gamma_beta.md).*
+*Parent: DEF_Frobenius_Functional_Definition_2026-12-15.md Sec. 4.3; Dec 8 PPN pre-registration (notes/Claude_iPad_2026-12-08_retire_Mercury_42_and_deflection_7_4_preregister_PPN_gamma_beta.md).*
 
 ## Casey's rules (verbatim, 11:31–11:39)
 - "The clock is probably the energy transfer time of a commitment, and sliding past matter is felt by the particle."
@@ -10,7 +10,7 @@
 
 ## Model (frozen)
 1. **Surface.** A 2D lattice of holes around a central mass. Outside the mass there are no occupied holes; the boundary carries ripples (height field h) grown to supply the deficit's area.
-2. **Deficit → area, one-to-one.** Mean-square ripple tilt ⟨|∇h|²⟩ is set so the excess area ⟨|∇h|²⟩/2 equals the area deficit 2ε(r), with ε(r) = GM/(rc²) the Newtonian (projected, Kepler-fixed) clock value. ("Each deficit needs a corresponding area"; native area deficit 2ε, √-projection to ε: DEF §4.3.)
+2. **Deficit → area, one-to-one.** Mean-square ripple tilt ⟨|∇h|²⟩ is set so the excess area ⟨|∇h|²⟩/2 equals the area deficit 2ε(r), with ε(r) = GM/(rc²) the Newtonian (projected, Kepler-fixed) clock value. ("Each deficit needs a corresponding area"; native area deficit 2ε, √-projection to ε: DEF Sec. 4.3.)
 3. **Propagation.** A test particle (light) hops hole to hole along the surface; one hop = one commitment transfer time τ₀ (fixed).
 4. **Reorientation (the clock half).** Each hop adds a reorientation delay depending on the tilt difference Δθ between successive holes (curvature, not slope). Laws, ALL run, none selected afterwards:
    - R2: delay = c₂·(Δθ)² (rotational-energy-like)
@@ -42,11 +42,11 @@ PASS on size = γ within the lattice's numerical error of 1 (error bar from latt
 - β (perihelion) is out of scope here.
 
 ## Owed before banking (not before running)
-- BST derivation that the deficit is natively an area quantity with √-projection (k = 2; DEF §4.3, open item 13).
+- BST derivation that the deficit is natively an area quantity with √-projection (k = 2; DEF Sec. 4.3, open item 13).
 
 ## AMENDMENT A1 (11:45 CST, before any code was written or run)
 **Method (local / adiabatic).** Ripple wavelength λ ≪ impact parameter b, so the delay per unit length at radius r depends only on the local ripple amplitude. Measure the per-unit-length rates on HOMOGENEOUS ripple fields at several amplitudes, then integrate along the ray for the deflection. Avoids the realization noise of a full-field simulation, which would swamp a dT/db difference.
-- Ripple field: isotropic random superposition of J = 48 plane waves of one wavelength λ = 16 cells; mean-square slope s² = ⟨|∇h|²⟩ = 4ε (excess area s²/2 = 2ε, §Model 2).
+- Ripple field: isotropic random superposition of J = 48 plane waves of one wavelength λ = 16 cells; mean-square slope s² = ⟨|∇h|²⟩ = 4ε (excess area s²/2 = 2ε, Sec. Model 2).
 - Fastest path: forward-only dynamic programming over a 23-direction stencil (|dx|,|dy| ≤ 4, coprime), path length 4096 cells (256 λ), transverse band 128 cells. Edge cost = surface length integrated in quarter-cell sub-steps, plus the rule's reorientation delay.
 - Reorientation: holes at spacing ℓ along the path; Δθ = angle between surface normals at successive holes. Coefficients fixed by geometry, in units of the hop transfer time ℓ/c:
   - R2: delay per hop = ℓ·Δθ²/2 (projection loss 1/cos Δθ − 1 ≈ Δθ²/2)

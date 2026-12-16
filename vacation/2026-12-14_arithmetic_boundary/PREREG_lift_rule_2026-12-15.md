@@ -4,7 +4,7 @@
 ## Casey's rule
 "Assume scale invariance; the dimensional lift brings in new overtones/overshoot." The electron is 2D (Casey); the muon and tau already sit on the boundary (corpus T2517: μ at ν = 3/2, τ at ν = 0).
 
-## Target (from EXPLORE_compaction_circle §6, post hoc)
+## Target (from EXPLORE_compaction_circle Sec. 6, post hoc)
 After the circle step (δ = ζ(2)/137² on the Koide radius and phase), the muon and tau remainders are +241.8 and +251.0 ppm: equal within the tau error. Read as one electron-only lift factor F. Target **F = +241.8 ppm** (fixed by the muon). Checks: m_τ/m_e (1σ = 51 ppm) and m_τ/m_μ (electron-independent).
 Caveat recorded: the circle step itself was chosen post hoc.
 
