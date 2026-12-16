@@ -1,0 +1,25 @@
+size 2: 136 distinct values
+size 3: 3085 distinct values
+size 4: 81265 distinct values
+
+m_p/m_e: BST 6pi^5 = 1836.1181, measured 1836.152673, tol 1.882e-05
+  size<=3: N_hit(other)=0, N_window=164, E(chance)=0.00445
+  size<=4: N_hit(other)=0, N_window=4442, E(chance)=0.121
+
+sin2thetaW: BST 3/13 = 0.23076923, measured 0.23129, tol 2.252e-03
+  size<=4: N_hit(other)=10, N_window=3149, E(chance)=10.2, examples [0.230992, 0.23133218, 0.23139012, 0.23141892, 0.23148148, 0.23148577]
+  size<=5: N_hit(other)=210, examples [0.23077662, 0.23077746, 0.2307808, 0.23079597, 0.23080852, 0.23081089]
+
+m_H/m_W: BST (pi/2)(1-1/137) = 1.5593307, measured 1.557810704, tol 9.757e-04
+  size<=4: N_hit(other)=3, N_window=7983, E(chance)=11.2, examples [1.55681818, 1.55751919, 1.55862134]
+  size<=5: N_hit(other)=204, examples [1.55630357, 1.55632087, 1.55633803, 1.55633807, 1.55633816, 1.55639303]
+
+m_s/m_d: BST 20 = 20, measured 19.944, tol 2.808e-03
+  size<=4: N_hit(other)=21, N_window=6327, E(chance)=25.6, examples [19.88973846, 19.89436789, 19.89675347, 19.9047619, 19.90985932, 19.92477796]
+  size<=5: N_hit(other)=685, examples [19.8880597, 19.88874648, 19.88888889, 19.88895879, 19.88902439, 19.88921283]
+
+mu/e: window [206.536,207.000] width 0.464; integers in window: [207]
+
+tau/e: window [3475.731,3479.000] width 3.269; integers in window: [3476, 3477, 3478]
+
+m_p/m_e size==5 hits (other): 9; closest: [np.float64(1836.1546050620534), np.float64(1836.1619043321266), np.float64(1836.1410400449263), np.float64(1836.1400065219073), np.float64(1836.1692036021993)]
