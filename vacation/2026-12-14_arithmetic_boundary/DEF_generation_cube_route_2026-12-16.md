@@ -18,3 +18,10 @@ A rule for the shadow transform from the definition above, written before compar
 **Data (PDG 2024 global fit; NOT blind — these values were known to me before the rule):** |V_ub|/(|V_us||V_cb|) = 0.397, |V_td|/(|V_cd||V_ts|) = 0.928; unitarity-triangle apex (ρ̄, η̄) = (0.159, 0.352): CP violation is large and certain. A real exponentiated ladder gives both ratios = ½ and η̄ = 0; a single-path discrete ladder gives 1 and η̄ = 0.
 **Requirement:** the ladder must contain a DIRECT 1 → 3 channel (the second iterate Frob² taken in one step, interfering with two single steps), with a loop phase arg(direct) − arg(step₁·step₂) ≠ 0. That loop phase is what CP violation measures. Corpus target for the same quantity: γ_CKM = arctan √n_C = 65.9° (T321, const_021).
 **OPEN SLOT (Casey):** why the direct second iterate carries a different phase from two single iterates (for one Frobenius, α² = α·α, so the loop phase is zero unless the direct path uses a different eigenvalue, e.g. ᾱ, or a different level).
+
+## Casey 19:14–19:18: faces and fields
+- The third 3 = the cube's faces, one per lift: 2→3, 3→4, 4→5 (27 = 3 faces × 3×3, the E₆ / Albert "three 3×3 blocks" structure, K635).
+- Loop phase (exact, for iterated lifts): (k_direct − k_step1 − k_step2)·θ; zero whenever the iterates add.
+- Casey: each face uses its OWN field (option 2, "not certain").
+- OPEN SLOTS before any test: (1) the field (and curve) for each face, from the geometry; (2) which face carries bulk→edge, edge→Shilov, and the direct bulk→Shilov lift. Measured CKM angles are known to Claude, so Claude proposes no candidates.
+- Look-elsewhere warning: 3 fields × curve choices × step assignments is many trials; a single CP-angle match from free choices carries little weight. Weight requires the fields to be FORCED by the geometry.
