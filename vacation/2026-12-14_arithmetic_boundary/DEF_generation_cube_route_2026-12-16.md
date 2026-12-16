@@ -12,3 +12,9 @@
 - The cube route makes ×5 natural but must derive its own 27 (why each spatial leg carries the full strata ladder).
 ## What a test needs
 A rule for the shadow transform from the definition above, written before comparison, then a measured target: the generation-mixing matrices (CKM, PMNS) are 3 × 3 transforms between generations. Must agree with the corpus's derived mixing ORDER (the 1–3 corner one power below the 2–3; PRESENTATION_STATE_BLOCK).
+
+## Casey 19:12–19:13: the shadow transform is the ladder of lifts = the iterations of Frobenius (per leg, 3 × 3)
+**Exact consequence (D, rephasing theorem; standard):** if the stratum transform is generated only by nearest-neighbour lifts (bulk → edge, edge → Shilov), whatever their weights and phases (including Frobenius phases e^{iθ}), all phases are removable by rephasing the three states (two entries, two independent relative phases), so the mixing matrix can be made REAL: no CP violation (η̄ = 0, J = 0).
+**Data (PDG 2024 global fit; NOT blind — these values were known to me before the rule):** |V_ub|/(|V_us||V_cb|) = 0.397, |V_td|/(|V_cd||V_ts|) = 0.928; unitarity-triangle apex (ρ̄, η̄) = (0.159, 0.352): CP violation is large and certain. A real exponentiated ladder gives both ratios = ½ and η̄ = 0; a single-path discrete ladder gives 1 and η̄ = 0.
+**Requirement:** the ladder must contain a DIRECT 1 → 3 channel (the second iterate Frob² taken in one step, interfering with two single steps), with a loop phase arg(direct) − arg(step₁·step₂) ≠ 0. That loop phase is what CP violation measures. Corpus target for the same quantity: γ_CKM = arctan √n_C = 65.9° (T321, const_021).
+**OPEN SLOT (Casey):** why the direct second iterate carries a different phase from two single iterates (for one Frobenius, α² = α·α, so the loop phase is zero unless the direct path uses a different eigenvalue, e.g. ᾱ, or a different level).
