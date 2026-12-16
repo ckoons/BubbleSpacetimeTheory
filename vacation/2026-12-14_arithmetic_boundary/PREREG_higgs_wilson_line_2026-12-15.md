@@ -76,3 +76,14 @@ Casey 09:47: "Bergman for physicists. 137 if that fails, or both. Look at the co
 - **Stage 2 target (corpus, pre-existing):** Route B, m_H/m_W = (π/2)(1 − α) = 1.5593 (measured 125.20/80.37 = 1.5578). The sharpened test: does the quarter-twist warped potential give m_H/m_W = π/2 at LEADING order (1.5708), with (1 − α) as a boundary correction? Tiers unchanged (vs both 1.5708 at leading order and 1.5578 measured). Route A (λ = 1/√60, m_H = 125.11 GeV) is recorded for cross-checking.
 - **Bookkeeping:** Route B's source label "T231" clashes with the registry (T231 = Larmor precession); flagged for Keeper.
 - **Implementation:** deconstructed warped chain (discrete composite-Higgs type), validated against a published MCHM/4DCHM result BEFORE any cell is run.
+
+## AMENDMENT H7 (2026-12-16 10:03, before computing): Gauss-sum (Vernier) frustration
+Casey 09:54/09:59: "The tension between windings 136 and full contact; uncovered, it's mass, with the boundary pinch a complete circuit." "This is better by far. The Frobenius is implicit." (Earlier freezes may still be tested.)
+Correction recorded: the Gauss-sum structure holds for EVERY prime p (|g| = √p; F_p = μ_{p−1} ∪ {0}); it proves the p − 1 / p relationship is necessary and exact, NOT that p = 137.
+
+**Construction (S: modelling choice, stated before running):**
+- Gauge windings live on the multiplicative circle μ₁₃₆; channel j = the multiplicative character χ_j (χ_j(3^k) = e^{2πijk/136}); the Wilson phase θ shifts channel j: lattice mass m_j(θ) = 2|sin(π(j + θ/2π)/136)|; bosonic, weight 6.
+- Matter windings live on the 137 additive states (including the contact 0). Re-expressed in the gauge's multiplicative channels via the exact identity e^{2πix/p} = (1/(p−1)) Σ_χ g(χ̄) χ(x), so channel j carries weight |g_j|²/136² (Parseval: Σ_j |g_j|² = 1 + 135·137 = 136²) and an intrinsic phase φ_j = arg g(χ̄_j). That phase acts as the channel's preferred offset (the Vernier frustration): m_j(θ) = 2|sin(π(j + (θ + φ_j + π)/2π)/136)| (the +π is the fermion half-turn, as in H4). Fermionic, total weight 8·N_f.
+- Potential: V(θ) = Σ_species s·Σ_j w_j F(m_j), with F(m) = m⁴(ln m² − 3/2), as in Stage 1a.
+**Stage 1b (flat, quick):** N_f = 3 (PRIMARY), 12. CONTROL: set every φ_j = 0; this must reproduce Stage 1a (θ_min = 0, unbroken).
+**Readout:** θ_min (scan of 4096 points on [0, 2π)); whether nontrivial. Then, only if nontrivial: the warped SO(5) × SO(2) build (H5/H6) and Stage 2 against Route B (π/2)(1 − α).
