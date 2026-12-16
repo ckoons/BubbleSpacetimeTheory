@@ -68,3 +68,11 @@ Casey 09:38–09:43: "Yes [SO(5) × SO(2)] … separate tests. Does matter have 
 - **Matter thickness, untuned canonical values:** TEST 1 (leptons only): c = +½ (flat, conformal profile). TEST 2 (top-like, separate): c = −½ (boundary-hugging, "covers the contact"). Matter in the SO(5) fundamental (5); the 10 as a recorded alternative, not run unless frozen.
 - **Energy dependence** (insulation fails at high energy; top contracts, GR-like): recorded as a Stage 3 idea, c(E); NOT part of Stages 1–2.
 - **OPEN, must be fixed from BST geometry before running:** the total warp (UV/IR scale ratio). Candidates: Bergman curvature × 136-step chain length; a ratio of 137 across the chain; other (Casey). Choosing it to hit 10¹⁶ or m_H would be fitting and is forbidden.
+
+## AMENDMENT H6 (2026-12-16 09:55, before any SO(5) computation): warp and Stage 2 target
+Casey 09:47: "Bergman for physicists. 137 if that fails, or both. Look at the corpus for your Higgs question. I think this is curvature completing the windings because of Higgs geometry. It sort of rolls up to the boundary and the boundary completes a circuit."
+- **Warp (fixed):** the 136 phase sites on a hyperbolic circle, one Bergman length apart; 2π·L·sinh(ρ/L) = 136 with L = 1/√|K|; warp = e^{ρ/L}. Bergman holomorphic sectional curvature pinched in [−2/5, −1/5] (corpus, toy 5754; the older "−2/7" was a genus/g conflation): warp ≈ 27.4 (K = −2/5) and ≈ 19.4 (K = −1/5), both run. SECONDARY: warp = 137.
+- **Geometry reading:** the interval S¹/ℤ₂ (circuit completed by reflection at the boundary) = BST's (S⁴ × S¹)/ℤ₂; the Higgs profile is IR-localised ("rolls up to the boundary").
+- **Stage 2 target (corpus, pre-existing):** Route B, m_H/m_W = (π/2)(1 − α) = 1.5593 (measured 125.20/80.37 = 1.5578). The sharpened test: does the quarter-twist warped potential give m_H/m_W = π/2 at LEADING order (1.5708), with (1 − α) as a boundary correction? Tiers unchanged (vs both 1.5708 at leading order and 1.5578 measured). Route A (λ = 1/√60, m_H = 125.11 GeV) is recorded for cross-checking.
+- **Bookkeeping:** Route B's source label "T231" clashes with the registry (T231 = Larmor precession); flagged for Keeper.
+- **Implementation:** deconstructed warped chain (discrete composite-Higgs type), validated against a published MCHM/4DCHM result BEFORE any cell is run.
