@@ -1,0 +1,8 @@
+Parseval check sum|g|^2/136^2 = 1.000000000000;  |g_j| for j!=0: min 11.704700 max 11.704700 (sqrt137 = 11.704700); g_0 = -1.000
+N_f= 3 phases=off: theta_min/pi = 1.9995   (V range 3.719e-03)  CONTROL (phases off)
+N_f=12 phases=off: theta_min/pi = 1.9995   (V range 1.487e-02)  CONTROL (phases off)
+N_f= 3 phases=on : theta_min/pi = 0.0000   (V range 2.258e-01)  PRIMARY
+N_f=12 phases=on : theta_min/pi = 0.0000   (V range 9.030e-01)  
+  gauge alone : min at theta/pi = 0.0000, range 1.692e-06
+  matter alone: min at theta/pi = 0.0000, range 2.258e-01
+  phases phi_j: spread (circular std) = 2.211 rad; mean resultant = 0.0867
