@@ -14,6 +14,9 @@
 | A7 | Haldane sphere: 136 flux quanta → 137 states (N_φ + 1) | D (QH fact) / S (identification) | session 2026-12-15 | 136 = |F₁₃₇^×| |
 | A8 | 10 real dims of D_IV⁵ with K irreducible: any K-invariant quadratic gives a d-slice exactly d/10; SO(2) is essential (SO(5) alone: 3 invariant forms) | D (checked) | DERIV_sketch_d_over_10 | not about 137, but the same "the geometry fixes shares" logic |
 
+| A9 | A3 literal reading H⁰(Q⁵, T_Q ⊗ O(2)) | FAIL: 330, not 135 (PREREG_A3_twisted_tangent) | the ×n_C has no section-count meaning |
+| A10 | Generation-cube route: 27 = strata³ over 3 spatial legs (ordered), ⊗ 5 tangents + rank; grid = state and its shadow (projection) | S, definition only | DEF_generation_cube_route; fork from F933's 27 |
+
 ## B. Arithmetic — the mechanism at the field size (exact, but NOT specific to 137)
 | # | item | tier | holds for |
 |---|---|---|---|
