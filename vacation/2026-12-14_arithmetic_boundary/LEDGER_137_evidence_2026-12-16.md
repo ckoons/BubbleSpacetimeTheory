@@ -1,4 +1,4 @@
-# Evidence ledger — "137 for D_IV⁵" (v0.2, 2026-12-16; v0.1 wrongly called A3 the single open step)
+# Evidence ledger — "137 for D_IV⁵" (v0.3 adds A11; v0.2, 2026-12-16; v0.1 wrongly called A3 the single open step)
 *Casey's goal (2026-12-15): use evidence from several disciplines to justify that 137 is correct for D_IV⁵, then why D_IV⁵ is simplest. Failures are recorded with the same weight as passes. Tiers D/I/C/S as in CLAUDE.md.*
 *Framing decision (Casey 2026-12-16 18:45): 137 is a FIELD LIMIT — the ceiling on q, the field size of one commitment. Arithmetic supplies the mechanism at the field size; the choice of 137 must come from the geometry.*
 
@@ -16,6 +16,8 @@
 
 | A9 | A3 literal reading H⁰(Q⁵, T_Q ⊗ O(2)) | FAIL: 330, not 135 (PREREG_A3_twisted_tangent) — DUPLICATE of K1405 (Aug 2026): Grace got 330; every principled route lands elsewhere (330, 126, 252); corpus concluded the ×5 is refuted and '27×5+2' may be the wrong framing ('a prime wants ONE irreducible count'). Claude missed K1405 when writing v0.1. | the ×n_C has no section-count meaning |
 | A10 | Generation-cube route: 27 = strata³ over 3 spatial legs (ordered), ⊗ 5 tangents + rank; grid = state and its shadow (projection) | S, definition only | DEF_generation_cube_route; fork from F933's 27 |
+
+| A11 | 137 = dim of the one-point extension Cl(V)[S], V = H⁰(Q⁵,O(1)) ≅ ℂ⁷, S one spinor chirality: 128 + 8 + 1 (one natural algebra; blocks = the trinomial x⁷ + x³ + 1) | S/C (Cl(7) verified; look-elsewhere 1 of ~7 natural constructions) | RESULT_clifford_one_point_extension; option b (each term natural for Spin(7); 137 not an irrep). Selection rule: one chirality (corpus-derived) + ONE adjoined point = Casey (19:56): the CONTACT POINT of the commitment circle, also the vacuum. Open: derive that exactly one point is adjoined |
 
 ## B. Arithmetic — the mechanism at the field size (exact, but NOT specific to 137)
 | # | item | tier | holds for |

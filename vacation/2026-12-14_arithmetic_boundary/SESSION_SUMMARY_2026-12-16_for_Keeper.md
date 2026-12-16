@@ -35,3 +35,10 @@ All tests pre-registered before computing unless marked. All commits local (not 
 - **Decision (Casey 18:45): 137 is a FIELD LIMIT** — a ceiling on q (field size), not a cutoff on which primes enter ζ. ζ over ℚ has no field-size parameter, so a ζ-side 137 test is nearly uninformative when null. Arithmetic gives the exact MECHANISM at the field size (Gauss/Jacobi = Frobenius, count positivity, iterated lifts) for every prime of the right type; the CHOICE of 137 must come from the geometry (D_IV⁵), via the evidence ledger.
 - Function fields (curves over F_q) kept as an exact testbed for the mechanism (count form, lifts as iterations).
 - Paper draft: T5 prime side as a count of commitments (dictionary).
+
+## Late addendum (19:05–19:56): the 137 thread
+- A3 (×n_C): literal reading H⁰(Q⁵, T_Q ⊗ O(2)) = 330 — duplicates K1405 (missed by Claude when writing ledger v0.1; corrected v0.2).
+- Generation-cube route recorded (DEF_generation_cube_route): faces = lifts 2→3, 3→4, 4→5; rephasing theorem: a nearest-neighbour Frobenius ladder gives NO CP violation (needs a direct Frob² channel). Parked: fields per face not forced.
+- 137 as one fact: x⁷ + x³ + 1 (T1384) = information form 2^g + N_c² = F₁₃₇ channel split; Mihăilescu forces the middle exponent given an independent 9. The 18 degree-7 irreducibles give equivalent codes; 10 give primes at x = 2.
+- Option (b): Λ•V ⊕ S ⊕ 1, each term natural for Spin(7) (PASS); 137 not an irreducible Spin(7) dimension (FAIL as one irreducible).
+- **Best position tonight:** 137 = dim of the one-point extension Cl(V)[S] (V = degree-1 sections of Q⁵, S one spinor chirality). One algebra; requires one chirality (corpus-derived) and one adjoined point — Casey: the contact point of the commitment circle, also the vacuum. Look-elsewhere: 137 is 1 of ~7 natural Clifford constructions; the one-point rule must be derived. Keeper: please rule on tier and on retiring 27×5 in favour of this framing.
