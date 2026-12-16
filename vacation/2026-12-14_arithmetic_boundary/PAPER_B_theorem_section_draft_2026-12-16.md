@@ -40,3 +40,22 @@ Casey: "Count, but the others are shadows I believe." Form (a) is the conjecture
 - Status: a conjecture with a precedent, not a proof. The function-field proof needs C × C; the number-field analogue of that surface is the long-standing missing object (the "F₁ surface" Spec ℤ × Spec ℤ). The functional's interior vertex (q = 1, F₁) is where such an object would sit.
 
 **Test (needs Casey's GO; plan D3).** Build the truncated Weil matrix from the prime side, validated against the zero side on small cases, adding primes one skin at a time. The count form predicts: positive semidefinite at every truncation, with its smallest eigenvalue behaving like a count (bounded below by a regularised discrete quantity), not merely ≥ 0 by cancellation.
+
+## T5. The prime side as a count of commitments (Casey's order: option 3, 2026-12-16 18:13)
+**The function-field dictionary (D).** For a curve C over F_q, the prime side of the explicit formula is a point count:
+ #C(F_{q^m}) = Σ_{d | m} d · a_d, a_d = number of closed points of degree d.
+A closed point of degree d contributes at every level m that d divides, always with the same weight d (its information in units of log q).
+**The number-field side (D).** Λ(p^m) = log p for every m ≥ 1, and the prime side of Weil's functional is
+ P(g) = Σ_p Σ_{m≥1} (log p) · p^{−m/2} · [g(m log p) + g(−m log p)].
+**Correspondence (S, reading only):**
+| explicit formula | function field | commitment reading |
+|---|---|---|
+| prime p | closed point of degree d | one commitment of size p (field F_p) |
+| log p | weight d (= deg) | its information: log p nats (log₂ p bits) |
+| power m | level F_{q^m} | the m-th iteration of that commitment's Frobenius (T2: lifts = iterations) |
+| Λ(p^m) = log p for all m | weight d at every level | iteration adds no new information; each iterate carries the base commitment's log p |
+| p^{−m/2} | q^{−m/2} | the seam normalization |α| = √p, iterated |
+| ψ(x) = Σ_{n≤x} Λ(n) | Σ_{m≤M} #C(F_{q^m}) | total information committed by all commitments and their iterates up to size x |
+- RH in this language: ψ(x) = x + O(√x log² x): committed information tracks the continuum (x) to within the seam (√x).
+- T4 then reads: the Weil functional = (continuum count) − (committed information count), and positivity says the committed count is a genuine count (non-negative excess), as in Weil's C × C proof.
+**Honesty.** T5 is a dictionary, not a theorem. The prime side is fixed by ζ; BST cannot alter it, only interpret it. A BST-specific content would have to be a statement the dictionary makes testable (e.g., the 137 cap as a feature in how the committed count builds up), which is exactly test (a), currently UNDETERMINED at double precision.
