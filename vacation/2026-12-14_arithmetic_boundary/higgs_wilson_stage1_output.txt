@@ -1,0 +1,18 @@
+N=136 N_f= 0: k_min=  0  theta_min/pi=0.0000  (V range 1.692e-06) control
+N=136 N_f= 3: k_min=  0  theta_min/pi=0.0000  (V range 6.767e-06) PRIMARY
+N=136 N_f=12: k_min=  0  theta_min/pi=0.0000  (V range 2.707e-05) 
+N=137 N_f= 0: k_min=  0  theta_min/pi=0.0000  (V range 1.643e-06) control
+N=137 N_f= 3: k_min=  0  theta_min/pi=0.0000  (V range 6.572e-06) 
+N=137 N_f=12: k_min=  0  theta_min/pi=0.0000  (V range 2.628e-05) 
+N=136 N_f= 0: k_min=  0  theta_min/pi=0.0000  (V range 1.692e-06) control
+N=136 N_f= 3: k_min=  0  theta_min/pi=0.0000  (V range 6.767e-06) PRIMARY
+N=136 N_f=12: k_min=  0  theta_min/pi=0.0000  (V range 2.707e-05) 
+N=137 N_f= 0: k_min=  0  theta_min/pi=0.0000  (V range 1.643e-06) control
+N=137 N_f= 3: k_min=  0  theta_min/pi=0.0000  (V range 6.572e-06) 
+N=137 N_f=12: k_min=  0  theta_min/pi=0.0000  (V range 2.628e-05) 
+# code check: periodic fermions (twist 0)
+  N=136 N_f=3: k_min=135 theta_min/pi=1.9853
+  N=136 N_f=12: k_min=135 theta_min/pi=1.9853
+# code check 2: periodic ADJOINT fermions (textbook Hosotani case: breaking at theta = pi expected)
+  N=136 adjoint fermions 1: k_min=68 theta_min/pi=1.0000
+  N=136 adjoint fermions 2: k_min=68 theta_min/pi=1.0000
