@@ -1,0 +1,5 @@
+V1 s=0.1: zeros side 0.2693081132  formula side 0.2693081132  rel diff 6.18e-16
+V1 s=0.3: zeros side 0.0001873674  formula side 0.0001873674  rel diff 6.01e-12
+V2: matrix 0.00001198  zero side (2000 zeros) 0.00001198  rel diff 2.06e-06
+V3: basis size 45, eig min -5.128e-11, max 3.671e+00, ratio -1.40e-11; next -5.086e-11
+   minima of |F| near first 5 zeros: [14.135 21.022 25.011 30.425 32.935] vs [14.135 21.022 25.011 30.425 32.935]
