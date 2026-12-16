@@ -1,0 +1,464 @@
+p 11
+lam2 11.000000011000001 nb 45 lmin 6.694182e-34 l2 2.662498e-33 lmax 3.671372e+00
+  zero 1 err 6.394e-31 im 0.000e+00
+  zero 2 err 3.625e-28 im 0.000e+00
+  zero 3 err 2.577e-26 im 0.000e+00
+  zero 4 err 1.936e-23 im 0.000e+00
+  zero 5 err 3.814e-22 im 0.000e+00
+E 8.016019e-23
+p 13
+lam2 13.000000013000001 nb 49 lmin 5.026390e-34 l2 8.718553e-34 lmax 3.828833e+00
+  zero 1 err 1.079e-32 im 0.000e+00
+  zero 2 err 1.270e-30 im 0.000e+00
+  zero 3 err 5.794e-29 im 0.000e+00
+  zero 4 err 3.074e-26 im 0.000e+00
+  zero 5 err 5.659e-25 im 0.000e+00
+E 1.193483e-25
+p 17
+lam2 17.000000017 nb 55 lmin -4.039785e-33 l2 -3.572555e-33 lmax 4.172758e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-32 im 0.000e+00
+  zero 3 err 7.704e-32 im 0.000e+00
+  zero 4 err 1.386e-29 im 0.000e+00
+  zero 5 err 1.445e-28 im 0.000e+00
+E 3.168663e-29
+p 19
+lam2 19.000000019 nb 57 lmin -5.180413e-33 l2 -5.011158e-33 lmax 4.182998e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 9.553e-32 im 0.000e+00
+  zero 4 err 4.046e-30 im 0.000e+00
+  zero 5 err 4.611e-29 im 0.000e+00
+E 1.005120e-29
+p 23
+lam2 23.000000023000002 nb 59 lmin -2.608529e-33 l2 -1.563249e-33 lmax 4.288416e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 9.553e-32 im 0.000e+00
+  zero 3 err 2.157e-32 im 0.000e+00
+  zero 4 err 4.561e-31 im 0.000e+00
+  zero 5 err 4.863e-30 im 0.000e+00
+E 1.087765e-30
+p 29
+lam2 29.000000029000002 nb 65 lmin -6.796112e-33 l2 -5.282983e-33 lmax 4.529339e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 2.465e-32 im 0.000e+00
+  zero 4 err 6.163e-33 im 0.000e+00
+  zero 5 err 3.698e-32 im 0.000e+00
+E 1.386670e-32
+p 31
+lam2 31.000000031000003 nb 65 lmin -4.354276e-33 l2 -3.115785e-33 lmax 4.545378e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 9.244e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 2.465e-32 im 0.000e+00
+E 8.628166e-33
+p 37
+lam2 37.00000003700001 nb 69 lmin -5.008827e-33 l2 -3.511609e-33 lmax 4.653753e+00
+  zero 1 err 4.314e-32 im 0.000e+00
+  zero 2 err 6.163e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 1.170965e-32
+p 41
+lam2 41.00000004100001 nb 71 lmin -5.717299e-33 l2 -5.609129e-33 lmax 4.905298e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 2.157e-32 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 7.087422e-33
+p 43
+lam2 43.000000043 nb 71 lmin -6.819783e-33 l2 -5.443079e-33 lmax 4.905282e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 2.157e-32 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 6.163e-32 im 0.000e+00
+E 1.664003e-32
+p 47
+lam2 47.000000047 nb 73 lmin -7.906573e-33 l2 -7.183486e-33 lmax 5.162322e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 6.163e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 2.773339e-33
+p 53
+lam2 53.00000005300001 nb 75 lmin -7.111321e-33 l2 -6.003233e-33 lmax 5.342475e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 6.163e-33 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 3.081488e-33
+p 59
+lam2 59.000000059 nb 77 lmin -5.875397e-33 l2 -5.710529e-33 lmax 5.444827e+00
+  zero 1 err 3.390e-32 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 1.233e-32 im 0.000e+00
+  zero 5 err 3.081e-32 im 0.000e+00
+E 1.540744e-32
+p 61
+lam2 61.00000006100001 nb 79 lmin -6.956865e-33 l2 -5.455161e-33 lmax 5.447760e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 6.163e-33 im 0.000e+00
+  zero 3 err 9.244e-33 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 3.389637e-33
+p 67
+lam2 67.000000067 nb 81 lmin -6.502224e-33 l2 -5.899492e-33 lmax 5.610436e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 2.527e-31 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 5.207715e-32
+p 71
+lam2 71.000000071 nb 81 lmin -5.381698e-33 l2 -3.992303e-33 lmax 5.763874e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 9.244e-33 im 0.000e+00
+  zero 3 err 2.773e-32 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 9.552613e-33
+p 73
+lam2 73.00000007300001 nb 81 lmin -7.179268e-33 l2 -5.577313e-33 lmax 5.774534e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 2.157042e-33
+p 79
+lam2 79.000000079 nb 83 lmin -6.024382e-33 l2 -5.193103e-33 lmax 5.873970e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.790e-31 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 1.233e-32 im 0.000e+00
+E 7.981054e-32
+p 83
+lam2 83.000000083 nb 85 lmin -9.680238e-33 l2 -9.547820e-33 lmax 5.919180e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 1.233e-32 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 4.314083e-33
+p 89
+lam2 89.00000008900001 nb 85 lmin -6.730863e-33 l2 -6.581502e-33 lmax 5.975154e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 6.779e-32 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 1.509929e-32
+p 97
+lam2 97.00000009700001 nb 87 lmin -9.593810e-33 l2 -7.604082e-33 lmax 6.034930e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 1.849e-32 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 4.930381e-33
+p 101
+lam2 101.00000010100001 nb 89 lmin -1.086234e-32 l2 -1.008717e-32 lmax 6.036414e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 1.849e-32 im 0.000e+00
+  zero 5 err 1.233e-32 im 0.000e+00
+E 8.011869e-33
+p 103
+lam2 103.000000103 nb 89 lmin -1.116300e-32 l2 -1.049397e-32 lmax 6.034904e+00
+  zero 1 err 1.387e-32 im 0.000e+00
+  zero 2 err 1.048e-31 im 0.000e+00
+  zero 3 err 1.233e-32 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 2.742524e-32
+p 107
+lam2 107.000000107 nb 89 lmin -7.350783e-33 l2 -6.918568e-33 lmax 6.120207e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 1.848893e-33
+p 109
+lam2 109.00000010900001 nb 89 lmin -1.295796e-32 l2 -1.273747e-32 lmax 6.136138e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 1.540744e-33
+p 113
+lam2 113.00000011300001 nb 91 lmin -1.131356e-32 l2 -9.817445e-33 lmax 6.149400e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 6.163e-33 im 0.000e+00
+  zero 3 err 2.249e-31 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 4.683862e-32
+p 127
+lam2 127.000000127 nb 93 lmin -1.496438e-32 l2 -1.143619e-32 lmax 6.227950e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 1.848893e-33
+p 131
+lam2 131.000000131 nb 93 lmin -1.316787e-32 l2 -1.197679e-32 lmax 6.241117e+00
+  zero 1 err 9.244e-33 im 0.000e+00
+  zero 2 err 6.163e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 2.465e-32 im 0.000e+00
+E 8.628166e-33
+p 137
+lam2 137.000000137 nb 93 lmin -1.815902e-32 l2 -1.609553e-32 lmax 6.319677e+00
+  zero 1 err 9.244e-33 im 0.000e+00
+  zero 2 err 1.849e-32 im 0.000e+00
+  zero 3 err 6.163e-33 im 0.000e+00
+  zero 4 err 1.849e-32 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 1.047706e-32
+p 139
+lam2 139.000000139 nb 95 lmin -1.145487e-32 l2 -1.129951e-32 lmax 6.332120e+00
+  zero 1 err 9.244e-33 im 0.000e+00
+  zero 2 err 2.465e-32 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 7.395571e-33
+p 149
+lam2 149.00000014900002 nb 95 lmin -9.468044e-33 l2 -9.123709e-33 lmax 6.409812e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 6.163e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 2.157042e-33
+p 151
+lam2 151.00000015100002 nb 95 lmin -1.549330e-32 l2 -1.369228e-32 lmax 6.398482e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 9.244e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 3.697785e-33
+p 157
+lam2 157.00000015700002 nb 97 lmin -1.001322e-32 l2 -8.997433e-33 lmax 6.410253e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 1.541e-31 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 3.235562e-32
+p 163
+lam2 163.000000163 nb 97 lmin -1.552533e-32 l2 -1.349865e-32 lmax 6.435394e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 6.163e-33 im 0.000e+00
+  zero 5 err 3.698e-32 im 0.000e+00
+E 9.860761e-33
+p 167
+lam2 167.00000016700002 nb 97 lmin -1.788740e-32 l2 -1.767770e-32 lmax 6.443399e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 9.244e-33 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 9.244e-33 im 0.000e+00
+  zero 5 err 1.849e-32 im 0.000e+00
+E 7.703720e-33
+p 173
+lam2 173.00000017300002 nb 99 lmin -1.730719e-32 l2 -1.491293e-32 lmax 6.441368e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 2.157e-32 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 3.081e-32 im 0.000e+00
+E 1.109336e-32
+p 179
+lam2 179.000000179 nb 99 lmin -1.844135e-32 l2 -1.691397e-32 lmax 6.474098e+00
+  zero 1 err 4.622e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 1.540744e-33
+p 181
+lam2 181.00000018100002 nb 99 lmin -1.373407e-32 l2 -1.144320e-32 lmax 6.479098e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 1.541e-32 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 4.314083e-33
+p 191
+lam2 191.00000019100003 nb 101 lmin -1.644475e-32 l2 -1.413730e-32 lmax 6.510071e+00
+  zero 1 err 1.233e-32 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 4.314083e-33
+p 193
+lam2 193.000000193 nb 101 lmin -1.306786e-32 l2 -1.156194e-32 lmax 6.508594e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 1.849e-32 im 0.000e+00
+  zero 5 err 4.314e-32 im 0.000e+00
+E 1.294225e-32
+p 197
+lam2 197.00000019700002 nb 101 lmin -1.828025e-32 l2 -1.718566e-32 lmax 6.508338e+00
+  zero 1 err 4.622e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 2.773339e-33
+p 199
+lam2 199.00000019900003 nb 101 lmin -1.836957e-32 l2 -1.784700e-32 lmax 6.516255e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 6.163e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 2.773e-32 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 9.244464e-33
+p 211
+lam2 211.000000211 nb 103 lmin -1.457862e-32 l2 -1.440653e-32 lmax 6.672256e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 2.157042e-33
+p 223
+lam2 223.00000022300003 nb 103 lmin -1.156807e-32 l2 -1.121270e-32 lmax 6.743377e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 9.244e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 3.081488e-33
+p 227
+lam2 227.00000022700002 nb 103 lmin -1.674012e-32 l2 -1.639140e-32 lmax 6.817647e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 6.163e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 3.081488e-33
+p 229
+lam2 229.00000022900002 nb 103 lmin -2.693504e-32 l2 -2.645593e-32 lmax 6.829533e+00
+  zero 1 err 4.622e-33 im 0.000e+00
+  zero 2 err 6.163e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 1.849e-32 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 6.471125e-33
+p 233
+lam2 233.000000233 nb 105 lmin -2.370672e-32 l2 -2.061037e-32 lmax 6.877657e+00
+  zero 1 err 9.244e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 1.233e-32 im 0.000e+00
+  zero 4 err 2.157e-32 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 1.047706e-32
+p 239
+lam2 239.00000023900003 nb 105 lmin -2.010836e-32 l2 -1.717898e-32 lmax 6.926474e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 2.773e-32 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 6.471125e-33
+p 241
+lam2 241.000000241 nb 105 lmin -1.465061e-32 l2 -1.385515e-32 lmax 6.928968e+00
+  zero 1 err 6.163e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 2.465190e-33
+p 251
+lam2 251.00000025100002 nb 105 lmin -2.276103e-32 l2 -2.181056e-32 lmax 6.999574e+00
+  zero 1 err 0.000e+00 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 3.698e-32 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 9.244464e-33
+p 257
+lam2 257.000000257 nb 105 lmin -2.304337e-32 l2 -2.147379e-32 lmax 7.009820e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 9.244e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 2.157042e-33
+p 263
+lam2 263.000000263 nb 107 lmin -2.469482e-32 l2 -2.296515e-32 lmax 7.016326e+00
+  zero 1 err 3.081e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 1.848893e-33
+p 269
+lam2 269.000000269 nb 107 lmin -1.895924e-32 l2 -1.733120e-32 lmax 7.039264e+00
+  zero 1 err 9.244e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 3.697785e-33
+p 271
+lam2 271.00000027100003 nb 107 lmin -3.066926e-32 l2 -3.014326e-32 lmax 7.050426e+00
+  zero 1 err 7.704e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 4.622232e-33
+p 277
+lam2 277.000000277 nb 107 lmin -2.040987e-32 l2 -1.810130e-32 lmax 7.070889e+00
+  zero 1 err 9.244e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 0.000e+00 im 0.000e+00
+E 2.465190e-33
+p 281
+lam2 281.00000028100004 nb 107 lmin -2.490125e-32 l2 -2.248685e-32 lmax 7.075206e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 2.465e-32 im 0.000e+00
+  zero 3 err 6.163e-33 im 0.000e+00
+  zero 4 err 3.081e-33 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 8.320017e-33
+p 283
+lam2 283.000000283 nb 107 lmin -1.900160e-32 l2 -1.894135e-32 lmax 7.075398e+00
+  zero 1 err 4.622e-33 im 0.000e+00
+  zero 2 err 0.000e+00 im 0.000e+00
+  zero 3 err 0.000e+00 im 0.000e+00
+  zero 4 err 0.000e+00 im 0.000e+00
+  zero 5 err 3.081e-32 im 0.000e+00
+E 7.087422e-33
+p 293
+lam2 293.000000293 nb 109 lmin -2.555822e-32 l2 -2.495418e-32 lmax 7.089503e+00
+  zero 1 err 1.541e-33 im 0.000e+00
+  zero 2 err 3.081e-33 im 0.000e+00
+  zero 3 err 3.081e-33 im 0.000e+00
+  zero 4 err 3.081e-32 im 0.000e+00
+  zero 5 err 6.163e-33 im 0.000e+00
+E 8.936315e-33
