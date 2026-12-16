@@ -1,0 +1,11 @@
+Clifford relations {g_i,g_j}=2δ_ij: True
+monomials: 128 (=2^7)  image rank on S: 64 (=64 means Cl(7) -> End(S) onto)
+omega central: True  omega = -1j x I
+=> Cl(7) = End(S+) + End(S-) (omega = +/- scalar picks the factor): 64+64 = 128; irreducible modules S+-, dim 8 each
+   128  Cl(V)
+   136  Cl(V) ⋉ S (square-zero ext.)
+   137  one-point ext. Cl(V)[S]
+   144  Cl(V) ⋉ (S+⊕S-)
+   145  one-point ext. by S+⊕S-
+    81  End(S⊕C) (linking algebra of End S, C)
+   256  Cl(V⊕C)=Cl(8)
