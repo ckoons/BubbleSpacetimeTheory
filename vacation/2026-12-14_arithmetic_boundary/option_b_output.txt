@@ -1,0 +1,5 @@
+Check A: Lambda^k dims: [1, 7, 21, 35] (x2 symmetric) total 128
+spinor (1/2,1/2,1/2): 8
+Spin(7) irrep dims <=300: [1, 7, 8, 21, 27, 35, 48, 77, 105, 112, 168, 182, 189, 294]
+B1: 137 an irrep dimension? False
+B2: dim S(x)S = 64 = 1+7+21+35 = 64
