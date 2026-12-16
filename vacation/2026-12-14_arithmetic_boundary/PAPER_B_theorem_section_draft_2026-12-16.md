@@ -29,9 +29,14 @@ Positivity at level 1 implies it at every level: |α^k| = q^(k/2).
 **Reading (S, DEF §5.5).** The multiplicative circle μ₁₃₆ (the closed winding) is silent alone: Σχ = 0 for every nontrivial channel. Contact (the additive character) gives Gauss sums of magnitude exactly √137 in every channel; in the quarter-turn channel the exchange J is the Frobenius eigenvalue (up to the stated unit). So F₁ (μ_{p−1}) and the Frobenius functional are linked by an exact identity, not an analogy.
 **Honesty.** T3 holds for every p ≡ 1 mod 4. It explains the MECHANISM at the field size, not why the field size is 137.
 
-## T4. Conjecture slot — the substrate reading of positivity (FORM NOT AGREED)
-Candidates recorded (SPEC v2 §13), for Casey to choose before anything is stated as a conjecture:
-- (a) **Count form:** positivity = "a commitment count cannot be negative" (T1's deg = #ker), lifted from curves to the full Weil explicit-formula functional.
-- (b) **Casimir-excess form:** the regularised excess of unwritten (continuum) over written (discrete) modes is non-negative; this is the quadratic form to match against Weil's criterion.
-- (c) **Ground-energy form:** the substrate's ground (written) energy, measured from true zero, is strictly positive (Casey 13:31, "LESS energy, not negative").
-These may be one statement seen three ways; the conjecture must name ONE quantity and a test (e.g. the semi-local Weil matrix, plan D3, which also needs Casey's GO).
+## T4. Conjecture — positivity is a count (form chosen by Casey 2026-12-16 17:14)
+Casey: "Count, but the others are shadows I believe." Form (a) is the conjecture; (b) Casimir excess and (c) positive ground energy are recorded as shadows of it, to be shown equivalent, not assumed.
+
+**Precedent (D).** For curves over finite fields, Weil's own proof is a count: #C(F_q) = (Γ_Frob · Δ), the intersection number of the Frobenius graph with the diagonal on C × C, and positivity comes from the Castelnuovo–Severi / Hodge index inequality on that intersection form. T1 is the elliptic case of the same fact (deg = #ker ≥ 0).
+
+**Conjecture (S).** Weil's positivity functional for ζ(s), W(f ∗ f̃) for test functions f, equals a regularised COUNT of commitments in a substrate configuration determined by f. Being a count, it is ≥ 0, which is RH by Weil's criterion.
+- What it must supply: the configuration attached to f, and the regularisation (the raw count is infinite; only a finite, ζ-regularised part is meaningful).
+- Shadows to be derived from it: (b) the excess of unwritten over written modes; (c) the written ground energy measured from true zero.
+- Status: a conjecture with a precedent, not a proof. The function-field proof needs C × C; the number-field analogue of that surface is the long-standing missing object (the "F₁ surface" Spec ℤ × Spec ℤ). The functional's interior vertex (q = 1, F₁) is where such an object would sit.
+
+**Test (needs Casey's GO; plan D3).** Build the truncated Weil matrix from the prime side, validated against the zero side on small cases, adding primes one skin at a time. The count form predicts: positive semidefinite at every truncation, with its smallest eigenvalue behaving like a count (bounded below by a regularised discrete quantity), not merely ≥ 0 by cancellation.
