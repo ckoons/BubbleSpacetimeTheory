@@ -1,0 +1,7 @@
+control (meas s2=0.23129): MW=80.3549  vs 80.3692±0.0133 -> -1.08σ
+pred 3/13: MW=80.3821 vs PDG listing excl CDF 80.3692±0.0133: Δ=+12.9 MeV = +0.97σ
+pred 3/13: MW=80.3821 vs review fit 80.36±0.012: Δ=+22.1 MeV = +1.84σ
+pred 3/13: MW=80.3821 vs incl CDF 80.3946±0.0115: Δ=-12.5 MeV = -1.09σ
+BST mt 172.83: Δρ shift 2.81e-05, MW=80.3832
+implied on-shell s2W = 0.22295 (meas 0.22348)
+Route B mH = 125.342 vs 125.20±0.11 -> +1.3σ (+0.114%)

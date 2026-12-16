@@ -87,3 +87,18 @@ Correction recorded: the Gauss-sum structure holds for EVERY prime p (|g| = √p
 - Potential: V(θ) = Σ_species s·Σ_j w_j F(m_j), with F(m) = m⁴(ln m² − 3/2), as in Stage 1a.
 **Stage 1b (flat, quick):** N_f = 3 (PRIMARY), 12. CONTROL: set every φ_j = 0; this must reproduce Stage 1a (θ_min = 0, unbroken).
 **Readout:** θ_min (scan of 4096 points on [0, 2π)); whether nontrivial. Then, only if nontrivial: the warped SO(5) × SO(2) build (H5/H6) and Stage 2 against Route B (π/2)(1 − α).
+
+## AMENDMENT H8 (2026-12-16 10:30 CST+8, written BEFORE computing): textbook skeleton + BST inputs
+Casey (10:22): "the textbook gives us good leads; when in doubt apply BST." (10:26): "all tests are fine." Higgs = the uneaten leftover component.
+
+**Skeleton (fixed, no freedom):** PDG 2024 Eq. (10.26): M_W² = ρ̂ ĉ²_Z M_Z², ĉ²_Z = 1 − ŝ²_Z (MS-bar at M_Z). ρ̂ = 1.01016 ± 0.00009 (PDG, SM loops, top-dominated). M_Z = 91.1876 GeV.
+**BST input (corpus only, nothing new):** ŝ²_Z = 3/13 = N_c/(N_c+2n_C).
+
+**Test 3 (main):** predict M_W from 3/13 through the skeleton.
+- Measured: 80.3692 ± 0.0133 (PDG listing avg, excl. CDF); review fit 80.360 ± 0.012; with CDF 80.3946 ± 0.0115.
+- Tiers: PASS |Δ| ≤ 2σ (≈27 MeV); MARGINAL ≤ 5σ; FAIL > 5σ.
+- Caveats frozen now: (a) ρ̂ uses SM loops with measured m_t, m_H — BST's m_t 172.83 changes Δρ by ~0.3% of 0.010, negligible (state it, compute it). (b) The control: the skeleton with measured ŝ² = 0.23129 must reproduce M_W within its own error, else the skeleton is mis-applied. (c) 3/13 vs measured ŝ² is itself −0.19% (≈ 110σ on ŝ²); Test 3 asks only whether the *mass* lands, i.e. how much of the ŝ² miss the mass is sensitive to.
+- Also report: on-shell s²_W implied = 1 − M_W²/M_Z².
+
+**Test 4 (secondary):** can the contact triangle (11, 4, √137) give 3/13 by a rule fixed in advance? Rule frozen: none proposed yet — reported as OPEN, not computed.
+**Higgs:** report m_H predicted from Route B (π/2)(1−α)·M_W(Test 3) vs 125.20 ± 0.11 GeV (PDG 2024), same tiers.
