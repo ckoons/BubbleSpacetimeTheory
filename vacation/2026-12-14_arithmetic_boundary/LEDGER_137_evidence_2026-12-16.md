@@ -1,4 +1,4 @@
-# Evidence ledger — "137 for D_IV⁵" (v0.1, 2026-12-16)
+# Evidence ledger — "137 for D_IV⁵" (v0.2, 2026-12-16; v0.1 wrongly called A3 the single open step)
 *Casey's goal (2026-12-15): use evidence from several disciplines to justify that 137 is correct for D_IV⁵, then why D_IV⁵ is simplest. Failures are recorded with the same weight as passes. Tiers D/I/C/S as in CLAUDE.md.*
 *Framing decision (Casey 2026-12-16 18:45): 137 is a FIELD LIMIT — the ceiling on q, the field size of one commitment. Arithmetic supplies the mechanism at the field size; the choice of 137 must come from the geometry.*
 
@@ -14,7 +14,7 @@
 | A7 | Haldane sphere: 136 flux quanta → 137 states (N_φ + 1) | D (QH fact) / S (identification) | session 2026-12-15 | 136 = |F₁₃₇^×| |
 | A8 | 10 real dims of D_IV⁵ with K irreducible: any K-invariant quadratic gives a d-slice exactly d/10; SO(2) is essential (SO(5) alone: 3 invariant forms) | D (checked) | DERIV_sketch_d_over_10 | not about 137, but the same "the geometry fixes shares" logic |
 
-| A9 | A3 literal reading H⁰(Q⁵, T_Q ⊗ O(2)) | FAIL: 330, not 135 (PREREG_A3_twisted_tangent) | the ×n_C has no section-count meaning |
+| A9 | A3 literal reading H⁰(Q⁵, T_Q ⊗ O(2)) | FAIL: 330, not 135 (PREREG_A3_twisted_tangent) — DUPLICATE of K1405 (Aug 2026): Grace got 330; every principled route lands elsewhere (330, 126, 252); corpus concluded the ×5 is refuted and '27×5+2' may be the wrong framing ('a prime wants ONE irreducible count'). Claude missed K1405 when writing v0.1. | the ×n_C has no section-count meaning |
 | A10 | Generation-cube route: 27 = strata³ over 3 spatial legs (ordered), ⊗ 5 tangents + rank; grid = state and its shadow (projection) | S, definition only | DEF_generation_cube_route; fork from F933's 27 |
 
 ## B. Arithmetic — the mechanism at the field size (exact, but NOT specific to 137)
@@ -43,7 +43,7 @@
 - Same open question as the 18.8 ppm in 6π⁵ and the lepton residuals (bst-mass-running): one running or several.
 
 ## E. What would move the ledger (in order of value)
-1. **Close A3 target-innocently** (the ×n_C step) — this alone turns A1 from "value settled, mechanism split" into one derivation: 137 = dim of a specific mode space + rank, computed with no reference to 137.
+1. ~~Close A3~~ CORRECTION (v0.2): the ×n_C was already refuted in K1405 (Aug 2026), reproduced tonight (330). The open problem is ONE irreducible count giving 137 (or 135), not a justification of 27×5. Candidate in corpus: N_max = 2^g + N_c² = 128 + 9 (Elie Toy 3594), which matches the F₁₃₇ channel split (128 content + 8 orientation incl. trivial + the zero).
 2. **Derive A5** (+ rank) as part of the same mode count, not as a separate reading.
 3. **The field-limit statement as a theorem:** show the commitment field size is bounded by that mode count (why the field size equals a dimension count). This is where "137 is a field limit" becomes mathematics.
 4. Only after 1–3: the second half — why D_IV⁵ is the simplest domain producing such a count (uniqueness among type-IV / bounded symmetric domains; corpus T1427 APG uniqueness).
