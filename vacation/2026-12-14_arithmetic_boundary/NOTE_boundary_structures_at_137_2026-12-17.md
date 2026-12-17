@@ -130,3 +130,39 @@ This makes the framework internally consistent. It does not make it correct, and
 is 137-specific (Sec. 5). Open from today and NOT settled by this ruling: the K1406 fingerprint
 genericity audit (Sec. 5), and the B1 ledger edit (Sec. 4) which still needs applying to
 LEDGER_137_evidence_2026-12-16.md itself.
+
+## 10. (18:33) "Reflected, not committed" — Casey's phrase is the definition (D, verified)
+Casey 18:31: "So it's a resonant mode, reflected not committed?" Yes, exactly, and it is a
+two-line theorem. The two tori are distinguished by HOW FROBENIUS ACTS on them.
+
+| torus | order at 137 | Frobenius x -> x^p acts as | fixed points | reading |
+|---|---|---|---|---|
+| split, F_p^x | 136 | the IDENTITY (x^p = x, Fermat) | ALL 136 | **committed** |
+| non-split, norm-1 in F_{p^2}^x | 138 | **INVERSION** (N(x)=1 => x^p = x^(-1)) | only 2 (+/-1) | **reflected** |
+
+Verified in F_{137^2} = F_137[t]/(t^2-3): x^p = x for all 136 elements of F_p^x; x^p = x^(-1) for
+138/138 elements of the norm-1 torus; exactly 2 Frobenius-fixed points there.
+
+### Consequence: "commitment" gets a precise definition
+**Commitment = being a Frobenius fixed point.** The delta-constants (Sec. 1) are exactly the
+Teichmuller lifts of those fixed points, which closes the chain: fixed in F_p -> lifts to a
+delta-constant in Z_p -> sits on the commitment circle. Matter sits where Frobenius REFLECTS
+instead: inversion is order 2, and composed with the i of alpha = i sqrt(p) it gives the period 4
+that DEF Sec. 4.1 already calls resonance. Reflection, not failure to settle -- which also
+corrects Claude's loose phrase at 18:12 ("a mode that never converges"); see Sec. 11.
+
+## 11. Correction to Claude's 18:12 phrasing, and an open tension
+"Matter = a mode that does not converge" conflated two senses and points the wrong way:
+- LIFT convergence (x^(p^k) -> omega(x)): works ordinary/split, fails supersingular. Matter does
+  not converge HERE.
+- ORBIT behaviour: supersingular RETURNS EXACTLY (alpha^4 = p^2, quarter turn per step);
+  ORDINARY is the one that never returns (theta/pi irrational, orbit dense). DEF Sec. 4.1 says
+  this already: ordinary propagates, supersingular resonates.
+Matter is resonant-but-unliftable, NOT unsettled.
+
+**Open tension for tomorrow (Casey 18:28 wants overshoot to come from a RANGE of values):**
+supersingular means a_p = 0 EXACTLY -- the most rigid case, one value, no spread, #E = p+1 on
+the nose. The range lives on the ORDINARY side: |a_p| <= 2 sqrt(p) with the spread governed by
+Sato-Tate. So either the mass overshoot comes from somewhere other than this dichotomy, or
+matter's RIGIDITY is the point and the overshoot must be explained by what COUPLES to matter
+rather than by matter itself. Not resolved tonight.
