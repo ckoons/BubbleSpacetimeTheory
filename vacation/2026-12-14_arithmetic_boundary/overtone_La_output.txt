@@ -1,0 +1,8 @@
+L_a-abs
+  muon    predicted 1.50 a^2   bare 21.00 a^2 (ratio 14.00)   post-circle 4.50 (ratio 3.00)
+  tau     predicted 2.00 a^2   bare  8.80 a^2 (ratio 4.40)   post-circle 4.70 (ratio 2.35)
+  proton  predicted 2.00 a^2   bare  0.35 a^2 (ratio 0.17)
+L_a-rel
+  muon    predicted 0.50 a^2   bare 21.00 a^2 (ratio 42.00)   post-circle 4.50 (ratio 9.00)
+  tau     predicted 1.00 a^2   bare  8.80 a^2 (ratio 8.80)   post-circle 4.70 (ratio 4.70)
+  proton  predicted 1.00 a^2   bare  0.35 a^2 (ratio 0.35)
