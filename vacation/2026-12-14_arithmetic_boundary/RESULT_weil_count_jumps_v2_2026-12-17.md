@@ -59,3 +59,34 @@ conjecture, but it is weaker than what Claude implied when recommending D3 be ru
 Recommendation revised: write the paper as T1-T3 (standard, correctly attributed) plus T4 as a
 conjecture WITH this recorded negative, or wait for a different observable. Do not run a third
 variant of this test — two frozen attempts is the honest limit before the idea changes.
+
+## Addendum (2026-12-17 14:45) — the primes-only reframing, answered from this run
+Casey 14:42: "perhaps I have it wrong... anchor our circle only in primes... only a NEW commitment
+per prime, then let's look at primes." Claude first reported the prime-only flatness of J (slope
+-0.086 +/- 0.090 over 300 primes, p = 2..1993, r^2 = 0.003) as CONSISTENT with equal contribution
+per commitment. **That reading was wrong, and is corrected here.**
+
+J(n) = |D(n)| / (Lambda(n) n^(-1/2)). If each prime contributed one equal unit, D would be
+CONSTANT and J would RISE as about p^0.5 / log p, i.e. slope +0.5 in log J vs log p.
+
+| per-prime model | predicted slope of log J vs log p | observed -0.0857 +/- 0.0903 |
+|---|---|---|
+| count: D = c, equal per prime | about +0.5 | **6.5 sigma away — excluded** |
+| analytic: D proportional to Lambda(n) n^(-1/2) | 0 | 0.9 sigma — consistent |
+
+So the per-prime increment MAGNITUDE tracks the analytic weight, and equal-per-prime is excluded
+at 6.5 sigma by the v2 data. The flatness that looked supportive is the signature that refutes it.
+
+Limit on that claim: it concerns magnitudes. Signed increments oscillate and neither one-parameter
+model explains them (RSS 1.199 for D = c vs 1.246 for D = c*w over 300 primes — a wash, with the
+weight model returning a negative coefficient). The scaling statement is clean; a signed model is
+not available from this run.
+
+Structural reason, worth recording for any future attempt: to first order
+  D(n) = -2 * Lambda(n) n^(-1/2) * v^T conv_at(log n) v,  so  J(n) = 2 |(g*g)(log n)|,
+where g is the minimising test function. J is the minimiser's AUTOCORRELATION at lag log n. There
+is no primality in that quantity, which is why no prime-vs-power or per-prime-count signature can
+appear in it. Any future count test must use an observable that is not a function of (g*g) alone.
+
+**Consequence.** The primes-only reframing is closed on this observable without a further run.
+Two frozen tests (v1, v2) plus this corrected reading exhaust the lambda_min-jump route to T4.
