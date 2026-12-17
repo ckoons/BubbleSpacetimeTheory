@@ -1,0 +1,3 @@
+kappa=0.9961  Delta/2=0.5  (kappa > Delta/2: strong mixing)
+lower mode 135.38546 (bare 136): fractional shift 4519 ppm downward; upper mode 137.61454
+vs muon |bare residual| 1118 ppm: ratio 4.04;  vs post-circle 242 ppm: ratio 18.67
