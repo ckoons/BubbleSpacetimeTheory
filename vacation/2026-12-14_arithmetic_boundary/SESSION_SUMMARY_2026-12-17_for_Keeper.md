@@ -13,3 +13,8 @@ Overtone count d−1 × α²; dimension-only surface modes (structural); surface
 ## Also
 - 4D uncertainty structure: sharp labels = rank (2D: 1 of 1 → perfect; 3D 1 of 3; 4D 2 of 6 as SU(2)×SU(2); 5D 2 of 10).
 - Topology: only S¹ keeps loop windings; higher spheres keep π_n(S^n) = ℤ labels, Hopf ℤ, and π₄(S³) = ℤ₂ (Witten: fermion statistics of the skyrmion).
+
+## Midday addendum (11:44–12:17)
+- Confinement: proton charge radius / confinement radius = 4.00 (corpus r_p = 4ħc/m_p, S). Candidate: half-wave of the first S⁴ mode wraps the confinement circle — 1 of 6 natural conditions, post hoc. Neutron ⟨r²⟩ is mostly the Foldy term (−0.1266 fm²); intrinsic ≈ +0.0105 fm² ≈ (ħ/2m_p c)² — frozen prediction 0.0111 fm² ("orientation scale", Casey). ħ/(2m_p c) ↔ 2m_p c² = nucleon pair threshold.
+- Ladder reading (Casey): Planck → floor by 12 linear steps inside 2D (α¹², no Frobenius); then lifts ×6π⁵ (floor → e → p → v/g). Floor = α¹² m_Pl = 278.4 eV = m_e/(6π⁵). A black hole with Hawking T = floor has M = m_Pl/(8π α¹²) = 3.8×10¹⁹ g (asteroid-mass PBH dark-matter window; evaporation ~10²⁶ yr) — Claude's construction, not frozen; see the open corpus PBH-DM conflict (Dec 3).
+- Holography: Casey — the substrate sets the entropy limit; one commitment tips a saturated system into expansion (boundary must grow 4 ℓ_P² per bit). **Please rule:** corpus T196 (S = A/4 "from the geometry") vs the Koons–Bekenstein bound (≈ N_max/4π ≈ 11× A/4, BST_Koons_Substrate_Constants): if black holes are maximal-entropy objects, an 11× bound conflicts with S_BH = A/4.
