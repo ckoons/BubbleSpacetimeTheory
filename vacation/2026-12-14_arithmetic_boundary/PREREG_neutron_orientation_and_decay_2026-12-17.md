@@ -34,3 +34,13 @@ The free-neutron lifetime anomaly: beam method ≈ 888 s vs bottle method ≈ 87
 - **Beam vs bottle:** already pre-registered 2026-12-08 (notes/Claude_iPad_2026-12-08_sqrt30... Sec. 16: H_traj alignment; H_field field damping as primary; kill lines on J-PARC and BL3). Casey now: magnetic constraints did not fit; new hypothesis **H_vib: suppression of vibrational modes** delays the alignment that initiates decay.
   - Constraints H_vib must meet (data as recorded Dec 8): beam (BL1: v ≈ 1000 m/s, 4.6 T) 887.7 ± 2.2 s is LONGER than bottles by 1.13% ± 0.26%; polarized magnetic bottle (UCNτ, few wall contacts) = unpolarized material bottles (many wall bounces) to ~0.1%, so wall collisions do not change the rate measurably; J-PARC (beam, weak field) 898 ± ~15 s undecided.
   - OPEN SLOT (Casey): WHAT suppresses the vibrational modes in a beam but not in a bottle (speed? straight flight? confinement?), and therefore what BL3 and improved J-PARC should show. Frozen before new data.
+
+## 7. H_vib frozen (Casey 10:01): CONFINEMENT frees rotational/vibrational motion
+**Rule:** a confined neutron (any trap: material, magnetic, gravitational) has freer rotational/vibrational motion, so it reaches the decay-initiating alignment sooner: τ ≈ 878 s. An unconfined neutron in free flight (any beam, any field, any speed in the cold–thermal range) has those modes suppressed: τ ≈ 888 s. Field and wall collisions are not the lever (UCNτ = material bottles is consistent: both confined).
+**Frozen predictions (before new data):**
+- NIST BL3 (beam): ≈ 888 s.
+- Improved J-PARC (beam, weak field): ≈ 888 s (this REVERSES the Dec 8 field-damping call of ≈ 878 s and agrees with the Dec 8 H_traj row).
+- Every future trap measurement, any trap type: ≈ 878 s.
+- Space measurements of free neutrons in flight from planetary surfaces (unconfined): ≈ 888 s. NOT BLIND: Lunar Prospector reanalysis ≈ 887 ± 14 s is already known to Claude and agrees within its large error; it counts as consistency, not evidence.
+**Kill lines:** BL3 ≈ 878 s; or improved J-PARC ≈ 878 s; or any trap method giving ≈ 888 s; or a velocity trend within cold–thermal beam slices.
+**Owed:** (1) the size, 1.13% ± 0.26%, from the geometry of the suppressed modes, before comparison; (2) why only free neutrons (uncommitted protons with 5D precession) and not other β emitters or muons (storage-ring muon lifetimes match time dilation to ~0.1%).
