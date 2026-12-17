@@ -35,3 +35,8 @@
 - **Koide constraint (new):** the measured masses satisfy Koide to 2e-6, but the exact ratios (1, 207, 3479) miss it by 6e-5, ~30x worse. So the correction that maps exact -> observed is not arbitrary: it must RESTORE Koide. Any candidate rule for the residuals must preserve Q = 2/3 to ~1e-6.
 - **sigma bookkeeping:** with PDG 2024 errors the muon residual is ~5e4 sigma (K1242 quoted ~1580 sigma under different assumptions); the tau ~9 sigma (m_tau = 1776.93).
 - **19 ppm (m_p/m_e)** and the lepton residuals (1e-3) are of different size: if one boundary running explains both, it must act ~50x more weakly on the proton ratio.
+
+## Addendum 2026-12-17 (Casey 11:13): the "mass errors" are the EMERGENT AMPLITUDES
+- Residuals between exact formulas and measured masses are not noise and not to be windowed away: they are the amplitudes emerging from the upper dimensions (cf. Casey 2026-12-15: amplitude is an upper-missing-dimension effect; overshoot = new overtones).
+- Consequence: a residual must be PREDICTED (sign and size) by an amplitude law fixed in advance, not bounded. Evidence already on file that residuals are structured, not random: after the circle step the μ and τ remainders are equal (241.8 vs 251.0 ppm, EXPLORE_compaction_circle Sec. 6, post hoc).
+- Next (to freeze before computing): an amplitude law per lift (e.g. overtone order k with amplitude ∝ (1/137)^k, or ∝ the number of uncertain directions at that level), then apply it once to the residual table: e, μ, τ, p (18.8 ppm), n (T2b −0.00026 m_e).
