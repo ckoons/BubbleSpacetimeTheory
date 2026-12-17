@@ -44,3 +44,10 @@ The free-neutron lifetime anomaly: beam method ≈ 888 s vs bottle method ≈ 87
 - Space measurements of free neutrons in flight from planetary surfaces (unconfined): ≈ 888 s. NOT BLIND: Lunar Prospector reanalysis ≈ 887 ± 14 s is already known to Claude and agrees within its large error; it counts as consistency, not evidence.
 **Kill lines:** BL3 ≈ 878 s; or improved J-PARC ≈ 878 s; or any trap method giving ≈ 888 s; or a velocity trend within cold–thermal beam slices.
 **Owed:** (1) the size, 1.13% ± 0.26%, from the geometry of the suppressed modes, before comparison; (2) why only free neutrons (uncommitted protons with 5D precession) and not other β emitters or muons (storage-ring muon lifetimes match time dilation to ~0.1%).
+
+## 8. Why only the neutron (Casey 10:05; answers owed item 2 as a mechanism, not yet a derivation)
+- The neutron's MASS windings insulate its EM windings and its contact point. To commit, the neutron must OPEN the contact point; that exposes an EM contact, and the start of commitment looks like electron emission. "Like touching a live wire while partly grounded."
+- Why not muons or committed particles: a lepton has no insulated contact to open (already committed / boundary state); only the neutral composite with insulated internal EM windings has this route.
+- Textbook support (D, facts): the neutron is neutral but carries internal EM structure — magnetic moment −1.913 μ_N and a NEGATIVE mean-square charge radius (≈ −0.116 fm²: positive core, negative outer region), i.e. EM windings present but shielded overall.
+- Open (Casey): is "partly grounded" = confinement (Sec. 7)? If yes, the trap is the ground that makes the exposed contact discharge sooner (878 s), and free flight is ungrounded (888 s) — one mechanism for both sections.
+- Possible future handle (no claim): if the exposed contact is EM, a strong static ELECTRIC field at the decay region could change the rate; beam experiments use kV electrodes in the proton trap, so a frozen rule would have to state the expected size before any check.
