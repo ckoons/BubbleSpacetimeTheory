@@ -1,0 +1,4 @@
+p=137: K1 (1,√p,√p) Q=0.461550   K2 (1,√p,p) Q=0.843629
+p=136: K1 (1,√p,√p) Q=0.461423   K2 (1,√p,p) Q=0.843108
+geometric ladder (1,s,s^2): Q=2/3 iff s^2-5s+1=0 -> s=4.79129, mass-ratio per step s^2=22.9564; check Q=0.666667
+measured lepton sqrt-mass steps: 14.379 4.101
