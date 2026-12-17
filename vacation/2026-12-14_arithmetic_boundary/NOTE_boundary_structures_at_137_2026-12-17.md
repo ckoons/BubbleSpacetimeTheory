@@ -67,3 +67,35 @@ morning: declaring something open without checking the registry. Twice in one da
 ## 7. Everything here is LOCAL
 Each structure above lives at one prime. Nothing glues them across primes. That is the same wall
 as the afternoon's T4 work and the same gap as shtuka-over-Spec-Z.
+
+## 8. Addendum (18:12) — where (p-1, p, p+1) is load-bearing mathematics
+Casey 18:09: "is there math that depends on sequences of three numbers centered on a prime?"
+Yes, and it is the organising dichotomy of the subject, not a curiosity.
+
+**The two maximal tori of SL_2(F_p).** p-1 is the order of the SPLIT torus, p+1 the order of the
+NON-SPLIT torus (norm-1 subgroup of F_{p^2}^x). The representation theory of SL_2(F_p) divides
+along exactly this line: principal series from the split torus, cuspidal/discrete series from the
+non-split one. Deligne-Lusztig theory is the general form. So (136, 137, 138) are the three
+factors of ONE group order, and the outer two index the two halves of its representation theory.
+
+Other genuine dependences on the pair:
+- **Factoring:** Pollard's p-1 and Williams' p+1 are two algorithms exploiting the two tori.
+  Primality proving (Pocklington, Morrison, BLS) uses the factorisations of n-1 and n+1 together.
+- **Elliptic curves:** #E(F_p) = p+1-a_p, so the Hasse interval is centred on p+1, not p.
+- **Cyclotomy:** p-1 governs mu_{p-1} in F_p; p+1 governs the norm-1 torus in F_{p^2}.
+- **24 | p^2-1** for every prime p > 3. At 137: 136*138 = 18768 = 24 * 782.
+
+### The dichotomy maps onto BST's own split (S reading of D mathematics)
+An elliptic curve over F_p is **ordinary** exactly when p SPLITS in its CM field, and
+**supersingular** exactly when it does not. So:
+| side | torus | order at 137 | curves | delta-structure / canonical lift |
+|---|---|---|---|---|
+| split | F_p^x = mu_136 = the COMMITMENT CIRCLE | 136 | ordinary | **exists** (Serre-Tate) |
+| non-split | norm-1 in F_{p^2}^x | 138 | supersingular = DEF Sec. 4.1's MATTER | **does not exist** |
+**The commitment circle and the matter class sit on OPPOSITE tori.** This is a sharper form of
+the obstruction in RESULT_delta_structure_test Sec. "NEGATIVE": the delta machinery works on the
+split/circle side and fails on the non-split side, which is exactly where the corpus puts matter.
+The repair options are unchanged (make matter ordinary, or drop the Frobenius-lift reading);
+this addendum only says WHY the two cannot both hold, in one line: they are different tori.
+
+Genericity, as everywhere in this note: all of it holds for every prime.
