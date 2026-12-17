@@ -26,3 +26,11 @@ The free-neutron lifetime anomaly: beam method ≈ 888 s vs bottle method ≈ 87
 
 ## 5. Order of work
 1. Casey: why ½ per dimension (or replace the rule). 2. Lyra: the θ → λ map from the Dec 3 draft. 3. Cal: hash this and the Dec 3 draft. 4. Only then compute.
+
+## 6. Casey 09:58 (before any computation)
+- **"Heavier as in smaller."** In BST heavy states are smaller (confinement radius ∝ clock, agreed 2026-12-15). So the textbook energetics (the daughter would be heavier) and the lattice lock can be ONE statement: decay is blocked where the lattice offers no smaller seat. C3 is then a consistency requirement the lock must meet nucleus by nucleus, not a contradiction.
+- **5D lock:** bound neutrons are stuck in a lattice (cf. neutron-star jamming, 2026-12-03).
+- **Why ½ per dimension:** the SMOOTH side of the committed neutron/proton makes the contact — half of each dimension's winding presents to the contact, so the orientation cost is ½ m_e per complex dimension → 5/2. Still owed: why the unit is m_e.
+- **Beam vs bottle:** already pre-registered 2026-12-08 (notes/Claude_iPad_2026-12-08_sqrt30... Sec. 16: H_traj alignment; H_field field damping as primary; kill lines on J-PARC and BL3). Casey now: magnetic constraints did not fit; new hypothesis **H_vib: suppression of vibrational modes** delays the alignment that initiates decay.
+  - Constraints H_vib must meet (data as recorded Dec 8): beam (BL1: v ≈ 1000 m/s, 4.6 T) 887.7 ± 2.2 s is LONGER than bottles by 1.13% ± 0.26%; polarized magnetic bottle (UCNτ, few wall contacts) = unpolarized material bottles (many wall bounces) to ~0.1%, so wall collisions do not change the rate measurably; J-PARC (beam, weak field) 898 ± ~15 s undecided.
+  - OPEN SLOT (Casey): WHAT suppresses the vibrational modes in a beam but not in a bottle (speed? straight flight? confinement?), and therefore what BL3 and improved J-PARC should show. Frozen before new data.
