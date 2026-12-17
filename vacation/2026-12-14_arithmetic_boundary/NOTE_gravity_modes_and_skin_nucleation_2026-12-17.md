@@ -1,0 +1,8 @@
+# NOTE — local/global gravitational modes, memory as new area, one-nucleation skin (Casey 12:21–12:23)
+- Casey: there are LOCAL and GLOBAL gravitational modes; the boundary is nearly flat; a big enough gravitational wave rotated by i might be the new (commitment) area.
+- Textbook match (D): hard (radiative) vs soft (zero-frequency) modes at null infinity; soft modes ↔ BMS supertranslations ↔ gravitational-wave MEMORY (permanent displacement after a burst) — Strominger's infrared triangle; Hawking–Perry–Strominger soft hair ties these to black-hole information. "New area" = memory.
+- i ↔ 45°: spin-2 polarizations (+, ×) are related by a 45° spatial rotation, i.e. a quarter-turn of the polarization phase.
+- Possible prediction (needs a size estimate before stating): memory comes in units of one commitment area (quantized memory); Planck-scale per unit, so only statistical (stacked LIGO events, LISA).
+- Casey 12:23: the substrate forms by ONE nucleation event, then fast growth from one to the global surface (the "skin").
+- Textbook match (D): mononuclear growth (crystal growth: when growth is fast and nucleation rare, a single nucleus covers the whole surface; KJMA kinetics) vs polynuclear growth (many domains → domain walls). One-nucleation predicts NO substrate domain walls — consistent with the absence of cosmic domain walls (Zel'dovich–Kobzarev–Okun bound). Cosmological analogue: a single bubble nucleation (Coleman–De Luccia) growing into one universe.
+- Link to the 12 windings: a single skin closing over a sphere must contain exactly 12 five-fold defects (Euler, χ(S²) = 2), even with one nucleus — Thomson-137 = 12 pentagons + 125 hexagons (2026-12-15). Candidate source of the 12 in α¹² (Sec. 15 of the neutron prereg). Tier S.
