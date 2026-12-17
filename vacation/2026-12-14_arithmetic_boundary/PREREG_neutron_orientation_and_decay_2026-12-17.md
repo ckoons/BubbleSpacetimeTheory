@@ -89,3 +89,9 @@ Look-elsewhere note: sphere (S², S³), profile, angle and fraction choices mult
 - Commitment needs a COMPLETE CIRCUIT; the insulation only needs to be LOOSE (Sec. 8 live wire).
 - Textbook scale for "excess = leg extension": in linear confinement a stretched flux tube stores energy σ·Δℓ, σ ≈ 0.19 GeV² ≈ 960 MeV/fm, so 1.293 MeV ↔ Δℓ ≈ 1.35 × 10⁻³ fm (about 1.3 attometres). Note this regime runs opposite to "heavier = smaller" (a stretched string is heavier because longer); both hold in their own regimes (string vs confinement radius).
 - OPEN: what sets Δℓ from the geometry (the contact tolerance? the half-alignment? one boundary step?), stated before computing; and how it relates to the 5/2 (Sec. 2) and to the textbook split (quark/Higgs part ≈ +2.5 MeV, EM part ≈ −1.0 MeV).
+
+## 14. The quark shift as an acknowledgement (Casey 10:37–10:41)
+- Decay involves the full set of Frobenius iterations (all levels, 5D → 2D); it is pure counting with information transfer. The weak force CASCADES downward; the W is a PHASE emission by the 2D substrate (fits the channel table: W± = quarter-turn channels ±i).
+- The quark-leg shift is an intermediate ACKNOWLEDGEMENT of the information transfer (handshake), not the transfer itself.
+- Textbook match: the W in neutron decay is VIRTUAL (M_W ≈ 80 GeV vs 1.29 MeV available): an intermediate exchange lasting ~ħ/(M_W c²) ≈ 10⁻²⁶ s. The amplitude is suppressed by 1/M_W², which is why the weak force is weak: G_F/√2 = g²/(8 M_W²).
+- Counting form available (T2 / Hasse–Davenport): a cascade through k levels multiplies the contact exchange k-fold, g → −(−g)^k. A cascade rule could make G_F (or G_F m_p²) a power of a per-level factor. Check the corpus for an existing G_F derivation before proposing one.
