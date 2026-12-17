@@ -48,3 +48,35 @@ J(order) = sum over a = 2..p-1 of zeta_order^(dl[a] mod order) * zeta_order^(dl[
 skipping a with (1-a) = 0 mod p. Identify coefficients in the basis {z^0..z^{deg-1}}.
 NOTE: an earlier run summed a = 2..p-2 and gave wrong values (quartic 12+4i, |J|^2 = 160);
 the range must be a = 2..p-1. Recorded so the error is not repeated.
+
+## The short check, done (2026-12-17 15:05) — the octic T3 analogue HOLDS, generally
+Casey 15:04 "do the short check". Curve E_2: y^2 = x^3 + 4x^2 + 2x (CM by Z[sqrt(-2)], j = 8000).
+Control first: y^2 = x^3 - x at p = 137 gives a_p = -22, reproducing corpus T3 exactly.
+
+| claim | range | result |
+|---|---|---|
+| \|a_p\| = 2\|a\| where p = a^2 + 2b^2 | p = 1,3 mod 8, p < 2000 | **144/144** |
+| \|J_8\|^2 = p (octic Jacobi sum) | p = 1 mod 8, p < 2000 | **68/68** |
+| a_p = +/- 2 Re(J_8) | p = 1 mod 8, p < 2000 | **68/68** |
+
+(The third was rechecked with the sign test written explicitly, after an earlier run used a
+loose `(A and B) or C` boolean. Same answer.)
+
+At p = 137: J_8 = -3 + 8 i sqrt(2), 2 Re(J_8) = -6, and a_137 = +/-6 on all four CM models tried.
+
+### Status
+This is CLASSICAL mathematics (CM theory for Q(sqrt(-2)); octic residue theory). Nothing here is
+new to number theory. Its value to BST is that it puts 137 = 2^g + N_c^2 = 128 + 9 on the same
+footing T3 gives 137 = 121 + 16: the decomposition is carried by a FROBENIUS EIGENVALUE of a CM
+curve, not by an arithmetic identity. Tier: the relation is D (proved, classical, verified here);
+the BST reading of it remains S.
+
+### The discount, again, stated plainly
+Every p = 1 mod 8 has BOTH decompositions — a quartic one in Z[i] and an octic one in
+Z[sqrt(-2)]. 137 is not singled out by having them. Exactly as T3 says of itself: this explains
+the MECHANISM at the field size, not why the field size is 137. Two mechanisms now, same gap.
+
+### Consequence for the ledger
+LEDGER_137_evidence should record 128 + 9 as Frobenius-carried (this result), alongside
+128 + 8 + 1 as the Clifford one-point extension. They are DIFFERENT decompositions with
+different homes and must not be merged: 8 + 1 (spinor plus adjoined point) is not 9 (N_c^2).
