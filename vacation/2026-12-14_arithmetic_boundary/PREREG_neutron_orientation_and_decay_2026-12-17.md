@@ -105,3 +105,9 @@ Look-elsewhere note: sphere (S², S³), profile, angle and fraction choices mult
 ## 16. Trial T1 (Casey 10:57: 5/2 is the DISCRETE scale) — frozen before computing
 Rule: (m_n − m_p)/m_e = 5/2 × (1 + f), f = area fraction of a 40° cap (Casey's estimate) around the anti-pole on the skin sphere. Reported on S², S³, S⁴ (the skin was named "4D skin" = S³ with exposure beginning on S²; S⁴ included as the orientation sphere). Target f = 0.012396 (1.24%). PASS only if f matches within 10% relative on the NAMED skin S³. One trial; no other angle or normalization is tried after seeing the result.
 **RESULT T1:** 40° cap fractions: S² 0.117, S³ 0.065, S⁴ 0.038 vs target 0.0124 → Δm/m_e = 2.79, 2.66, 2.59 vs 2.531. **FAIL** on the named skin (S³: 5.3× too large; also on S² and S⁴). With 5/2 as the discrete scale, a 40° cap is far too big to be the residual under this normalization. Not tried afterwards: other angles or normalizations (they would be post hoc).
+
+## 17. Trial T2 (Casey 10:58: "the cap is ½ in every dimension") — frozen before computing
+Reading: cap fraction f = (½)^{n_C} = 1/32. NOT BLIND: 1/32 was proposed by the Google AI notes this morning (fitted to the residual), so a match carries reduced weight. Two normalizations, both reported (trial count now 3: T1, T2a, T2b):
+- T2a (same as T1, multiplicative): Δm/m_e = 5/2 × (1 + 1/32).
+- T2b (additive, cap in units of m_e): Δm/m_e = 5/2 + 1/32.
+**RESULT T2:** T2a = 2.5781 (+1.86%, FAIL). T2b = 2.53125 vs 2.53099 (+0.010%; remaining −0.00026 m_e). T2b is close but NOT evidence: post hoc (1/32 seen before the rule), and its normalization was chosen after T1's multiplicative form failed. Weight requires an independent reason, fixed in advance, why the cap adds in m_e units while the base is ½ m_e per dimension (both additive in m_e would be consistent: base n_C × ½, cap (½)^{n_C}). The −0.00026 is not to be fitted (the "5α²" form offered elsewhere is post hoc).
