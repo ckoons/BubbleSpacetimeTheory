@@ -51,3 +51,10 @@ The free-neutron lifetime anomaly: beam method ≈ 888 s vs bottle method ≈ 87
 - Textbook support (D, facts): the neutron is neutral but carries internal EM structure — magnetic moment −1.913 μ_N and a NEGATIVE mean-square charge radius (≈ −0.116 fm²: positive core, negative outer region), i.e. EM windings present but shielded overall.
 - Open (Casey): is "partly grounded" = confinement (Sec. 7)? If yes, the trap is the ground that makes the exposed contact discharge sooner (878 s), and free flight is ungrounded (888 s) — one mechanism for both sections.
 - Possible future handle (no claim): if the exposed contact is EM, a strong static ELECTRIC field at the decay region could change the rate; beam experiments use kV electrodes in the proton trap, so a frozen rule would have to state the expected size before any check.
+
+## 9. Decay as shedding (Casey 10:07)
+- Muons: no insulation (agreed; Sec. 8).
+- Decay = the neutron sheds enough MASS windings to fully expose its EM contacts. The mass is shed from POLE to ANTI-POLE, and the amount shed is the CONTINUOUS value (the continuous β spectrum).
+- Hard constraint (textbook, measured): the electron spectrum of free-neutron decay has the allowed shape dΓ/dE ∝ p E (E₀ − E)² F(Z, E) (three-body phase space × Fermi function), with Fierz term b consistent with 0 (Nab/PERKEO aim at ~10⁻³), and correlations a ≈ −0.105, A ≈ −0.118 fixed by λ = g_A/g_V.
+- A shedding rule must reproduce that shape. If it predicts a different shape (or b ≠ 0), Nab/PERC decide it; this is the Dec 3 draft's P2 route.
+- OPEN SLOT (Casey): how the shed amount maps to the pole-to-anti-pole sweep (e.g. proportional to the swept angle, area or arc), and which part goes to the electron vs the antineutrino. Frozen before computing the implied spectrum.
