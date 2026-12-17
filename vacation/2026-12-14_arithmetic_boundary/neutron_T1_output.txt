@@ -1,0 +1,3 @@
+S2               cap fraction f = 0.1170  -> Delta m/m_e = 2.7924  (target f 0.0124, ratio 9.44)
+S3 (named skin)  cap fraction f = 0.0655  -> Delta m/m_e = 2.6637  (target f 0.0124, ratio 5.28)
+S4               cap fraction f = 0.0379  -> Delta m/m_e = 2.5946  (target f 0.0124, ratio 3.05)
