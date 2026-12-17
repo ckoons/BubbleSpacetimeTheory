@@ -50,3 +50,39 @@ The delta-constant identification is D (standard, verified here). Its BST readin
 The negative is D: Serre-Tate canonical lifts are ordinary-only; this is not a judgement call.
 Nothing here concerns whether 137 is special -- mu_{p-1} u {0} is the delta-constant locus for
 every p.
+
+## Addendum (17:50) — how the triangle lifts, precisely
+Casey 17:48: "it does lift in its way relating three points... yet it gets lift how precisely?"
+
+**The lift is the limit of Frobenius iterations (D, standard).** For x~ in Z_p reducing to x mod p,
+the sequence x~, x~^p, x~^(p^2), ... converges p-adically to omega(x), the unique solution of
+X^p = X congruent to x: the Teichmuller lift. So DEF/PAPER_B T2's "lifts are Frobenius
+iterations" is LITERALLY the construction, not an analogy. Each iteration gains exactly one
+p-adic digit -- verified at p = 137, n = 2, through 137^6: omega(2) = 1149107696131,
+omega(2)^137 = omega(2) mod 137^6, omega(2) = 2 mod 137.
+
+**What survives the lift, and what does not (verified at 137 mod 137^6):**
+  omega(2)*omega(3) = omega(6)   TRUE   -- multiplication survives
+  omega(2)+omega(3) = omega(5)   FALSE  -- addition does not
+The corpus's interior-arithmetic / boundary-multiplication split is exactly this, and the size of
+the additive failure is delta.
+
+**The lift of a point is a TOWER, not a point.** Every element of Z_p is uniquely
+  n = omega(a_0) + omega(a_1) p + omega(a_2) p^2 + ...,  a_i in F_p   (Witt/Teichmuller expansion)
+so each interior index expands into a sequence of CIRCLE points, one per level. That is the
+corpus's ladder of lifts, and the expansion is unique, so the ladder is forced.
+
+| triangle piece | object | delta |
+|---|---|---|
+| interior point | n in F_p; + and x both work | -- |
+| the lift | omega(n), limit of Frobenius iterates, on the circle | **0** |
+| the gap | n - omega(n), divisible by p: the CARRIES | **nonzero** |
+
+This says what lives on the interior-to-inner leg (where the main test found delta != 0): the
+carries. Addition's failure is stored in the higher Witt digits, and each digit is itself a point
+on the circle -- the correction is the next rung, not something outside the structure.
+
+**Honest boundary.** All of this is ONE PRIME AT A TIME: F_p lifts to Z_p canonically. There is
+no corresponding lift over Spec Z (all primes at once); that absence is precisely the
+shtuka-over-Spec-Z gap. The triangle lifts cleanly LOCALLY. The global object is missing here as
+it is everywhere else.
