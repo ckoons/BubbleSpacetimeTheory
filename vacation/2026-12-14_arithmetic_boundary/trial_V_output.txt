@@ -1,0 +1,3 @@
+muon    R=1.8676 fm  predicted ratio to tau 0.0595   measured 2.3864   factor 40.1
+proton  R=0.8409 fm  predicted ratio to tau 0.1321   measured 0.0398   factor 0.3
+post-circle mu/tau measured 0.96 vs predicted 0.0595
