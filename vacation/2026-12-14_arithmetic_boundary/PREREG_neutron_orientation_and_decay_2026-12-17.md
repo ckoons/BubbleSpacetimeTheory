@@ -58,3 +58,10 @@ The free-neutron lifetime anomaly: beam method ≈ 888 s vs bottle method ≈ 87
 - Hard constraint (textbook, measured): the electron spectrum of free-neutron decay has the allowed shape dΓ/dE ∝ p E (E₀ − E)² F(Z, E) (three-body phase space × Fermi function), with Fierz term b consistent with 0 (Nab/PERKEO aim at ~10⁻³), and correlations a ≈ −0.105, A ≈ −0.118 fixed by λ = g_A/g_V.
 - A shedding rule must reproduce that shape. If it predicts a different shape (or b ≠ 0), Nab/PERC decide it; this is the Dec 3 draft's P2 route.
 - OPEN SLOT (Casey): how the shed amount maps to the pole-to-anti-pole sweep (e.g. proportional to the swept angle, area or arc), and which part goes to the electron vs the antineutrino. Frozen before computing the implied spectrum.
+
+## 10. Two factors (Casey 10:10)
+1. **Contact tolerance:** about HALF the contact point must be aligned for contact to be made.
+2. **Peeling:** the stripping is like peeling a baseball cover; once half way off, the rest flies away as a unit (threshold release at ½).
+Reference shape the rule must reproduce (allowed spectrum p E (E₀ − E)², Fermi function ≈ 1 for Z = 1, computed): endpoint 0.782 MeV; peak 0.247 MeV (0.32 of endpoint); mean 0.303 (0.39); median 0.291; skewness +0.29 (asymmetric, low-energy-heavy, vanishing at both ends).
+Consequence to settle before freezing: a release always at exactly ½ would give a single electron energy (a line), not a continuum, so the continuum must come from the TOLERANCE (spread of the alignment fraction around ½) or from how the released unit is shared with the antineutrino. A tolerance spread symmetric about ½ mapped linearly to energy would give a spectrum symmetric about half the endpoint (0.39 MeV), while the measured one peaks at 0.25 MeV and is skewed.
+OPEN SLOTS (Casey): (i) where the continuum comes from — the tolerance spread, or the electron/antineutrino split of the released unit; (ii) the shape of that spread or split. Any free width parameter must be fixed from the geometry, not fitted to the spectrum.
