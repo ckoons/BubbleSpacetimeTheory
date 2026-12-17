@@ -99,3 +99,34 @@ The repair options are unchanged (make matter ordinary, or drop the Frobenius-li
 this addendum only says WHY the two cannot both hold, in one line: they are different tori.
 
 Genericity, as everywhere in this note: all of it holds for every prime.
+
+## 9. CASEY'S RULING (18:12) — keep the distinction; matter stays non-split
+Casey: "We need the distinction, we don't want matter on the discrete side."
+**Decision: repair (b) of RESULT_delta_structure_test.** Matter STAYS supersingular / non-split.
+The Frobenius-LIFT reading is dropped. Not a new result; a ruling on readings.
+
+### The picture this leaves
+| | commitment | matter |
+|---|---|---|
+| torus | split, order p-1 = 136 | non-split, order p+1 = 138 |
+| object | mu_136 u {0} = the delta-constants | supersingular Frobenius, alpha = i sqrt(p) |
+| Frobenius behaviour | orbit CONVERGES to a fixed point (Teichmuller) | never converges; quarter turn per step, returns after 4 |
+| canonical lift / delta | **exists** (Serre-Tate, ordinary) | **does not exist** |
+Commitment = settling onto a fixed point. Matter = a mode that does not settle. They are
+complementary BECAUSE the tori are. That is a stronger reason for the distinction than either
+half carried separately.
+
+### Consequences, binding on the paper
+1. DEF Sec. 4's "Frobenius" is the GEOMETRIC endomorphism (T^2 - aT + p). Correct and standard
+   (Hasse); carries no BST content; **no longer claims to be a Frobenius lift.**
+2. **The Frobenius functional is NOT a delta-structure** and must not be presented as living in
+   delta-rings or prisms. Only the commitment circle does (Sec. 1 of this note).
+3. T2 ("lifts are iterations of the Frobenius functional") stands and is literally correct as the
+   Teichmuller construction -- but it describes the CIRCLE side only. It says nothing about matter.
+4. The delta-constant identification is independent of this ruling and survives it.
+
+### Status
+This makes the framework internally consistent. It does not make it correct, and nothing in it
+is 137-specific (Sec. 5). Open from today and NOT settled by this ruling: the K1406 fingerprint
+genericity audit (Sec. 5), and the B1 ledger edit (Sec. 4) which still needs applying to
+LEDGER_137_evidence_2026-12-16.md itself.
