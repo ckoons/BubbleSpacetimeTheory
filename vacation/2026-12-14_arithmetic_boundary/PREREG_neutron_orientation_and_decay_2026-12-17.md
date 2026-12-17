@@ -82,3 +82,10 @@ Still missing before any number can be computed (no computation until fixed):
 - the 40°: estimated by eye; for a derivation it must come from the geometry (an angle of D_IV⁵ / its boundary), stated before computing.
 - how the 3D-begin / 4D-complete split weights the two spheres.
 Look-elsewhere note: sphere (S², S³), profile, angle and fraction choices multiply; one frozen combination = one trial.
+
+## 13. The extended leg (Casey 10:32)
+- Sequence: the W pops out of the commitment hole, then the electron, then the mass is shed.
+- The weak force has SHIFTED ONE LEG of the three quarks (the d → u leg), perhaps toward the contact; the EXCESS is the amount that leg was EXTENDED.
+- Commitment needs a COMPLETE CIRCUIT; the insulation only needs to be LOOSE (Sec. 8 live wire).
+- Textbook scale for "excess = leg extension": in linear confinement a stretched flux tube stores energy σ·Δℓ, σ ≈ 0.19 GeV² ≈ 960 MeV/fm, so 1.293 MeV ↔ Δℓ ≈ 1.35 × 10⁻³ fm (about 1.3 attometres). Note this regime runs opposite to "heavier = smaller" (a stretched string is heavier because longer); both hold in their own regimes (string vs confinement radius).
+- OPEN: what sets Δℓ from the geometry (the contact tolerance? the half-alignment? one boundary step?), stated before computing; and how it relates to the 5/2 (Sec. 2) and to the textbook split (quark/Higgs part ≈ +2.5 MeV, EM part ≈ −1.0 MeV).
