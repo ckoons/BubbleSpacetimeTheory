@@ -71,3 +71,14 @@ OPEN SLOTS (Casey): (i) where the continuum comes from — the tolerance spread,
 - Reading (frozen): unpredictable per event with NO preferred configuration = uniform weighting over all allowed final configurations. That is exactly Fermi's three-body phase-space assumption, which yields the allowed spectrum p E (E₀ − E)² (peak 0.25 MeV, skew +0.29) and Fierz b = 0.
 - Consequence: the picture REPRODUCES the measured spectrum and predicts NO departure from it (b = 0 within Nab/PERC precision). The spectrum is therefore consistency, not a discriminating test. A measured b ≠ 0 at Nab would count AGAINST this reading (the release would then have a preferred asymmetry).
 - The discriminating tests of the neutron picture remain: Sec. 7 (BL3 and improved J-PARC ≈ 888 s; traps ≈ 878 s) and the size items owed (Δm residual 1.2%; beam–bottle 1.13% from the geometry).
+
+## 12. Mass-loss geometry: choices fixed by Casey (10:23), NOT yet computed
+1. Target: the neutron's EXCESS over a proton-size fit, (m_n − m_p)/m_e = 2.53099; decay exposes the EM winding so the contact can be made at proton size.
+2. Surfaces: insulation is 4D and fills the 3D skin; the outer skin is the 4D skin (S³, boundary of the 4-ball); contact exposure BEGINS in 3D (S²) and COMPLETES in 4D (S³).
+3. Thickness: a spike thickening into a CAP of about 40° around the anti-pole.
+4. Mass lost: the entire excess needed to expose the contact point, from the contact (pole) up to the anti-pole; the exposed part is the electric/magnetic field lines.
+Still missing before any number can be computed (no computation until fixed):
+- a SCALE: the excess is a mass; the shape (cap, sphere) gives only fractions. Is the base the Sec. 2 rule (½ m_e per complex dimension → 5/2) with the anti-pole cap supplying the residual (+1.24%)? Or does the cap carry the whole excess?
+- the 40°: estimated by eye; for a derivation it must come from the geometry (an angle of D_IV⁵ / its boundary), stated before computing.
+- how the 3D-begin / 4D-complete split weights the two spheres.
+Look-elsewhere note: sphere (S², S³), profile, angle and fraction choices multiply; one frozen combination = one trial.
