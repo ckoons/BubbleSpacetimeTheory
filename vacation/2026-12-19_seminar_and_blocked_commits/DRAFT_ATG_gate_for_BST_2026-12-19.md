@@ -73,3 +73,14 @@ Casey: the completed layer is a sentence; in Shannon's terms, "the fuller messag
 Reading (S): commits are symbols arriving one at a time; the layer is a codeword; completion is DECODING. The compaction comparison is the parity check: redundancy is used to correct errors, then discarded, leaving the message. This settles the earlier question: "weakens after comparison" = the redundant (parity) part of correlations is used up and dropped, while the decoded message persists.
 Shannon context: printed English is highly redundant (his 1951 estimate is about 1 bit per letter against log2 27 = 4.75), and that redundancy is what lets a reader fix typos. Reaching the ATG floor (3/2 for three sites) needs long blocks, sentences rather than single words, which matches "a layer, not a commit."
 Test (once a cost model exists): per-bit shared cost of a layer before decoding (with redundancy) versus after (message only); and the layer's error-correction capability as a function of its length.
+
+## 9. Casey (12:18-12:22): the cost model is Euler's numeric language
+Confirmed reading: Euler's product, zeta(s) = prod_p 1/(1 - p^(-s)). Primes are the letters, integers are the sentences, unique factorization is the grammar, and the cost of a sentence n is log n = sum_p v_p(n) log p (the same accounting as ATG's product formula). Physics name: the primon gas / Riemann gas (B. Julia, 1990): zeta(s) is the partition function, s the inverse temperature, with the Hagedorn pole at s = 1.
+Shannon (1948, noiseless channel with symbol costs): capacity solves sum over symbols X^(-cost) = 1. Primes with cost log p: sum_p p^(-s) = 1 at s = 1.39943 (computed). Any factors (Kalmar's ordered factorizations): zeta(s) = 2 at s = 1.72865 (computed).
+Casey: this is why he thinks of 2D to 3D as "cooling": a physical term for the math. Expansion adds entropy; commitment reduces it.
+Readings (S):
+- Cooling = raising s: the language concentrates on short sentences (small integers), i.e., order.
+- The gas cannot be heated past s = 1: the energy diverges there (a maximum temperature).
+- The critical line Re(s) = 1/2 lies beyond that wall, reachable only by analytic continuation. Fits the corpus view that RH lives in the boundary, not in the physical (s > 1) region.
+- Commitment lowering entropy locally requires exporting Landauer heat; expansion is the sink. This is the standard cosmological picture of expansion as entropy sink, here with the record as the ordered side.
+Gate implication: the BST cost model to test is the Euler language, not lattice parity checks. Completion = a valid sentence (a factorization).
