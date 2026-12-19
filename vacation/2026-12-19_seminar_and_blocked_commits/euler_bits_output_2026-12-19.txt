@@ -1,0 +1,5 @@
+prime alphabet: s* = 1.399433329  H = 3.4951274 bits/letter
+  vs A sqrt7 = 2.64575: diff 32.1%
+  vs B 2/eta = 2.20532: diff 58.49%
+  vs C 2 = 2.0: diff 74.76%
+context, integer alphabet (Kalmar): s = 1.728647239  H = 4.5343008 bits/letter
