@@ -16,3 +16,9 @@ The simple rule (a blocked commit takes the nearest free site; nothing moves aft
 Per the prereg's kill condition, the mechanism as stated is rejected. The next version is CASCADING bumps: a landing commit displaces or shifts the sites later commits see, so influence can propagate. It must be pre-registered separately before any code.
 
 Tier: negative result, D for this rule (computed), nothing claimed beyond it.
+
+## Casey's rule for the next version (11:43), not yet pre-registered
+- Lateral movement is already part of the inner dynamics: commits slide sideways during compaction, as part of the compaction comparison process.
+- A jam freezes its neighbours.
+- A failed commit is not written: it is just an idle interval, "like you experience between prompts."
+These three rules define the cascade version. The pre-registration (rules, observables, kill lines) is still to be written and approved before any code.
