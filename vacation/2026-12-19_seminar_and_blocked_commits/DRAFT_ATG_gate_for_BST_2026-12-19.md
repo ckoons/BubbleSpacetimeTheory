@@ -94,3 +94,10 @@ Circularity warning (Tally): if BST's comparison cost is DEFINED as W(S) x log r
 Reading (S): the boundary carries amplitudes (lengths: sqrt(7), sqrt(137)); the interior carries norms (integers, counts, probabilities). Squaring is the boundary-to-interior map, and it is the Born rule. Today's three instances of one rule: the sqrt(7) shell <-> norm 7; sqrt(137) crossing <-> N_max = 137; amplitude <-> probability. Also: the Eisenstein norm N(z) = |z|^2 is literally a squared length.
 Standard result that fits (D): Gleason's theorem (1957). In Hilbert spaces of dimension 3 or more, the Born rule is the ONLY consistent (noncontextual) probability assignment; in dimension 2 it is not forced. So the Born rule becomes forced exactly at 3D, where BST's 2D-to-3D lift happens.
 Not yet the independent ATG check (Section 10 still needs one of: Bell value, 2.x-tick reach, bits per commit).
+
+## 12. Casey (13:55): a correlation compares sequential three-unit commitments: two bits, zero parity
+Check (D, elementary coding theory): a three-unit commitment is 3 bits, one per 1D axis. With the even-parity constraint (sum = 0 mod 2), 8 states reduce to 4, i.e., 2 bits of information plus 1 parity bit: the [3,2] single-parity-check code.
+- Closure: the even-parity words form a linear subspace, so the comparison (XOR) of two sequential units is itself an even-parity word: comparing two valid commitments yields a valid commitment, still 2 bits.
+- This matches Sections 7-8 (layer as sentence, decoding): the parity bit is the redundancy spent at comparison ("weakens after comparison"); the 2 bits are the message that persists.
+- Units now line up for the gate: 2 bits per commit = message content; 1 parity bit per unit = redundancy.
+Curiosity only (not evidence): the code rate is 2/3, the same number as Koide's Q.
