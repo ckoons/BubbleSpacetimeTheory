@@ -190,3 +190,10 @@ Casey (10:27): "I sort of even see a direction flip in the commitment, the two q
 - "The point is the circle: seen from the inside, the point is the contact, and the 2D tiling is the circle. Just as the Higgs rolls up to the boundary and the windings close (gets 3D mass), the 2D commitment circle closes via the boundary curvature."
 Standard math that matches (D for the math; reading S): BLOWING UP a point replaces it with the circle of directions through it (real projective line, a circle). Seen from inside, a point is its circle of directions. With the thin donut (Section 5), the same object is a point from far away and a circle up close.
 Logged as curiosity only (not evidence): the sqrt(7) shell has 12 points (Section 1), and the energy debt is 12 windings.
+
+## 7. The 12 defects as the shadow of the energy debt (Casey asked, 13:45; added on his "Yes")
+Standard math (D): a hexagonal packing closed into a surface has total defect charge sum(6 - z_i) = 6 chi (Euler). Sphere: chi = 2, so exactly 12 five-fold defects, each with deficit angle 60 degrees; 12 x 60 = 720 degrees = 4 pi, the sphere's total curvature (Gauss-Bonnet; Regge picture: flat tiles, curvature in 12 points). Torus: chi = 0, so NO net defects are required.
+Reading (S): the energy debt of 12 is the cost of closing a flat 2D tiling with curvature into a sphere. 720 degrees = two full turns, the spinor return angle (Section 5's quarter-turn flip completed).
+Sharp, checkable line for the corpus's already-approved Thomson-solver test of the 12-defect/winding picture:
+- PASS: the debt of 12 appears exactly where a 2D patch closes into a sphere (circle-to-sphere turn; proton as sphere; the 3D side), and is ABSENT on the flat torus substrate.
+- FAIL: a debt of 12 is required on the torus itself (Euler forbids net defects there, so it would have to come from something other than closure curvature), or a sphere closure gives a debt other than 12.
