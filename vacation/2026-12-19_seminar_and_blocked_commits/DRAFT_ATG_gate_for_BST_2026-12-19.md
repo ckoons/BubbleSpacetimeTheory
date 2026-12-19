@@ -38,3 +38,14 @@ One definition: what is the cost of a correlation in BST?
 (a) the number of commitments in a relay chain linking the sites (graph distance; T2 then likely fails without a rounding mechanism), or
 (b) the boundary/geometric distance after the lift (T2 can pass), or
 (c) something else.
+
+## 4. Casey's answer (11:51)
+"I think the 3 1D parts of the unit hold strongly and weaken after comparison."
+Reading: option (c). Inside the three-commitment unit, the shared label is held strongly; after the compaction comparison it weakens.
+Consequences for the gate:
+- T3 (three-site sharing at cost W = half-perimeter) is the natural regime: the unit is a three-party shared label. ATG may describe the unit itself.
+- T1 at long range: weakening after comparison is screening-like, so BST is probably NOT an ATG model globally. Expected landing: ATG-like inside the unit, screened outside. The q link would then hold within the unit only.
+- ATG is static; "after comparison" makes the BST cost time-dependent. The gate must compare at a fixed stage (before comparison).
+Open (definition): after comparison, is the correlation lost (information erased) or does it persist but cost more to use?
+
+Origin note (Casey, 11:51): the baby-step reason for D_IV^5 is that brighter minds asked "why 137", and D_IV^5 answered with N_max = N_c^3 n_C + rank = 137.
