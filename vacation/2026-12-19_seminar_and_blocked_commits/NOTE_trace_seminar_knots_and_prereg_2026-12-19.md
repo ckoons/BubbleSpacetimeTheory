@@ -254,3 +254,16 @@ Readings (S):
 - 720 degrees = the sphere's total curvature (Sec. 7: 12 defects x 60 degrees).
 - The spinor's sign is one bit of winding parity. "Parity disappears at the boundary" then unifies three disappearances seen today: the spinor sign squared away in the bilinear, the commitment's parity bit spent at comparison (the Landauer cost), and the phase discarded by the Born rule. One erasure, three descriptions. Open: show by a count that the spinor's parity bit and the commitment's parity bit are the same bit.
 Also open: whether the spinor's four components and the corpus's four record coordinates are the same four.
+
+## 15. Horns filling with the remainder: time slows near capacity (Casey, 16:38; added on "Yes", 16:40)
+Casey: as the horns fill with the remainder and commitments approach full capacity, time slows while each commit waits for alignment to find an unused hole; time would run very slow.
+Reading (S): time = committed change, so a region where each commit waits for an aligned free hole ticks slowly; at a complete jam the clock stops (corpus: "cessation of commitments is identical to a black hole"). A mechanism for gravitational time dilation.
+Standard results that set the test (D):
+- Queueing: waiting time grows like 1/(1 - rho) as utilisation rho -> 1.
+- Random sequential filling: on a LATTICE the last holes fill exponentially fast (few hole types; mild slowdown). With k CONTINUOUS degrees of freedom that must match (position, alignment angle), coverage approaches jamming as a power law, t^(-1/k) (Feder's law; k = 2 for discs in a plane, 3 if an angle must also align). So the alignment wait is the ingredient that makes the slowdown a power law, and its exponent counts the aligned degrees of freedom.
+Pre-registered line (to freeze with a concrete model before any run):
+- Target: GR clock rate near a mass, sqrt(1 - r_s/r) -> 0 at the horizon (square-root approach).
+- Compute the clock rate (commits per tick) versus fill fraction in an alignment-limited filling model, and its exponent near jamming.
+- PASS: the approach reproduces the square-root form when the fill fraction is mapped to r_s/r by a rule fixed IN ADVANCE.
+- FAIL: a different exponent. The slowdown is then real but is not gravity's; record the exponent.
+Owed (Casey): which degrees of freedom must align for a commit (position only, or position plus angle), and the mapping from fill fraction to r_s/r.
