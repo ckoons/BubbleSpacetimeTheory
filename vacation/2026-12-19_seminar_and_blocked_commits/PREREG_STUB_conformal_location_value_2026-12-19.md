@@ -24,3 +24,10 @@ A commitment's two legs (outer -> inner: x p; inner -> commitment circle: +1) ar
 - Corpus tilt theta = 45 degrees: chord d/sqrt(2) = 0.707 d; curved path (pi/2)(d/sqrt(2)) = 1.111 d.
 These are now FIXED; they may not be re-chosen after any number is computed.
 Still owed before freezing: (1) the metric/conformal factor Omega on the Shilov boundary in coordinates where d is defined (the scale of d relative to the boundary); (2) the angle-type no-running control.
+
+## No-running controls fixed (Casey, 13:17)
+"Koide is 3D. Try both Koide and 2/9; 2/9 is rational, so it survives."
+- Control 1: Koide Q = 2/3 (3D).
+- Control 2: the Koide angle delta = 2/9 (rational).
+Prediction: both pass through the conformal map unchanged (rational, angle-type data does not run). FAIL if either picks up the conformal factor.
+Still owed: the scale of d against the boundary metric (candidate from corpus: the flat's edge at sqrt(137) commitment radii; Casey to confirm).
