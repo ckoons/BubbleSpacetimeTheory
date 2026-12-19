@@ -137,7 +137,7 @@ ATG's cost functionals satisfy four axioms: normalization, monotonicity, additiv
 
 ### Before the gate
 
-1. Read the primary sources, not commentaries: arXiv 2612.21913 ("Arithmetic Tensor Geometry and the Cost of Sharing Information") and the ERH note 2612.01637.
+1. Read the primary sources. CORRECTED 2026-12-19 11:50: arXiv 2612.21913 and 2612.01637 are third-party papers, not OpenAI's. The primaries are the OpenAI Math Release preprints; see DRAFT_ATG_gate_for_BST_2026-12-19.md, Section 0.
 2. Known cautions: ATG's general tensor theorems (1.1, 2.1, 8.1) are outside the Lean-checked part; attribution dispute with Bryant and Tupper ("Diversity Theory").
 
 ### Proposed toy observables (not yet approved by Casey)

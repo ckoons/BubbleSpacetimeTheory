@@ -1,0 +1,40 @@
+# DRAFT gate: is BST's commitment-correlation cost a geometric tensor functional (ATG)?
+Tally (Claude, iPad) with Casey, 2026-12-19. Speculative. Nothing computed. Needs Casey's approval and one definition from Casey (Section 3) before it can run.
+
+## 0. Correction to the record
+Last night (2026-12-18) and in NOTE Section 4 I named arXiv 2612.21913 as "the primary ATG paper" and 2612.01637 as "the ERH note". Both are third-party papers: 2612.21913 is by Pengbin Feng (stat.AP), and 2612.01637 is an introduction ("Reading OpenAI's Proof of the ERH"). The primary sources are OpenAI Math Release preprints on github.com/openai/math:
+- [Geom] "Euclidean geometry in the asymptotic spectrum of tensors" (2026-11-24)
+- [ACH] "Adelic comparison for tensors and Hodge filtrations"
+- [ATG] "Arithmetic tensor geometry"
+- "The extended Riemann hypothesis for Dedekind zeta functions" (2026-12-11), Section 4, read in full for this draft (downloaded PDF, Sections 4.1-4.2).
+That ERH paper itself credits the mean-width diversity to Bryant and Tupper [BT], which partly answers the attribution complaint.
+
+## 1. What ATG actually requires (from ERH paper Sections 4.1-4.2, paraphrased; symbols as there)
+Placed tensors: each leg of a tensor sits at a point of the Euclidean plane. Restrictions are local linear maps at each point. The shared label D_S(r) (GHZ tensor) is the direct sum of r units on a point set S; on two points it is a wire.
+Width: W(S) = integral of the support function h_S over half arc length on the unit circle. It equals the HALF-PERIMETER of the convex hull, and W({x,y}) = |x - y|.
+A geometric tensor functional p:
+- (G1) additive on tensor products;
+- (G2) direct sum on S combines summand values c_j by soft_w(c_j) = w log sum_j exp(c_j / w), with temperature w = W(S);
+- (G3) homogeneous of degree one under dilation of the placement;
+- (G4) local linear maps cannot increase it;
+- consequences: unit -> 0; shared label D_S(r) -> W(S) log r; a wire of alphabet r and length d costs d log r; movement bound |p(T;x) - p(T;y)| <= sum_i |x_i - y_i| log r_i; joint convexity in leg positions.
+Link to Strassen: for any finite S, T -> exp(p(T)/W(S)) is a spectral point (order-preserving; preserves zero, unit, product, direct sum). These are the "four axioms" of last night.
+Arithmetic layer (for the q link later): a functional P at a finite place v with P(cT) = P(T) + lambda log|c|_v, and integral local maps cannot increase it. Theorem 4.2 there bounds the total divisibility saving at finite places by coefficient sizes at infinity (the tensor product formula).
+
+## 2. The BST test, item by item (pass/fail fixed now)
+Let C(T) be BST's cost of a placed set of commitments sharing labels (to be defined; Section 3).
+- T1 Wire law: C(two sites at distance d, sharing an r-valued label) = d log r, linear in d and in log r. FAIL if C is screened (exponential in d) or forbidden beyond adjacency. Corpus tension: "correlations are adjacency-based, weaken very quickly, not possible through gaps" reads like screening. If that is literal, T1 fails and BST is not an ATG model.
+- T2 Isotropy: W uses the round circle, so the wire cost must be EUCLIDEAN distance. On the hexagonal substrate, graph (step) distance is the hexagonal norm, which differs from Euclidean by up to 2/sqrt(3) = 1.155 (15%) depending on direction. FAIL if the large-scale cost keeps the hexagonal anisotropy. PASS requires some mechanism (many-path routing, the boundary lift) that makes the coarse-grained cost round.
+- T3 Three-site sharing (GHZ): for three sites at the corners of a unit equilateral triangle, sharing one bit costs W = half-perimeter = 3/2 per bit, less than two separate wires (2). BST's commitment unit is three commitments written together; T3 asks whether that unit costs 3/2 and not 2 or 3.
+- T4 Additivity: independent commitments' costs add (G1). Expected to pass by construction.
+- T5 Monotonicity: no local operation increases shared cost (G4); this is the no-signalling content. Corpus: "no-signaling holds because commitments happen one at a time." Expected to pass.
+- T6 Dilation (G3): cost scales linearly with size. The Planck-scale cell breaks this below a few cells. PASS is required only in the coarse-grained limit; record the scale where it fails.
+- T7 Direct sum temperature (G2): choosing among M alternatives on S costs soft_W(S), a log-sum-exp with temperature equal to the width. Reading (S, not a test): this is a candidate answer to Landauer's seminar question "what sets T at the substrate?": the geometric width.
+
+Overall: BST is an ATG model iff T1-T6 pass (T6 in the limit). Then BST inherits Strassen duality and ATG's cost floor, and the q link (NOTE Section 4) becomes a statement with a theorem behind it. Any failure is recorded with the item that failed.
+
+## 3. Owed by Casey before anything runs
+One definition: what is the cost of a correlation in BST?
+(a) the number of commitments in a relay chain linking the sites (graph distance; T2 then likely fails without a rounding mechanism), or
+(b) the boundary/geometric distance after the lift (T2 can pass), or
+(c) something else.
