@@ -1,0 +1,6 @@
+1. min |a| over the scan: 0.333333  (exact at l0 = -l1: |a| = 1/3, |b| = 2/3)
+   check unitary: True  symmetric: True  powers: [0.111111 0.444444 0.444444]
+2. eigenphase difference 120 deg -> |a| = 0.57735 |b| = 0.57735  unitary: True
+3. max-transmission: all amplitudes nonzero: True; equals W after local rescaling: True
+3. equal-split 120: all amplitudes nonzero: True; equals W after local rescaling: True
+   shared-bit content h(1/3) = 0.918296 bits (standard W value); loss vs shared bit = 0.081704 bits
