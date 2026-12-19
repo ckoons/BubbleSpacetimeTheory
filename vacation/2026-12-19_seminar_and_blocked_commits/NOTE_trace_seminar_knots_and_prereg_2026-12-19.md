@@ -197,3 +197,12 @@ Reading (S): the energy debt of 12 is the cost of closing a flat 2D tiling with 
 Sharp, checkable line for the corpus's already-approved Thomson-solver test of the 12-defect/winding picture:
 - PASS: the debt of 12 appears exactly where a 2D patch closes into a sphere (circle-to-sphere turn; proton as sphere; the 3D side), and is ABSENT on the flat torus substrate.
 - FAIL: a debt of 12 is required on the torus itself (Euler forbids net defects there, so it would have to come from something other than closure curvature), or a sphere closure gives a debt other than 12.
+
+## 8. A unified addition/multiplication rule at the boundary, and RH (Casey, 13:59, "please make a note")
+Casey: still fitting how a unified addition/multiplication rule works at the boundary; wonders whether the Riemann hypothesis depends on it.
+Today's pieces of that rule:
+- The commitment as two legs: outer -> inner = multiplication (x p); inner -> circle = addition (+1). The conformal "ax + b" group holds both.
+- In characteristic 2: XOR = addition, AND = multiplication, with the GF(128) Frobenius x -> x^2 on the multiplicative side. The three-unit commitment = [3,2] parity code; comparison = XOR (reversible; the Landauer cost is paid when the parity bit is discarded).
+- Over Q: the product formula ties size (archimedean) to divisibility (p-adic); ATG extends it to tensors.
+Context on RH (standard): over finite fields, Weil proved RH because the curve has a Frobenius, which lives where addition and multiplication coexist in one geometry. For Z, no such Frobenius is known at the archimedean place; the F1 ("field with one element") program and Connes-Consani seek exactly the missing structure that would unify + and x there. So the mainstream view agrees in form with Casey's suspicion: RH for Q is widely believed to hinge on a unified addition/multiplication structure at the archimedean place.
+BST's candidate for that structure: the boundary's two-leg commitment (Frobenius functional, Sec. 4 of this NOTE; DEF note in 2026-12-14_arithmetic_boundary). Open.
