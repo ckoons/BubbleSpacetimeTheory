@@ -3,7 +3,7 @@
  * (12-point geometric grid 0.05 -> 0.001) measure mean Euclidean search distance from random
  * query sites to the nearest free site that passes alignment (prob p = 0.5 per site found).
  * Control: same number of free sites placed uniformly at random.
- * Usage: search_time_dilation <seed> <L>
+ * Usage: search_time_dilation <seed> <L> [mode]  (0 = R1-R3; 1 = no freeze; 2 = no freeze + sweep radius 3; modes 1-2 are stress variants)
  * Output lines: F <f_target> <f_actual> <cascade_mean_dist> <control_mean_dist> <capped_cascade> <capped_control>
  */
 #include <stdio.h>
@@ -28,11 +28,12 @@ static int cmpoff(const void*x,const void*y){ return ((Off*)x)->n-((Off*)y)->n; 
 static unsigned char *occ,*frz;
 static int occnb(int i,int j,long exclude){ int c=0; for(int k=0;k<6;k++){ long t=id(i+NB[k][0],j+NB[k][1]); if(t!=exclude&&occ[t]) c++; } return c; }
 
-static Off*D2; static int nD2; /* offsets with norm <= 4 (distance <= 2), excluding 0 */
+static Off*D2; static int nD2; /* sweep offsets: norm <= 4 (mode 0,1) or <= 9 (mode 2), excluding 0 */
+static int MODE=0;
 static Off*D3; static int nD3; /* offsets with norm <= 9 (distance <= 3), including 0 */
 
 static void sweep(int ci,int cj){
-  int order[32]; int n=0; for(int k=0;k<nD2;k++) order[n++]=k;
+  int order[64]; int n=0; for(int k=0;k<nD2;k++) order[n++]=k;
   for(int k=n-1;k>0;k--){ int r=rndu(k+1); int t=order[k]; order[k]=order[r]; order[r]=t; }
   for(int q=0;q<n;q++){
     int i=wrap(ci+D2[order[q]].a), j=wrap(cj+D2[order[q]].b); long s=(long)i*L+j;
@@ -42,6 +43,7 @@ static void sweep(int ci,int cj){
       int c2=occnb(ti,tj,s); if(c2>best){best=c2;nbest=0;} if(c2==best&&c2>c) cand[nbest++]=k; }
     if(nbest){ int k=cand[rndu(nbest)]; long t=id(i+NB[k][0],j+NB[k][1]); occ[s]=0; occ[t]=1; }
   }
+  if(MODE) return;
   for(int k=0;k<nD3;k++){ int i=wrap(ci+D3[k].a), j=wrap(cj+D3[k].b); long s=(long)i*L+j;
     if(occ[s] && occnb(i,j,-1)==6) for(int m=0;m<6;m++) frz[id(i+NB[m][0],j+NB[m][1])]=1; }
 }
@@ -64,11 +66,11 @@ static double measure(unsigned char*free_map,int nq,long*capped){
 
 int main(int argc,char**argv){
   if(argc<3){fprintf(stderr,"usage: %s seed L\n",argv[0]);return 1;}
-  uint64_t seed=strtoull(argv[1],0,10); L=atoi(argv[2]); N=(long)L*L;
+  uint64_t seed=strtoull(argv[1],0,10); L=atoi(argv[2]); N=(long)L*L; if(argc>3) MODE=atoi(argv[3]);
   rs=0x9E3779B97F4A7C15ULL^(seed*0xD1B54A32D192ED03ULL); for(int k=0;k<20;k++) rnd();
   occ=calloc(N,1); frz=calloc(N,1); unsigned char*freem=malloc(N), *ctrl=malloc(N);
   D2=malloc(sizeof(Off)*64); D3=malloc(sizeof(Off)*64); nD2=nD3=0;
-  for(int a=-4;a<=4;a++) for(int b=-4;b<=4;b++){ int n=a*a+a*b+b*b; if(n>0&&n<=4){D2[nD2].a=a;D2[nD2].b=b;D2[nD2].n=n;nD2++;} if(n<=9){D3[nD3].a=a;D3[nD3].b=b;D3[nD3].n=n;nD3++;} }
+  for(int a=-4;a<=4;a++) for(int b=-4;b<=4;b++){ int n=a*a+a*b+b*b; if(n>0&&n<=(MODE==2?9:4)){D2[nD2].a=a;D2[nD2].b=b;D2[nD2].n=n;nD2++;} if(n<=9){D3[nD3].a=a;D3[nD3].b=b;D3[nD3].n=n;nD3++;} }
   int R=200; SO=malloc(sizeof(Off)*(4*R+1)*(4*R+1)); nSO=0;
   for(int a=-2*R;a<=2*R;a++) for(int b=-2*R;b<=2*R;b++){ int n=a*a+a*b+b*b; if(n<=R*R){SO[nSO].a=a;SO[nSO].b=b;SO[nSO].n=n;nSO++;} }
   qsort(SO,nSO,sizeof(Off),cmpoff);

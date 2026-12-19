@@ -1,0 +1,8 @@
+== V1 no freeze: capped 0/0
+  clustering ratio per f: [1.027 1.02  1.012 1.007 1.003 1.006 1.008 1.007 1.004 0.998 0.995 1.   ]
+  cascade slope 0.4945 +/- 0.0005; control slope 0.5011 +/- 0.0004
+  VERDICT: UNINFORMATIVE (clustering weak, max ratio 1.027)
+== V2 no freeze, sweep radius 3: capped 0/0
+  clustering ratio per f: [1.034 1.027 1.017 1.007 1.008 1.005 1.006 1.005 1.005 1.001 1.002 1.002]
+  cascade slope 0.4933 +/- 0.0004; control slope 0.5018 +/- 0.0004
+  VERDICT: UNINFORMATIVE (clustering weak, max ratio 1.034)
