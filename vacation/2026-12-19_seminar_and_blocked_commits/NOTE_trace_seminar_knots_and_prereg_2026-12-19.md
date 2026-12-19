@@ -242,3 +242,15 @@ Answer (Tally; D for the tensor facts, S for the physical reading): No. W is the
 - The record (2D, committed): the three-unit parity commitment, 2 message bits plus parity, which is the shared bit's dual (Secs. 10-11).
 - The conversion: W cannot be turned into a shared bit exactly by local operations; asymptotically it yields h(1/3) = 0.918 bits of shared record per excitation (W's asymptotic subrank, standard). The 0.0817 bits is the price paid at the boundary to turn handed-out components into a record.
 Candidate prediction (S, not tested): record efficiency h(1/3) per committed excitation.
+
+## 14. The electron as a creature of the boundary; parity disappears there (Casey, 15:20-15:26)
+Casey: the electron is pure 2D, a point in 3-space; it mediates and does not commit; it is also a vector, "a 1x4"; the proton is three 1D vectors. "An electron is a creature of the boundary." "Spinors twist; they return after 720 degrees, as though they carried the windings (and they did)." "And parity disappears at the boundary."
+Facts (D, standard):
+- Dirac's electron is a point particle with a four-component spinor (two spin states x left/right handedness; mass couples left to right). Same 1x4 shape as a vector, different transformation law: a spinor returns as -1 after 360 degrees and needs 720.
+- Vectors (observables) are spinor bilinears, e.g. the current psi-bar gamma^mu psi: the vector is the spinor "squared" (the Born pattern).
+- Why the record is a vector and the mediator a spinor: psi and -psi are the same state, so a spinor is double-valued and cannot be written into a permanent record; only sign-free bilinears can. A mediator is never recorded alone; it appears in absorb/emit pairs that square the sign away. The QED vertex (electron in, electron out, photon) is a three-legged triangle: two spinor legs and one vector leg.
+- Dirac belt trick: in 3D one full turn is a non-shrinkable loop and two full turns are shrinkable, so the spinor's sign is a winding count mod 2: it literally carries the winding.
+Readings (S):
+- 720 degrees = the sphere's total curvature (Sec. 7: 12 defects x 60 degrees).
+- The spinor's sign is one bit of winding parity. "Parity disappears at the boundary" then unifies three disappearances seen today: the spinor sign squared away in the bilinear, the commitment's parity bit spent at comparison (the Landauer cost), and the phase discarded by the Born rule. One erasure, three descriptions. Open: show by a count that the spinor's parity bit and the commitment's parity bit are the same bit.
+Also open: whether the spinor's four components and the corpus's four record coordinates are the same four.
