@@ -15,3 +15,8 @@ Two candidate smallest changes in Euler's language, matching ATG's two error typ
 - Additive: n -> n+1. The size changes minimally (log(n+1) - log n ~ 1/n), but n and n+1 are always coprime: they share no prime letters, so the whole factorization is rewritten. The smallest additive step forces a total multiplicative change.
 - Multiplicative: n -> p*n (one letter appended). The factorization changes minimally (one letter); the size jumps by log p >= log 2 = 1 bit.
 Reading (S): a commitment as the smallest comparison pairs one minimal change with the forced maximal change on the other side, the addition/multiplication tension (Casey, Dec 17) at its smallest scale. Choice owed by Casey: which step is the commitment.
+
+## Casey (12:52): the boundary does both
+"Our boundary does both: external boundary to internal boundary (multiplication), and internal boundary to commitment circle (addition)."
+Reading: a commitment traverses the projection triangle in two legs: outer -> inner is the multiplicative step (x p; matches the inner vertex q = n), and inner -> commitment circle is the additive step (+1; matches the interior vertex q = 1, F1, counting). So a commitment IS the comparison: one x p and one +1. Two legs = AC depth 2. Speculative (S): if each leg costs at least one bit (x p costs >= log 2; +1 rewrites the letters), a clean commit costs 2 bits, the "2" in 2.x.
+Curiosity, not evidence: "x p then +1" with p = 3 is the odd step of the Collatz map (3n + 1).
