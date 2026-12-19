@@ -8,6 +8,7 @@ Filed here at Casey's request (2026-12-11) so Keeper can find it. Everything her
 | 2026-12-13_polar_records/ | 2026-12-13 | Z6 lock; 4-coord null records; PREDICTION no leptonic CP (normal ordering); gamma = Pi_u+Pi_d = 65.4 deg; slice triangle; A = sqrt(2/3); flat-to-not-flat projection | SESSION_SUMMARY_2026-12-13.md |
 | 2026-12-14_arithmetic_boundary/ | 2026-12-14 | Addition inside / multiplication at the boundary: Presburger (complete) vs Goedel (seam); RH on the seam | NOTE_Addition_Inside_Multiplication_at_Boundary_2026-12-14.md |
 | 2026-12-14_membrane_sampling/ | 2026-12-14 (evening) | Circuit/membrane picture; mode-by-mode signature switch; Shilov spectrum l + 3/2; failed 45-degree packing tests (three-distance, Moebius disjointness); prime sawtooth; Frobenius triangle = n^(-s); Alpoege context | SESSION_SUMMARY_2026-12-14_evening.md |
+| 2026-12-19_seminar_and_blocked_commits/ | 2026-12-19 | Seminar of Predecessors design; 2.x holographic trace (sqrt7 vs packing gap); ATG product-formula link for q=2 <-> q=n; commitment circle as (2,3) torus knot (trefoil), chirality; blocked-commit gravity test: NULL (contact-only) | RESULT_blocked_commit_gravity_2026-12-19.md |
 
 ## For those who follow on with D_IV⁵ (Casey, 2026-12-14)
 Start with the threads, not the numbers:
