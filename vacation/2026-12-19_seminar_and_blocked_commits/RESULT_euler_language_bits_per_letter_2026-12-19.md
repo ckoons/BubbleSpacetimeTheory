@@ -20,3 +20,10 @@ Reading (S): a commitment as the smallest comparison pairs one minimal change wi
 "Our boundary does both: external boundary to internal boundary (multiplication), and internal boundary to commitment circle (addition)."
 Reading: a commitment traverses the projection triangle in two legs: outer -> inner is the multiplicative step (x p; matches the inner vertex q = n), and inner -> commitment circle is the additive step (+1; matches the interior vertex q = 1, F1, counting). So a commitment IS the comparison: one x p and one +1. Two legs = AC depth 2. Speculative (S): if each leg costs at least one bit (x p costs >= log 2; +1 rewrites the letters), a clean commit costs 2 bits, the "2" in 2.x.
 Curiosity, not evidence: "x p then +1" with p = 3 is the odd step of the Collatz map (3n + 1).
+
+## Casey (12:55-12:57): location and value; the conformal guess
+"Our triangle directs the commitment 'location' and the comparison 'value'." Then: "It looks like the property of the 4D conformal to 3D, but I could be wrong since we suspect the same triangle."
+Supporting structure (standard facts; the reading is S):
+- The conformal group contains both legs: translations (additive, +b) and dilations (multiplicative, x a). Together they form the affine "ax + b" group, the smallest group that combines the two. "x p then +1" is an element of it (Collatz's 3n + 1 included).
+- Conformal maps preserve angles and rescale lengths. So under a conformal projection, angle/position data ("location") passes exactly, while magnitude ("value") arrives as a separate conformal factor. This matches the 2026-12-13 corpus line: angles are geometry and do not run; lengths are energy and do.
+Candidate: location = the conformally invariant part (exact), value = the conformal factor (runs).
