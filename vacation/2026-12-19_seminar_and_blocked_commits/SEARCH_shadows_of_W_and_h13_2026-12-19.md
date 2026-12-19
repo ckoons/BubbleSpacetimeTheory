@@ -17,3 +17,7 @@ notes/Lyra_RETENTION_REPLICATION_the_junction_is_the_record_and_the_move_set_dec
 
 ## Flag raised for NOTE Sec. 13
 Lyra's ledger puts the roles the other way round: 1 - H_2 is what is RETAINED through the junction; H_2 is what is CREATED. Today's Sec. 13 called 0.918 the record and 0.0817 the price. Which reading is right is now an open question for Casey: is the committed record the W content (0.918, Sec. 13) or what survives an XOR junction flipping one time in three (0.0817, Lyra's form)?
+
+## Casey's ruling (14:38)
+"Your calculation: the loss must be the smaller value, or we use a different waveguide."
+So NOTE Sec. 13 stands: record = 0.918 bits per excitation (the W content passed through), loss = 0.0817 bits (paid at the boundary). Reason (engineering): a guide that lost 0.918 of each bit would not be a guide; a low-loss junction loses the small part. Lyra's ledger is a different channel: there the flips are recombination noise that destroys the parental record, so what is retained is 1 - H_2. Same mathematics, opposite roles, because there the flip is noise and here it is the hand-off.
