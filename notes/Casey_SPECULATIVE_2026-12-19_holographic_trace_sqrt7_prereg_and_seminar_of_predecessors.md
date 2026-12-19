@@ -12,6 +12,9 @@ Casey Koons with Claude (iPad session), 2026-12-19. Speculative, tier S througho
 - Casey's expectation: about 2 bits per commit. If the number is 2.x, the question is what x is. Working name: the holographic trace.
 - On sqrt(7) (Casey, verbatim intent): "the special non-invariant smallest prime that can count steps in D_IV^5."
 
+- Casey, follow-up: "if it's sqrt, it counts in the boundary." Reading: the integer (the norm, 7) is what the interior counts; its square root (the length, sqrt(7)) is what the boundary measures. Same pattern as the flat's edge at sqrt(137) commitment radii. sqrt(7) is algebraic but irrational: one step out of the discrete interior, not yet transcendental.
+- Supporting lattice facts (standard, checkable): 7 is the smallest rational prime that splits in the Eisenstein integers (2 and 5 stay inert, 3 ramifies). The norm-7 shell of the hexagonal lattice is its first chiral shell: 12 points, in two mirror-image orbits of 6 that no reflection exchanges. Open question for Casey: is "non-invariant" meant as "not invariant under reflection"? The count of 12 matches the energy debt of 12; possibly a coincidence, but checkable.
+
 ### Candidates, written down before any search for matches
 
 | Label | Value of 2.x | x | Source in the corpus |
