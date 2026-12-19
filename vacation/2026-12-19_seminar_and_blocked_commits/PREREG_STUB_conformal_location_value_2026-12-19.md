@@ -31,3 +31,15 @@ Still owed before freezing: (1) the metric/conformal factor Omega on the Shilov 
 - Control 2: the Koide angle delta = 2/9 (rational).
 Prediction: both pass through the conformal map unchanged (rational, angle-type data does not run). FAIL if either picks up the conformal factor.
 Still owed: the scale of d against the boundary metric (candidate from corpus: the flat's edge at sqrt(137) commitment radii; Casey to confirm).
+
+## Casey (13:33): scale and the three steps
+"sqrt(137) is the 2D-to-3D length in the boundary; we square it to make it a number for the interior. The interior point is flat; the interior boundary (membrane edge) multiplies curvature; the outer boundary membrane is the Wick transform, multiply by i."
+Consequence (D, simple): |i| = 1, so the Wick step changes signature, not magnitude. Any running must come ENTIRELY from the inner boundary's curvature step. The test is therefore: does the curvature factor across the crossing equal 137.036/137?
+
+## Tolerance correction (Tally, 13:35) -- and a disclosed peek
+The tolerance in item 3 above (1e-4 absolute) is far too loose: the running itself is 2.63e-4, so 1e-4 is 38% of the effect. REPLACED: PASS only if |ratio - 1.000262766| < 2.6e-6 (1% of the running).
+Disclosure: while checking scale I computed one order-of-magnitude candidate, arc/chord for a commitment chord d on a circle of radius sqrt(137) commitment radii:
+- d = 1: running 3.044e-4 (+15.8% vs 2.628e-4), FAILS the corrected rule.
+- d = 2: running 1.221e-3 (+365%), FAILS.
+These numbers are now SEEN. Neither may later be presented as a prediction. Their only use: the mechanism class (arc-versus-chord curvature over one commitment at radius sqrt(137)) gives the right ORDER of magnitude (about 1/(24 x 137)), which is the reason to define the curvature factor properly, from the boundary metric, before computing again.
+Still owed (Casey): the curvature factor's exact form across the crossing (a fixed pi/2 gives 1.57 and cannot be the running; it must be a function of the commitment size relative to sqrt(137)).
