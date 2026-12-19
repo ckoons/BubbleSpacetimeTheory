@@ -67,3 +67,41 @@ Ground each avatar in its own writings and let it disagree with BST where histor
 Chosen in the spirit of Boltzmann's S = k log W:
 
 > **D_IV^5 — the substrate abides.**
+
+## 3. Pre-registered toy spec: blocked commits as gravity (written 2026-12-19, before any code)
+
+### The idea (Casey)
+
+"If the point on the interior doesn't move, the commitment process chooses another integer, and that allows the boundary to fill up. Sounds like gravity."
+
+Reading: a committed site is fixed. A new commit aimed at an occupied site takes the nearest free site on the next norm shell around it. Near dense commitment, more commits are bumped, so the boundary fills unevenly. Claim under test: the accumulated bumps form a long-range field with a gravitational shape.
+
+### Rules (frozen here; any change is a new pre-registration)
+
+1. Substrate: hexagonal (Eisenstein) lattice, L x L, periodic (torus), L = 512.
+2. Source: a fully committed disc of radius R0 = 16 at the centre.
+3. Commits: N commits, each aimed at a site drawn uniformly at random. Free target: commit there. Occupied target: search norm shells 1, 3, 4, 7, ... around the target and commit at a free site on the smallest-norm shell that has one.
+4. Ties: uniform random among free sites on that shell (main run). Deterministic lowest-angle choice is a recorded variant only.
+5. Fill levels: stop and measure at 10%, 30% and 50% of the lattice committed. 20 seeds each.
+6. No commit ever moves after it lands.
+
+### Observables
+
+- F(r): mean radial component of the bump vector (landed minus aimed), outward positive, binned by the aimed site's distance r from the source centre. This is the force-like quantity.
+- rho(r) minus rho(far): excess fill density at distance r.
+- D(r): mean bump length.
+
+### Predictions, stated before running
+
+- **Gravity-like:** F(r) falls as a power law with fitted exponent -1 +/- 0.1 (the 2D Newtonian form; potential ~ log r) over at least one decade, 2 R0 < r < 20 R0, at one or more fill levels.
+- **Null (the expected failure mode):** F(r) falls exponentially with a finite screening length. Bumps then only see local occupancy and the mechanism gives no long-range field as stated. Distinguish by comparing an exponential fit with a power-law fit (AIC, with the decision rule fixed now: a difference of 10 or more wins).
+- **Universality (equivalence-principle check):** two sources with the same commit count but different shapes (disc versus ring of equal area) must give the same F(r) for r > 5 R0, within seed scatter. If shape matters at large r, the field is not gravity-like even when its power law fits.
+
+### Kill conditions
+
+- Exponential F(r) at every fill level: the mechanism as stated is rejected. A follow-up would need bumps that cascade (one bump shifting the sites later commits see), and that must be pre-registered separately.
+- A power law whose exponent is outside -1 +/- 0.1: record the exponent, and claim nothing.
+
+### Status
+
+Spec only. No toy number claimed and no code written. Before building: run /toy claim, and Casey approves the rules above.
