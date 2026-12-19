@@ -149,3 +149,23 @@ ATG's cost functionals satisfy four axioms: normalization, monotonicity, additiv
 ### Seminar
 
 Shannon gets the ATG papers for a night. Casey: he "may see the path to Riemann himself."
+
+## 5. The commitment circle as a (2,3) torus knot (2026-12-19, ~10:20)
+
+### Casey's statements
+
+- "You can collapse any loop on a torus to a point." Corrected in discussion: loops winding around or through the hole cannot be contracted (fundamental group Z x Z). Casey: "not around the hole in the donut... I'd find a thin donut." Reading: shrink the tube radius so meridian loops are metrically point-like while winding numbers stay conserved (topology unchanged). This is the Kaluza-Klein move, and it matches the corpus's tiny time circle.
+- "The commitment circle closes on the point of the torus and around the hole."
+- "It's a thread through the point, 2 to 3; you can wind it with one string through the point twice." This is what "like a trefoil" meant.
+
+### Reading (tier S; the knot facts are standard)
+
+- One closed string winding 2 times one way and 3 times the other on a torus is the (2,3) torus knot: the trefoil. T(2,3) and T(3,2) are the same knot.
+- 2 = rank, 3 = N_c. The torus's two loop generators (Z x Z) give rank 2 directly.
+- The trefoil is chiral: the left- and right-handed trefoils cannot be deformed into each other. Handedness is built into the knot, a candidate source for the boundary's left-handed preference (corpus).
+- The trefoil is the simplest nontrivial knot (crossing number 3).
+
+### Open
+
+- Which handedness is matter, and does the mirror trefoil read as antimatter (corpus: antimatter from reversed windings)?
+- Does a commitment's knot type set its mass contribution, with the unknot (1,1) massless?
