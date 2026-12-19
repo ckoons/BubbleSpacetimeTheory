@@ -267,3 +267,11 @@ Pre-registered line (to freeze with a concrete model before any run):
 - PASS: the approach reproduces the square-root form when the fill fraction is mapped to r_s/r by a rule fixed IN ADVANCE.
 - FAIL: a different exponent. The slowdown is then real but is not gravity's; record the exponent.
 Owed (Casey): which degrees of freedom must align for a commit (position only, or position plus angle), and the mapping from fill fraction to r_s/r.
+
+### 15a. Casey's answers (16:44) and an analytic consequence (Tally, worked before any run)
+Casey: "Alignment implies the 5D axes align with at least half (slightly more than half) of the contact area. r_s/r is probably thermodynamics."
+(1) Mapping (D): r_s/r = 2GM/(rc^2) = M / M_max(r), where M_max(r) = rc^2/2G is the most mass-energy a region of radius r can hold before it becomes a black hole. So r_s/r IS a utilisation: the fraction of the region's capacity in use. Fill fraction rho = r_s/r is a natural, untuned mapping, and GR's clock rate is sqrt(1 - rho).
+(2) Two candidate slowdown laws, worked analytically:
+- Alignment-limited filling (Feder): gap ~ t^(-1/k) gives a clock rate (commits per tick) ~ gap^(k+1). Exponent k + 1 >= 1: far steeper than GR's 1/2. FAILS under mapping (1). Casey's > 1/2-overlap acceptance is a constant probability per trial; it rescales the rate but cannot change the exponent.
+- Search-limited (Tally's proposal; DISCLOSED as chosen after knowing the target): if a commit's wait is the distance it must search to the nearest free hole (at fixed speed), then in 2D, with free-hole density (1 - rho), the nearest-hole distance ~ (1 - rho)^(-1/2), so the clock rate ~ (1 - rho)^(1/2) = sqrt(1 - r_s/r): GR's exact form. The 1/2 is not tuned; it is 1/d with d = 2, the substrate's dimension (d = 3 would give 1/3).
+Status: a candidate, not a result. It assumes uncorrelated free holes; real filling makes holes cluster near jamming, which can change the exponent. The real test: generate the holes with the cascade rules (PREREG_DRAFT_cascade_commits), measure nearest-aligned-hole search distance versus fill, and fit the exponent. PASS = 1/2 within 0.05; FAIL otherwise (record the exponent).
