@@ -67,3 +67,9 @@ Reading: commits arrive one at a time; the layer becomes a block when it is COMP
 Candidate mechanism (S): block = completed layer; compaction comparison = joint coding (redundancy removed); "weakening after comparison" = the redundant part of correlations erased.
 Test, once a cost model exists: shared-label cost per bit for a layer before completion versus after compaction. Prediction: approaches 3/2 (three-site case), or W(S) log r generally, after completion; above it (2, or the Steiner value) before.
 To confirm with Casey: is "weakens after comparison" the same thing as "redundant information lost in full packing"?
+
+## 8. Casey (12:13): "It's a sentence!"
+Casey: the completed layer is a sentence; in Shannon's terms, "the fuller message built from error-corrected text."
+Reading (S): commits are symbols arriving one at a time; the layer is a codeword; completion is DECODING. The compaction comparison is the parity check: redundancy is used to correct errors, then discarded, leaving the message. This settles the earlier question: "weakens after comparison" = the redundant (parity) part of correlations is used up and dropped, while the decoded message persists.
+Shannon context: printed English is highly redundant (his 1951 estimate is about 1 bit per letter against log2 27 = 4.75), and that redundancy is what lets a reader fix typos. Reaching the ATG floor (3/2 for three sites) needs long blocks, sentences rather than single words, which matches "a layer, not a commit."
+Test (once a cost model exists): per-bit shared cost of a layer before decoding (with redundancy) versus after (message only); and the layer's error-correction capability as a function of its length.
