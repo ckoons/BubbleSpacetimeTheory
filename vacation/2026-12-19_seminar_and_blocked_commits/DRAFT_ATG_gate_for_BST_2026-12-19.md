@@ -84,3 +84,8 @@ Readings (S):
 - The critical line Re(s) = 1/2 lies beyond that wall, reachable only by analytic continuation. Fits the corpus view that RH lives in the boundary, not in the physical (s > 1) region.
 - Commitment lowering entropy locally requires exporting Landauer heat; expansion is the sink. This is the standard cosmological picture of expansion as entropy sink, here with the record as the ordered side.
 Gate implication: the BST cost model to test is the Euler language, not lattice parity checks. Completion = a valid sentence (a factorization).
+
+## 10. Casey (13:49): sharing IS the final comparison
+"Isn't 'sharing a commitment between two sites' the final comparison?"
+Consequence: the sharing cost is set by the projection triangle (the comparison's two legs through the curved boundary), not by hops along the tiling. So the distance law is GEOMETRIC, and T2 (isotropy) passes in principle: the hexagonal step anisotropy does not enter. T3: the three-commitment unit compared together = three-site sharing at half-perimeter cost.
+Circularity warning (Tally): if BST's comparison cost is DEFINED as W(S) x log r, BST satisfies ATG's axioms by construction, and the gate passes trivially. That still buys the inherited theorems (Strassen duality, the cost floor, the product-formula link for q), but it is not EVIDENCE. Evidence needs one independent check: a number BST measures elsewhere that the ATG cost must reproduce without tuning. Candidates (to be chosen by Casey before computing): the Bell interior-to-exterior value, the 2.x-tick correlation reach, or the per-commit bit count.
