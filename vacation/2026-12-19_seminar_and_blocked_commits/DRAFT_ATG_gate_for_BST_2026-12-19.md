@@ -49,3 +49,7 @@ Consequences for the gate:
 Open (definition): after comparison, is the correlation lost (information erased) or does it persist but cost more to use?
 
 Origin note (Casey, 11:51): the baby-step reason for D_IV^5 is that brighter minds asked "why 137", and D_IV^5 answered with N_max = N_c^3 n_C + rank = 137.
+
+## 5. Casey (11:54): scope of ATG in BST
+"I think ATG applies at depth 2, inside the boundary, then fades out."
+Gate scope, revised: test T1-T6 for commitments inside the boundary, at AC depth <= 2 (two counts and one comparison: size and divisibility balanced by the product formula). Outside the boundary the expected landing is fading (screening), which is then a prediction, not a failure. Measure the fade length if the cost model allows it.
