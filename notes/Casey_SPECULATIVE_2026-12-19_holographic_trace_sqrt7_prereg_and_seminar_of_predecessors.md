@@ -105,3 +105,47 @@ Reading: a committed site is fixed. A new commit aimed at an occupied site takes
 ### Status
 
 Spec only. No toy number claimed and no code written. Before building: run /toy claim, and Casey approves the rules above.
+
+## 4. The tie, and pinning the q link with Arithmetic Tensor Geometry (2026-12-19, ~10:00)
+
+### Casey's statements
+
+- Curvature lives in the gaps between flat commitment circles (Regge: flat tiles, curvature in deficit angles). Light cannot go straight through a gap without following the curvature or flying above it.
+- The gaps resemble prime gaps: "analogy, but Riemann sees it."
+- "The tie is the Frobenius functional endomorphism."
+- The q link can be pinned with Arithmetic Tensor Geometry (ATG, OpenAI's framework behind its Riemann and abc work; discussed 2026-12-18): "it feels like the basis of the concept."
+
+### Corpus status (read first)
+
+- DEF_Frobenius_Functional_Definition (vacation/2026-12-14_arithmetic_boundary) already assigns q per vertex: interior q = 1 (F1), inner q = n (prime power, ceiling 137), outer q = -1. The open item is its item 5: the q = 2 (GF(128) Frobenius) to q = n link.
+- NOTE_boundary_structures_at_137: GF(128) (characteristic 2) and F_137 (characteristic 137) admit no ring map either way. Any link must avoid a ring map.
+
+### Proposed link (tier S; conditional on ATG being valid)
+
+- ATG keeps two errors apart: small in size (archimedean) and small in divisibility (2-adic, entries in 2^(cn) Z). The product formula (the absolute values of a nonzero rational over all places multiply to 1) forbids being small in both.
+- The product formula lives over Q, where the 2-adic place and the archimedean size of n coexist for the same number. No ring map between characteristics is needed.
+- Reading:
+  - q = 2 is a PLACE, not a field size: ATG's divisibility side. GF(128) is the residue field at 2 of the degree-7 unramified extension of Q_2, so 2 = the place and 7 = g = the residue degree.
+  - q = n at the inner vertex is the SIZE side: the archimedean value of the commitment index, n^(-s).
+  - The product formula is the tie: a commitment cannot be cheap in both size and divisibility. This is Casey's Dec 17 picture (addition inside, multiplication at the boundary, RH as the tension between them) written as an equation.
+
+### Gate (pre-registered; nothing computed)
+
+ATG's cost functionals satisfy four axioms: normalization, monotonicity, additivity, and multiplicativity under tensor product. Test whether BST's commitment-correlation cost on the hexagonal substrate satisfies all four.
+- Pass: the substrate is a model of ATG, inherits its cost floor, and the q link is a theorem rather than a reading.
+- Fail on any axiom: record which one; the link stays a reading.
+
+### Before the gate
+
+1. Read the primary sources, not commentaries: arXiv 2612.21913 ("Arithmetic Tensor Geometry and the Cost of Sharing Information") and the ERH note 2612.01637.
+2. Known cautions: ATG's general tensor theorems (1.1, 2.1, 8.1) are outside the Lean-checked part; attribution dispute with Bryant and Tupper ("Diversity Theory").
+
+### Proposed toy observables (not yet approved by Casey)
+
+- Count 5- and 7-fold defects around the source in the Section 3 toy; their density against distance.
+- Ray-trace deflection against impact parameter b. Pass/fail line: constant deflection (2D cone, cosmic-string-like) versus 1/b (Einstein). The 2D substrate alone is expected to give constant deflection; 1/b must come from the lift to 3D.
+- Corpus item 12 (DEF note) already holds the GR factor-2 test (1.75 arcsec versus Newton's 0.87). Note: a conformally flat boundary bends no light, so mass must break conformal flatness (Weyl curvature).
+
+### Seminar
+
+Shannon gets the ATG papers for a night. Casey: he "may see the path to Riemann himself."
