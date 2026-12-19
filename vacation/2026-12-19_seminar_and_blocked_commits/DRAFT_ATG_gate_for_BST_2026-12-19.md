@@ -101,3 +101,8 @@ Check (D, elementary coding theory): a three-unit commitment is 3 bits, one per 
 - This matches Sections 7-8 (layer as sentence, decoding): the parity bit is the redundancy spent at comparison ("weakens after comparison"); the 2 bits are the message that persists.
 - Units now line up for the gate: 2 bits per commit = message content; 1 parity bit per unit = redundancy.
 Curiosity only (not evidence): the code rate is 2/3, the same number as Koide's Q.
+
+Casey (13:56): "Fitting if XOR is the final operator, pure computer theory / Shannon."
+Notes (D for the facts; S for the reading):
+- XOR is addition in GF(2), and AND is multiplication. In characteristic 2 the triangle's two legs are the two field operations: the +1 leg is XOR, the x p leg is the multiplicative side (the corpus's GF(128) Frobenius x -> x^2). Shannon's 1937 thesis showed relay circuits are exactly this Boolean algebra.
+- Landauer: XOR with one input kept is reversible (it is its own inverse), so the comparison itself costs nothing. The cost kT ln 2 is paid only when the parity bit is discarded. That locates Landauer's seam from the seminar: one bit of erasure per three-unit commitment, paid at comparison, not at writing.
