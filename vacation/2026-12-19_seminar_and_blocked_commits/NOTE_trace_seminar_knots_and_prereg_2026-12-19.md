@@ -234,3 +234,11 @@ Two standard microwave facts that give a derivation route (D):
 2. Three-port theorem: no three-port network can be lossless, reciprocal AND matched at all ports. A junction of three horns must give up one of the three, so some loss or reflection is forced by geometry, not by protocol.
 Proposed derivation (to pre-register before any number is compared): take the corpus's three horns (one per axis) meeting at a junction, write the junction's scattering matrix from the horn geometry (profile; cutoff from the Hasse/137 condition), compute the information lost per three-unit commitment, and only then compare with 1 - h(1/3) = 0.0817 bits. The comparison target was fixed by an independent tensor computation, so a match would count; 0.0817 must not be used to tune the junction.
 Owed (Casey): the horn junction's geometry: symmetric Y, or one horn feeding two?
+
+## 13. Is W the recorded value? (Casey, 14:32)
+Casey: "Excitation means outside the boundary: one excitation particle, yes. You don't commit rest-energy particles. The triangle hands each vertex its components. Are you saying the W is the recorded value?"
+Answer (Tally; D for the tensor facts, S for the physical reading): No. W is the HAND-OFF, not the record.
+- Outside the boundary: one excitation reaches the triangle, which hands each vertex its component. One quantum spread over three vertices is exactly the W state (RESULT_symmetric_Y_junction).
+- The record (2D, committed): the three-unit parity commitment, 2 message bits plus parity, which is the shared bit's dual (Secs. 10-11).
+- The conversion: W cannot be turned into a shared bit exactly by local operations; asymptotically it yields h(1/3) = 0.918 bits of shared record per excitation (W's asymptotic subrank, standard). The 0.0817 bits is the price paid at the boundary to turn handed-out components into a record.
+Candidate prediction (S, not tested): record efficiency h(1/3) per committed excitation.
