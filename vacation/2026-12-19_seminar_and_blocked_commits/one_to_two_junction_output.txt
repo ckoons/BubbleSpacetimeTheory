@@ -1,0 +1,4 @@
+matched: unitary True symmetric True
+  output of one excitation into port 1 (powers): [0.  0.5 0.5] -> port 1 dark: two-party shared bit between ports 2 and 3 (1 bit)
+  outputs 2,3 reflect power 0.25 each and cross-couple 0.25 : the price of matching the input is moved to the outputs (three-port theorem)
+unmatched example r = 0.3333333333333333: powers [0.111111 0.444444 0.444444] -> all three lit -> W class (h(1/3) = 0.918296 bits)
