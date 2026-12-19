@@ -53,3 +53,11 @@ Origin note (Casey, 11:51): the baby-step reason for D_IV^5 is that brighter min
 ## 5. Casey (11:54): scope of ATG in BST
 "I think ATG applies at depth 2, inside the boundary, then fades out."
 Gate scope, revised: test T1-T6 for commitments inside the boundary, at AC depth <= 2 (two counts and one comparison: size and divisibility balanced by the product formula). Outside the boundary the expected landing is fading (screening), which is then a prediction, not a failure. Measure the fade length if the cost model allows it.
+
+## 6. T3 worked for the relay reading (standard geometry; computed 2026-12-19)
+Three sites at the corners of a unit equilateral triangle share one bit (cost in units of log 2):
+- Two wires from one corner: 2.
+- Best relay network (a free relay point at the centre, the Steiner tree): sqrt(3) = 1.732.
+- ATG floor, W = half-perimeter: 3/2 = 1.5. The third-party abstract (2612.21913) says one-shot sharing costs 2 and the per-bit cost approaches 3/2 only for long strings (tensor powers).
+Conclusion: no relay chain or relay tree reaches the ATG cost. The floor is reached only by writing many shared bits jointly, like a block code. So under reading (a) (cost = commitments in a relay chain), T3 fails. For BST to pass T3, commitments must share labels jointly, as units written together, not hop by hop. Casey's "three commitments written as a unit" points the right way, but a single unit is a short block; the 3/2 is a limit over long blocks. Open: does BST write long joint blocks (e.g., a whole layer), and at what block length does the cost approach 3/2?
+T2 under reading (a): hexagonal step distance exceeds Euclidean by up to 2/sqrt(3) = 1.155 in the worst direction, so relay costs are anisotropic by up to 15%. Joint (block) writing would also need to round this off.
