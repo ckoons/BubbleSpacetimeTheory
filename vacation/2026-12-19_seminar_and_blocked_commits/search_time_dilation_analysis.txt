@@ -1,0 +1,6 @@
+capped (cascade, control): 0 0
+cascade: slope of log(clock rate) vs log(f) = 0.4957 +/- 0.0004
+control: slope of log(clock rate) vs log(f) = 0.5024 +/- 0.0004
+control in 0.45-0.55: True  cascade in 0.45-0.55: True
+VERDICT: PASS
+ratio cascade/control mean distance per f: [1.026 1.018 1.012 1.004 1.003 1.002 1.006 0.999 0.998 0.998 1.004 1.   ]
