@@ -16,3 +16,11 @@ A commitment's two legs (outer -> inner: x p; inner -> commitment circle: +1) ar
 ## Owed before freezing (Casey)
 - Which two points on the boundary are the triangle's inner and outer vertices for an alpha-carrying commitment (the corpus places q = -1 on the outer Shilov surface; the inner vertex sits where the commitment circle touches the inner boundary). They must be fixed by geometry, not chosen to hit 1.000263.
 - Which angle-type quantity is the no-running control.
+
+## Vertices fixed by geometry (Casey, 13:14-13:15, confirmed "Yes")
+- Inner vertex: the contact point of the commitment circle (diameter d) with the inner boundary.
+- Outer vertex: the opposite rim of the same circle.
+- Separation: d sin(theta) for tilt theta (d upright, 0 flat). Curvature turns the straight crossing into a half circle: path length (pi/2) x chord.
+- Corpus tilt theta = 45 degrees: chord d/sqrt(2) = 0.707 d; curved path (pi/2)(d/sqrt(2)) = 1.111 d.
+These are now FIXED; they may not be re-chosen after any number is computed.
+Still owed before freezing: (1) the metric/conformal factor Omega on the Shilov boundary in coordinates where d is defined (the scale of d relative to the boundary); (2) the angle-type no-running control.
