@@ -1,0 +1,4 @@
+T ~ W over GF(2): YES
+  maps: [[[0, 1], [1, 1]], [[0, 1], [1, 1]], [[0, 1], [1, 1]]]
+T ~ GHZ (shared bit) over GF(2): no
+shared-bit content: char 0 = 1 bit; char 2 (W, cited) = h(1/3) = 0.918296 bits; deficit = 0.081704 bits
