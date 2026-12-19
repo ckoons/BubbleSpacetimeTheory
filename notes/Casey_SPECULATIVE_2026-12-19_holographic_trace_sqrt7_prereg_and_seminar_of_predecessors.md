@@ -169,3 +169,12 @@ Shannon gets the ATG papers for a night. Casey: he "may see the path to Riemann 
 
 - Which handedness is matter, and does the mirror trefoil read as antimatter (corpus: antimatter from reversed windings)?
 - Does a commitment's knot type set its mass contribution, with the unknot (1,1) massless?
+
+### Casey's answer to the open items (10:22)
+
+- "Matter doesn't commit; it stays on the 3 side. EM information commits all the way down to 2."
+- "I see 2 left, 3 right, but that's from me standing on the right."
+
+Reading: the trefoil's two windings split by role. The 2-winding is the committing side (EM information, written to the 2D substrate). The 3-winding is the side that stays in 3D (matter: three axes, resonant, reflected, not committed; consistent with the corpus ruling that matter must not sit on the committed side). Handedness is a statement about where the observer stands. Every observer in our universe stands on the 3 side, so the preference looks universal to us; seen from the 2 side it is the mirror knot.
+
+Check owed: parity violation in the weak force is measured, not a convention (Wu, 1957). The reading must explain why all 3-side observers get the same handedness, not merely say that it depends on viewpoint.
