@@ -1,0 +1,6 @@
+required Delta_alpha = 0.00026269801
+Q/m_e where 1/alpha = 137 : 1.4291521  (Q = 0.730295 MeV)
+candidate m_e: ratio 1.42915 -> FAIL
+candidate 2 m_e: ratio 0.714576 -> FAIL
+1/alpha at Q = m_e  : 137.0167638
+1/alpha at Q = 2m_e : 136.9744821
