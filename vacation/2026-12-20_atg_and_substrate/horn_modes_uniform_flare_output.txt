@@ -1,0 +1,8 @@
+flare factor k = 1.04332
+  TE11:   450.9 MeV  hits: -
+  TM01:   588.9 MeV  hits: -
+  TE21:   747.9 MeV  hits: -
+  TE31:  1028.7 MeV  hits: phi
+  TM21:  1257.6 MeV  hits: f1(1285)
+observed hits H = 2 of 5
+null P(hits >= 2) = 0.6652  -> no evidence beyond chance
