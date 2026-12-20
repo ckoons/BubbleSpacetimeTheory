@@ -32,3 +32,9 @@ Candidate readings to decide between (none chosen):
 2. The indices persist as history: the anchors stay in the log; only the 3D standing waves disperse into lighter units (pions, then photons). The holes may reopen for new seating.
 3. The indices are handed on: the information moves into the products (quantum unitarity says information is not destroyed; the corpus says information is the only thing that persists), so the pions and photons carry the record forward.
 Check against: baryon number conservation (already satisfied by any pairing), and "information is the only thing that persists".
+
+## Casey's answer (17:33-17:39): chained records, an updated index
+- The substrate persists; the information eventually has a final value.
+- Seat vs record (Tally): a seat (location on the substrate) may be refilled; a record (log entry) is never reused.
+- Casey: "My databases never changed an entry or deleted it; it wrote a new record and updated the index; it was a simple chain to the previous value." So at annihilation: a new record ("this pair closed; energy into these products") is appended, chained to the previous one, and the index (pointer) moves to it. Nothing is erased; the final value is the head of the chain, from which the history can be walked back (cf. event sourcing, Git).
+- Casey: the best index is an integer; every lookup structure (hash, AVL, ...) only finds the integer; the index is pure metadata, exported by writing the value associated with each index into a "snapshot". Reading (S): commitments are integers (corpus: "each commitment in the log is one integer, perhaps just an index"); the 3D world is the snapshot: the projection writes each index's current value out.
