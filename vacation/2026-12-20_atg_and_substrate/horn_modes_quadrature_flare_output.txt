@@ -1,0 +1,8 @@
+E_flare = 267.6 MeV
+  TE11:   508.3 MeV  hits: -
+  TM01:   624.6 MeV  hits: -
+  TE21:   765.1 MeV  hits: -
+  TE31:  1021.7 MeV  hits: phi
+  TM21:  1234.7 MeV  hits: -
+observed hits H = 1 of 5
+null P(hits >= 1) = 0.9230  -> no evidence beyond chance
