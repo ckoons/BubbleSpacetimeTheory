@@ -1,0 +1,11 @@
+
+
+
+N = 600; compact disc: W ~ 40.4, contacts ~ 1716
+rate(T)  cost            roundness   W      contacts  (2 seeds each)
+T=0.3   ATG+packing    0.950  42.2 1681   0.916  44.6 1666
+T=0.3   packing only   0.911  44.3 1662   0.907  46.0 1654
+T=1.0   ATG+packing    0.953  43.4 1643   0.924  45.1 1611
+T=1.0   packing only   0.952  43.5 1643   0.894  44.9 1631
+T=3.0   ATG+packing    0.911  50.0 1389   0.891  53.0 1359
+T=3.0   packing only   0.936  54.6 1326   0.858  54.8 1342

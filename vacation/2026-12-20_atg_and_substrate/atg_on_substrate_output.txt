@@ -1,0 +1,26 @@
+1. Commitment unit (three touching circles):
+   ATG floor W = 1.5000 bits; relay = 2 hops; Steiner = 1.7321
+
+2. Hexagonal shells around one commitment (norm, count, ATG cost of sharing with centre+shell):
+   norm  1: r = 1.0000,  6 sites, W = 3.0000
+   norm  3: r = 1.7321,  6 sites, W = 5.1962
+   norm  4: r = 2.0000,  6 sites, W = 6.0000
+   norm  7: r = 2.6458, 12 sites, W = 8.1962
+
+3. Completed hexagonal layer patches (all sites with norm <= R^2):
+   R    N sites   ATG W   relay N-1   W/(N-1)   W per site
+     1        7    3.000          6   0.50000    0.42857
+     2       19    6.000         18   0.33333    0.31579
+     3       37    9.000         36   0.25000    0.24324
+     5       91   15.000         90   0.16667    0.16484
+     8      241   24.875        240   0.10364    0.10321
+    12      517   36.875        516   0.07146    0.07132
+    20     1459   62.649       1458   0.04297    0.04294
+    40     5815  125.411       5814   0.02157    0.02157
+   (disc limit: W -> pi R; N -> (2pi/sqrt3) R^2, so W/N -> (sqrt3/2)/R)
+
+4. Isotropy: hop distance / Euclidean distance on the hexagonal lattice
+    0 deg: 1.0000
+   10 deg: 1.0851
+   20 deg: 1.1372
+   30 deg: 1.1547

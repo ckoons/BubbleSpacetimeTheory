@@ -1,0 +1,10 @@
+primitive root 3
+g_0 = 1.0 (expect 1)
+max | |g_j| - sqrt(137) | over j>0: 3.4552e-28
+Parseval sum w = 1.0
+H = 7.07727735992526
+R1  D  = 0.0101854813250791  ratio to target 0.12466294
+R2  3D = 0.0305564439752374  ratio to target 0.37398881
+target = 0.0817041659455105
+R1 FAIL
+R2 FAIL

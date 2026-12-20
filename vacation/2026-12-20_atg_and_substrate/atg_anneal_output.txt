@@ -1,0 +1,11 @@
+
+
+
+start (3:1 ellipse): Q = 0.6597, W = 57.51
+fast quench  seed 1: N = 823, Q = 0.6993, W = 60.91
+fast quench  seed 2: N = 823, Q = 0.6768, W = 59.56
+fast quench  seed 3: N = 823, Q = 0.6989, W = 59.32
+slow cooling seed 1: N = 823, Q = 0.9236, W = 69.02
+slow cooling seed 2: N = 823, Q = 0.8553, W = 72.96
+slow cooling seed 3: N = 823, Q = 0.9182, W = 69.33
+disc of the same N: Q -> 1, W -> 47.32

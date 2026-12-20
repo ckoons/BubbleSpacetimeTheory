@@ -1,0 +1,13 @@
+
+
+
+targets: compact disc W ~ 47.3; max contacts ~ 3N - O(sqrt N) ~ 2370
+start: W = 57.5, contacts = 2342
+ATG + packing  fast seed 1: roundness 0.662  W  57.63  contacts 2337
+ATG + packing  fast seed 2: roundness 0.660  W  57.51  contacts 2342
+ATG + packing  slow seed 1: roundness 0.700  W  58.17  contacts 2326
+ATG + packing  slow seed 2: roundness 0.675  W  58.05  contacts 2327
+packing only   fast seed 1: roundness 0.662  W  57.63  contacts 2337
+packing only   fast seed 2: roundness 0.660  W  57.51  contacts 2342
+packing only   slow seed 1: roundness 0.685  W  58.56  contacts 2321
+packing only   slow seed 2: roundness 0.703  W  58.29  contacts 2326
