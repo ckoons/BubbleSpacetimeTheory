@@ -61,3 +61,15 @@ correction (+0.58 -> +0.70) is applied in the RESULT file, the five pages and th
    superseded). Freeze the angle rules before looking at current fits; use the angle-test machinery from
    PREREG_phase_2_9_angle_or_count. Also noted for later: Weinberg angle (tier S), electron g-2 QED
    coefficients versus the echo rules, pion as the lightest packed state, W/Z refinements (corpus W is PD 0.02%).
+9. Neutrino prediction: triple check, then paper, then Zenodo (Casey, 19:31).
+   Corpus prediction (T1949, T2563, K1030): Majorana; m1 = 0 exactly; normal ordering; sum m_nu ~ 0.058-0.059 eV;
+   m_bb ~ 1.4-3.7 meV (below LEGEND-1000 / nEXO reach). Kills: inverted ordering (JUNO), a Dirac mass, a 0vbb
+   detection at 10-20 meV, sum well above 0.06 eV.
+   Check 1 (recompute): independent rerun of m2, m3, sum and m_bb from the corpus formulas, no reuse of old toys.
+   Check 2 (data): against the latest oscillation global fit and the 2026 cosmology bounds. Note: Ivanov et al.,
+   PRD 114, 063526 (Sept 2026): sum < 0.049 eV (LCDM) and < 0.077 eV (w0waCDM), inverted disfavoured ~3.5 sigma
+   (LCDM). The LCDM bound sits below the oscillation floor for ANY ordering; record that honestly. Corpus still
+   quotes the older 0.064 eV: update.
+   Check 3 (independent): Keeper/Cal cold audit; Lean for the algebra when the Mac setup exists.
+   Also state the July 16 Dirac -> Majorana reversal plainly in the paper.
+   Then: paper draft; Zenodo deposit only on Casey's explicit go.
