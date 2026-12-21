@@ -1,0 +1,3 @@
+A = 1.41421326  (sqrt2 = 1.41421356, diff -0.21 ppm)  Q = 0.66666652
+predicted tau = 1776.967 MeV vs 1776.86 +/- 0.12: +0.89 sigma
+SCORE: PASS
