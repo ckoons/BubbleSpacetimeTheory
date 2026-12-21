@@ -1,0 +1,2 @@
+defects = 12, per defect = 153.009842, product = 1836.118109, residual = -18.82 ppm
+forms tried = 637; within 18.8 ppm: 1 -> [('6', 5)]
