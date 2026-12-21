@@ -56,6 +56,18 @@ The proton sits at 1/0 = ∞, the cusp, the external contact. The first deposit 
 Farey triangle (0, 1, ∞), which is Casey's projection triangle: inner point, inner boundary, outer
 boundary.
 
+The flat picture of the Frobenius (Casey, 16:45). Drawn in the Klein model of the hyperbolic disc, where
+geodesics are straight chords, the base Farey triangle is a flat triangle touching three points of the
+commitment circle. With its order-3 symmetry the corners sit 120° apart: the same three positions the
+lepton (Koide) wave is sampled at. The operator acts the same way in the flat and on the boundary:
+- determinant 1 (SL(2,Z)) moves triangle to triangle on the same circle: comparison, addition, mediants;
+- determinant p, the Hecke operator T_p, splits the triangle into p + 1 finer ones at the next scale:
+  multiplication. Reduced mod p, the Eichler–Shimura relation gives T_p = Frob + Ver, so the arithmetic
+  Frobenius is half of this refining move. Each prime is one Frobenius step.
+The mathematics in this paragraph is standard (Klein model, Farey tessellation, Hecke operators,
+Eichler–Shimura). The one new step is the physical identification: the boundary circle is the commitment
+circle, and the triangle's corners are the seats.
+
 Charge at 2D is phase.
 
 ## Page 3 — 3D: the projection
