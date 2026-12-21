@@ -38,3 +38,12 @@ Computed now from m_e alone (A^2 = 2, delta = 2/9 exactly; not blind — Brannen
 
 So 2/9 is close but not exact: the muon sits 10 ppm off, as 6 pi^5 sat 19 ppm off for the proton. A small
 correction to the phase would be the next term; not fitted here.
+
+## Provenance of the 45° (for referees)
+
+Casey stated the 45° tilt of the commitment circles on 2026-12-14, for geometric reasons only (the
+sawtooth: n minus the previous prime rises at 45°; all circles lean the same way; part of the twist in the
+Frobenius functional, "2 twists of 1/4"), before it was linked to the light cone, the alpha^2 echo
+coefficient, or Koide. Sources: `vacation/2026-12-14_membrane_sampling/SESSION_SUMMARY_2026-12-14_evening.md`,
+`vacation/2026-12-14_arithmetic_boundary/`. Status: a dated prior structural commitment that later accounts
+for known numbers (a retrodiction from prior structure), not a prediction of a new number.
