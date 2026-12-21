@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 825" font-family="Helvetica, Arial, sans-serif">
+<title>D_IV^5 as one diagram, labels by dimension (v2, 2026-12-21)</title>
+<rect width="760" height="825" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<text x="380" y="34" text-anchor="middle" font-size="20" fill="#222">D_IV⁵ = SO₀(5,2) / [SO(5) × SO(2)] — one diagram</text>
+<text x="380" y="56" text-anchor="middle" font-size="13" fill="#555">rank 2 · N_c 3 · n_C 5 · C₂ 6 · g 7 · N_max 137 · K = SO(5)×SO(2), maximal torus rank 3 = one S¹ (centre) + T² (in SO(5))</text>
+<g font-size="14">
+<rect x="40" y="76" width="680" height="96" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="56" y="100" fill="#3C3489" font-weight="bold">5D — closed Shilov boundary (S⁴ × S¹)/ℤ₂</text>
+<text x="56" y="122" fill="#3C3489">The one S¹ = the SO(2) centre of K. Two faces of one generator J:</text>
+<text x="56" y="142" fill="#3C3489">  real face exp(−τJ): time and energy (conjugate pair)  ·  compact face exp(iθJ): phase, charge = winding</text>
+<text x="56" y="162" fill="#3C3489">ℤ₂: the smallest loop is half the S¹ joined to the S⁴ antipode (degree-2 cover, 720°). Direction = chirality.</text>
+<rect x="40" y="196" width="680" height="76" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="56" y="220" fill="#3C3489" font-weight="bold">4D — conformal crossing</text>
+<text x="56" y="242" fill="#3C3489">Time circle (the same S¹, real face, carried down). Higgs label. Circle becomes sphere.</text>
+<text x="56" y="262" fill="#3C3489">Tube domain: R^{4,1} + i·(forward light cone). Celestial sphere S³.</text>
+<rect x="40" y="296" width="680" height="96" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="56" y="320" fill="#3C3489" font-weight="bold">3D — the projection</text>
+<text x="56" y="342" fill="#3C3489">Standing waves; position as an index. Charge appears as a unit (winding count).</text>
+<text x="56" y="362" fill="#3C3489">Proton = closed packed sphere: 12 forced defects (Euler), 6π⁵ read as 12 windings × π⁴·π/2 (post hoc).</text>
+<text x="56" y="382" fill="#3C3489">Echoes off the drumhead: +α²/(2√2), −(8/π²)α⁴ (post hoc; within experimental error).</text>
+<rect x="40" y="416" width="680" height="116" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="56" y="440" fill="#085041" font-weight="bold">2D — substrate S² × S¹, the placement surface</text>
+<text x="56" y="462" fill="#085041">Commitment circles, 2 bits each; layers compress to discs. Rank-2 flat R² and its torus T² (two circles).</text>
+<text x="56" y="482" fill="#085041">Deposition ring: modes deposited as mediants (a+c)/(b+d); neighbours have bc − ad = 1 (SL(2,ℤ)).</text>
+<text x="56" y="502" fill="#085041">Seats: electron at 0/1 (the port), proton at 1/0 = ∞ (the cusp, external contact); first deposit 1/1.</text>
+<text x="56" y="522" fill="#085041">Charge settles as phase. Electron: closed helix, (2,1) torus curve; enters and leaves at the port only.</text>
+<rect x="40" y="556" width="680" height="76" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="56" y="580" fill="#085041" font-weight="bold">1D — the channel</text>
+<text x="56" y="602" fill="#085041">Line; order of commitment; the log. Each deposit is an L or R turn — a word in L, R.</text>
+<text x="56" y="622" fill="#085041">Koons tick τ₀ = 137·ħ/(m_e c²) = a₀/c: the electron-scale floor for a detectable energy flow.</text>
+</g>
+<line x1="380" y1="172" x2="380" y2="194" stroke="#444" marker-end="url(#a)"/>
+<line x1="380" y1="272" x2="380" y2="294" stroke="#444" marker-end="url(#a)"/>
+<line x1="380" y1="392" x2="380" y2="414" stroke="#444" marker-end="url(#a)"/>
+<line x1="380" y1="532" x2="380" y2="554" stroke="#444" marker-end="url(#a)"/>
+<line x1="380" y1="632" x2="380" y2="660" stroke="#444" marker-end="url(#a)"/>
+<path d="M30 124 C10 300 10 500 30 600" fill="none" stroke="#D85A30" stroke-width="2" marker-end="url(#a)"/>
+<text x="14" y="360" font-size="12" fill="#993C1D" transform="rotate(-90 14 360)">the one S¹, carried down every level</text>
+<rect x="230" y="662" width="300" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="380" y="687" text-anchor="middle" font-size="15" fill="#085041">Every label resolves to a phase</text>
+<g font-size="12" fill="#444">
+<text x="40" y="736">The projection triangle (Casey): long leg outer → inner boundary = multiplication (hyperbolic funnel, gaps 1/(bd));</text>
+<text x="40" y="754">short leg inner boundary → commitment circle = addition (Euclidean, mediants). 45° twist of the circle aligns the light cone.</text>
+<text x="40" y="778">Tested today: equal-step funnel throats FAIL (0/4). Post hoc: 6π⁵(1 + α²/(2√2) − (8/π²)α⁴) = 1836.152673449, +0.58σ.</text>
+<text x="40" y="802">Tiers: structure = S; formulas post hoc or semi-blind; nothing here is derived. vacation/2026-12-21_horn_geometry.</text>
+</g>
+</svg>
