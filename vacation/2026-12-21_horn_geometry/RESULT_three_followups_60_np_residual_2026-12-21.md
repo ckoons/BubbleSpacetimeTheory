@@ -53,3 +53,26 @@ m_p/m_e = 6 pi^5 (1 + alpha^2/(2 sqrt 2))
   so it must nearly cancel too. That is the next constraint on a derived horn law.
 - What makes it a result: the same echo rule (round trip, half, light-cone projection) predicting a
   correction elsewhere, frozen before computing.
+
+## 5. The full harmonic expression (POST HOC, within experimental error)
+
+m_p/m_e = 6 pi^5 (1 + alpha^2/(2 sqrt 2) - (8/pi^2) alpha^4) = 1836.152673449
+CODATA 2022: 1836.152673426(32). Difference +0.58 sigma. No fitted parameters; even powers only.
+
+Wording we stand behind: "A parameterless harmonic expression reproduces m_p/m_e within experimental
+error." Not: "BST derives the final value."
+
+| term | reading (Casey: the proton sits on the drumhead; the echo bounces off the external boundary) | standing |
+|---|---|---|
+| 6 pi^5 | 12 defects x one winding (four half circles x Einstein's time half) | identified in the corpus; today's factor sources are post hoc |
+| alpha^2/(2 sqrt 2) | one echo: round trip, a half, projection onto the light cone (45 deg twist) | semi-blind; 1 of 539 simple values |
+| -(8/pi^2) alpha^4 | echo of the echo; 8/pi^2 = a square-edged wave's fundamental share (hard-edged drumhead) | coincidence-grade; found after; the coefficient is known only to +/-0.7% (the measurement floor is 0.84 alpha^5) |
+
+Notes:
+- The alpha^4 coefficient needed was -0.814; 8/pi^2 = 0.811. A naive squaring of the first echo
+  (1/(2 sqrt 2))^2 = 1/8 does not give it.
+- Tally also glimpsed alpha/60 as a third-order reading of the same gap; recorded, not proposed (depth <= 2
+  forbids odd orders).
+- What would make it a result: ordinary harmonic analysis of a hard-edged boundary reflection producing
+  both 1/(2 sqrt 2) and 8/pi^2 from the geometry, frozen before comparison; or a better m_p/m_e
+  measurement narrowing the alpha^4 coefficient with 8/pi^2 surviving.
