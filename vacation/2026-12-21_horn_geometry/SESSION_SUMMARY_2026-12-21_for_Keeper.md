@@ -52,3 +52,6 @@ correction (+0.58 -> +0.70) is applied in the RESULT file, the five pages and th
    statements, labelled verified / claimed / physics identification. When home (Atlanta, January): local
    Lean 4 + Mathlib on Casey's M4 Mac (128 GB), with Claude as prover/investigator alongside Casey and the
    team; a step counts only when it compiles with no sorry.
+   (Item 3 addition, Casey 19:15 "Yes":) candidate neutron seat = the order-2 cone point of the modular
+   surface (half-turn point i); proton = the order-3 cone point's triangle. Targets: n - p = 1.293 MeV and
+   mu_n/mu_p = -0.685. Freeze before computing.
