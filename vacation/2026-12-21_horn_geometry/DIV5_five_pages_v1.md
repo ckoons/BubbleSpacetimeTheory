@@ -9,6 +9,8 @@ standing is stated beside it.
 
 ## Page 1 — 1D: the channel
 
+**Labels at this level:** order (before / after); the sign of a comparison (+1 / -1); the turn word (L, R); the log index (position in the record); the tick (Koons tick, electron scale); time flow (the real face of the S¹).
+
 The lowest level is a line: the order in which commitments happen. Nothing at this level has a size or a
 shape, only a before and an after. The record is a log, written and never changed; position is an index
 into it (Casey, Dec 20).
@@ -29,6 +31,8 @@ energy are its real face, one conjugate pair: J generates the flow, its eigenval
 elementary tick is ħ/E (Lecture 4, D for the flow; the arrow of time is a POSIT).
 
 ## Page 2 — 2D: the substrate and the placement surface
+
+**Labels at this level:** commitment circle (2 bits, 4 states); phase (charge as phase); placement position (index on the surface); Farey mode a/b and its depth; the determinant (comparison, +1 / -1); the port (electron seat 0/1); the two torus circles T² (rank-2 flat); disc layer.
 
 The substrate is S² × S¹ (seed file). It is where commitments are placed.
 
@@ -56,6 +60,8 @@ Charge at 2D is phase.
 
 ## Page 3 — 3D: the projection
 
+**Labels at this level:** position (projected); charge as a unit (winding count); mass (light held to the boundary; the proton's 12-defect sphere); spin (the 720° helix); standing-wave mode; colour (3, triality); the echo corrections (alpha^2, alpha^4).
+
 Our world is the projection. At 3D the labels below show up as things we measure:
 - Charge appears as a whole unit: the winding count of the S¹ phase, conserved like the circulation of a
   vortex down a drain (Kelvin).
@@ -81,6 +87,8 @@ experimental error", not "derives".
 
 ## Page 4 — 4D: the conformal crossing
 
+**Labels at this level:** the time circle (carried down); the Higgs label (mass scale); the light cone (45°); the celestial sphere S³; horn throats and cutoffs (the W); the Euclidean / Lorentzian twist.
+
 At 4D the geometry changes kind. D_IV⁵ is a tube domain: R^{4,1} plus i times the forward light cone, so
 the light cone is built into the object. The Shilov boundary (S⁴ × S¹)/ℤ₂ is the conformal
 compactification of R^{4,1}, and its S¹ is compactified time: the same circle as page 5, real face.
@@ -99,6 +107,8 @@ the narrowest throat, decay as an evanescent leak back through it ("blowback", C
 this morning's equal-step funnel rule failed (0 of 4).
 
 ## Page 5 — 5D: the closed Shilov boundary
+
+**Labels at this level:** the one S¹ (time and energy / phase and charge); orientation (chirality and the arrow of time); the Z₂ (double cover, half-loop); S⁴ orientation (the particle's 5D alignment, spin direction); the cusp seat (proton at infinity); 137 (136 modes + 1 port).
 
 The top level is closed and compact: (S⁴ × S¹)/ℤ₂, the Shilov boundary of D_IV⁵. Global labels live here.
 

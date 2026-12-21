@@ -1,0 +1,10 @@
+M1 repeated echo                 c1=0.353553 (ok)  c2=-0.1250 (off, +114.8 sigma)  FAIL
+M2 Fabry-Perot r=1/sqrt2, half   c1=0.353553 (ok)  c2=-0.2500 (off, +94.0 sigma)  FAIL
+M3 square-wave hard edge         c1=0.450158 (off)  c2=-0.4053 (off, +68.1 sigma)  FAIL
+M4 N=6                           c1=0.353553 (ok)  c2=-0.7500 (off, +10.7 sigma)  FAIL
+M4 N=2pi                         c1=0.353553 (ok)  c2=-0.7854 (off, +4.8 sigma)  FAIL
+M4 N=12                          c1=0.353553 (ok)  c2=-1.5000 (off, -114.3 sigma)  FAIL
+M5 mixed (two mechanisms)        c1=0.353553 (ok)  c2=-0.8106 (ok, +0.6 sigma)  fits, but two mechanisms
+
+needed c2/c1^2 = -6.514
+SCORE: single-rule PASS = False
