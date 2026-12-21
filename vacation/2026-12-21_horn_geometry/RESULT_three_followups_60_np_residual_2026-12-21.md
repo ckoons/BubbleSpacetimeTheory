@@ -30,3 +30,26 @@ against pi/2 = 1.571 (a 2.6% miss); that candidate is out. The corpus already id
 A running law has to be derived from the horn before this can be scored; this morning's funnel rule failed,
 so none exists yet. The constraint above is what any law must meet: no first-order term, second order of
 size about 0.35 alpha^2.
+
+## 4. The residual read as a light-cone echo (SEMI-BLIND, tier S)
+
+Credit: a semi-blind human and a clever CI (Casey and Tally), 2026-12-21.
+
+m_p/m_e = 6 pi^5 (1 + alpha^2/(2 sqrt 2))
+
+- The coefficient needed is 0.353510; 1/(2 sqrt 2) = 0.353553 (0.012% apart). The ratio then agrees with
+  CODATA 2022 to about 2 parts in 10^9.
+- Look-elsewhere: of 539 simple values (p/q, sqrt(p/q), and their pi- and e-multiples, p, q <= 12), only
+  1/(2 sqrt 2) lands this close.
+- Reading (Casey): the echo of the proton's winding between inner and outer boundary. One alpha each way
+  (round trip, so no first-order term); a half (Einstein's time half / the Z_2 half-loop); and 1/sqrt 2,
+  the projection onto the light cone (light-cone coordinates x± = (t ± x)/sqrt 2), from Casey's 45 deg twist
+  of the commitment circle to the boundary.
+- Why semi-blind, not blind: the pieces were stated before (Casey: Tsirelson's 2 sqrt 2 as the inner
+  boundary; the 45 deg angle under the commitment circles); the number 0.35 was found after the residual
+  was known.
+- Not exact: the measured ratio is known to about 2 parts in 10^11, so the remaining ~2 x 10^-9 gap is about
+  130 sigma. A third-order term must close it, and a natural alpha^3 term would be about 100 times too large,
+  so it must nearly cancel too. That is the next constraint on a derived horn law.
+- What makes it a result: the same echo rule (round trip, half, light-cone projection) predicting a
+  correction elsewhere, frozen before computing.
