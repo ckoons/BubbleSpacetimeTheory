@@ -1,0 +1,4 @@
+A = 1.4142005 (sqrt2 = 1.4142136), Q = 0.6666605
+delta_fit = 0.2222296 +/- 0.0000083;  2/9 = 0.2222222;  control: (delta - 2/9)/sigma = +0.89
+Q/3 = 0.2222202;  D = delta - Q/3 = +9.46e-06 +/- 1.06e-05  (+0.89 sigma)
+SCORE: PASS (|D| = 0.89 sigma, threshold 2)

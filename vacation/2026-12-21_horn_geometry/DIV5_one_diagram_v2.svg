@@ -42,7 +42,7 @@
 <g font-size="12" fill="#444">
 <text x="40" y="736">The projection triangle (Casey): long leg outer → inner boundary = multiplication (hyperbolic funnel, gaps 1/(bd));</text>
 <text x="40" y="754">short leg inner boundary → commitment circle = addition (Euclidean, mediants). 45° twist of the circle aligns the light cone.</text>
-<text x="40" y="778">Tested today: equal-step funnel throats FAIL (0/4). Post hoc: 6π⁵(1 + α²/(2√2) − (8/π²)α⁴) = 1836.152673449, +0.58σ.</text>
+<text x="40" y="778">Tested today: equal-step funnel throats FAIL (0/4). Post hoc: 6π⁵(1 + α²/(2√2) − (8/π²)α⁴) = 1836.152673449, +0.70σ.</text>
 <text x="40" y="802">Tiers: structure = S; formulas post hoc or semi-blind; nothing here is derived. vacation/2026-12-21_horn_geometry.</text>
 </g>
 </svg>

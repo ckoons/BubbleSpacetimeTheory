@@ -78,7 +78,7 @@ directions. The 60 that earlier volume readings had to supply by hand equals |A�
 Echoes off the drumhead (post hoc). The proton sits on the boundary like a weight on a drumhead; its
 winding echoes between the inner and outer boundaries:
 
-    m_p/m_e = 6π⁵ (1 + α²/(2√2) − (8/π²) α⁴) = 1836.152673449   (CODATA 2022: 1836.152673426(32), +0.58σ)
+    m_p/m_e = 6π⁵ (1 + α²/(2√2) − (8/π²) α⁴) = 1836.152673449   (CODATA 2022: 1836.152673426(32), +0.70σ)
 
 Round trips only, so even powers only. α²/(2√2): one echo — a half, and 1/√2, the projection onto the
 light cone from Casey's 45° twist (semi-blind; 1 of 539 simple values). (8/π²)α⁴: the echo of the echo,

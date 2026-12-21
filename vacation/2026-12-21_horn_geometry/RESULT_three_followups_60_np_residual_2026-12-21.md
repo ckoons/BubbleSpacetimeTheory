@@ -57,7 +57,7 @@ m_p/m_e = 6 pi^5 (1 + alpha^2/(2 sqrt 2))
 ## 5. The full harmonic expression (POST HOC, within experimental error)
 
 m_p/m_e = 6 pi^5 (1 + alpha^2/(2 sqrt 2) - (8/pi^2) alpha^4) = 1836.152673449
-CODATA 2022: 1836.152673426(32). Difference +0.58 sigma. No fitted parameters; even powers only.
+CODATA 2022: 1836.152673426(32). Difference +0.70 sigma (corrected from +0.58: the first check used m_p/m_e rounded to 1836.15267343 instead of CODATA 1836.152673426). No fitted parameters; even powers only.
 
 Wording we stand behind: "A parameterless harmonic expression reproduces m_p/m_e within experimental
 error." Not: "BST derives the final value."
