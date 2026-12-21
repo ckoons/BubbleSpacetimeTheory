@@ -1,0 +1,5 @@
+muon from rule: 105.5907 MeV (measured 105.6583755) off -0.0640%
+TEST  tau from rule + Koide: 1775.931 MeV  vs 1776.86 +/- 0.12: -7.7 sigma
+control tau from measured muon + Koide: 1776.969 MeV  +0.9 sigma
+reverse: Koide + measured tau needs muon = 105.6513 MeV; rule gives 105.5907
+SCORE: FAIL (-7.7 sigma, threshold 3)
