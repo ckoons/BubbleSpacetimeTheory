@@ -73,3 +73,10 @@ correction (+0.58 -> +0.70) is applied in the RESULT file, the five pages and th
    Check 3 (independent): Keeper/Cal cold audit; Lean for the algebra when the Mac setup exists.
    Also state the July 16 Dirac -> Majorana reversal plainly in the paper.
    Then: paper draft; Zenodo deposit only on Casey's explicit go.
+10. (January, with the Lean setup) Four colour: Casey wrote, in C at Purdue in 1975-76 (advanced computer graphics,
+    a graduate-problem-list project feeding the Appel–Haken effort), a checker that took a map, fixed a point,
+    unwound it by rotating every area to fit (a rotation system / canonical form), and classified it against known
+    reducible configurations; areas were numbered, not coloured. Plan: rebuild it in C as the fast reference
+    checker, then in Lean as a certified checker; each tests the other. The four colour theorem is formalized in
+    Coq (Gonthier 2005) but not yet in Lean (a 2026 Lean paper still takes it as an axiom). Starter lemmas:
+    hexagonal regions are 3-colourable; an odd wheel needs 4 colours; discharging charges sum to 12 (Euler).
