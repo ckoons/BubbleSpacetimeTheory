@@ -55,3 +55,9 @@ correction (+0.58 -> +0.70) is applied in the RESULT file, the five pages and th
    (Item 3 addition, Casey 19:15 "Yes":) candidate neutron seat = the order-2 cone point of the modular
    surface (half-turn point i); proton = the order-3 cone point's triangle. Targets: n - p = 1.293 MeV and
    mu_n/mu_p = -0.685. Freeze before computing.
+8. Neutrino mixing angles from today's geometry (Casey, 19:17 "Yes please"). Atmospheric theta_23 near 45°
+   (the twist); solar theta_12 near arcsin(1/sqrt 3) = 35.26° (cube diagonal (1,1,1), as in Koide); reactor
+   theta_13 as the "packed" correction that breaks the clean pattern. Corpus rows are tier I or worse (solar
+   superseded). Freeze the angle rules before looking at current fits; use the angle-test machinery from
+   PREREG_phase_2_9_angle_or_count. Also noted for later: Weinberg angle (tier S), electron g-2 QED
+   coefficients versus the echo rules, pion as the lightest packed state, W/Z refinements (corpus W is PD 0.02%).
