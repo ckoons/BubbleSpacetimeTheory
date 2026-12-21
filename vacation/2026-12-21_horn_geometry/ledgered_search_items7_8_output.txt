@@ -1,0 +1,13 @@
+distinct forms: 2025
+T1 mu/e      target=206.768      expected=0.28 hits=2 
+     (3/2) * pi^4*sqrt2 = 206.635886  off 0.0640%
+     (3) * pi^4/sqrt2 = 206.635886  off 0.0640%
+T2 tau/e     target=3477.23      expected=0.13 hits=0 
+T3 pi+/e     target=273.132      expected=0.27 hits=1 
+     (137/7) * pi^2*sqrt2 = 273.172684  off 0.0149%
+T4 (n-p)/e   target=2.531        expected=0.40 hits=1 
+     (5/136) * pi^4/sqrt2 = 2.532303  off 0.0515%
+T5 g_A       target=1.2754       expected=0.37 hits=0 
+T6 W/p       target=85.6566      expected=0.32 hits=0 
+
+SCORE: hits 4 vs expected 1.79 by chance
