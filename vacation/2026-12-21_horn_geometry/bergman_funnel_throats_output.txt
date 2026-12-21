@@ -1,0 +1,23 @@
+d0 = 2.6571 l_P
+PRIMARY: R=l_P, d=2.6573, f=1
+   T1 m_Pl/m_e        ln= 51.5278  n= 19.3923  dev=0.3923  miss
+   T2 m_Pl/m_p        ln= 44.0124  n= 16.5639  dev=0.4361  miss
+   T3 m_Pl/M_W        ln= 39.5621  n= 14.8890  dev=0.1110  miss
+   T4 Koons/e tick    ln=  4.9200  n=  1.8516  dev=0.1484  miss
+PRIMARY hits = 0/4 -> FAIL
+
+All 12 variants:
+  R=l_P        d=2.6573  f=1              hits=0/4
+  R=l_P        d=2.6573  f=137/136        hits=0/4
+  R=l_P        d=2.6573  f=1/cos(pi/137)  hits=0/4
+  R=l_P        d*pi/2    f=1              hits=0/4
+  R=l_P        d*pi/2    f=137/136        hits=0/4
+  R=l_P        d*pi/2    f=1/cos(pi/137)  hits=0/4
+  R=sqrt2 l_P  d=2.6573  f=1              hits=1/4
+  R=sqrt2 l_P  d=2.6573  f=137/136        hits=1/4
+  R=sqrt2 l_P  d=2.6573  f=1/cos(pi/137)  hits=1/4
+  R=sqrt2 l_P  d*pi/2    f=1              hits=1/4
+  R=sqrt2 l_P  d*pi/2    f=137/136        hits=0/4
+  R=sqrt2 l_P  d*pi/2    f=1/cos(pi/137)  hits=1/4
+
+SCORE: primary FAIL (0/4 hits, threshold 3)
