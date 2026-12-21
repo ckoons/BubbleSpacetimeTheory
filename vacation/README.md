@@ -19,4 +19,4 @@ Start with the threads, not the numbers:
 4. **Addition inside, multiplication at the boundary:** the substrate is additive and, in principle, decidable; incompleteness can live only at the seam, where RH sits (2026-12-14 note).
 Method: let each specialty give its evidence, draw the conclusion from the whole, then try to prove it is always true. Treat the beauty as a hypothesis, not as evidence.
 
-| 2026-12-21_horn_geometry | Bergman funnel throats prereg and FAIL (0/4); deposition by mediants, SL(2,Z) comparison, chirality as the circle direction (note, tier S) |
+| 2026-12-21_horn_geometry | Funnel FAIL; 12-defect 6pi^5 and echo expression (post hoc, +0.70 sigma); Koide 2/9 count PASS; D_IV5 diagram, cut-away sphere, five pages; agenda for 12-22 in SESSION_SUMMARY |

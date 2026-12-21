@@ -1,0 +1,50 @@
+# SESSION SUMMARY — 2026-12-21 (Casey and Tally), for Keeper
+
+All files in `vacation/2026-12-21_horn_geometry/`. Every test was frozen (prereg committed) before running.
+
+## Tests and results
+
+| item | file | outcome |
+|---|---|---|
+| Bergman funnel: throats at whole commitment steps | RESULT_bergman_funnel_throats | FAIL 0/4 (closed) |
+| 6 pi^5 as 12 defects x one winding (Einstein half on time) | NOTE_6pi5_..._POSTHOC | post hoc; look-elsewhere 1 of 637 |
+| 60 = A5; n-p; 19 ppm residual | RESULT_three_followups | identity; not run; constraint |
+| Residual as light-cone echo: 6 pi^5 (1 + alpha^2/(2 sqrt2) - (8/pi^2) alpha^4) | RESULT_three_followups s.4-5 | +0.70 sigma vs CODATA 2022 (corrected from +0.58); semi-blind / coincidence-grade |
+| One reflection rule for both echo coefficients | RESULT_echo_single_rule | FAIL (double echo 6.5x squared) |
+| Ledgered search (mu, tau, pi, n-p, g_A, W/p) | RESULT_ledgered_search_items7_8 | 3 hits vs 1.8 chance; none qualifies |
+| Muon 3 pi^4/sqrt2 + Koide predicts tau | RESULT_muon_curvature_plus_koide_tau | FAIL -7.7 sigma; Koide control +0.9 sigma |
+| delta = Q/3 | RESULT_koide_phase_equals_Q_over_3 | PASS +0.89 sigma, non-discriminating |
+| Phase 2/9 as an angle of the flat triangle | RESULT_phase_2_9_angle_or_count | no hit (0/87): it is a count |
+| Count mechanism: delta = 2/9 fixed (2 bits / 3x3; one commit step = one radius) | RESULT_count_phase_fixed_2_9 | PASS: tau +0.89 sigma; A = sqrt 2 to 0.21 ppm |
+
+## Structural readings (tier S, not results)
+
+Deposition by mediants and SL(2,Z) comparison; Farey triangle as the flat (Klein) picture of the Frobenius on
+the commitment circle; Hecke T_p = Frob + Ver as the multiplication step (a connection, not in the ATG
+papers); chirality as the circle's direction; the one S^1 (time/energy, phase/charge); 45° twist (Casey,
+dated 2026-12-14) seen in the light cone, the alpha^2 echo, and Koide's amplitude; unpacked (circle flow,
+pi-free phases: leptons) versus packed (hexagons, pi: proton); Higgs sea vs gluon sea; Casimir and the seas
+as shadows (MIT bag model).
+
+## Deliverables
+
+DIV5_one_diagram_v2 (svg/png), DIV5_cutaway_sphere_v1 (svg/png), DIV5_five_pages_v1.md (labels per level;
+Klein/Frobenius paragraph on page 2). Frozen future predictions: PREREG_echo_soft_hard_future_predictions.
+
+## For Keeper's audit
+
+Many post-hoc and semi-blind entries today; please check that each is labelled as such. The sigma
+correction (+0.58 -> +0.70) is applied in the RESULT file, the five pages and the diagram v2.
+
+## AGENDA for 2026-12-22
+
+1. Casimir and the sea: BST boundary term, sign and size from geometry, frozen; test on the light vs heavy
+   Z_0 split (1.84 vs 1.08) or the proton radius from the balance point. Target is soft: freeze carefully.
+2. Packed vs unpacked check: quark Koide-type phases (down 6.31°, up 4.26°, Dec 11) — do packed modes
+   carry pi where leptons do not? Freeze before computing.
+3. Neutron seat rule (Casey): neutrons in a lattice on the corners of protons, about a proton radius above
+   the boundary, insulated; freeze as a seat rule; target n - p = 1.293 MeV.
+4. 2/9 next digit: delta = 2/9 (count) vs Q/3; needs a sharper tau; write the decision rule into the paper.
+5. Paper v0.2 "The placement plane is physical": add deposition ring, flat Frobenius triangle, 12-defect
+   proton, echo expression (with labels).
+6. Keeper review of 12-20 and 12-21 labels.
