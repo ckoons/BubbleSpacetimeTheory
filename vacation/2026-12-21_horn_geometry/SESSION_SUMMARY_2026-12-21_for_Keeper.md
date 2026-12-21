@@ -48,3 +48,7 @@ correction (+0.58 -> +0.70) is applied in the RESULT file, the five pages and th
 5. Paper v0.2 "The placement plane is physical": add deposition ring, flat Frobenius triangle, 12-defect
    proton, echo expression (with labels).
 6. Keeper review of 12-20 and 12-21 labels.
+7. Lean in the workflow (Casey, 19:06). Now: list the six Lean-checkable math steps from 12-21 and the ERH
+   statements, labelled verified / claimed / physics identification. When home (Atlanta, January): local
+   Lean 4 + Mathlib on Casey's M4 Mac (128 GB), with Claude as prover/investigator alongside Casey and the
+   team; a step counts only when it compiles with no sorry.
