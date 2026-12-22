@@ -1,0 +1,13 @@
+E_c = hbar c/(2 pi r_p) = 37.3327 MeV   (= m_p/(8 pi), definitional)
+=> balance needs residue coefficient EXACTLY m_p/E_c = 25.13274 = 8 pi = 25.13274
+
+odd modes: 68 of them (1..135);  sum/2 = 2312 E_c ;  continuum in j = 2278 E_c
+  residue (Euler-Maclaurin) = +34.0 E_c
+  residue if proportional to the count, M/4 = 17.0 E_c
+
+  all 136 modes, N/4            : 34-> 34.0 E_c =  1269.3 MeV = 1.353 m_p  (+35.3%)
+  odd modes, M/4                : 34-> 17.0 E_c =   634.7 MeV = 0.676 m_p  (-32.4%)
+  odd modes, Euler-Maclaurin    : 34-> 34.0 E_c =  1269.3 MeV = 1.353 m_p  (+35.3%)
+
+TARGET residue = 8 pi = 25.1327  -- IRRATIONAL. No integer or quarter-integer mode count reaches it.
+  bracketing: odd M/4 = 17.0 (too small by 32%), all N/4 = 34 (too big by 35%)

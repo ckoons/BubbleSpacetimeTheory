@@ -34,3 +34,40 @@ sqrt(137) = 11.705 (1.1% apart). Seen after computing, uses no mechanism, and 1.
 
 FAIL. The equilibrium route gives the right order of magnitude and one candidate number, and does not close.
 The 35% is the thing to explain; it is not to be absorbed.
+
+## Addendum (19:08) — odd modes only: brackets the target but cannot reach it, and the reason is structural
+
+Casey (19:07) asked what happens if only odd modes count. There is a principled reason to ask: 2026-12-21
+established that even harmonics cancel under the Z_2 half-turn, so a click carries only odd modes.
+
+Noted honestly: this is the SECOND variant tried after the first failed. Two more variants and this becomes
+a search. It is reported with that in mind.
+
+| reading | residue | 34 E_c equivalent | vs m_p |
+|---|---|---|---|
+| all 136 modes, N/4 | 34.0 E_c | 1269.3 MeV | +35.3% |
+| odd 68 modes, M/4 | 17.0 E_c | 634.7 MeV | -32.4% |
+| odd modes, Euler-Maclaurin in j | 34.0 E_c | 1269.3 MeV | +35.3% |
+
+(The Euler-Maclaurin boundary term is unchanged at 34 for the odd sum, because halving the mode density and
+doubling the spacing cancel.)
+
+### Why no counting rule can close this
+
+E_c was fixed as hbar c / (2 pi r_p), and with r_p = 4 hbar / (m_p c) that is identically m_p / (8 pi).
+Therefore balance requires the residue coefficient to be **exactly 8 pi = 25.1327**, an irrational number.
+Every mode-count residue - N/4, M/4, any integer or quarter-integer - is rational. **No counting rule can
+reach it.** The two variants bracket it (17 is 32% low, 34 is 35% high) and neither can land.
+
+So the route closes for a structural reason, not a numerical one. Either:
+- E_c is not hbar c / (2 pi r_p) (the 2 pi was put in by hand when the ring's fundamental was defined), or
+- the residue is not a pure mode count and carries its own pi from the ring's geometry - in which case the
+  2 pi in E_c and the pi in the residue are the same factor counted twice, and the construction is
+  double-counting.
+
+The second reading is the more likely fault and is the thing to fix before this is tried again.
+
+### Status
+
+Item 1 closes here as a FAIL with a diagnosis. No further variants to be tried without first settling
+whether the ring's 2 pi belongs in E_c or in the residue.
