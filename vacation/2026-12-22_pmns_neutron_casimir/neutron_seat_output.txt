@@ -1,0 +1,8 @@
+measured mu_n/mu_p = -0.684979
+P1 prediction -2/3 = -0.666667
+  residual = -2.67%  ->  PASS (PASS <=5%)
+  the residual is the known QCD correction, not a BST result
+
+P2: order-2 cone = half-turn = exchanges two corners, fixes one -> windings split 2+1
+  neutron udd = 2+1  -> consistent
+  proton  uud = 2+1  -> ALSO consistent, so P2 does not discriminate (disclosed in prereg)
