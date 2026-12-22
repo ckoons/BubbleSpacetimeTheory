@@ -1,0 +1,10 @@
+scale alpha^2 m_e^2/m_p = 0.014820 eV
+BST  m1 = 0.000000   m2 = 0.008645 eV   m3 = 0.049399 eV   Sum = 0.05804 eV
+ratio m3/m2 = 40/7 = 5.7143
+
+m2^2 = 7.4734e-05 eV^2  vs dm2_21 = 7.490e-05 +- 1.90e-06:  -0.09 sigma
+m3^2 = 2.4403e-03 eV^2  vs dm2_31 = 2.5340e-03 +- 2.40e-05:  -3.90 sigma
+
+HEADLINE m1 = 0 -> Sum = sqrt(dm2_21) + sqrt(dm2_31) = 0.05899 eV  (NO minimum)
+m_bb, alpha2 = 0 (max)   = 3.72 meV
+m_bb, alpha2 = pi (min)  = 1.49 meV
