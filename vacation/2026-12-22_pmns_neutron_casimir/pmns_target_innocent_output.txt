@@ -1,0 +1,6 @@
+R1 theta_23 = 45.000 deg  vs 43.3 +1.0/-0.8: +1.70 sigma   (IO octant 47.9: -3.22 sigma)
+R2 theta_12 = 35.264 deg vs 33.68 +0.73/-0.7: +2.17 sigma
+   sin^2 theta_12: predicted 0.3333, measured 0.3075 (1 sigma up 0.3194)
+R3 theta_13 = 0     vs 8.56 +-0.11: -78 sigma  -> the packed correction
+R4 with theta_13 on, keeping the (1,1,1)/sqrt3 column: sin^2 theta_12 = 0.3409 -> theta_12 = 35.722 deg, +2.80 sigma
+   direction check: prediction moves theta_12 UP; data sit BELOW 1/3
