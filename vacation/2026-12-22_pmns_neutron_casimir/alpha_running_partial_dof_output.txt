@@ -1,0 +1,15 @@
+Mechanism from tonight: three spheres (5D,4D,3D), each needing a 1/2 match -> 3 x 1/2 = 3/2
+Unit from Casey 19:57: alpha at the running value 137.036
+
+  (3/2) alpha = 1.0946%     vs 1.13% +- 0.26%:  -0.14 sigma
+  1 alpha      = 0.7297%     -1.54 sigma
+  2 alpha      = 1.4595%     +1.27 sigma
+  3/(2*136)    = 1.1029%     -0.10 sigma
+  pi/(2*136)   = 1.1550%     +0.10 sigma
+
+PREDICTED beam lifetime = 877.75 x (1 + 3alpha/2) = 887.36 s
+  BL1 beam (measured)   = 887.7 +- 2.2 s   ->  -0.16 sigma
+
+BL3 discrimination: 3alpha/2 = 1.0946% vs 3/(2*136) = 1.1029% differ by 0.76% relative
+  as lifetimes: 887.358 s vs 887.431 s = 0.073 s apart
+  BL3 goal < 0.3 s -> CANNOT separate them
