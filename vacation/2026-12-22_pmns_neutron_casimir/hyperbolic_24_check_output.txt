@@ -1,0 +1,15 @@
+Q: does a FINITE 136-mode sum on a hyperbolic ring give 24, with no zeta-continuation?
+
+Structural check, no numerics needed for the first part:
+  finite sum_{n=1..N} n = N(N+1)/2 is rational for every N.
+  omega_n = 2 pi n / L carries the 2 pi, so E = (1/2) sum hbar omega_n = (pi hbar c / L) * N(N+1)/2.
+  => a pi DOES appear, but as 1/L, i.e. the ring's size - not as a pure number 24.
+
+Dimensionless residue candidates from the hyperbolic sum (finite, no regularization):
+   N/4 (flat Euler-Maclaurin)                   = 34.000000
+   N(N+1)/2 / (N^2/2)  [sum/continuum ratio]    = 1.007353
+   24 (needed)                                  = 24.000000
+
+Selberg/Weyl term: the counting function grows as (Area/4pi) * lambda, Area = pi/3
+   Area/(4 pi) = 0.083333 = 1/12   <- the 1/12 appears GEOMETRICALLY, not from zeta(-1)
+   and 2 x 12 = 24;   8 pi = 24 x (pi/3) = 24 x Area  ->  8 pi / Area = 24.0000
