@@ -1,0 +1,11 @@
+finite sum   (1/2) sum_1^136 n     = 4658.0 E_c
+continuum    (1/2) int_0^136 n dn  = 4624.0 E_c
+RESIDUE (the Casimir term)         = +34.0 E_c   = N/4
+sign: POSITIVE -> repulsive -> Z_0 < 0 in the bag convention E_0 = -Z_0/R
+
+standard practice instead sets sum_1^inf n -> zeta(-1) = -1/12, giving -0.04167 E_c (attractive)
+so BST's finite sum and standard regularization differ in SIGN, not just size
+
+P3: fitted Z_0 ratio 1.84/1.08 = 1.704
+    residue ~ N/4, so a ratio 1.70 needs N_light/N_heavy = 1.70 -> N_heavy = 79.8
+    is 79.8 a BST number? 136 - 56? 137-57? n_C*4^2=80  <- note 80 = 16*5 = 2^4 * n_C
