@@ -82,3 +82,36 @@ A detection at 10-20 meV WOULD refute it.
 2. Sum = 0.058 eV is post-data.
 3. m_nu3's 10/3 form is in tension at about 4 sigma and is not presented as a success.
 4. The kills: inverted ordering (JUNO), a Dirac mass, a 0vbb detection at 10-20 meV.
+
+## Addendum (18:49) — the 2 alpha route is dead; it is one bad number
+
+Casey asked whether we have one bad number or need to explain 2 alpha. Checked:
+
+| | value |
+|---|---|
+| correction m_nu3 actually needs (vs IC24 + SK) | **+1.90%** |
+| 2 alpha | +1.46% |
+| alpha/pi (natural one-loop size) | 0.23% |
+| needed / (alpha/pi) | 8.2x |
+
+1. **The coincidence has decayed with better data.** The November note's "1.46%, close to 2 alpha" was
+   scored against the older IC19 value (dm2_31 = 2.513e-3). Against IC24 + SK (2.534e-3) the needed
+   correction is 1.90%, and 2 alpha undershoots it by a third. The match that made 2 alpha tempting is gone.
+2. **Even granting it, it does not land.** (1 + 2 alpha) on m_nu3 gives -0.92 sigma: better than -3.9, not a
+   match.
+3. **Applied to both masses it breaks the good one.** m_nu2 goes from -0.09 sigma to +1.07 sigma. So it
+   would have to act on m_nu3 alone, with no reason given.
+4. **Wrong size for a radiative correction.** One-loop is alpha/pi = 0.23%; 1.90% is 8.2 times that.
+
+Conclusion: the 10/3 coefficient is wrong. November's ruling stands - withdraw it or route it to the
+non-match pipeline. Do NOT introduce a correction factor.
+
+**And the headline is independent of it.** m_nu1 = 0 follows from the rank-2 geometric Majorana structure
+(T2563/T2524), not from the coefficient forms. With m_nu1 = 0 the masses ARE the square roots of the
+measured splittings; 7/12 and 10/3 are never used. Those two forms are a separate, additional claim with a
+current score of one hit (7/12, -0.09 sigma) and one miss (10/3, -3.9 sigma) - what chance gives for a
+two-coefficient scheme.
+
+Paper framing that follows: m_nu1 = 0, Majorana, normal ordering, Sum at the normal-ordering minimum
+(0.0590 eV), with the coefficient forms reported honestly as one match and one failure, outside the
+prediction.
