@@ -80,3 +80,32 @@ and now the ρ convention, which is exactly the kind of thing a proof assistant 
 Today's rule, written at noon and earned three times since: **name the source of every
 integer.** N/4's source was the trapezoid rule. The look-elsewhere on 136-based forms was
 eight. The 3 and the ½ in 3α/2 do have sources, and that is why they survived.
+
+---
+
+## Late addition 19:30 — the combination rule is a TRACE (agenda item 3 updated)
+
+Casey asked what construction the combination rule is. Answer: **tr(L_e | V₁₂)**.
+
+3 × ½ is not a product of a dimension and an eigenvalue — that reading only works because
+L_e is scalar on V₁₂. The invariant object is the trace of multiplication-by-the-idempotent
+restricted to the middle Peirce stratum (verified: eigenvalues of L_e are [0, ½, ½, ½, 1];
+tr on all of V = 5/2 = n_C/2; **tr on V₁₂ = 3/2**).
+
+Corrected form of the rule: **ΔE/E = tr(L_e | V₁₂) · α**
+
+Why this is better: a trace is basis-independent; an energy is the kind of thing that *is* a
+trace; and it is the same object as the day's trace-formula work — a weighted count of what
+returns to itself.
+
+**Three choices are now explicit and separately checkable, which is the gain:**
+1. **why L_e** — not justified.
+2. **why the restriction to V₁₂** — has an argument: T2543 makes the diagonal strata the
+   *records* (idempotent bits) and V₁₂ the *mediator*; alignment is transport, so it should
+   cost on the mediator, not the records.
+3. **why α as the unit** — Casey's instruction of 2026-12-23 11:57 ("look at alpha running
+   137.036"), not a derivation.
+
+**Still not a derivation from a dynamical principle.** Agenda item 3 becomes: write this form
+into `PREREG_beam_bottle_3alpha_over_2_2026-12-22.md` as the corrected combination rule, with
+choices 1 and 3 recorded as owed.
