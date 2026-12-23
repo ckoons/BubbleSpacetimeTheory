@@ -97,3 +97,32 @@ Only one can be right, and H_vib additionally needs a coupling to the trap,
 which conflicts with Casey's 2026-12-22 ruling that collisions do not matter.
 This prereg builds on the 2026-12-08 version. The two must be reconciled
 before BL3 reports; they differ once anyone varies the trap or beam geometry.
+
+---
+
+## ADDENDUM 2026-12-23 11:35 CST — corrected labelling of the coefficient
+
+Sec. 0 labelled the whole coefficient semi-blind. Re-examining D_IV⁵'s Jordan
+structure on 2026-12-23 shows the two ingredients were **already forced in the corpus
+and target-innocent**, five months before this prereg:
+
+| Ingredient | Value | Status |
+|---|---|---|
+| the 3 | dim V₁₂ = n_C − rank = N_c | **forced** — T2511 (Grace, 2026-07-05), registered for the 5 = 3+2 split |
+| the 1/2 | eigenvalue of L_e on V₁₂ | **forced** — standard Peirce, recomputed exactly 2026-12-23 |
+
+T2511 and T2545 further identify V₁₂ = J_{1/2} with **the three emergent spatial
+dimensions** (colour = space as a relabeling). So "the neutron is 3D" (Casey,
+2026-12-22 20:01) and "dim V₁₂ = N_c" name the same three directions, and the
+"at least 1/2 match" (Casey, 2026-12-22 19:49) is the Peirce eigenvalue of the
+stratum those directions live in. **Neither was a free assumption.**
+
+**What remains post hoc, and is Tally's:** the combination rule — that an alignment
+energy scales as (dim of stratum) x (its Peirce eigenvalue) x alpha. The corpus
+supplies both factors; nothing in it makes a decay delay their product.
+
+**Net:** this is an upgrade on the 1/2, not on the prediction. The comparison to BL1
+remains post hoc and same-session. **BL3 is still the only thing that can earn
+credit, and Sec. 4's kill lines are unchanged.**
+
+Source: `vacation/2026-12-23_linear_algebra_on_DIV5/NOTE_linear_algebra_on_DIV5_peirce_and_parabolics_2026-12-23.md` Secs. 9-10.
