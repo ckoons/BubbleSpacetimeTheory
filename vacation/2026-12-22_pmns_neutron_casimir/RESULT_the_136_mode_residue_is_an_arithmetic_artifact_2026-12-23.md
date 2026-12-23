@@ -70,3 +70,48 @@ was 34, noticed 34 = 136/4, and reported the coincidence as structure without ch
 whether it held for other N. One line of algebra would have caught it. **Recorded as a
 method failure of exactly the kind the noon 12-23 rule was written for: name the source of
 every integer. N/4's source is the trapezoid rule, not the geometry.**
+
+---
+
+# ADDENDUM 18:10 — correcting my own correction, and closing the thread
+
+## 6. Sec. 4 above was wrong about the mode density
+
+I wrote that the 136 modes have a non-uniform density on the hyperbolic circle and that "the
+flat integral was never the right continuum." **Wrong.** On a 1-manifold of total length C the
+Laplacian eigenvalues are (2πk/C)², so the frequencies ω_k = |k|·(2π/C) are **uniform in k**.
+Curvature fixes the relation between the radius ρ and the circumference C = 2πL·sinh(ρ/L); it
+does not alter the spectrum of the circle. So ω_n ∝ n was correct all along, and my proposed
+"real owed calculation" in Sec. 4 does not exist as stated.
+
+## 7. The deeper point: under BST's own finiteness there is no residue to compute
+
+Casey's three answers on 12-22 were: the sum is finite, there are 136 modes, 137 is the port.
+Take that seriously and the energy is simply
+
+    E = (1/2)·Σ_{n=1}^{136} n · E_c = 4658 E_c
+
+— a finite number. **Nothing diverges, so nothing needs regularizing, so no subtraction is
+licensed.** Subtracting a continuum integral is what one does to tame an infinite tower; doing
+it here imports precisely the infinite-tower thinking that BST's finiteness is meant to
+replace. The residue was not a mis-computed quantity. It was a quantity that should never have
+been formed.
+
+That is the same distinction Casey and I drew at 12:25 today: **a cutoff that is forced is a
+spectrum, a cutoff that is chosen is a regularization.** BST claims the former. A sum-minus-
+integral residue is the signature of the latter.
+
+## 8. Thread status: CLOSED-NEGATIVE
+
+Taking the Casimir work as a whole:
+
+| test | outcome |
+|---|---|
+| E_c from balance at r_p, reading A | FAIL (residue 8.50× m_p) |
+| E_c from balance at r_p, reading C | FAIL (+35.3%, threshold 10%) |
+| odd-modes variant | FAIL (brackets 8π, unreachable by any counting rule) |
+| P1, residue sign vs Milton | **STRUCK** — the sign is an Euler-Maclaurin artifact |
+| P3, N_heavy | FAIL (would need 79.8) |
+
+**Nothing in the thread passed.** It should be recorded closed-negative rather than
+partially passing, and the "80 = 2⁴·n_C" parked post hoc should stay parked.

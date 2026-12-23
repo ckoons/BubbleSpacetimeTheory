@@ -90,3 +90,62 @@ With C₂ confirmed, the two Cartan directions are the Jordan frame coordinates
 
 The multiplicity-3 roots e₁ ± e₂ are built from both coordinates, consistent with V₁₂
 mediating between them rather than belonging to either.
+
+---
+
+# ESCALATION (18:10 CST) — the mix-up propagates into ρ, and ρ feeds the Casimir spectrum
+
+Sec. 3 above said the fix was "confined to tables... a naming defect under load-bearing
+results, not a defect in the results." **That was too optimistic. Withdrawn.**
+
+## 6. ρ depends on the root VECTORS, not only the multiplicities
+
+ρ = ½ Σ_{α>0} m_α·α is a **vector-weighted** sum. Computed both ways (verified):
+
+| reading | positive roots | **ρ** |
+|---|---|---|
+| **C₂** (tube type, b = 0) | 2e₁(1), 2e₂(1), e₁+e₂(3), e₁−e₂(3) | **(4, 1)** |
+| **B₂** (as tabulated) | e₁(3), e₂(3), e₁±e₂(1), 2e₁(1), 2e₂(1) | **(3.5, 2.5)** |
+
+Different. And ρ enters the Casimir eigenvalue through ⟨λ, λ+2ρ⟩:
+
+- C₂ ⟹ λ(k₁,k₂) = k₁(k₁+8) + k₂(k₂+2)
+- B₂ ⟹ λ(k₁,k₂) = k₁(k₁+7) + k₂(k₂+5)
+
+## 7. ρ was computed from the B₂ reading
+
+`notes/referee_objections_log.md` line 9235: *"The Harish-Chandra ρ for
+D_IV^n = SO₀(n,2)/(SO(n)×SO(2)) via type-IV restricted-root multiplicities (long roots
+±e₁±e₂ mult 1; short roots ±eᵢ mult n−2)."* That is the B₂ assignment, used to compute ρ.
+
+## 8. But the published eigenvalue formula matches NEITHER — so the convention is unresolved
+
+Paper 78 Sec. 4.3 quotes λ(k₁,k₂) = k₁(k₁ + 2n_C − 1) + k₂(k₂ + 2N_c − 1) = k₁(k₁+9) + k₂(k₂+5).
+
+- the k₂ coefficient **5** matches the B₂ tabulation (2ρ₂ = 5)
+- the k₁ coefficient **9** matches neither (C₂ gives 8, B₂ gives 7)
+
+**I am not claiming the published spectrum is wrong.** The mismatch means a normalization
+convention is in play that I have not identified — root normalization, the choice of form on
+𝔞*, or a different parametrization of the Wallach set. What I can say is that **the
+convention has to be written down before anyone can tell whether the spectrum is right**, and
+that the referee log shows ρ coming from the B₂ assignment while the domain is tube type.
+
+## 9. What this changes
+
+- The Sec. 3 claim that downstream results are "almost certainly fine" **no longer holds for
+  anything that uses ρ or the Casimir spectrum** — which includes the Selberg spectral side,
+  the spectral gap Δ₁ = C₂ = 6, and Paper 78's Deninger correspondence.
+- Results using only the **number** 3 as the short-root multiplicity (T1456, the ~116 files)
+  are still fine.
+- Results using only the **count** of 4 roots in a class (Paper 43's "4 roots = 2^rank",
+  T1048's "4 short roots contribute ln 4 = rank·ln 2") survive, since both ±eᵢ and ±e₁±e₂
+  number 4.
+- `BST_Paper_YMB_Construction` line 81 assigns the mult-1 class ±e₁±e₂ to "spacetime
+  temporal." Under C₂ the mult-1 roots are ±2eᵢ, so that row's vectors are wrong even though
+  its multiplicity is right. Whether the physical assignment survives relabelling is for
+  whoever owns that derivation.
+
+**This is now a priority item for Keeper, not a hygiene note.** The question to settle first
+is narrow and answerable: **which normalization convention produces k₁(k₁+9) + k₂(k₂+5), and
+is it consistent with a tube-type C₂ root system?** Everything else follows from the answer.
