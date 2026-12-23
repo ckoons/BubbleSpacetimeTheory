@@ -109,3 +109,64 @@ structure his picture would need, and it is already there.
 - **Closed:** the frame-swap ℤ/2 and the orientation ℤ/2 are the same bit. Casey's call, verified in six steps.
 - **Open, for Keeper:** chirality = the frame swap? (needs T2522's Pin⁻ owner)
 - **Open:** the Frobenius endomorphism as the tile→boundary map; the commitment-circle tiling itself.
+
+---
+
+# ADDENDUM — 𝔽₁ fits, and it supplies the missing map between the bits
+
+Casey, 14:50: "does our F1 algebra fit here too?" **Yes, and the corpus already has the
+frame — what's new is that today's result sits inside it.**
+
+## Already in the corpus
+
+`notes/BST_Paper78_Absolute_Point.md` ("Spectral Geometry Over the Absolute Point"),
+Sec. 2.3 *The Weyl Group as GL(𝔽₁)*: in 𝔽₁-geometry the Weyl group W replaces the
+algebraic group G (Tits 1957), and for BST **|W| = 2^rank × rank! = 2² × 2 = 8 = 2^{N_c}**,
+acting on the rank-2 maximal torus by **signed permutations**. Paper 78's closing line:
+*"BST was already computing over 𝔽₁ without the name. The five integers are 𝔽₁-rational
+points. The Weyl group is G(𝔽₁)."* Also `notes/BST_F1_Manin_Connections.md`, and T1808
+(*F₁ Modularity Collapse* — at q = 1 both sides collapse to rank = 2, Proved, D-tier).
+
+## What today's result adds
+
+W(B₂) = (ℤ/2)² ⋊ S₂, order 8, so **the Weyl group is exactly three bits** (verified):
+
+| Part | Bits | What it is |
+|---|---|---|
+| S₂ | **1** | swaps c₊ ↔ c₋ — **the frame swap** |
+| (ℤ/2)² | **2** | one sign per primitive idempotent |
+
+Section C above showed the frame swap generates π₁ of the Shilov boundary and reverses
+orientation. Combining:
+
+> **The orientation bit — the one the Shilov boundary records — is carried by an element
+> of the Weyl group, i.e. by an 𝔽₁-rational piece of the structure.**
+
+The S₂ is the *cone's* Weyl group (permuting the Jordan frame); the sign flips come from
+the domain's larger BC₂ root system, not from the cone. Worth keeping distinct.
+
+## This is the map I said nobody had exhibited
+
+At 12:33 I warned Casey that the three candidate bit-sources — orientation monodromy,
+nilpotent syndrome, Peirce diagonal idempotents — had no map between them and should not
+be added up. **W(B₂) is a candidate for that map**: one swap bit plus two sign bits, with
+the swap acting on the signs by the semidirect product. The swap bit is now pinned to the
+orientation class.
+
+**Not yet closed:** whether the two sign bits are T2543's diagonal idempotent bits
+("a record is an idempotent, e² = e, and an idempotent count is a bit... the fermionic
+diagonal of the Peirce decomposition"). The counts match — two diagonal strata, two signs —
+and the objects are the same two idempotents, so this is a natural candidate, not a
+verified identity. **For Keeper.** The nilpotent syndrome bit is still unplaced.
+
+## Where addition goes at q = 1
+
+Unipotents vanish at the absolute point: #N = q^{dim N} → 1. So over 𝔽₁ the N₅ of Sec. A —
+**addition — collapses to a point**, and only the Levi's combinatorics survives. That is
+consistent with T1808's collapse to rank = 2, and it says something sharp about the
+projection triangle: at the absolute point the short leg has no length and only the
+multiplication skeleton remains.
+
+**Caveat:** I have read Paper 78's Sec. 2.3 and its abstract, and the Manin note's table —
+not either in full. If the π₁ link is already in there, this addendum is a rediscovery and
+should be collapsed into a pointer.
