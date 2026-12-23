@@ -137,3 +137,84 @@ superseded and the reason given.
 - Corrected: Wightman Step 3 (flagged, not edited); my 12-22 claim about the legs.
 - Open: the leg ↔ parabolic identification; dilation = flare; real-3 → complex-3 (K1312, since August).
 - Owed: Casey's decision on Sec. 7 before the placement-plane paper quotes 3α/2.
+
+---
+
+# ADDENDUM (11:20-11:35 CST) — Sec. 7 is MOOT. The corpus identified the two 3's in July.
+
+Casey: "let's reexamine our bst math and see if we can sort this out." Done. The
+decision I said was owed does not exist, because BST already made it.
+
+## 9. T2511 — colour IS space, and it is the Peirce half stratum
+
+**T2511** (Grace, 2026-07-05, `grace_deep_think_peirce_2026-07-05`), Structural,
+target-innocent:
+
+> V = ℝc₁ ⊕ ℝc₂ ⊕ V₁₂ with c₁,c₂ = (e₀ ± v)/2. The idempotent plane ⟨e₀, v⟩ is a
+> **(1,1) causal core** (the rank-2 floor); the off-diagonal **V₁₂ = v⊥ is 3D
+> spacelike ("colour")**, dim = n_C − rank = N_c = 3. Casey's split 5 = 3 + 2
+> (colour + clock) **is not chosen — it is forced by the Jordan/Peirce structure.**
+> Corollary: the emergent spatial rotation group is SO(V₁₂) = SO(3), **so the 3
+> colours ARE the 3 emergent space dimensions (colour = space as a relabeling, not a
+> growth).**
+
+**T2545** locks the same thing from the signature side: *"the 3 spatial = V₁₂ =
+J_{1/2}, the off-diagonal Peirce component of the D_IV⁵ simple spin factor, dim
+n_C − 2 = 3 = N_c"*, by V₁₂'s irreducibility as the real SO(3) vector.
+
+So Sec. 7's table listed one object twice. **There is no spatial-versus-colour
+choice to make.** "The neutron is 3D" and "dim V₁₂ = N_c" name the same three
+directions.
+
+## 10. What this does and does not do to 3α/2
+
+The two ingredients of the coefficient are now both forced, and both predate the
+neutron work by five months:
+
+| Ingredient | Value | Status |
+|---|---|---|
+| the 3 | dim V₁₂ = n_C − rank = N_c | **forced** (T2511, 2026-07-05, registered for the 5 = 3+2 split, not for this) |
+| the 1/2 | eigenvalue of L_e on V₁₂ | **forced** (standard Peirce; recomputed exactly in Sec. 2) |
+
+The notation itself carries it: **V₁₂ = J_{1/2}**. Casey's "at least 1/2 match" on
+2026-12-22 19:49 was a restatement of the Peirce eigenvalue of the stratum the three
+directions live in. It was never a free assumption — it just had not been recognised
+as forced.
+
+**What is NOT forced, and is mine from this morning:** the *combination rule* —
+that an alignment energy scales as (dim of the stratum) x (its Peirce eigenvalue) x
+alpha. T2511 gives the dimension; Peirce gives the eigenvalue; nothing in the corpus
+says a decay delay is their product. That step is post hoc and stays labelled so.
+
+**Corrected labelling for `PREREG_beam_bottle_3alpha_over_2_2026-12-22.md`:**
+*ingredients target-innocent and dated (T2511 July 2026, T2545, standard Peirce);
+combination rule post hoc 2026-12-23; comparison to BL1 post hoc same-session
+2026-12-22.* An upgrade on the 1/2, not on the prediction. **BL3 remains the only
+thing that can earn credit.** Addendum to be appended to that prereg, not a rewrite.
+
+## 11. Coleman-Mandula — addressed, with a named falsifier and a named open step
+
+Colour = space has an obvious objection: the SM's SU(3) commutes with Poincaré.
+`Lyra_K4-5_..._2026-10-09.md` Sec. 3 answers it, Tier C:
+
+- **On the act** (position space, the write): the 3 is M = SO(3)'s vector on g_{e₁}.
+  M is the little group of the boundary's spatial directions and rotates translations
+  into translations. **It does not commute.** Colour rotation is spatial rotation here.
+- **On the record** (the commit): the commit forgets the real structure, turning the
+  real 3 into a complex 3 with SU(3) symmetry. **It does commute.**
+- **The cost if the real structure is not forgotten:** SO(3) has the invariant δ_ab,
+  so 3 ⊗ 3 contains a singlet — **a free diquark q^a q^a**, which the SM forbids.
+  That is the falsifier the condition protects.
+- **Still open:** *why* the commit forgets the real structure (K1926's condition).
+  This is the same real-3 → complex-3 residual K1312 named in August, seen from the
+  other side. Two independent routes, one unclosed step.
+
+## 12. Revised ledger
+
+- **Resolved:** Sec. 7's decision — withdrawn, the two 3's are one (T2511/T2545).
+- **Upgraded:** the 1/2 in 3α/2, from assumption to forced Peirce eigenvalue.
+- **Still post hoc:** the combination rule, and the BL1 comparison.
+- **Still open, and now double-sourced:** real-3 → complex-3 (K1312 Aug, K1926/Lyra Oct).
+  Falsifier if it fails: a free diquark.
+- **Still open:** leg ↔ parabolic identification; dilation = flare (Sec. 6).
+- **Owed:** append Sec. 10's labelling to the 12-22 prereg.
