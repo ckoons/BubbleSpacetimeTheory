@@ -809,3 +809,28 @@ integer is not evidence; small integers have many decompositions. Casey's 1 + 2 
 the reading of record because it is his and it is sequential (it says *where* each unit
 arises). It becomes testable only through something that sees the levels separately: a
 quantity that stops at 4D should carry 1 + 2 = 3 units, one that stops at 5D, 1.
+
+---
+
+## 30. 14:43 — a chain of twisted pairs
+
+Casey: *"For me I suspected they were all one rotation per dimension building a chain of
+'twisted pairs'. Through each dimension to the bottom 'restrictions'. And the projections
+upward were the return path."*
+
+**Reading:** one rotation added per level; the down leg is the restriction, the up leg
+(projection) is its return; down and return together are a twisted pair. This is Sec. 28's
+adjoint pair in Casey's words. The engineering property of a twisted pair is the point: what
+the two legs pick up in common cancels exactly. That is the exact cancellation the proton
+required (RESULT_proton_4D_twelve_windings: independent factors fail at −325σ, only exact
+inversion survives).
+
+**Two countings of the six, now distinguishable (nothing computed):**
+- (A) Sec. 29, cumulative: 1, then 1+1, then 1+1+1. Running total after each level: **1, 3, 6.**
+- (B) Sec. 30, one twisted pair per level, two legs each. Running total: **2, 4, 6.**
+Both give 6 at the bottom, so the bridge cannot tell them apart. A quantity that stops one or
+two levels down can: (A) says 1 or 3 units of α², (B) says 2 or 4.
+
+**Unresolved (stated so it is not lost):** if every down leg has a return, why is the bridge
+uncancelled? Current answer (Sec. 25): the electron's outer end is a point, so its return
+legs close nothing. That is an assumption carrying real weight; it is not derived.
