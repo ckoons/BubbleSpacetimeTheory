@@ -325,3 +325,44 @@ electrons back into protons and leaves neutrons (a neutron star); compressing fu
 horizon whose information scales with its area (Sec. 9). Read against this thread, collapse runs
 the chain backwards: committed matter is first un-committed back to neutrons, the form the
 projection makes, and then loses the third dimension. No number; a consistency remark.
+
+---
+
+## 13. 13:32 — Casey: commitment as the decay; 3D mass binding the 5D manifold
+
+Casey: *"And the 4D->3D 'commitment' is the decay and forcing the closed windings on the proton.
+The entire 3D mass realm is 'binding' the 5D manifold."*
+
+**Recorded.** Compare Casey, 2026-05-25 (quoted in the Shilov dossier): "I'm not sure what the
+rest of the manifold does other than be rigid and stable enough to persist." Today's statement
+answers from the other side: the 3D mass realm is what ties the levels together.
+
+**One fact that makes "binding" more than a word (Tally):** loops can be linked only in three
+dimensions (Sec. 11). If a proton is a link between a loop from the 2D side and a loop from the
+4D side, then 3D is the only place the levels can be tied, and every proton is one tie.
+
+## 14. Status of this thread, and the one place it can be tested
+
+**Thirteen sections in ninety minutes, and it is all picture.** One post hoc re-reading
+(Sec. 10.4), several consistency remarks, no prediction. That is fine for a thread opened to be
+investigated; it should not be quoted as results.
+
+**Chain as it stands (Casey's statements plus Tally's readings, flagged in each section):**
+
+    2D substrate --projection--> neutron (3D, uncommitted, heavier by 5/2 m_e)
+    5D --drop e₀--> 4D pure space (Higgs doublet; neutrino keeps all of it)
+    4D --Higgs chooses v--> 3D (V₁₂)
+    3D --W swaps through one leading colour--> 1 parity bit + 2 recorded bits, proton committed
+    reverse swap --> electron + antineutrino; loop closed; proton = permanent link
+
+**Proposed first real test — a vacancy already exists.** The corpus's value for the neutron's
+axial coupling, g_A = 4/π, FIRED at 5.7σ (CLAUDE.md, E7) and nothing has replaced it. Neutron
+decay has two channels: one with no spin flip (weight 1) and one with a spin flip in any of the
+three space directions (weight 3·g_A²), so the rate goes as 1 + 3·g_A². That "1 + 3" is the
+same split as e₀ and V₁₂. If "one colour axis leads and two stay fixed" says anything
+quantitative, it should say how the three spin-flip directions are weighted — which is a
+statement about g_A (measured about 1.2754).
+
+**Nothing is computed here, deliberately.** A rule has to be stated by Casey first, then frozen,
+then run once. g_A is measured to better than 0.1%, so the look-elsewhere on simple forms is
+severe and only a rule with a named source for every number is worth freezing.
