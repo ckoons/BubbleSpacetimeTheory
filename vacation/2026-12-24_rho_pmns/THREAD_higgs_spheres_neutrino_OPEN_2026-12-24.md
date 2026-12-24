@@ -1037,3 +1037,24 @@ added degree of freedom."*
   neutron. On this reading the 4D level does not need new particles: it is the known ones,
   paired. Consistent with Sec. 6 (the W's action = the frame swap). Not checked against
   hypercharge assignments; for Lyra.
+
+---
+
+## 38. 15:18 — Higgs field and gluon field separated
+
+Casey: *"The Higgs and gluon fields are probably: the Higgs field the region close to the upper
+dimensional boundary where commitments form and settle; gluon is the disc of packed 3D
+commitments, sort of a film over 2D."*
+
+- Refines 15:11 (one "Higgs/gluon packed disc") into two: **gluon field = the packed disc, a
+  film over 2D** (bottom boundary); **Higgs field = the region near the upper boundary where
+  commitments form and settle.**
+- **Effect on the VEV test:** this is reading B of the frozen prereg (the field shares the 4D
+  boundary's count, predicted +2 α²). B was run and FAILED (+8.63 / +7.92). **No re-run and no
+  re-score**: the placement Casey now gives was one of the three frozen alternatives.
+- "Where commitments form and settle" is a region, not a boundary seat; a region may not carry
+  a single shared count at all (possibility 1 in the RESULT note). That would make the VEV the
+  wrong kind of object for this test rather than a refutation of the counts. Stated as a
+  possibility, not as a rescue.
+- Prior ground: packed vs unpacked quark phases (open item); "gluon sea / Higgs sea" (Casey
+  12-21, Casimir remark); Casimir thread closed-negative 12-23.
