@@ -1148,3 +1148,44 @@ K1953: BST's Hardy space starts at 5/2.
   dimension on 12-17; zero-point of five components here). They may be one fact; not shown.
 
 **Unchanged:** the 1.24% residual of Rule P-Δ is not explained by any of this.
+
+---
+
+## 43. 15:26 — surface tension of the gluon film and the cold Higgs coat
+
+Casey: *"What is the surface tension of the gluon field and cold Higgs field; this should be
+γ = the thermodynamic 'work' cost of projecting a 3D neutron."*
+
+**Prior ground:** Casey #70/#71 (May): "leptons = surface tension of substrate"; T2115 (W-30):
+m_n − m_p ≈ (n_C/rank) m_e, the electron mass as "surface tension residue". Corpus rows used
+below: const_045 r_p = 4ħc/m_p (tier S), m_p = 6π⁵ m_e, Rule P-Δ 5/2.
+
+**Definition (thermodynamics):** work to make a surface of area A at tension γ is W = γ A.
+So γ = W / A. Nothing is fitted; the only choices are which work and which area, stated here:
+area = one face of a sphere of the corpus proton radius; work = the mass of each layer
+(gluon film: the proton's mass, the gap that had to be opened, Sec. 41; cold Higgs coat: the
+neutron's excess, Sec. 42). The two together are the whole neutron.
+
+```
+corpus r_p = 4 hbar c/m_p = 0.84125 fm ; area 4 pi r_p^2 = 8.8933 fm^2
+gluon film : W = m_p = 938.254 MeV      -> gamma = 105.50 MeV/fm^2 = m_p^3/(64 pi) = (160.2 MeV)^3
+cold Higgs : W = (5/2) m_e = 1.2775 MeV -> gamma = 0.1436 MeV/fm^2 = 5 m_e m_p^2/(128 pi) = (17.75 MeV)^3
+ratio cold-Higgs/gluon = (5/2) m_e/m_p = 5/(12 pi^5) = 1.36157e-03
+with measured values: W = m_n - m_p = 1.2933 MeV, r_p = 0.84075 fm -> gamma = 0.1456 MeV/fm^2
+for scale only: nuclear liquid-drop surface tension ~ 17.2 MeV/(4 pi (1.2 fm)^2) = 0.95 MeV/fm^2
+for scale only: gluon gamma^(1/3) = m_p/(64 pi)^(1/3) = m_p/5.858 ; corpus T_deconf = m_p/6 = 156.4 MeV (lattice 155 +/- 5)
+```
+
+**In corpus terms (natural units):** γ_gluon = m_p³/(64π); γ_coldHiggs = 5 m_e m_p²/(128π);
+their ratio is (5/2) m_e/m_p = 5/(12π⁵).
+
+**Cautions.** (i) These are definitions with two choices in them, not predictions; nothing
+was compared with data to get them. (ii) A soap film has two faces; if Casey means that, both
+values halve. (iii) "γ_gluon^(1/3) ≈ 160 MeV, near the deconfinement temperature" is automatic
+to within a factor: both are m_p over a number near 6 ((64π)^(1/3) = 5.86 against C₂ = 6). Not
+evidence. (iv) r_p = 4ħc/m_p is tier S.
+
+**What would make it a test:** a film in equilibrium obeys the bubble law, pressure difference
+= 2γ/r per face. That gives a pressure from γ with nothing free; the proton's internal pressure
+has been measured (order 10³⁵ Pa, model-dependent). Not computed here; needs the face count
+from Casey first.
