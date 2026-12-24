@@ -1,0 +1,77 @@
+# OPEN THREAD — the Higgs, the three spheres and the neutrino
+
+Opened 2026-12-24 12:57 CST at Casey's request ("This should be an investigated thread").
+**Status: investigation. Nothing computed against data. Sec. 3 is Tally's reading, flagged.**
+
+## 1. Casey's statements (verbatim, dated)
+
+- 12-15 18:41: "Higgs suppresses part of the modes in higher dimensions at least; the top cutoff
+  anomaly where Higgs achieves mass is sort of synthetic closed windings."
+- 12-15 18:46: "Higgs is just a higher-dimensional representation of the same commitment
+  process; it sort of leaks downward."
+- 12-16 10:29: Higgs, e, ν share a role; spin-0 carried "to the boundary like a circle".
+- 12-24 12:02: "Neutrinos are topological insulation that carries the 3D, 4D, 5D spheres and
+  probably ground the Higgs mass."
+- 12-24 12:09: the heaviest neutrino state is on "the 4D pure space because it 'wobbles' in 3D
+  and 5D and is spin stabilized in 4D."
+- 12-24 12:51: "if Higgs transports information down to 3D it may somehow influence particles
+  in 3D."
+
+## 2. What the corpus has banked
+
+- **Higgs Substrate Identity, CLOSED 2026-08-17** (`notes/BST_Higgs_Identity_CLOSED_2026-08-17.md`):
+  the Higgs is a Lorentz scalar (spin 0; a mode of the Rac, the scalar minrep of SO(5,2))
+  carrying the internal **SO(5) vector, dimension 5**, surviving the (S⁴×S¹)/ℤ₂ quotient.
+- **T2520** (2026-07-22): under SO(4) = SU(2)_L × SU(2)_R the vector branches
+  **5 → (2,2) ⊕ (1,1)**; the (2,2) condensing breaks to the diagonal SU(2)_V (custodial), ρ ≈ 1.
+- **Numbers:** VEV = m_p²/(7 m_e) = 246.1 GeV; m_H by two routes, 125.11 and 125.33 GeV.
+- **Mechanism:** the Wilson-line potential tests of 2026-12-16 came out UNBROKEN. No working
+  mechanism on file.
+- **Identity of two rows:** (neutrino scale α²m_e²/m_p) × (VEV) = α² m_e m_p / 7.
+
+## 3. The link to today's structure (Tally's reading; standard representation theory)
+
+The SO(5) vector is the same five dimensions as the algebra V = ℝe₀ ⊕ ℝ⁴. The stabilizer of
+e₀ in SO(5) is SO(4), so T2520's branching is today's split:
+
+    5  →  (1,1) ⊕ (2,2)   =   the axis e₀   ⊕   the 4D pure space e₀⊥
+
+**The Higgs doublet is the 4D pure space** — ℝ⁴ = ℂ², two complex planes, with
+SO(4) = SU(2)_L × SU(2)_R being the two inequivalent ways of making 4D complex (11:31 today).
+
+A condensate picks one direction in that 4D. Picking a unit vector in e₀⊥ is picking the frame
+axis v. What is left is the three directions orthogonal to both:
+
+    5  →  4 + 1  →  3 + 1 + 1   =   V₁₂ ⊕ v ⊕ e₀      (the Peirce split 1 + 3 + 1)
+
+So "the Higgs transports information down to 3D" has an exact form: **the condensate's choice
+of direction is the step 4D → 3D, and it is the same step as choosing a Jordan frame.** In
+standard terms the component along v is the Higgs boson and the three in V₁₂ are the directions
+absorbed by the W and Z.
+
+**Where the neutrino sits in this reading:** an object that never commits never picks v, so it
+keeps the whole 4D sphere — Casey's "spin stabilized in 4D". The Higgs condensate and the
+neutrino then live on the same four dimensions: one is a choice of direction in it, the other
+is what makes no choice.
+
+I did not find this link (condensate direction = frame axis; Peirce split = the symmetry-
+breaking chain) stated in the corpus by search. It may be there under other words.
+
+## 4. A conflict to settle before building on Sec. 3 — for Keeper
+
+The stabilizer of both e₀ and v in SO(5) is one SO(3), acting on V₁₂. The corpus gives that
+group three jobs:
+
+- **spatial rotations**, SO(V₁₂) (T2511, T2545);
+- **the real colour group** before the real → complex step (K1312);
+- **custodial SU(2)_V** (T2520), if Sec. 3's identification holds.
+
+The Aug 17 note carries an explicit guard: "the internal EW subgroup SO(4) ⊂ SO(5) is NOT the
+spacetime-spin subgroup SO(3) ⊂ SO(5)." Sec. 3 makes custodial SO(3) and spatial SO(3) the same
+subgroup. **Either the guard forbids Sec. 3, or the guard needs restating.** Not resolved here.
+
+## 5. What would make this testable (nothing chosen)
+
+- A rule for why the VEV is m_p²/(7 m_e) from "a choice of direction on the 4D sphere".
+- A rule tying the neutrino scale to the condensate beyond the bookkeeping identity in Sec. 2.
+- Casey's "influence particles in 3D": a statement of which 3D quantity the choice of v changes.
