@@ -1382,3 +1382,30 @@ area where gaps form by the boundary moving outward."*
 
 **What would give power:** the picture naming, in advance, one sharply measured quantity: e.g.
 which resonance holds a halo neutron and at what height.
+
+---
+
+## 51. 15:53 — halo neutrons at a local minimum; their decay times
+
+Casey: *"The halo neutrons are weakly 'bound' just at a local minimum. What are their decay
+times?"*
+
+**Standard nuclear data (from memory of the standard tables; to be checked before any use in a
+test):** half-lives — ¹⁴Be ≈ 4.4 ms; ¹⁷B ≈ 5.1 ms; ¹¹Li ≈ 8.75 ms; ¹⁹C ≈ 46 ms; ⁸He ≈ 119 ms;
+⁶He ≈ 807 ms; ¹⁵C ≈ 2.45 s; ¹¹Be ≈ 13.8 s. Free neutron: half-life ≈ 609 s (mean life ≈ 878 s).
+Binding of the halo: ¹¹Li two neutrons ≈ 0.37 MeV; ¹¹Be one neutron ≈ 0.50 MeV; ⁶He two
+neutrons ≈ 0.98 MeV (ordinary nuclei: about 8 MeV per nucleon).
+
+**Facts that bear on Casey's picture:**
+- All of these are bound; none decays by the halo neutron drifting off. They decay by beta
+  decay, a neutron becoming a proton.
+- They decay far faster than a free neutron because much more energy is released (¹¹Li about
+  20 MeV, ¹¹Be about 11.5 MeV, ⁶He about 3.5 MeV, free neutron 0.78 MeV), and the rate rises
+  steeply with the energy released.
+- In a small fraction of decays the halo neutron itself decays as if nearly free and the
+  product leaves: ⁶He and ¹¹Li emit a deuteron; ¹¹Be has been reported to emit a proton, at a
+  rate of order one in a hundred thousand, with disagreement between experiments.
+
+No BST comparison made. If the picture is to say something here, it should name which of
+these it predicts (the lifetime, or the rare "quasi-free" branch) before a number is looked up
+again.
