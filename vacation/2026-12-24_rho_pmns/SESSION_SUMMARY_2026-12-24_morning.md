@@ -105,3 +105,22 @@ separates them.
 5. **Keeper queue:** Paper 78 line 198; stray Double row; T1932 (+4.31σ); Q⁵ naming; Casimir
    closed-negative; ℤ₂ sweep; the bit questions; K1926.
 6. **Standing open:** Ω; the nilpotent syndrome bit; packed vs unpacked quark phases.
+
+---
+
+## Update 12:15 — full package frozen; Casey's question on the Higgs
+
+- `PREREG_full_neutrino_package_2026-12-24.md`: θ₁₃ = 8.563°, θ₁₂ = 34.34°, θ₂₃ = 45°, δ = 270°
+  from m₂/m₃ alone (today +0.02, +0.9, +1.7, +2.2σ). Casey's statements of 12:02, 12:06, 12:09
+  recorded verbatim there. (3,1) check: the 45° holds in every Lorentzian slice; the trace is
+  (n−2)/2, so the tilt coefficient reads n = 5.03 ± 0.04 (post hoc).
+- **Casey 12:13: any relation to the Higgs, the gluon sea, or the Higgs mass?** What the corpus
+  already holds, checked, nothing new computed against data:
+  - VEV = m_p²/(7 m_e) = 246.12 GeV (const_007); neutrino scale = α² m_e²/m_p = 0.01482 eV.
+    Hence **scale × VEV = α² m_e m_p / 7**, an identity of two banked rows. Both are balances
+    pivoting on m_e and m_p: m_ν·m_p = (α m_e)², m_e·v = m_p²/7. Bookkeeping, not evidence.
+  - The Higgs Wilson-line tests of 2026-12-16 came out UNBROKEN (failed); the lepton handoff
+    was non-discriminating. BST has Higgs numbers (two routes, 125.11 and 125.33 GeV) but no
+    working mechanism on file.
+  - Gluon sea: the only computation was the Casimir thread, closed-negative 2026-12-23.
+  - No rule connecting the spheres to the Higgs mass has been stated; none was tried.
