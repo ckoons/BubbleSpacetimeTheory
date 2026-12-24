@@ -48,3 +48,16 @@ form 42/137 already matches θ₁₂ at −0.09σ, so nothing is added.
 One rule, stated before computing, that yields all three angles — which needs ν₁ to enter the
 figure with more than "it sits at the cusp," and needs the unit fixed by the geometry rather
 than chosen. Both are Casey's to supply if the picture has them.
+
+---
+
+## ADDENDUM 10:32 — Casey's objection to the figure itself
+
+Casey: *"These are not clear, they are all neutrinos; neutrinos stay outside the boundary."*
+
+The Frobenius vertices are seats on the commitment circle — the port, the first deposit, the
+cusp — and they seat committed things. On Casey's picture a neutrino never commits. So seating
+the three mass states at those vertices contradicts the picture the test was meant to probe.
+The seating was delegated to Tally and is Tally's construction. **The run stands as recorded
+(weak, post hoc, non-discriminating), and on this objection its two hits mean less still: the
+figure was the wrong figure.** No re-run; a different figure needs its own prereg.
