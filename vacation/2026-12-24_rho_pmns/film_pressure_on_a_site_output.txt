@@ -1,0 +1,4 @@
+P1 film on the neutron, 2 gamma/r_p  p =  440.6 MeV/fm^3 = 7.06e+34 Pa  (x0.71 of 1e35)
+P2 cell cap, R_c = 1.361 fm          p =  272.5 MeV/fm^3 = 4.37e+34 Pa  (x0.44 of 1e35)
+P3 closed bubble                     p =  250.8 MeV/fm^3 = 4.02e+34 Pa  (x0.40 of 1e35)
+dimensional scale m_p/r_p^3 = 1576 MeV/fm^3 = 2.52e+35 Pa

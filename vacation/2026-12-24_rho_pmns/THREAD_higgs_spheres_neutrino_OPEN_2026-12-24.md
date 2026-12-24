@@ -1256,3 +1256,13 @@ gluon film  gamma = 185.3 MeV/fm^2 ; cold Higgs coat gamma = 0.2524 MeV/fm^2 (5/
 **Cautions.** Helium-4 is a tetrahedron in 3D, not a flat sheet; using its spacing in a planar
 hexagonal cell is an assumption. The inputs are measured values (not corpus formulas). The
 ratio of the two tensions is still 5/(12π⁵), independent of all of this.
+
+---
+
+## 46. 15:34-15:44 — film pressure on a site: frozen, run, consistent in order of magnitude only
+
+Casey: "Yes" (to freezing the dimple-pressure check). PREREG/RESULT_film_pressure_on_a_site.
+P1 = 7.1e34 Pa, P2 = 4.4e34, P3 = 4.0e34, against a measured "about 1e35 Pa". Passes the
+frozen factor-of-3 rule; stated before and after as nearly powerless (dimensional scale alone
+gives 2.5e35). A sharper test would use the radius where the measured pressure changes sign
+(about 0.6 fm), which needs the film's thickness.
