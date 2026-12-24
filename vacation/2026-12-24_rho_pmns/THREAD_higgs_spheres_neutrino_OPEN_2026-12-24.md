@@ -715,3 +715,31 @@ T1448 matches that coefficient but does not derive it. Recorded as the limit of 
 
 **Casey's picture against this:** "the 4D to 3D windings ... touch the point electron" would be
 the natural place for a first-order term (a touch, not a closure). Not computed; no rule.
+
+---
+
+## 27. 14:29 — the 4D contact point and the 5D record
+
+Casey: *"In fact the precession exposes the 4D windings too, and the neutron decay in 4D
+reaches to the 4D contact point into 5D, where a substrate records its half of the total
+information."*
+
+Prior ground: 12-22 (the neutron precesses in 5D until the 5D/4D/3D spheres align, then the W
+fires); Sec. 16 today (5D boundary = position side; N of P₂ = 3 q + 3 p + 1 centre);
+Sec. 8 (2D records two bits, the boundary holds the parity bit).
+
+**Reading (Tally's, nothing computed):** the decay writes in two directions at once. Down:
+3D → 2D, the record on the 2D substrate. Up: 4D → 5D through a contact point, a record on the
+5D side. "Half of the total information" has an exact standard meaning in the 3 + 3 + 1
+structure: the six paired directions split into two triples, and a record can hold one triple
+or the other, never both. So: one triple written on the 2D side, the partner triple on the 5D
+side, the single central direction shared. Consistent with Casey 13:44 ("5D holds ... the
+position half").
+
+**A check that can fail (pure counting, not done):** if the halves are equal, the 5D-side record
+must have the same size as the 2D-side one (three bits: 8 states, Sec. 8). Whether the
+5D boundary's cell structure (Sec. 15.7: 1920 cells; 32 sign patterns × ...) contains exactly
+such a three-bit record at a contact point is checkable.
+
+**Flag:** "the 4D contact point" has no corpus definition I know of. The sphere chain
+S⁴ ⊃ S³ ⊃ S² (12-24 morning) gives a pole at each level; whether that pole is it needs Casey.
