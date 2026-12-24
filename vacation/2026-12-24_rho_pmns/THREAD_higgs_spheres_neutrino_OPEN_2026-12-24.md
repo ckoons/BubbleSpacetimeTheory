@@ -1451,3 +1451,31 @@ expected on standard grounds too.
 **Status:** a consistency statement, not a distinguishing prediction, and not testable in a
 laboratory. It would distinguish BST only if the picture gave the density at which halos stop
 and that differed from the standard estimate. No number yet.
+
+---
+
+## 54. 16:00 — packed neutron lattice; shared magnetic lines; weak where the shape must change
+
+Casey: *"The neutron lattice is packed. In a way I think for helium 4 + 2 you have magnetic
+lines shared in the shape of the proper nucleus; where you have to change the shape the
+magnetic orientation is weak."*
+
+**Translation into the standard account (Tally's; nuclear facts from memory, to be checked):**
+- Beta decays come in two kinds. In the "allowed" kind the only thing that changes is the
+  spin orientation of the decaying nucleon (the operator is the spin itself, the same one that
+  makes a magnetic moment); the spatial shape of the state is untouched. In the "forbidden"
+  kind the shape of the state has to change as well, and the rate is suppressed by orders of
+  magnitude.
+- Helium-6 (helium-4 plus two neutrons) → lithium-6 is the pure spin-flip kind: one of the two
+  paired halo neutrons flips and becomes a proton; the arrangement round the helium-4 core
+  stays as it was. It is one of the fastest known.
+- Beryllium-11's halo neutron is in a state of the opposite mirror symmetry from the low
+  states of the daughter; its main decays must change the shape. They are hindered.
+So Casey's sentence is the allowed/forbidden rule in his words: shared magnetic lines in the
+existing shape = spin flip only, strong; shape must change = weak.
+
+**Why it matters for the thread:** the strength of the pure spin-flip channel is exactly what
+g_A measures (Sec. 13: rate ∝ 1 + 3 g_A²). "Magnetic lines shared in the shape of the nucleus"
+is Casey's first statement about that channel. It is not yet a rule for the number.
+
+"The neutron lattice is packed": recorded (consistent with Secs. 44, 47).
