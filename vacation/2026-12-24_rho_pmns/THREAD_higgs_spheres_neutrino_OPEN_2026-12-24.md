@@ -879,3 +879,40 @@ That is six times the whole unexplained part of m_n − m_p. So "the neutron cou
 viable as stated; either the neutron also refers to the 2D boundary through the proton, or the
 count applies to records (circles/spheres holding information), not to masses of uncommitted
 objects. For Casey.
+
+---
+
+## 32. 14:56 — CORRECTION by Casey: the count belongs to the boundary, and pairs share it
+
+Casey: *"No, think this way: the boundary windings pair equal. The proton & electron share 6,
+the 4D boundary items share 4 and the 5D boundary share 2."*
+
+**Sec. 31's table is wrong in its indexing (mine).** The count is a property of a boundary and
+is shared equally by the pair that meets there:
+
+| boundary | shared by the pair there |
+|---|---|
+| 2D/3D (proton and electron) | 6 |
+| 4D | 4 |
+| 5D | 2 |
+
+- **Withdrawn:** "the neutron counts 4" (Sec. 31). The neutron decays at the 2D/3D boundary;
+  nothing in Casey's rule puts it at 4. The 0.10 MeV objection falls with it.
+- **Kept, now from Casey directly:** the pair at one boundary shares the count, so their ratio
+  is exact (m_p/m_e: no integer α² term, as measured). Sec. 31's common-mode account stands.
+- **Noted:** 2 + 4 + 6 = 12, the twelve windings of the bridge (Casey 12-17) and the exponent
+  of α¹². One more decomposition of a small integer; not evidence by itself. But it is the
+  first that says *where on the way down* each factor of α is paid: α² at the 5D boundary,
+  α⁴ at the 4D boundary, α⁶ at the 2D/3D boundary.
+- **Changed:** the 5D boundary carries 2, not 0. So the Planck ruler is not "at the 5D
+  boundary with count 0"; it is beyond it. The G prereg's number is unaffected (it used only
+  the six at the bottom); its reading of where the correction is paid is now open again:
+  six units at the bottom boundary, or one unit of α² per winding over all twelve
+  ((α cos α)¹², same number).
+
+**Test this makes possible (nothing computed, candidates not yet named):** two items at
+different boundaries differ by a whole number of shared units, so their ratio carries
+±2 α² per boundary step (about 107 ppm). Needs: (i) Casey to name what sits at the 4D and 5D
+boundaries; (ii) a corpus formula for such an item good to better than ~100 ppm, and a
+measurement that good (the Z mass is measured to 23 ppm, the tau to 50 ppm, the W to 160 ppm,
+the Higgs to ~900 ppm). Corpus formulas are mostly 0.01-0.1%, so (ii) may be the obstacle.
