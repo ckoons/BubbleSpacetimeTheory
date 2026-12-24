@@ -366,3 +366,72 @@ statement about g_A (measured about 1.2754).
 **Nothing is computed here, deliberately.** A rule has to be stated by Casey first, then frozen,
 then run once. g_A is measured to better than 0.1%, so the look-elsewhere on simple forms is
 severe and only a rule with a named source for every number is worth freezing.
+
+---
+
+## 15. 13:41 — corrections from the corpus, then Casey's four points
+
+Casey: *"Ok measure what you want. I'm taken with the simple 'invertible' commitment operation,
+recording a phase and 'receiving' the parity/direction. 2D maintains a permanent record and the
+boundary holds the parity and the Higgs must transfer 'something', a new imaginary particle
+perhaps to 5D? What tiles the 5D surface?"*
+
+### 15.1 CORRECTION to Sec. 3 — the 5 = 4 + 1 link is already in the corpus (July)
+
+Sec. 3 said I had not found the link stated. It is: **K976 (Keeper, 2026-07-28)** identifies the
+drop as SO(5) ↓ SO(4), 5 = 4 ⊕ 1, with the dropped direction the centre ℝe and the 4 "the
+frame-selecting part", and poses the exact open question: v ≠ 0 iff the sourced condensate is
+transverse to the centre axis. My search missed it on wording. **Sec. 3's first half is K976;
+only the neutrino reading and the Peirce chain 3 + 1 + 1 are added today.**
+
+### 15.2 GUARDRAIL — one reading of this structure was killed in July
+
+`notes/BACKLOG.md` line 646: the composite-Higgs reading (the VEV as a tilt ratio v/f on
+S⁴ = SO(5)/SO(4), one angle setting both the VEV and the lepton hierarchy) is **KILLED**:
+"BST's Higgs is the RADIAL mode of D_IV⁵ (F85, quartic λ = 1/√60), its VEV a derived ABSOLUTE
+scale (m_p²/7m_e), NOT a composite-Higgs misalignment RATIO. The S⁴ coset is an analogy, NOT the
+mechanism." **This thread must not re-walk that.** Nothing in Secs. 3-14 uses a tilt ratio for
+the VEV; recorded so it stays that way.
+
+### 15.3 g_A — not run
+
+Casey gave leave to measure. **I have no rule with a named source for every number, so I have
+frozen nothing and computed nothing.** g_A is known to better than 0.1%; trying forms until one
+lands is the exact failure of the Casimir thread. The slot stays vacant until a rule exists.
+
+### 15.4 The invertible commitment operation — it is the boundary's own identification
+
+"Recording a phase and receiving the parity/direction" is, exactly, the rule that defines the
+Shilov boundary: (x, θ) ~ (−x, θ + π). A flip of direction and a half-turn of phase are **the
+same point**. So on the boundary, writing a half-turn of phase and reversing the direction are
+one operation seen two ways, and doing it twice returns to the start (a full turn of phase, the
+direction restored). Verified 2026-12-23 (e^{i(θ+π)}(−x) = e^{iθ}x). That is the sense in which
+the operation is simple and invertible.
+
+### 15.5 Where each thing is kept
+
+Consistent with Sec. 8: the two recorded bits sit on the fixed colour plane (2D); the parity
+bit is not on the plane at all — it is the class of the loop (which way round the boundary),
+which is why the boundary, not the substrate, holds it.
+
+### 15.6 "The Higgs must transfer something — a new particle to 5D?"
+
+Corpus position: no new particle is needed. The fifth direction is the centre axis ℝe (K976),
+and the Higgs boson **is** the mode along the radial direction of D_IV⁵
+(`data/bst_particles.json`: "Bulk D_IV⁵, Kähler potential radial mode"; F85). The radial
+direction is the one that runs between boundary and bulk — the depth. So in the banked reading
+the thing that carries between levels is the Higgs boson itself; the other three components of
+the doublet are the phase-like ones absorbed by the W and Z.
+
+### 15.7 "What tiles the 5D surface?"
+
+The corpus has a number for this. `notes/BST_1920_WeylGroup_Theorem.md` (2026-03-13):
+**1920 = |W(D₅)|** appears both in Hua's volume Vol(D_IV⁵) = π⁵/1920 and in "the baryon orbit
+count on the Shilov boundary". Geometrically (standard): the mirrors of the D₅ reflection group
+cut the sphere S⁴ into **1920 identical curved cells**; the larger group B₅ gives
+3840 = 2⁵ × 5!, i.e. 32 sign-orthants (one bit per dimension) each cut into 120.
+
+So a natural answer: **the S⁴ part of the boundary is tiled by the 1920 reflection cells**, and
+the volume of the whole domain is π⁵ divided by the number of tiles. The circle part carries the
+137 positions (12-15). Whether a boundary cell is "one reflection cell times one step of the
+circle" is a candidate, not established.
