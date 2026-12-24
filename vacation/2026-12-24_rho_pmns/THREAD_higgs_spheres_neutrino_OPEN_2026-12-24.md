@@ -1320,3 +1320,34 @@ claim the 45 degree twist in 3D. Look at other nuclei, I'm sure there is a toler
   diameter; ¹²C and ¹⁶O on it to 0.4-0.6%; steady fall to 0.90 in ²⁰⁸Pb. By the frozen rule
   (spread under 5%) this is NOT a pattern; spread is 10.7%. My advance expectation was wrong
   for carbon and oxygen.
+
+---
+
+## 49. 15:47 — a gap above the neutrons, the Higgs field thickening at the upper boundary
+
+Casey: *"Funny, but I sort of expect a gap above the neutrons and the Higgs field thickening at
+the upper boundary. It's a 'bigger' version of what I see in 2D."*
+
+**What Casey sees in 2D (12-19 note, Sec. 1, his words as recorded there):** "flat interior
+packs within 2 ticks, the loose layer settles within sqrt(7); the difference is 'distance and
+gravity'." So in 2D: packed out to 2, a loose band from 2 to √7 = 2.646, in units of the tick.
+
+**The bigger version, read literally (Tally's mapping: tick → proton radius; POST HOC for the
+first line, since I had the helium number before I re-read the 2D rule):**
+
+```
+2 r_p = 1.6815 fm ; sqrt7 r_p = 2.2244 fm ; gap (sqrt7 - 2) r_p = 0.5429 fm ; He-4 neutron layer at 1.7095 fm = 2.033 r_p
+```
+
+- "Packs within 2": the neutron layer should sit 2 proton radii above the proton layer.
+  Helium-4 gives 2.03; carbon and oxygen 2.01 (Secs. 47-48). The 2D rule was stated by Casey
+  on or before 12-19, five days before these numbers.
+- "Loose layer settles within √7": above the neutron layer, a band **0.54 fm** thick, ending
+  **2.22 fm** above the proton layer. That is where, on this reading, the gap ends and the
+  Higgs field thickens. **This number is a forward statement: nothing has been compared with
+  it.**
+
+**Not done, on purpose:** I have not looked for a nuclear length near 0.54 or 2.22 fm. The
+observable has to be named first (what in a nucleus would show "the top of the gap"), then
+compared once. Candidates to choose among before looking: where a halo neutron sits above a
+core; the range at which the force between two nucleons turns from attraction to nothing.
