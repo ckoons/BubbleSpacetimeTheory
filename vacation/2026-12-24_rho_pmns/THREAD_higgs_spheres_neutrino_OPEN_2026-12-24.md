@@ -655,3 +655,25 @@ Prior ground recalled late: 12-17 (bridge = 12 windings × α), 12-21 echo prere
 +0.354 α² is 1/(2√2), already frozen). **Secs. 20-23's treatment of +0.354 as unexplained was
 my lapse.** Result: independent cos·cosh factors FAIL at −325σ; only exact inversion of the 3D
 closures by the 4D windings survives. Closed loop → no integer correction; open path → −6α².
+
+---
+
+## 25. 14:20 — the electron in both positions
+
+Casey: *"The electron is a creature of the boundary 2D but a point on the external boundary.
+Let's assume somehow the electron is in both positions at the same time. Reach down to the full
+electron."*
+
+Prior ground: K1953 Sec. 3 (electron = boundary state, k = 1, does not extend into the bulk;
+proton extends); Casey 12-21 ("the electron sits across the boundary"); Sec. 22 today ("the
+knot is point-like").
+
+**Consequence that can be stated without computing:** if the electron's external presence
+carried closures of its own (Lorentzian), they would cancel the 2D ones as they do for the
+proton, and the bridge's −6α² would vanish (back to 29σ off). The −6α² therefore **requires**
+the external presence to be a point: no loop, nothing to close. That is what Casey says. So
+"2D windings felt, external end a point" is consistent with the bridge; "electron as a second
+closed object outside" is not.
+
+**Not understood yet (asked):** what "reach down to the full electron" should compute.
+Nothing run.
