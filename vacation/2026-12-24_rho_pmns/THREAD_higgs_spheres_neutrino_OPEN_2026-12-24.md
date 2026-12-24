@@ -529,6 +529,6 @@ The measurement error on G is experimental and has nothing to do with Heisenberg
 between the ladder and the measured m_e is a different thing. Expressed in powers of α it is
 about 6.1 α². I divided by four candidates (α, α/2π, α/π, α²) after seeing the number; 6 α² is
 the one that lands near an integer, and 6 = C₂ = the number of crossings in the ladder. So a
-reading exists — each crossing costs α²(1 + α²) instead of α² — **but it was found by looking,
+reading exists — each crossing costs α²(1 − α²) instead of α² (the ladder is HIGH, so the correction lowers it; sign corrected 14:03) — **but it was found by looking,
 with four tries, and is not a prediction.** It would be one only if a rule fixed the per-crossing
 correction before the comparison. Not adopted.
