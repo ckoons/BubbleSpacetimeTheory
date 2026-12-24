@@ -111,3 +111,32 @@ unbroken.
 Nothing computed. Candidate first test once Keeper rules on Sec. 4: whether the frame swap,
 read as the W's action, reproduces the beta-decay bookkeeping of
 `PREREG_neutron_orientation_and_decay_2026-12-17.md`.
+
+---
+
+## 7. 13:08 — Casey: the leading axis and the W as the 3D → 2D commitment
+
+Casey: *"That matches the idea in commitment that a single axis of quark/color leads commitment
+sequence. The idea of W initiating neutron decay is a frame swap, is the frame 3D to 2D
+'commitment'."*
+
+**The geometry agrees, exactly (verified):** the frame swap is v ↦ −v. To do it as a motion, v
+must travel a great circle to −v, and that circle lies in a plane spanned by v and **one**
+direction u of V₁₂. So the swap, done as a motion, necessarily singles out one axis u in the
+three colour/space directions, turns by half a turn in the (v, u) plane, and leaves the other
+two directions of V₁₂ fixed throughout:
+
+    V₁₂ (3D)  →  u (the leading axis)  ⊕  a fixed 2-plane        3 → 1 + 2
+
+So in this reading the full chain is
+
+    5  →  4 + 1  (drop e₀)  →  3 + 1 + 1  (Higgs: choose v)  →  2 + 1 + 1 + 1  (W: swap through u)
+
+**This supplies the event that was missing at 11:10.** Making the 4D pure space into two complex
+planes needs one direction of V₁₂ paired with v and the other two paired together; I noted then
+that nothing in the geometry picks that direction. Casey's leading colour axis, chosen by the
+swap, is that direction: the two planes are (v, u) and the fixed 2-plane.
+
+**Open, not assumed:** whether the "2D" Casey means is that fixed 2-plane inside V₁₂ or the 2D
+floor ⟨e₀, v⟩. And the 3 → 1 + 2 is the same 2 + 1 split noted on 2026-12-22 for the quark
+content, which was recorded there as consistent but not discriminating; it still is.
