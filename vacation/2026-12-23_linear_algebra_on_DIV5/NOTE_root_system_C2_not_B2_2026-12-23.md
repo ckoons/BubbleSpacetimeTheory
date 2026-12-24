@@ -149,3 +149,12 @@ that the referee log shows ρ coming from the B₂ assignment while the domain i
 **This is now a priority item for Keeper, not a hygiene note.** The question to settle first
 is narrow and answerable: **which normalization convention produces k₁(k₁+9) + k₂(k₂+5), and
 is it consistent with a tube-type C₂ root system?** Everything else follows from the answer.
+
+---
+
+# ⚠ RETRACTED 2026-12-24 — see `vacation/2026-12-24_rho_pmns/RESULT_rho_convention_settled_and_my_C2_note_retracted_2026-12-24.md`
+
+B₂ (e-basis) and "C₂" (Jordan-frame basis) are the same root system under e₁ = ε₁+ε₂,
+e₂ = ε₁−ε₂. The corpus's ρ = (5/2, 3/2) is correct and equals (4, 1) in the other basis. The
+only real defect is the stray "Double ±2eᵢ" row. Secs. 0-3 and the 18:10 escalation above are
+withdrawn; Sec. 5's two Cartan directions stand.
