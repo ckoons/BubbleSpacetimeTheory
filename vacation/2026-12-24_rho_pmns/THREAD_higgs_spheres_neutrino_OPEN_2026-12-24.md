@@ -974,3 +974,34 @@ So the two readings predict different things for the VEV (0 units if "disc = 2D"
 it sits higher), and only the VEV can be tested now. **Still nothing computed. Waiting for the
 rest of Casey's sentence** (what lies at the 4D boundary, and whether "disc" is the 2D
 commitment disc).
+
+---
+
+## 35. 15:10 — the decay repeats one level up
+
+Casey: *"The neutrino is a point on the external 4D boundary and the 4D neutron decay emits
+another 4D proton neutrino electron equivalent."*
+
+**The model as a recursion (Casey's; my tabulation):** at each level a "neutron" decays into
+a "proton" (extended, on the boundary), an "electron" (a point on that boundary's outside) and
+a "neutrino" — and the neutrino of one level is the electron of the next.
+
+| level | shared count | "proton" | "electron" (point) | "neutrino" |
+|---|---|---|---|---|
+| 2D/3D | 6 | proton | electron | neutrino |
+| 4D | 4 | ? | neutrino | ? |
+| 5D | 2 | ? | ? | (nothing above: count 0) |
+
+**Not named yet:** the 4D "proton", the 4D "neutron", and the 4D "neutrino". Sec. 34 puts the
+Higgs particle ("the commitment sphere inside 3D, then the 4D boundary") nearest the 4D
+"proton" seat; that is my guess, not Casey's statement.
+
+**Corpus algebra that has this shape (bookkeeping, no new evidence):**
+VEV / (neutrino scale) = (m_p/m_e)³ / (g α²) — the upper pair's ratio is the cube of the
+bottom pair's ratio, over g α². (From v = m_p²/(g m_e) and scale = α² m_e²/m_p.)
+
+**Caution recorded:** this morning Casey said the three neutrino masses are the 3D, 4D and 5D
+spheres and that three generations are "accidental". A three-level recursion invites reading
+the levels as generations. Nothing here supports that and I am not making that claim.
+
+**State of the thread:** see SUMMARY_thread_higgs_one_page_2026-12-24.md.
