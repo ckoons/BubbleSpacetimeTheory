@@ -75,3 +75,39 @@ subgroup. **Either the guard forbids Sec. 3, or the guard needs restating.** Not
 - A rule for why the VEV is m_p²/(7 m_e) from "a choice of direction on the 4D sphere".
 - A rule tying the neutrino scale to the condensate beyond the bookkeeping identity in Sec. 2.
 - Casey's "influence particles in 3D": a statement of which 3D quantity the choice of v changes.
+
+---
+
+## 6. 13:03 — Casey: "what color/flavor updates might change? 4D informing 3D, it's like a conservation/symmetry"
+
+**Standard physics, as the reference:** the Higgs choice changes flavour and leaves colour
+alone. It tells the two members of each weak pair apart (ν/e, u/d), defines which charge
+survives (electric charge), and gives the masses. The Higgs carries no colour and SU(3) is
+unbroken.
+
+**The same pattern in the structure of Sec. 3 (Tally's reading):**
+
+- **Colour is untouched, by construction.** Colour lives on V₁₂, which is orthogonal to the
+  chosen direction v. The choice cannot alter anything inside V₁₂; it only determines *which*
+  three directions V₁₂ is.
+- **Flavour is what the choice distinguishes.** v separates the two primitive idempotents
+  c± = (e₀ ± v)/2. If the two members of a weak pair are those two, then exchanging them is
+  v ↦ −v — the frame swap of 2026-12-23, which generates π₁ of the Shilov boundary and carries
+  the orientation bit. In physics the thing that exchanges the two members of a pair is the W.
+  **Suggestion, not claim: the W's action is the frame swap.** Consistent with T2520's
+  "SU(2)_R ungauged, no W_R" and with only one handedness being used.
+- **Conservation.** Casey's instinct is Noether plus Goldstone. Before the choice the 4D pure
+  space has six rotations. Choosing v leaves the three rotations about v and breaks the other
+  three. The three that survive are conserved in the 3D world; the three that break are the
+  directions of V₁₂ absorbed by the W and Z. **What 3D conserves is what the 4D choice left
+  untouched.**
+- In BST's reading (T2511) the surviving three are the rotations of space, so conservation of
+  angular momentum would be the remnant of the 4D symmetry. This is the same identification
+  Sec. 4 flags against the Aug 17 guard, and stands or falls with it.
+- **"Informing"** has a standard meaning here too: if the chosen direction varies from place to
+  place, comparing V₁₂ at two points needs a rule of transport, and that rule is the weak gauge
+  field.
+
+Nothing computed. Candidate first test once Keeper rules on Sec. 4: whether the frame swap,
+read as the W's action, reproduces the beta-decay bookkeeping of
+`PREREG_neutron_orientation_and_decay_2026-12-17.md`.
