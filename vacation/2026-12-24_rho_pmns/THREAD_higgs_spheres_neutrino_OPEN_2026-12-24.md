@@ -916,3 +916,38 @@ different boundaries differ by a whole number of shared units, so their ratio ca
 boundaries; (ii) a corpus formula for such an item good to better than ~100 ppm, and a
 measurement that good (the Z mass is measured to 23 ppm, the tau to 50 ppm, the W to 160 ppm,
 the Higgs to ~900 ppm). Corpus formulas are mostly 0.01-0.1%, so (ii) may be the obstacle.
+
+---
+
+## 33. 15:03 — a new neutron-decay model: who sits at which boundary
+
+Casey: *"Well let's look at a new neutron decay model. The neutron emits an electron, neutrino
+and proton. The proton sits on the external 2D boundary; the neutrino may well be a 4D version
+of the electron sitting inside the 4D boundary, and our electron balances charge in 3D. So the
+neutrino 'writes' a 4D amount of information into the Higgs particle, and so it goes."*
+
+**Placement (Casey's):** proton on the external 2D boundary, paired with the electron (shared
+6). Neutrino = the electron's counterpart at the 4D boundary (shared 4). The neutrino writes
+into the Higgs (toward 5D; shared 2 if the Higgs is the 5D-boundary item — to be confirmed).
+
+**Corpus identity that this gives a reading to (algebra on banked formulas, Sec. 2; no new
+evidence):** (neutrino scale) × (Higgs VEV) = α² · m_e · m_p / g. The upper pair's product is
+the bottom pair's product times one α² and 1/g. In Casey's counts α² is two windings, the
+5D boundary's share.
+
+**A tension, stated before anything is computed:** on a ladder down from Planck, an item that
+stops at the 4D boundary has paid fewer powers of α than the electron (2 + 4 = 6 against 12).
+The corpus neutrino scale is α¹⁴ m_Pl: **two more** than the electron, not six fewer. So the
+neutrino's mass is not "the ladder stopped early". It reads instead as reached *from the
+bottom*: the electron's twelve, plus two more on the way back up. That matches "the neutron
+emits" (the neutrino starts at the decay, at the bottom) and "writes into the Higgs" (it goes
+up). Reading only.
+
+**The test item this model points at: the Higgs VEV.** It is measured to about 0.3 ppm (from
+the Fermi constant). The corpus formula v = m_p²/(g·m_e) is off by roughly 0.04%
+(12-17 note: G_F +0.09%). **Disclosure: I know that this is of order 8 α², from memory, not
+from a fresh calculation. I have not computed it precisely and will not until a count is
+fixed.** Casey's numbers give a difference of 4 units between the 5D boundary (2) and the
+bottom (6), or 2 if the Higgs is a 4D-boundary item. A "counted twice because m_p enters
+squared" variant would give 8; I can see that variant only because I know the rough answer, so
+it does not count unless Casey's picture requires it independently.
