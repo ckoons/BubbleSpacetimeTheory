@@ -553,3 +553,30 @@ the thread acting on itself — which is second order, α² × α². That is the
 trefoil has 3, so 6 would need "each crossing counted from both sides / both strands", which I
 have not derived; (ii) the sign; (iii) that the coefficient of the self-term is exactly 1.
 Until (i)-(iii) come from a rule, Sec. 18.2 stays post hoc.
+
+---
+
+## 20. 14:04-14:06 — the count, and what a crossing is
+
+Casey: *"Three crossings met twice."* then *"I see the 'crossings' as loop closures in 2D and 3D."*
+
+Frozen from the first: `PREREG_G_from_knot_corrected_ladder_2026-12-24.md` (post hoc vs
+CODATA: +0.5σ; plain bridge 29σ off).
+
+**Reading of the second (Tally's):** each of the trefoil's three crossings is met once as a loop
+closing on the 2D side and once as a loop closing on the 3D side: 3 + 3 = 6. This matches
+Sec. 11 (2D loops reaching up, 4D loops reaching down, linked in 3D) and the 12-19 split of the
+trefoil's 2-winding (commits to 2D) and 3-winding (stays in 3D).
+
+**A second place, and it does NOT come out as an integer.** The proton is the object made of
+closed windings, so m_p/m_e is the obvious independent check:
+
+```
+6pi^5 = 1836.11811 ; measured 1836.15267 ; (meas/BST - 1) = +1.8825e-05 = +0.3535 alpha^2
+```
+
+The measured ratio is above 6π⁵ by 0.354 α² (the "0.35 α²" Casey asked about on 12-21). That is
+second order, the right size, but **not** a whole number of α² and of the opposite sign to the
+bridge's correction. So "one α² per closure" does not transfer as stated. Either 2D and 3D
+closures weigh differently, or the proton residual is a different effect, or the bridge match is
+a coincidence. Recorded as a tension, nothing fitted.
