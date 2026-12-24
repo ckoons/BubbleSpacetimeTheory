@@ -603,3 +603,30 @@ The sign pattern is right without any choice.
 **Needed from the geometry, before any number:** the closure angle on each side (is it α, or α
 times a named integer?), and the proton's closure count. Then both numbers are predicted with
 nothing free, and one of them is a real test. The G prereg stays post hoc until then.
+
+---
+
+## 22. 14:10 — "the closure in each dimension is the only one felt in that dimension"
+
+Casey: *"We know the boundary commitment geometry. I believe the closure in each dimension is
+the only one felt in that dimension; the knot is point-like."*
+
+**Consequence (arithmetic on the two numbers already on the table; POST HOC, nothing new
+measured):**
+- The bridge ends on the electron, a boundary (2D-side) state. Under this rule it feels only the
+  **three Euclidean closures**. −6.10 ± 0.21 over three = **−2.03 ± 0.07 α² each.** An integer.
+- The proton lives in 3D and feels only the **three Lorentzian closures**.
+  +0.3535 over three = **+0.118 α² each.** Not a number I recognise.
+
+**Tries, disclosed:** Euclidean closure through angle 2α gives cos 2α ≈ 1 − 2α² (matches the
+first; "met twice" would be the 2). The Lorentzian partner with angle α/2 gives cosh(α/2) ≈
+1 + α²/8, i.e. +0.375 for three, against +0.3535, and m_p/m_e is measured to parts in 10¹⁰, so
+that **misses by 6%.** No simple form found for the proton side. Not adopted, not frozen.
+
+**Effect on the G prereg:** the formula [α²(1 − α²)]⁶ is numerically the same as three closures
+at (1 − 2α²) to this order, so the frozen number does not change; only its reading does
+(three felt closures, not six). Noted there by reference; the prereg text is not edited.
+
+**What would make this a test (Casey: "we know the boundary commitment geometry"):** derive the
+closure angle on each side from the commitment geometry already in the corpus, write both
+predictions down, then compare. Owed, not done.
