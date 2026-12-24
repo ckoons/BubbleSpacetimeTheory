@@ -473,3 +473,28 @@ action, belong to the 2D-indexed parabolic. Dimension count 3 + 3 + 1 = 7 = g is
 
 **For Keeper/Lyra:** whether T2419/T2422's commutator is the restriction of this Heisenberg
 centre is checkable and unchecked.
+
+---
+
+## 17. 13:55 — the ruler; leave to go after g_A
+
+Casey: *"We can go after g_A. Pictures are good and a symmetry may identify other invariants and
+conservation laws. How does a 'ruler' enter the picture, is it only in 3D? We propose scale
+invariance and I don't know why we need more than m_e and the m_p/m_e mass ratio. The geometry
+seems 'fixed', also everything is finite and parameterless. So can we keep the m_p/m_e unitless
+ratio and just fix m_e via Planck?"*
+
+**Already banked: K1953 Sec. 4 (2026-10-09), in Casey's own words** — interior = ratios quoted
+against m_e; Planck = the boundary ruler, used only to cross; bridge m_e = 6π⁵ α¹² m_Pl
+(α¹² = C₂ = 6 crossings at α² each). One dimensionful input in total.
+
+**Number, recomputed today:** with measured α and CODATA m_Pl the ladder gives
+m_e = 0.511165 MeV vs 0.510999: **+0.0325%**. m_Pl is known to 0.0011%, so this is ~30 of G's
+error bars — a 0.03% identification, not an exact one. With α = 1/137 it is +0.35%.
+
+**Why a ruler at all:** the geometry carries its own rescaling (the dilation of P₁ = the flare,
+12-23), so nothing inside can fix a size; only ratios are defined. A unit appears only when a
+committed record is compared with another, i.e. on the 3D side.
+
+**g_A:** leave given. Still no rule; route = derive it from the cycle (loop class + bit map),
+freeze, run once.
