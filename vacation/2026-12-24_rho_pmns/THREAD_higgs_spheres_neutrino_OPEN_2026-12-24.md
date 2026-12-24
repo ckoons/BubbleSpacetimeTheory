@@ -743,3 +743,42 @@ such a three-bit record at a contact point is checkable.
 
 **Flag:** "the 4D contact point" has no corpus definition I know of. The sphere chain
 S⁴ ⊃ S³ ⊃ S² (12-24 morning) gives a pole at each level; whether that pole is it needs Casey.
+
+---
+
+## 28. 14:35 — projection and commitment at every level
+
+Casey: *"The 4D contact is the pole at 4D level. Now there should be a 3D projection into 4D
+and 4D projection to 5D. Likewise a 5D to 4D commitment and 4D to 3D commitment. Does this
+change the math."*
+
+**Settled by Casey:** the 4D contact point = the pole of the sphere chain at the 4D level.
+
+**Does it change the math? The structure: no — this is the standard form.** The chain
+5 → 4 → 3 → 2 (Sec. 7; K976 for the first step) is the chain of rotation groups
+SO(5) ⊃ SO(4) ⊃ SO(3) ⊃ SO(2), spheres S⁴ ⊃ S³ ⊃ S² ⊃ S¹. Between each adjacent pair there are
+two standard maps, restriction (down) and induction (up), and they are adjoint to each other
+(Frobenius reciprocity). At each step the branching is multiplicity-free: **one integer per
+level**, no more (Gelfand-Tsetlin). So "a projection up and a commitment down at every level"
+is what the mathematics already has; 2D↔3D is not special. Down-maps already named in the
+thread: 5→4 the centre axis (K976), 4→3 the Higgs choice, 3→2 the swap. The up-maps 3→4 and
+4→5 have no named physical process yet (2→3 = the neutron, Casey Sec. 12).
+
+**What it changes in today's bookkeeping (readings, nothing computed):**
+1. *A second source for the six.* Four levels have three interfaces (5|4, 4|3, 3|2), each
+   crossed in two directions: 3 × 2 = 6. Same count as "three crossings met twice". Whether the
+   trefoil's three crossings ARE the three interfaces is for Casey. Note 3 = n_C − rank = N_c.
+2. *The cancellation rule generalises.* An up-map followed by its down-map at the same
+   interface is a closed pair and cancels exactly (what the proton required at 11 digits). Only
+   an unpaired passage costs. The bridge runs Planck → electron down through all three
+   interfaces with no return; Sec. 22 found −2.03 ± 0.07 α² per unit when divided by three.
+   So "−2α² per interface, three interfaces" is the same number read this way. Post hoc.
+3. *Records.* Each interface has a record on both sides; Sec. 27's two halves become the two
+   ends (2D and 5D) of a chain with two interior interfaces.
+
+**Frozen numbers unchanged.** No new prediction yet.
+
+**Checks that can fail (not done):** (i) the one-integer-per-level labels against the
+corpus's K-type labels (k₁, k₂) — the chain gives four integers, the corpus uses two; (ii) the
+tension with Sec. 22's "each dimension feels only its own closures": if the bridge crosses
+three interfaces, why are all three costs Euclidean in sign?
