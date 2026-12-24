@@ -124,3 +124,14 @@ separates them.
     working mechanism on file.
   - Gluon sea: the only computation was the Casimir thread, closed-negative 2026-12-23.
   - No rule connecting the spheres to the Higgs mass has been stated; none was tried.
+
+## OPEN THREAD (Casey 12:51) — neutrinos, the three spheres and the Higgs
+
+Casey: *"This should be an investigated thread. Note, if Higgs transports information down to
+3D it may somehow influence particles in 3D."*
+
+Status: **to investigate; nothing run.** Starting material: the identity
+(neutrino scale) × (VEV) = α² m_e m_p / 7 from two banked rows; Casey's 12-15/12-16 statements
+(Higgs as closed windings, "it sort of leaks downward", Higgs/e/ν sharing a role); the failed
+Wilson-line tests of 12-16; the 3D/4D/5D spin dynamics of today. Needs a stated rule before any
+number is computed.
