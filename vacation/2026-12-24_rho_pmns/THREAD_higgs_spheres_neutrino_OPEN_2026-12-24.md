@@ -1015,3 +1015,25 @@ Casey: *"The Higgs/gluon field is the 3D 'packed' disc."*
 Frozen and run: PREREG/RESULT_higgs_VEV_boundary_count. Readings A/B/C (0, +2, +4 α²) all
 FAIL; measured +8.63 (corpus m_p) / +7.92 (measured m_p). Sign right, size wrong. Kept.
 The count rule stands at one post hoc match (G) and one pre-registered failure (VEV).
+
+---
+
+## 37. 15:14 — generations are an energy reading; the 4D particle = 3D particle + one degree of freedom
+
+Casey: *"No, 3 generations is an energy reading. I think that's more related to position 'in
+the boundary', Frobenius. As to 'what is the 4D particle', probably a 3D particle with one
+added degree of freedom."*
+
+- **Generations:** settled by Casey — not the levels. Position in the boundary (the Frobenius
+  vertices on the commitment circle, 12-21). The caution in Sec. 35 stands as a rule.
+- **One added degree of freedom — standard fact and corpus:** going from 3D rotations to 4D
+  rotations adds exactly one new label: SO(4) = SU(2) × SU(2), so a 3D spin acquires a second,
+  independent two-valued spin. The corpus already uses this: T2520 (the 5 splits as
+  (2,2) ⊕ (1,1) under SO(4) = SU(2)_L × SU(2)_R) and T2522 (chirality). In physics that second
+  SU(2) label is weak isospin.
+- **Reading (Tally's):** "the neutrino is the 4D version of the electron" is then the textbook
+  statement that the neutrino is the electron's weak-isospin partner; the 4D "proton" is the
+  proton with its isospin label, i.e. the nucleon seen as a doublet whose other member is the
+  neutron. On this reading the 4D level does not need new particles: it is the known ones,
+  paired. Consistent with Sec. 6 (the W's action = the frame swap). Not checked against
+  hypercharge assignments; for Lyra.
