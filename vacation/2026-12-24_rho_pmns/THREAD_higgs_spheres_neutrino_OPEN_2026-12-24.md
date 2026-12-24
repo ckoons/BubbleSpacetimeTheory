@@ -1429,3 +1429,25 @@ decays known on that scale; beryllium-11 is slow for its energy. So there is no 
 halo speed-up in the data; any BST claim of one would have to say why ¹¹Be is hindered.
 
 Nothing computed.
+
+---
+
+## 53. 15:57 — no halo neutrons in dense environments
+
+Casey: *"Halo neutrons shouldn't form in dense (approaching black hole) environments."*
+
+**Why it follows in his picture:** a halo neutron sits at a local minimum just above the gap
+band, next to open commitment areas (Secs. 49-52). Prior ground, Casey 12-20: near hole
+exhaustion and strong curvature the commitment rate falls; "the gaps hold the curvature". With
+no open band left above the neutron layer there is nowhere for a halo to sit.
+
+**Standard physics agrees on the outcome, for a different reason:** a halo is a large, faint,
+barely bound state; it needs empty space round the nucleus. As matter is compressed (the crust
+of a neutron star is the known case) neighbouring nuclei crowd that space, extended
+barely-bound states are the first to dissolve, and by about half the density of an ordinary
+nucleus the nuclei themselves merge into uniform matter. So "no halos in dense matter" is
+expected on standard grounds too.
+
+**Status:** a consistency statement, not a distinguishing prediction, and not testable in a
+laboratory. It would distinguish BST only if the picture gave the density at which halos stop
+and that differed from the standard estimate. No number yet.
