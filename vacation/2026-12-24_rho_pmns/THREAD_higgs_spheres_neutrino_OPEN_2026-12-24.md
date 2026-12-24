@@ -1104,3 +1104,22 @@ Recorded as given. Consistent with Sec. 38 (gluon = the packed film over 2D) and
 2D → 3D projection makes neutrons): the film is lifted off 2D with the projection and wraps
 the quarks. To ask when the sentence is finished: how this coat differs from the neutrino,
 which Casey has called the neutron's insulation (12-21, 12-24) — two layers, or one seen twice.
+
+---
+
+## 41. 15:22 — a 3D gap is seen as an energy/mass gap
+
+Casey (completing Sec. 40): *"When a 3D gap forms it looks to us like an energy/mass gap."*
+
+- **Answers the caveat in Sec. 39.** There I kept Anderson's energy gap and Casey's opening in
+  a packing apart. Casey's statement is that they are one thing: an opening in the 3D packing,
+  seen from our side, is a gap in energy, i.e. a mass.
+- **Corpus position this matches:** the proton is the first bulk state at the spectral gap
+  (K1953 Sec. 3; m_p = 6π⁵ m_e), and the gap value in the Casimir spectrum is C₂ = 6 at the
+  first level (with this morning's caution that it is a K-type statement). So "mass = a gap
+  that had to be opened" is already how the corpus reads the proton.
+- **Assembled picture (Casey's statements, my ordering):** the projection lifts the gluon film
+  off 2D and wraps the quarks (the neutron); for a commitment to land, a gap must open
+  (the Higgs field is that gap-forming); the opened gap is what we weigh as mass.
+- **Noted, not claimed:** the gap value 6 and the bottom boundary's shared count 6 are the same
+  integer C₂. Fifth appearance of this six today; see the caution in Sec. 29.
