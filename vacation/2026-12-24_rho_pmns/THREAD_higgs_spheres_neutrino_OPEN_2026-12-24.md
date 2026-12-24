@@ -834,3 +834,48 @@ two levels down can: (A) says 1 or 3 units of α², (B) says 2 or 4.
 **Unresolved (stated so it is not lost):** if every down leg has a return, why is the bridge
 uncancelled? Current answer (Sec. 25): the electron's outer end is a point, so its return
 legs close nothing. That is an assumption carrying real weight; it is not derived.
+
+---
+
+## 31. 14:52 — two windings per higher dimension; the return subtracts one
+
+Casey: *"I think every 'circle or sphere' holding information in each dimension picks up 2
+windings per higher dimension, the projection collapses lower dimensions to a point and the
+return path closes in each dimension, subtracting one as it projects upward."*
+
+**The rule as counts** (h = number of dimensions above the object, up to 5):
+
+| object lives at | h | picked up going down (2h) | removed on return (h) | left |
+|---|---|---|---|---|
+| 2D | 3 | 6 | 3 | 3 |
+| 3D | 2 | 4 | 2 | 2 |
+| 4D | 1 | 2 | 1 | 1 |
+| 5D | 0 | 0 | 0 | 0 |
+
+- This is counting (B) of Sec. 30 (2, 4, 6), now with a reason. 2D picks up 6: the bridge's six.
+- What is left at 2D after the return is 3: the trefoil's three, N_c. Reading, not checked.
+- "The projection collapses lower dimensions to a point" is the statement Sec. 25 needed (the
+  electron's outer presence is a point), now given as a general rule by Casey, not assumed.
+
+**A simpler account of bridge-vs-proton that this suggests (Tally's; replaces Form B's story,
+not its number):** m_p/m_e is a *ratio of two things that both end on the 2D boundary* (the
+proton is committed). Both carry the same six, so the six divides out — exactly, at every
+order. The bridge compares one such thing with the Planck ruler (5D, count 0), so it keeps the
+six. In Casey's wiring terms: ratios inside are differential and reject the common term;
+anything referred to Planck is single-ended and sees it. This needs no separate 3D/4D
+cancellation for the proton and matches K1953 (interior = ratios; Planck = the crossing).
+**Consequence: every Planck-referred mass shares one factor, so G is the only test of the six
+from masses.**
+
+**A consequence that looks bad (head arithmetic with numbers I already knew; not a frozen
+test):** if an *uncommitted* 3D object (the neutron) carried 4 where the proton carries 6, the
+neutron-proton difference would shift by 2α² m_p:
+
+```
+2 alpha^2 m_p = 0.0999 MeV = 0.1956 m_e ; measured m_n-m_p = 1.29333 MeV ; 5/2 m_e = 1.27750 ; unexplained = 0.01583 MeV
+```
+
+That is six times the whole unexplained part of m_n − m_p. So "the neutron counts 4" is not
+viable as stated; either the neutron also refers to the 2D boundary through the proton, or the
+count applies to records (circles/spheres holding information), not to masses of uncommitted
+objects. For Casey.
