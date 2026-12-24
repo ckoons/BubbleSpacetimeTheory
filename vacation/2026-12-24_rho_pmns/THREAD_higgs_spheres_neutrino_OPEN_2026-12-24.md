@@ -1123,3 +1123,28 @@ Casey (completing Sec. 40): *"When a 3D gap forms it looks to us like an energy/
   (the Higgs field is that gap-forming); the opened gap is what we weigh as mass.
 - **Noted, not claimed:** the gap value 6 and the bottom boundary's shared count 6 are the same
   integer C₂. Fifth appearance of this six today; see the caution in Sec. 29.
+
+---
+
+## 42. 15:23 — the neutron's excess mass is 'cold' Higgs
+
+Casey: *"The excess mass coating the neutron is 'cold' Higgs."*
+
+**Prior ground:** Rule P-Δ (12-17): (m_n − m_p)/m_e = 5/2, "orientation cost ½ m_e per complex
+dimension", −1.22% against measurement. Higgs Identity (Aug 17): the Higgs condensate is the
+SO(5) vector, five components. 12-20 gap run: gaps are absent below a threshold temperature.
+K1953: BST's Hardy space starts at 5/2.
+
+**Reading (Tally's; POST HOC — 5/2 was already the rule and its residual already known):**
+- "Cold" has a precise meaning for a field: its lowest state. The lowest state of a
+  five-component oscillating field is not zero; it carries one half-unit per component:
+  **5 × ½ = 5/2.** So "the neutron's coat is cold Higgs" reads as: the excess is the
+  five-component Higgs field in its lowest state, one half electron mass per component. That
+  names a source for the ½ per dimension in Rule P-Δ (it was stated on 12-17 as an orientation
+  cost; this gives it a standard form) and for the 5 (the Higgs vector's five components).
+- "Cold" also ties to the 12-20 threshold: below it no gap forms, so no commitment can land.
+  A neutron wrapped in cold Higgs cannot commit; the decay is the coat opening.
+- This is the third reading of the same 5/2 (Peirce trace 1 + 3/2 + 0 in Sec. 10; ½ per
+  dimension on 12-17; zero-point of five components here). They may be one fact; not shown.
+
+**Unchanged:** the 1.24% residual of Rule P-Δ is not explained by any of this.
