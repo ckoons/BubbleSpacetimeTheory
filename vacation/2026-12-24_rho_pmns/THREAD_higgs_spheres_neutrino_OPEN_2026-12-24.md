@@ -646,3 +646,12 @@ loops). So the proton's second-order term is (3D Lorentzian closures, positive) 
 4D winding count). No simple form should be expected or searched for. **I stop reading numbers
 here.** The only honest next step is to derive the angles and the count from the commitment
 geometry in the corpus and vacation notes, write them down, then compare once.
+
+---
+
+## 24. 14:15-14:25 — "try the 4D 12 windings": done, see RESULT_proton_4D_twelve_windings
+
+Prior ground recalled late: 12-17 (bridge = 12 windings × α), 12-21 echo prereg (the proton's
++0.354 α² is 1/(2√2), already frozen). **Secs. 20-23's treatment of +0.354 as unexplained was
+my lapse.** Result: independent cos·cosh factors FAIL at −325σ; only exact inversion of the 3D
+closures by the 4D windings survives. Closed loop → no integer correction; open path → −6α².

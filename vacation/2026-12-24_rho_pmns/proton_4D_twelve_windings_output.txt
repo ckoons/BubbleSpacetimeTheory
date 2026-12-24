@@ -1,0 +1,4 @@
+H-inf 8/pi^2  Form B (factor 1): 1836.152673448502  +0.70 sigma | Form A (cosh cos)^12: 1836.152663034921  -324.7 sigma
+H-68          Form B (factor 1): 1836.152673435888  +0.31 sigma | Form A (cosh cos)^12: 1836.152663022307  -325.1 sigma
+(cosh a cos a)^12 - 1 = -2.0000 alpha^4
+(a cos a)^12 / (a^2(1-a^2))^6 - 1 = 5.672e-09
