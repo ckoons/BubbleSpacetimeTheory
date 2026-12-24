@@ -1,6 +1,6 @@
-# One page: where the Higgs / spheres / windings thread stands (2026-12-24 15:15)
+# One page: where the Higgs / spheres / windings thread stands (updated 2026-12-24 16:10)
 
-Thread file: `THREAD_higgs_spheres_neutrino_OPEN_2026-12-24.md` (Secs. 1-35). Tally with Casey.
+Thread file: `THREAD_higgs_spheres_neutrino_OPEN_2026-12-24.md` (Secs. 1-55). Tally with Casey.
 Nothing here is corpus. Tiers in plain words.
 
 ## Solid (standard mathematics, or a kept test result)
@@ -48,3 +48,47 @@ indexed by object; "the neutron counts 4"; a sign error in Sec. 18.2 (fixed).
 ## For Keeper / Lyra / Cal
 K976 link; BACKLOG 646 guardrail respected; the 12-20 cos(π/137) per winding vs today's cos α
 per winding must not be double-counted; one SO(3) with three roles vs the Aug 17 guard (Sec. 4).
+
+---
+
+## Update 16:10 (Secs. 36-55)
+
+### Frozen tests run since 15:15
+| test | result |
+|---|---|
+| Higgs field strength vs boundary counts (readings 0, +2, +4 α²) | **FAIL**: measured +8.63 / +7.92. Sign right, size wrong. Kept. |
+| Film pressure on one lattice site | passes a factor-of-3 rule against "about 10³⁵ Pa"; stated before and after as nearly powerless |
+| Layer spacing in seven nuclei vs one proton diameter | **NOT a pattern** by the frozen 5% spread rule (10.7%). All within ~10%; ⁴He, ¹²C, ¹⁶O at 1.02, 1.00, 1.01; steady fall to 0.90 in ²⁰⁸Pb |
+
+### Observations (not tests)
+- Helium-4 as two crossed pairs: neutron layer one proton diameter above the proton layer
+  (1.7%); every neutron-proton link at exactly 45° to the layers (Casey claims the 45° in 3D).
+- Casey's 2D rule (12-19: packs within 2 ticks, loose layer within √7) with tick = proton
+  radius: neutron layer at 2 radii (seen: 2.01-2.03); gap band 0.54 fm, ending 2.22 fm.
+  The second number is a forward statement; no sharp observable named yet.
+- Surface tensions by definition (work/area): ratio cold-Higgs coat / gluon film = 5/(12π⁵),
+  independent of the area chosen.
+- The 12-20 gap run's threshold behaviour is the property the Higgs-as-gap-forming analogy needs.
+
+### Casey's model, additions
+Counts shared by the pair at a boundary (6, 4, 2); the decay repeats one level up; neutrino =
+a point on the outer 4D boundary = the electron with one added degree of freedom (standard:
+weak isospin partner; T2520/T2522); generations are an energy reading, not levels; gluon field
+= packed film over 2D that wraps the quarks; Higgs field = gap-forming near the upper boundary;
+a 3D gap is seen as mass; the neutron's excess is cold Higgs (reading: five components × ½ =
+5/2, post hoc); the fields cover a neutron lattice; a substrate in every dimension, two
+lattices where the space is Lorentzian, one where Euclidean; every boundary moves outward;
+halo neutrons sit next to open commitment areas and should not form in dense matter; fast
+decay where the magnetic lines are shared in the existing shape, slow where the neutron must
+change lattice point (standard: allowed vs forbidden decays).
+
+### Score for the count rule and the film picture
+One post hoc match (G), one pre-registered failure (VEV), two weak passes, several statements
+that turn out to be standard physics in Casey's words. No number of the model's own has yet
+survived a sharp test.
+
+### Still owed
+g_A (first statement about its channel: Sec. 54; no rule); the pure-mathematics checks
+(loop class, bit map, 1920-cell record count, Heisenberg centre vs T2419/T2422); a sharply
+measured observable for the 2.22 fm band; halo-branch rates to be looked up properly; nuclear
+radii and half-lives quoted from memory to be verified.

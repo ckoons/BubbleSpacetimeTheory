@@ -1479,3 +1479,25 @@ g_A measures (Sec. 13: rate ∝ 1 + 3 g_A²). "Magnetic lines shared in the shap
 is Casey's first statement about that channel. It is not yet a rule for the number.
 
 "The neutron lattice is packed": recorded (consistent with Secs. 44, 47).
+
+---
+
+## 55. 16:03 — the egg carton drops a neutron into a specific boundary area
+
+Casey: *"The egg cartons drop a neutron inward toward the nucleus to fit into a specific
+boundary area. When it's on the wrong side the neutron has to change lattice points and that's
+harder than it sounds."*
+
+Prior ground: Casey 12-21 (the electron opens a hole in the boundary; the neutron, in a lattice
+a small distance away, drops about half way into it as a proton); 12-22 (alignment of at least
+one half).
+
+**Reading:** this is Sec. 54's "shape change" in lattice terms. Right site: the neutron drops
+straight into the opening (spin flip only; fast). Wrong side: it must first move to another
+lattice point (the state's shape changes; slow).
+
+**The standard estimate has the same form (from memory; order of magnitude only):** a decay
+that needs the shape to change is slower by roughly (size of the move / wavelength of what is
+emitted)². With the helium-4 lattice step (2.42 fm) and an emitted wavelength of a few tens of
+fm at these energies, that is a factor of order 10⁻³ per step, which is the size of hindrance
+seen in such decays. Not a test: both numbers are rough and I knew the answer's size.
