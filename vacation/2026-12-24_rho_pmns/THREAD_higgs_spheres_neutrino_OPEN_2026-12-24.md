@@ -782,3 +782,30 @@ thread: 5→4 the centre axis (K976), 4→3 the Higgs choice, 3→2 the swap. Th
 corpus's K-type labels (k₁, k₂) — the chain gives four integers, the corpus uses two; (ii) the
 tension with Sec. 22's "each dimension feels only its own closures": if the bridge crosses
 three interfaces, why are all three costs Euclidean in sign?
+
+---
+
+## 29. 14:40 — sequential: 1, 1+1, 1+1+1
+
+Casey: *"Well if they are 'sequential' three windings collect in 3D: 5D = 1, 4D = 1 + 1,
+3D = 1 + 1 + 1."*
+
+**Reading:** each level hands its winding down and adds its own. Carried at 5D: 1; at 4D: 2;
+at 3D: 3. So the trefoil's three crossings are the three windings collected in 3D, one from
+each level above the floor — the same three as the three interfaces (answers Sec. 28's
+question: one three, not two). **Total carried on the way down: 1 + 2 + 3 = 6.**
+
+**Standard fact that matches (order aside):** the rotation groups grow by exactly these steps:
+SO(2) has 1 rotation plane, SO(3) adds 2, SO(4) adds 3; 1 + 2 + 3 = 6 = dim SO(4), the six
+rotations of the 4D pure space (Sec. 6: six rotations, three kept, three broken). Also the
+3, 2, 1 weights of this morning's sphere-chain frame (PREREG_sphere_chain_base_frame, C2).
+
+**Bridge under this reading:** six carried windings, each α²(1 − α²): the form originally
+frozen for G, coefficient 1 per unit, no "2 per interface" needed. Number unchanged.
+
+**Caution, recorded plainly:** the six now has four readings that agree (C₂; three crossings
+met twice; three interfaces × two directions; 1 + 2 + 3). Agreement among readings of one
+integer is not evidence; small integers have many decompositions. Casey's 1 + 2 + 3 is taken as
+the reading of record because it is his and it is sequential (it says *where* each unit
+arises). It becomes testable only through something that sees the levels separately: a
+quantity that stops at 4D should carry 1 + 2 = 3 units, one that stops at 5D, 1.
