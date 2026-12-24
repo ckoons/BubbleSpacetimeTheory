@@ -173,3 +173,22 @@ Keeper, together with the T2543 question already queued.**
 and the leading colour is the parity bit, then the weak force is the one interaction whose
 basic move flips parity — which is the one interaction observed to violate it. Stated as a
 consistency remark; it predicts no number.
+
+---
+
+## 9. 13:17 — Casey: the dimension lost at commitment and in collapse
+
+Casey: *"Funny, this suggests the 'third dimension' lost when the commitment is made and black
+holes collapse down is the 1D parity bit 'direction/color/spatial_dimension'."*
+
+Recorded as a speculative remark. Two standard facts it sits next to:
+
+- A plane in three dimensions has one normal line, and the plane's orientation is exactly the
+  sign of that normal: one bit. So "the leading axis is the parity bit" and "the leading axis is
+  the normal to the recording plane" are the same statement.
+- Black-hole entropy scales with horizon area, not volume (Bekenstein-Hawking): a region's
+  information fits on a surface, and the direction through the surface carries none of its own.
+
+Open: in standard holography the direction that is lost reappears as *scale* on the surface.
+BST's scale direction is the dilation (the flare, along e₀); the leading axis u lies in V₁₂.
+Whether the two are tied is not established.
