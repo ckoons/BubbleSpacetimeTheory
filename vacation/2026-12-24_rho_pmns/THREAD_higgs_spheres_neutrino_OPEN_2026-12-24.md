@@ -1351,3 +1351,34 @@ first line, since I had the helium number before I re-read the 2D rule):**
 observable has to be named first (what in a nucleus would show "the top of the gap"), then
 compared once. Candidates to choose among before looking: where a halo neutron sits above a
 core; the range at which the force between two nucleons turns from attraction to nothing.
+
+---
+
+## 50. 15:51 — every boundary appears to move outward; where attraction stops is where gaps form
+
+Casey: *"The one idea I see is every boundary 'appears' to move outward. The halo neutrons are
+held by a resonance, likely the second … when nucleons stop attracting, clumping, we have the
+area where gaps form by the boundary moving outward."*
+
+- **Choice of observable (Casey's):** the top of the packed region = where nucleons stop
+  attracting; beyond it, gaps form. Halo neutrons are a separate thing: held by a resonance
+  ("likely the second …", sentence open).
+- **Forward number from Sec. 49:** packed to 2 proton radii (1.68 fm), gap band to √7 radii
+  (2.22 fm).
+- **Honest state of the comparison — not run as a test, because it would have no power:**
+  "where nucleons stop attracting" is not a sharply defined length. The textbook statement is
+  that the force between two nucleons is repulsive inside about 0.5-0.7 fm, most attractive
+  near 1 fm, and negligible beyond roughly 2 to 2.5 fm. I knew that before Sec. 49. A number
+  anywhere from about 1.8 to 2.6 fm would be called consistent. So 2.22 fm is "inside the
+  quoted range" and that is all that can be said.
+- **I also know several sharply measured lengths of this size** (the pion's range 1.41 fm; the
+  neutron-proton effective ranges, about 1.75 and 2.7 fm). None is "where attraction stops" by
+  definition, and picking one after the fact would be shopping. Not compared.
+- **"Every boundary appears to move outward":** recorded. Prior ground: 12-21 ("Why wouldn't
+  the 'running' be blowing up the bubble?"; "the bubble is one full commitment energy added to
+  the projection"). A boundary that moves outward as commitments accumulate leaves a region
+  just inside it where openings are still forming — Sec. 39's gap-forming, now with a reason
+  for where it sits.
+
+**What would give power:** the picture naming, in advance, one sharply measured quantity: e.g.
+which resonance holds a halo neutron and at what height.
