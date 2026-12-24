@@ -1501,3 +1501,14 @@ that needs the shape to change is slower by roughly (size of the move / waveleng
 emitted)². With the helium-4 lattice step (2.42 fm) and an emitted wavelength of a few tens of
 fm at these energies, that is a factor of order 10⁻³ per step, which is the size of hindrance
 seen in such decays. Not a test: both numbers are rough and I knew the answer's size.
+
+---
+
+## 56. 16:05-16:25 — g_A tried, unattended
+
+Casey: *"Ok try g_A I'll go exercise."*
+
+PREREG/RESULT_gA_literal_readings_family. Eight literal readings, 0 hits (nearest 4% low).
+Post hoc and uncounted: (5/3)·cos 40° = 1.27674 (+0.6σ best measurement); required angle
+40.02° ± 0.03°; Casey's 12-17 cap "about 40°" by eye. **Question for Casey: is the cap exactly
+40°, and what in the geometry fixes it?**

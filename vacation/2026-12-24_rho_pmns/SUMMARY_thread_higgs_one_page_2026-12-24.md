@@ -92,3 +92,13 @@ g_A (first statement about its channel: Sec. 54; no rule); the pure-mathematics 
 (loop class, bit map, 1920-cell record count, Heisenberg centre vs T2419/T2422); a sharply
 measured observable for the 2.22 fm band; halo-branch rates to be looked up properly; nuclear
 radii and half-lives quoted from memory to be verified.
+
+---
+
+## Update 16:25 — g_A tried (unattended, on Casey's instruction)
+- Frozen family of 8 literal readings (bases 5/3 and 3/2; four ways for one leading and two
+  fixed directions to share the spin flip): **0 hits.** The picture as stated has no rule for g_A.
+- POST HOC, disclosed before the run, not counted: (5/3)·cos 40° = 1.27674, +0.6σ against the
+  best measurement; the data require 40.02° ± 0.03°. Casey's 12-17 by-eye estimate of the
+  neutron's exposed cap was "about 40°". Needs the angle fixed by geometry before it is a
+  prediction. See RESULT_gA_literal_readings_family.

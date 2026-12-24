@@ -1,0 +1,15 @@
+candidate                               g_A     vs avg    vs best
+B1 5/3 / S1 equal                    1.6667    +301.0σ    +696.9σ 
+B1 5/3 / S2 lead only                0.9623    -240.9σ    -561.0σ 
+B1 5/3 / S3 lead + two at 1/2        1.1785     -74.5σ    -174.8σ 
+B1 5/3 / S4 lead + two at 1/sqrt2    1.3608     +65.7σ    +150.7σ 
+B2 3/2 / S1 equal                    1.5000    +172.8σ    +399.3σ 
+B2 3/2 / S2 lead only                0.8660    -314.9σ    -732.8σ 
+B2 3/2 / S3 lead + two at 1/2        1.0607    -165.2σ    -385.3σ 
+B2 3/2 / S4 lead + two at 1/sqrt2    1.2247     -39.0σ     -92.3σ 
+hits: 0 of 8
+reference: corpus 4/pi = 1.27324 (-1.7σ avg, -5.7σ best); 14/11 = 1.27273 (-2.1σ, -6.6σ)
+--- POST HOC, not in the family ---
+(5/3) cos 40 deg = 1.27674 (+1.03σ avg, +0.59σ best)
+angle required by world average: 40.072 +/- 0.069 deg
+angle required by best single: 40.018 +/- 0.030 deg
