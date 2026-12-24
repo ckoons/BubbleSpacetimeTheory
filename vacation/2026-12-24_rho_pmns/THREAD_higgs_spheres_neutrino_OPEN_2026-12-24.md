@@ -298,3 +298,30 @@ the same mixing numbers needs two heavy right-handed neutrinos. BST's Five-Absen
 sterile neutrinos, and its neutrino scale is α²m_e²/m_p with the proton as the heavy scale. If
 Casey's picture is right, the anchor that closes the loop is the proton, not a new heavy
 particle. That is a difference in mechanism, not yet in any measurable number.
+
+---
+
+## 12. 13:29 — Casey: "I think the 2D->3D projection is neutrons."
+
+**Recorded.** Two arrows now meet in 3D: the projection up from the 2D substrate makes neutrons;
+the loop down from 4D (the W's swap, Sec. 7) commits them into protons.
+
+**Consistent with statements already on file:**
+
+- 12-24 10:32: "a neutron is born 'neutral', simply a mass that the boundary generates. The
+  neutron decay allows the neutron to commit."
+- 12-21: neutrons sit about a proton radius above the boundary, aligned but insulated.
+- 12-13 addendum: "the proton/neutron ratio was the inverse of committed/uncommitted", with the
+  fill fraction f = N_c/(n_C π) = 0.191 against the freeze-out ratio (not resolved there).
+- 12-17 Rule P-Δ: the neutron is heavier by the uncommitted excess, 5/2 m_e.
+
+**What the statement needs (not supplied here):** a rule for baryon number. A projection that
+makes neutrons must say what it does about antineutrons. Casey's 12-20 position covers the
+direction of an answer — reverse windings cost more, so fewer are produced, and above two masses
+both senses exist — with the numbers explicitly left for "someday".
+
+**A qualitative check against known astrophysics (Tally):** compressing ordinary matter forces
+electrons back into protons and leaves neutrons (a neutron star); compressing further leaves a
+horizon whose information scales with its area (Sec. 9). Read against this thread, collapse runs
+the chain backwards: committed matter is first un-committed back to neutrons, the form the
+projection makes, and then loses the third dimension. No number; a consistency remark.
