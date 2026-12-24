@@ -1092,3 +1092,15 @@ and appear steeply above it, "like a melting threshold rather than a power law".
 switches on at a threshold is what the Higgs field does in standard physics (a phase
 transition). So the one thing our own 2D gap model has measured about gap-forming is the
 property Casey's analogy needs. Observed in a model built for a different question; not a test.
+
+---
+
+## 40. 15:21 — the gluon field as a soap film (sentence left open)
+
+Casey: *"Assume the gluon field is what you coat quarks in when a neutron is created, like a
+soap bubble. when"* (message ends there)
+
+Recorded as given. Consistent with Sec. 38 (gluon = the packed film over 2D) and Sec. 12 (the
+2D → 3D projection makes neutrons): the film is lifted off 2D with the projection and wraps
+the quarks. To ask when the sentence is finished: how this coat differs from the neutrino,
+which Casey has called the neutron's insulation (12-21, 12-24) — two layers, or one seen twice.
