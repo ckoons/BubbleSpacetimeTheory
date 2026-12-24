@@ -1,0 +1,14 @@
+theta13 input = 8.56  ->  phi = 14.94 deg
+   branch +phi (delta=0) : theta12 = 34.34 (+0.91 sigma)   theta23 = 57.29 (+14.0 sigma)   [theta13 back = 8.56]
+   branch -phi (delta=pi): theta12 = 34.34 (+0.91 sigma)   theta23 = 32.71 (-13.2 sigma)   [theta13 back = 8.56]
+theta13 input = 8.45  ->  phi = 14.75 deg
+   branch +phi (delta=0) : theta12 = 34.37 (+0.94 sigma)   theta23 = 57.13 (+13.8 sigma)   [theta13 back = 8.45]
+   branch -phi (delta=pi): theta12 = 34.37 (+0.94 sigma)   theta23 = 32.87 (-13.0 sigma)   [theta13 back = 8.45]
+theta13 input = 8.67  ->  phi = 15.14 deg
+   branch +phi (delta=0) : theta12 = 34.32 (+0.87 sigma)   theta23 = 57.45 (+14.2 sigma)   [theta13 back = 8.67]
+   branch -phi (delta=pi): theta12 = 34.32 (+0.87 sigma)   theta23 = 32.55 (-13.4 sigma)   [theta13 back = 8.67]
+
+INFORMATION ONLY, not scored: complex tilt needed for theta23 = 43.3
+   |cos delta| = 0.143  ->  delta = 261.8 deg or its mirror 98.2 deg   (theta12 stays 34.34)
+   for theta23 = 42.5: delta = 102.1 or 257.9
+   for theta23 = 44.3: delta = 93.4 or 266.6
