@@ -1221,3 +1221,38 @@ needs the lattice spacing and the raise height (Casey: "about a proton radius").
 
 **Only robust number so far:** the ratio of the two tensions, 5/(12π⁵) = 1.3616e-3, which is
 just (5/2) m_e / m_p restated.
+
+---
+
+## 45. 15:32 — lattice spacing from helium-4
+
+Casey: *"Try the average neutron proton gap size in helium 4."*
+
+**Method (standard nuclear bookkeeping; nothing fitted):** take the measured charge radius of
+helium-4, remove the proton's own size, the neutron's charge distribution and the small
+relativistic term to get the radius at which the nucleons' centres sit. For four bodies about
+their common centre, the root-mean-square distance between any two is exactly √(8/3) times
+that radius (the same as a tetrahedron's edge against its circumradius). Helium-4 is symmetric
+between neutrons and protons, so this is the average neutron-proton distance.
+
+```
+He-4 charge radius 1.67824 fm (muonic); proton 0.84075 fm; neutron <r^2> -0.1155 fm^2; Darwin-Foldy 0.0332 fm^2
+point-nucleon rms radius R = 1.4805 fm
+rms distance between two nucleons = sqrt(8/3) R = 2.4177 fm  (exact for 4 bodies about their centre; = tetrahedron edge)
+surface-to-surface gap = d - 2 r_p = 0.7362 fm = 0.876 r_p
+hexagonal cell at this spacing = (sqrt3/2) d^2 = 5.0621 fm^2
+gluon film  gamma = 185.3 MeV/fm^2 ; cold Higgs coat gamma = 0.2524 MeV/fm^2 (5/2 m_e) or 0.2555 (measured m_n - m_p)
+```
+
+**What it says.**
+- Centre-to-centre neutron-proton distance in helium-4: **2.42 fm**.
+- The empty gap between their surfaces: **0.74 fm = 0.87 proton radii.** Casey, 12-21: the
+  neutron sits "elevated about a proton radius" from the proton. That statement was made
+  before this number was computed; the agreement is to 13%. A consistency remark, not a test
+  (no tolerance was set, and "about" was the word).
+- With this spacing the cell is 5.06 fm², between the two earlier illustrations
+  (touching: 2.45; sphere face: 8.89).
+
+**Cautions.** Helium-4 is a tetrahedron in 3D, not a flat sheet; using its spacing in a planar
+hexagonal cell is an assumption. The inputs are measured values (not corpus formulas). The
+ratio of the two tensions is still 5/(12π⁵), independent of all of this.
