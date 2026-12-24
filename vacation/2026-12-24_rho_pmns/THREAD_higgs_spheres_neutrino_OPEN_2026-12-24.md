@@ -1085,3 +1085,10 @@ gap; Casey's is an opening in a packing. Whether these are the same statement in
 12-19 note). If the Higgs field is the analog one level up, the analog gap fraction of the
 3D-level packing is a definite geometric number, and the VEV's relation to the bottom masses
 would be a statement about that fraction. Not computed; no rule yet for which packing.
+
+**Added after reading RESULT_gap_density_vs_r (12-20, a FAIL for 1/r gravity):** that run found
+that gaps in the 2D model do not form gradually. They are absent below a threshold temperature
+and appear steeply above it, "like a melting threshold rather than a power law". A field that
+switches on at a threshold is what the Higgs field does in standard physics (a phase
+transition). So the one thing our own 2D gap model has measured about gap-forming is the
+property Casey's analogy needs. Observed in a model built for a different question; not a test.
