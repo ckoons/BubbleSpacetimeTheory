@@ -1005,3 +1005,13 @@ spheres and that three generations are "accidental". A three-level recursion inv
 the levels as generations. Nothing here supports that and I am not making that claim.
 
 **State of the thread:** see SUMMARY_thread_higgs_one_page_2026-12-24.md.
+
+---
+
+## 36. 15:11-15:24 — "the Higgs/gluon field is the 3D 'packed' disc"; VEV test run: FAIL
+
+Casey: *"The Higgs/gluon field is the 3D 'packed' disc."*
+
+Frozen and run: PREREG/RESULT_higgs_VEV_boundary_count. Readings A/B/C (0, +2, +4 α²) all
+FAIL; measured +8.63 (corpus m_p) / +7.92 (measured m_p). Sign right, size wrong. Kept.
+The count rule stands at one post hoc match (G) and one pre-registered failure (VEV).

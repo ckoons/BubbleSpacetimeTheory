@@ -1,0 +1,8 @@
+primary  36 pi^10 m_e/7        v_corpus = 246.1066 GeV ; v_meas = 246.21964 GeV ; (ratio-1) = +4.5946e-04 = +8.628 alpha^2
+    reading A predicts +0 : off by +8.628 -> FAIL
+    reading B predicts +2 : off by +6.628 -> FAIL
+    reading C predicts +4 : off by +4.628 -> FAIL
+secondary m_p(meas)^2/(7 m_e)  v_corpus = 246.1158 GeV ; v_meas = 246.21964 GeV ; (ratio-1) = +4.2180e-04 = +7.921 alpha^2
+    reading A predicts +0 : off by +7.921 -> FAIL
+    reading B predicts +2 : off by +5.921 -> FAIL
+    reading C predicts +4 : off by +3.921 -> FAIL
