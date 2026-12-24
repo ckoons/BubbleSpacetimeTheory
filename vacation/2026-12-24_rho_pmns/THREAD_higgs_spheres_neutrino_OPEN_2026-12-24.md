@@ -951,3 +951,26 @@ fixed.** Casey's numbers give a difference of 4 units between the 5D boundary (2
 bottom (6), or 2 if the Higgs is a 4D-boundary item. A "counted twice because m_p enters
 squared" variant would give 8; I can see that variant only because I know the rough answer, so
 it does not count unless Casey's picture requires it independently.
+
+---
+
+## 34. 15:07 — Higgs field = the disc; Higgs particle = the commitment sphere inside 3D
+
+Casey (sentence left open): *"The Higgs field is the disc and the Higgs particle is the
+commitment 'sphere' on the inside of 3D, then the 4D boundary…"*
+
+Prior ground: Casey 12-19 ("the Higgs rolls up to the boundary and the windings close (gets 3D
+mass); the 2D commitment circle closes via the boundary curvature"); corpus: Higgs boson =
+radial mode (bst_particles, F85); m_H const_008 125.11 vs 125.25 (0.11%).
+
+**What this separates, and why it matters for the test in Sec. 33:**
+- *Field* (the disc): its strength is the VEV, measured to ~0.3 ppm. If the disc is the 2D
+  commitment disc, the VEV belongs with the bottom pair (shared 6) and v against m_p²/m_e
+  would be a same-boundary ratio: no whole-number α² term expected.
+- *Particle* (the sphere inside 3D, next the 4D boundary): its mass is measured to ~900 ppm
+  and the corpus formula is good to 0.11%. A 107 ppm step cannot be seen there with either.
+
+So the two readings predict different things for the VEV (0 units if "disc = 2D"; 2 or 4 if
+it sits higher), and only the VEV can be tested now. **Still nothing computed. Waiting for the
+rest of Casey's sentence** (what lies at the 4D boundary, and whether "disc" is the 2D
+commitment disc).
