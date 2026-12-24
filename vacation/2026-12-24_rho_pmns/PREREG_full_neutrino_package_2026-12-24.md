@@ -76,3 +76,16 @@ null vectors of the Lorentz form (det = 0): they lie on the light cone of the (1
 ⟨e₀, v⟩ (T2511), exactly midway between the identity direction and the frame axis. A state
 spread evenly over two faces has the same shape. That is one concrete sense in which the 45° is
 "2D". Whether it is the sense Casey means, and what the 4D instance is, is his to say.
+
+---
+
+## ADDENDUM 12:06 — Casey on the 4D instance of the 45°
+
+Casey: *"4D splits (3,1) spacetime and 5D (4,1) spacetime."*
+
+Matches the algebra as banked: V = ℝe₀ ⊕ ℝ⁴ carries the Lorentz form of signature (1,4), the
+5D case; removing the frame axis v leaves e₀ ⊕ V₁₂ of signature (1,3), ordinary spacetime
+(T2545); the causal core ⟨e₀, v⟩ is (1,1) (T2511). Each contains e₀ and has its light cone at
+45° to it. **Note for later, not resolved here:** this (3,1) slice is v⊥. The 4D sphere used
+at 11:15-11:24 ("every direction paired, no axis") was the Euclidean slice e₀⊥. They are two
+different 4D slices of the same 5D. Predictions and kill lines unchanged.
