@@ -1189,3 +1189,35 @@ evidence. (iv) r_p = 4ħc/m_p is tier S.
 = 2γ/r per face. That gives a pressure from γ with nothing free; the proton's internal pressure
 has been measured (order 10³⁵ Pa, model-dependent). Not computed here; needs the face count
 from Casey first.
+
+---
+
+## 44. 15:30 — the fields cover the lattice
+
+Casey: *"I literally think a neutron is emitted by the boundary and forms its lattice. The
+fields are covering the lattice."*
+
+Prior ground: the egg-carton neutron lattice (Casey 12-21, 12-23: neutrons on the diagonal to
+the proton, raised about a proton radius; a stable lattice slightly higher).
+
+**What this changes in Sec. 43:** the film is a sheet over the lattice, not a bubble round each
+neutron. The area that belongs to one neutron is then its **lattice cell**, not a sphere's
+face, and γ = W / (cell area). The cell area needs the lattice spacing, which the corpus does
+not fix. **Illustration only, under one stated assumption** (hexagonal lattice, neighbours
+touching at the corpus proton radius):
+
+```
+hexagonal cell per site, touching spheres of radius r_p: 2 sqrt3 r_p^2 = 2.4516 fm^2 (sphere face: 8.8933; ratio 2 pi/sqrt3 = 3.6276)
+gluon film  gamma = 382.7 MeV/fm^2 = m_p^3/(32 sqrt3) ; cold Higgs gamma = 0.5211 MeV/fm^2
+```
+
+So the sheet reading raises both tensions by 2π/√3 = 3.63 relative to Sec. 43; their ratio
+5/(12π⁵) does not change, because it never depended on the area.
+
+**Kept from Sec. 43:** the ratio; the definition. **Withdrawn as the test:** the bubble-law
+pressure for a closed sphere. A sheet over a lattice is flat on average; its pressure comes
+only from the dimples over each site, so the test would be about dimple curvature, which
+needs the lattice spacing and the raise height (Casey: "about a proton radius").
+
+**Only robust number so far:** the ratio of the two tensions, 5/(12π⁵) = 1.3616e-3, which is
+just (5/2) m_e / m_p restated.
