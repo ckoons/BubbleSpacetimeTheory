@@ -89,3 +89,30 @@ Matches the algebra as banked: V = ℝe₀ ⊕ ℝ⁴ carries the Lorentz form o
 45° to it. **Note for later, not resolved here:** this (3,1) slice is v⊥. The 4D sphere used
 at 11:15-11:24 ("every direction paired, no axis") was the Euclidean slice e₀⊥. They are two
 different 4D slices of the same 5D. Predictions and kill lines unchanged.
+
+---
+
+## ADDENDUM 12:12 — Casey: which 4D, and the (3,1) check
+
+Casey, 12:09: *"Try 3,1 it should work too. I think it's the 4D pure space because it 'wobbles'
+in 3D and 5D and is spin stabilized in 4D."*
+
+**Recorded:** the heaviest state sits on the purely spatial 4D slice (e₀⊥). Reason given: odd
+dimensions have an axis and so wobble; in 4D both planes turn and nothing is left to wobble.
+Tally's reading, flagged: a 4D double rotation with equal turning in both planes has no
+distinguished axis at all, and "equal in both" is what θ₂₃ = 45° says about ν₃'s two faces.
+
+**The (3,1) check (run 12:10, a consistency check, not a test):**
+
+- The 45° works in every Lorentzian slice. In (1,1), (3,1) and (4,1) the primitive idempotent
+  (e₀ + u)/2 is null and sits at exactly 45° to e₀.
+- (3,1) = e₀ ⊕ V₁₂ is itself a rank-2 spin factor: the 2×2 complex Hermitian matrices. Its
+  idempotents are the projectors onto spin-½ states and the unit sphere of V₁₂ is the Bloch
+  sphere. Standard mathematics.
+- **One thing does not carry over: the trace.** On the middle Peirce stratum it is (n − 2)/2:
+  **1 in (3,1), 3/2 in (4,1).** With 1 the tilt rule gives θ₁₃ = 5.7°, against 8.56 ± 0.11.
+
+**Post hoc remark, same status as the tilt rule it rests on:** read backwards, the measured
+tilt coefficient 1.5135 ± 0.022 gives n = 2 + 2 × coefficient = **5.03 ± 0.04**. The (3,1)
+value and the six-dimensional value are each more than 20σ away. If the tilt rule is real, the
+neutrino's tilt counts the five dimensions. Predictions and kill lines unchanged.
