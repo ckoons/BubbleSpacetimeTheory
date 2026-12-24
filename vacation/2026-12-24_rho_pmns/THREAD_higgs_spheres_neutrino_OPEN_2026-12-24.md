@@ -1266,3 +1266,39 @@ P1 = 7.1e34 Pa, P2 = 4.4e34, P3 = 4.0e34, against a measured "about 1e35 Pa". Pa
 frozen factor-of-3 rule; stated before and after as nearly powerless (dimensional scale alone
 gives 2.5e35). A sharper test would use the radius where the measured pressure changes sign
 (about 0.6 fm), which needs the film's thickness.
+
+---
+
+## 47. 15:40 — a substrate in every dimension; two lattices where the space is Lorentzian
+
+Casey: *"Interesting, we have 'substrates' in every dimension. 3D has two lattices: protons on
+the boundary and projected 'packed' neutrons above the boundary over the protons. And so it
+goes upward. Euclidean spaces will have one substrate layer."*
+
+**Rule as stated:** Euclidean level → one layer; Lorentzian level → two (a committed lattice on
+the boundary and a projected lattice above it). With Casey's earlier assignments (2D
+Euclidean; 3D Lorentzian; 4D pure space Euclidean; 5D (4,1)): layers 1, 2, 1, 2.
+
+**Standard fact with the same shape (reading, Tally's):** in a Euclidean space the set of unit
+vectors is one connected sphere; in a Lorentzian space the unit time-like vectors form **two**
+separate sheets (future and past), and the light cone has two halves. One piece against two is
+built into the signature. Also the corpus's two primitive idempotents c± (Peirce, 12-23).
+
+**Helium-4 read as the smallest two-layer piece (geometry on Sec. 45's measured spacing; no
+fit; the layer reading itself is the assumption):** a tetrahedron is two perpendicular
+dumbbells at different heights — two protons below, two neutrons above, crossed.
+
+```
+tetrahedron of edge d = 2.4176 fm: its two opposite edges are perpendicular and 1.7095 fm apart (d/sqrt2)
+one proton diameter = 1.6815 fm ; layer spacing / diameter = 1.0167
+in proton radii: layer spacing 2.033, pair distance 2.876, surface gap between a neutron and a proton 0.876
+```
+
+The neutron pair sits **one proton diameter** above the proton pair, to 1.7% (the measurement
+errors are about 0.1%, so it is close, not exact).
+
+**Correction to my own remark in Sec. 45.** There I matched Casey's 12-21 "elevated about a
+proton radius" to the surface gap (0.88 radii). The layer height is 2.03 radii. Two different
+lengths in the same nucleus could each be called "about" one or two radii, so that remark was
+weaker than I made it sound. The diameter result above stands on its own and was not
+anticipated by any statement; it is an observation.
