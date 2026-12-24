@@ -532,3 +532,24 @@ the one that lands near an integer, and 6 = C₂ = the number of crossings in th
 reading exists — each crossing costs α²(1 − α²) instead of α² (the ladder is HIGH, so the correction lowers it; sign corrected 14:03) — **but it was found by looking,
 with four tries, and is not a prediction.** It would be one only if a rule fixed the per-crossing
 correction before the comparison. Not adopted.
+
+---
+
+## 19. 14:02 — "The knot."
+
+Casey, in answer to "why would one crossing lose a fraction α² of itself": *"The knot."*
+
+**Prior ground:** `vacation/2026-12-19_seminar_and_blocked_commits/NOTE_trace_seminar_knots_and_prereg_2026-12-19.md`
+Sec. 5 — Casey: the commitment circle is one thread wound 2 one way and 3 the other, "through
+the point twice": the (2,3) torus knot, the trefoil (2 = rank, 3 = N_c; chiral; 3 crossings).
+Corpus: T1294/T2179 (crossing-number counts), T1394 (Jones polynomial at level N_max).
+
+**Reading (Tally's, NOT confirmed by Casey, nothing computed):** at a knot crossing the thread
+passes itself. If each ladder crossing is such a place, the plain cost α² gets a self-term —
+the thread acting on itself — which is second order, α² × α². That is the form
+α²(1 − α²) of Sec. 18.2.
+
+**Not established:** (i) that the ladder's six crossings (C₂) are the knot's crossings — the
+trefoil has 3, so 6 would need "each crossing counted from both sides / both strands", which I
+have not derived; (ii) the sign; (iii) that the coefficient of the self-term is exactly 1.
+Until (i)-(iii) come from a rule, Sec. 18.2 stays post hoc.
