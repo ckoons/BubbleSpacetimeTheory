@@ -1302,3 +1302,21 @@ proton radius" to the surface gap (0.88 radii). The layer height is 2.03 radii. 
 lengths in the same nucleus could each be called "about" one or two radii, so that remark was
 weaker than I made it sound. The diameter result above stands on its own and was not
 anticipated by any statement; it is an observation.
+
+---
+
+## 48. 15:43-15:55 — the 45° in 3D; other nuclei
+
+Casey: *"If you will, we have substrates rotated 45 degrees in 3D. Our texts crossed so I'd
+claim the 45 degree twist in 3D. Look at other nuclei, I'm sure there is a tolerance."*
+
+- **45°, exact in the helium-4 geometry:** with the proton pair below and the neutron pair
+  above, each neutron-proton link rises d/√2 and runs d/√2 sideways: inclined at exactly 45°
+  to the layers, and in plan it lies along the diagonal between the two dumbbells. This is
+  Casey's 45° (12-21: "the 45 degree inclination ... aligned with the light cone") appearing in
+  3D as the tilt of the link between the two lattices. Exact for a regular tetrahedron; the
+  layer reading is the assumption. (The two dumbbells themselves are at 90° to each other.)
+- **Other nuclei:** PREREG/RESULT_layer_spacing_other_nuclei. All within ~10% of one proton
+  diameter; ¹²C and ¹⁶O on it to 0.4-0.6%; steady fall to 0.90 in ²⁰⁸Pb. By the frozen rule
+  (spread under 5%) this is NOT a pattern; spread is 10.7%. My advance expectation was wrong
+  for carbon and oxygen.
