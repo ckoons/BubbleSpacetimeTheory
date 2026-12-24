@@ -140,3 +140,36 @@ swap, is that direction: the two planes are (v, u) and the fixed 2-plane.
 **Open, not assumed:** whether the "2D" Casey means is that fixed 2-plane inside V₁₂ or the 2D
 floor ⟨e₀, v⟩. And the 3 → 1 + 2 is the same 2 + 1 split noted on 2026-12-22 for the quark
 content, which was recorded there as consistent but not discriminating; it still is.
+
+---
+
+## 8. 13:14 — Casey: which 2D, and the bits
+
+Casey: *"2d/3d Shilov boundary. The idea the 2 color directions form a plane for commitment
+tells me: 1. The chosen color is the parity bit, 2. The 2 colors are the 2 bits of information
+recorded in the substrate."*
+
+**Recorded:** the 2D is the plane of the two colour directions that do not move, on the Shilov
+boundary. The leading colour is the parity bit; the two fixed colours are the two recorded bits.
+
+**What already in the corpus this lines up with (counts and split; checked):**
+
+- `BST_Paper78_Absolute_Point` Sec. 2.3: |W(B₂)| = 8 = **2^{N_c}** — written there as one
+  factor of 2 per colour. Three colours, three bits, eight states.
+- 2026-12-23: W(B₂) = (ℤ/2)² ⋊ S₂ = **two bits + one bit**, and the one is the frame swap, which
+  reverses orientation. Today (Sec. 7): the swap is the motion through the leading axis u.
+  **So the "1" is pinned at both ends: leading colour ↔ swap ↔ orientation (parity) bit.**
+- `DIV5_five_pages_v1` (2026-12-21) labels the commitment circle "2 bits, 4 states". Two data
+  bits plus one parity bit give 8 states of which 4 are parity-consistent — the same 4.
+- T2543: a record is an idempotent and an idempotent count is a bit.
+
+**What is NOT established — the map for the two.** In W(B₂) the two sign bits act on the two
+Cartan coordinates (the idempotents c±, inside ⟨e₀, v⟩). Casey's two bits sit on the two fixed
+colour directions (inside V₁₂). Same count, same 1 + 2 split, different carriers. By the
+2026-12-23 rule these are two sources until a map between them is exhibited. **Candidate, for
+Keeper, together with the T2543 question already queued.**
+
+**One qualitative consequence, post hoc:** if the W's action is the orientation-reversing swap
+and the leading colour is the parity bit, then the weak force is the one interaction whose
+basic move flips parity — which is the one interaction observed to violate it. Stated as a
+consistency remark; it predicts no number.
