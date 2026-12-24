@@ -630,3 +630,19 @@ at (1 − 2α²) to this order, so the frozen number does not change; only its r
 **What would make this a test (Casey: "we know the boundary commitment geometry"):** derive the
 closure angle on each side from the commitment geometry already in the corpus, write both
 predictions down, then compare. Owed, not done.
+
+---
+
+## 23. 14:13 — "For the proton you also need the 4D windings."
+
+Casey: *"For the proton you also need the 4D windings."*
+
+Consistent with Sec. 11 (the proton is the anchor of both the 2D-up loops and the 4D-down
+loops). So the proton's second-order term is (3D Lorentzian closures, positive) plus
+(4D windings; the 4D pure space is Euclidean, so by Sec. 21 negative). Sec. 22's
+"+0.118 each" is therefore withdrawn as a per-closure figure: it divided by the wrong count.
+
+**State of the test:** one number (+0.3535 α²), at least three unknowns (3D angle, 4D angle,
+4D winding count). No simple form should be expected or searched for. **I stop reading numbers
+here.** The only honest next step is to derive the angles and the count from the commitment
+geometry in the corpus and vacation notes, write them down, then compare once.
