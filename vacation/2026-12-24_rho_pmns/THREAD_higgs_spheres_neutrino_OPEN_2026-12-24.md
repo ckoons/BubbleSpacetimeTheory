@@ -1409,3 +1409,23 @@ neutrons ≈ 0.98 MeV (ordinary nuclei: about 8 MeV per nucleon).
 No BST comparison made. If the picture is to say something here, it should name which of
 these it predicts (the lifetime, or the rare "quasi-free" branch) before a number is looked up
 again.
+
+---
+
+## 52. 15:55 — "They are right next to open commitment areas."
+
+Casey, on why halo neutrons decay fast: *"They are right next to open commitment areas."*
+
+**Translation into the standard account (Tally's):** the standard reason is that the decay
+releases a lot of energy, and a decay's rate is set by how many final states that energy makes
+available (the count of open states is literally what the rate formula integrates). "Next to
+open commitment areas" = "many open final states". On that reading Casey's sentence is the
+standard explanation in BST's words, and it inherits the standard numbers.
+
+**What would make it more than a translation:** an extra speed-up for halo neutrons beyond
+what the released energy accounts for. Nuclear physics removes the energy dependence with a
+standard "comparative half-life". From memory (to be checked): helium-6 is among the fastest
+decays known on that scale; beryllium-11 is slow for its energy. So there is no uniform
+halo speed-up in the data; any BST claim of one would have to say why ¹¹Be is hindered.
+
+Nothing computed.
