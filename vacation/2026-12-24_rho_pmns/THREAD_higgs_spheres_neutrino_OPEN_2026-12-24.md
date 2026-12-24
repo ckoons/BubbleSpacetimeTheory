@@ -498,3 +498,37 @@ committed record is compared with another, i.e. on the 3D side.
 
 **g_A:** leave given. Still no rule; route = derive it from the cycle (loop class + bit map),
 freeze, run once.
+
+---
+
+## 18. 13:58-14:00 — neutrino scale in Planck bookkeeping; the ladder gap in units of α
+
+Casey: *"Does the neutrino mass figure in the Planck mass sort of bookkeeping?"* then
+*"Yes it's useful. How does the Planck mass error look related to Heisenberg resolution"*
+
+**18.1 Neutrino scale (algebra on two banked identifications, no new evidence).**
+Corpus scale α² m_e²/m_p, with m_p = 6π⁵ m_e and the ladder m_e = 6π⁵ α¹² m_Pl: the 6π⁵
+cancels, leaving **α¹⁴ m_Pl**. Electron: α¹² × 6π⁵. Proton: α¹² × (6π⁵)². Neutrino scale: a pure
+power, seven crossings at α² each. 14 = 2g noted, not claimed. Individual masses are this scale
+times small coefficients; m₃ remains at −3.9σ.
+
+**18.2 The ladder gap, POST HOC.** Output:
+
+```
+m_Pl = 1.220890e+22 MeV, rel unc 1.12e-05
+ladder m_e = 0.5111650 MeV ; gap = +3.2504e-04 +/- 1.1e-05
+gap / alpha     = 0.0445 +/- 0.0015
+gap / alpha/2pi = 0.2799 +/- 0.0097
+gap / alpha^2   = 6.1038 +/- 0.2110
+gap / alpha/pi  = 0.1399 +/- 0.0048
+6 alpha^2 = 3.1951e-04 ; (1+a^2)^6-1 = 3.1955e-04 ; (gap-6a^2)/unc = +0.49 sigma
+neutrino scale alpha^14 m_Pl = 0.01482 eV ; alpha^2 m_e^2/m_p(measured) = 0.01482 eV
+```
+
+The measurement error on G is experimental and has nothing to do with Heisenberg. The **gap**
+between the ladder and the measured m_e is a different thing. Expressed in powers of α it is
+about 6.1 α². I divided by four candidates (α, α/2π, α/π, α²) after seeing the number; 6 α² is
+the one that lands near an integer, and 6 = C₂ = the number of crossings in the ladder. So a
+reading exists — each crossing costs α²(1 + α²) instead of α² — **but it was found by looking,
+with four tries, and is not a prediction.** It would be one only if a rule fixed the per-crossing
+correction before the comparison. Not adopted.
