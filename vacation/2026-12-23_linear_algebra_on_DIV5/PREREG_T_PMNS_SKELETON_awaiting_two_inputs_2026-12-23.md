@@ -80,3 +80,37 @@ Once the two inputs arrive, the computation runs once, and:
 Nothing, until Sec. 3 is filled. The data, the comparison bar, the kill lines and the void
 conditions are frozen as of this commit, so when the two inputs arrive the computation is a
 single pass with no remaining freedom.
+
+---
+
+## Sec. 3 — PARTIAL FILL, 2026-12-24 10:13 CST (Casey), recorded BEFORE any angle is computed
+
+**Casey, on input (i), the horizontal placement:** *"Can we use the Frobenius vertexes?"*
+
+Recorded as the placement rule, subject to his confirmation of the details below: **the three
+mass points sit at the three vertices of the base Farey triangle (0/1, 1/1, 1/0)** — the flat
+Frobenius triangle of 2026-12-21 16:45, whose corners touch the commitment circle 120° apart in
+the Klein picture (`vacation/2026-12-21_horn_geometry/DIV5_five_pages_v1.md`, page 2). Seats
+already on record there: 0/1 = the port (electron, inner point); 1/0 = ∞ = the cusp (proton,
+outer contact); 1/1 = the first deposit.
+
+**What this does NOT yet fix (still Casey's, still before computation):**
+
+- **(i-a) Which neutrino mass state sits at which vertex.** Six assignments.
+- **(i-b) Which masses set the heights** (√m = 1/z): the measured splittings with m₁ = 0, or
+  BST's own masses (m₃ is at −3.9σ, so using them would test two things at once).
+- **(ii) Which angle is which mixing angle** — unchanged from Sec. 3 above.
+
+**Two facts stated now so they cannot be discovered conveniently later:**
+
+1. **The triangle alone carries no mixing angle.** An ideal triangle is rigid: its hyperbolic
+   angles are all 0, and in the symmetric Klein picture its Euclidean angles are all 60°. Any
+   prediction must come from how the heights break the threefold symmetry.
+2. **The unbroken threefold placement is the dead route.** Three seats 120° apart, treated
+   equally, is how tri-bimaximal mixing arises — the 2026-12-22 failure (θ₁₃ at −78σ). If the
+   height rule does not break the symmetry, the result is TBM again and counts as a re-walk.
+
+**Alternative Casey may authorize instead of choosing:** freeze the *whole* family here — the
+six assignments times a listed set of angle readings — and run all of them once, reporting the
+look-elsewhere factor with the result, as Sec. 4's VOID clause permits. That is honest but
+weaker: with N readings, one landing within 2σ on three angles is worth correspondingly less.

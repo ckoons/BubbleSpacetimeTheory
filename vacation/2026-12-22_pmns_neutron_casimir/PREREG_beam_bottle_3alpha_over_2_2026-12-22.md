@@ -126,3 +126,31 @@ remains post hoc and same-session. **BL3 is still the only thing that can earn
 credit, and Sec. 4's kill lines are unchanged.**
 
 Source: `vacation/2026-12-23_linear_algebra_on_DIV5/NOTE_linear_algebra_on_DIV5_peirce_and_parabolics_2026-12-23.md` Secs. 9-10.
+
+---
+
+## ADDENDUM 2026-12-24 10:30 CST — the combination rule in its corrected form
+
+**Corrected form:** ΔE/E = **tr(L_e | V₁₂) · α** = (3/2)·α.
+
+"3 × ½" is the trace of multiplication-by-the-idempotent on the middle Peirce stratum
+(eigenvalues of L_e: 0, ½, ½, ½, 1; tr on all of V = 5/2 = n_C/2; tr on V₁₂ = 3/2). The number
+is unchanged; the object is now basis-independent. Kill lines in Sec. 4 are unchanged.
+
+**The three choices inside the rule, and their status:**
+
+| choice | status |
+|---|---|
+| why L_e | **owed** — no argument on record |
+| why restricted to V₁₂ | argued: T2543 makes the diagonal strata the records and V₁₂ the mediator; alignment is transport |
+| why α is the unit | **Casey, 2026-12-24 10:13:** *"alpha is a ratio of outer and inner boundary stiffness and essentially the ladder for steps outside the boundary."* |
+
+On the third: this is consistent with what is already on record — the ladder
+m_e = 6π⁵α¹²·m_Pl counts steps in α (K1953), Casey's 2026-12-21 reading of the proton residual
+as an inner/outer stiffness ratio, and his 2026-12-22 statement that the neutron is not
+committed and sits above the boundary, i.e. outside it, where steps are counted in α. It is an
+**identification with a stated reason, not a derivation**: the corpus position is that α is
+identified, not derived, and nothing here changes that. Why the cost is **one** step and not
+some other power of α is not argued and is recorded as owed.
+
+**Status of the prediction is unchanged: BL3 is the only thing that can earn credit.**
