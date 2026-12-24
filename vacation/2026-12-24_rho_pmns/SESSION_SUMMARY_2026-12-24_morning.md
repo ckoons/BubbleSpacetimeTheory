@@ -72,3 +72,36 @@ separates them.
 5. Keeper queue: Paper 78 line 198; the stray Double row; T1932 at +4.31σ; Q⁵ naming; Casimir
    thread closed-negative; ℤ₂ sweep; the two bit questions; K1926 either/or.
 6. Still open from before: Ω, the nilpotent syndrome bit, packed vs unpacked quark phases.
+
+---
+
+## Update 11:40 — after the summary above
+
+- **Planes in 4D (Casey 11:31).** Real as geometry; complex once a sense of turning is fixed.
+  A mass state's phase advances one way only, so the mass planes are complex without any
+  outside choice. 4D alone allows two inequivalent ways (same sense in both planes, or
+  opposite): flagged as suggestive for handedness and for neutrino vs antineutrino.
+- **The tilt and the one mass ratio (Casey 11:33).**
+  `NOTE_and_PREREG_tilt_from_mass_ratio_2026-12-24.md`. Post hoc: sin φ = (3/2)·(m₂/m₃),
+  +0.02σ on NuFIT splittings, −0.61σ on the reported 207-day JUNO combination
+  (0.8738 ± 0.0128). Not original as a number: arXiv:2609.09262 has
+  sin θ₁₃ = 0.86515·m₂/m₃ against our √3/2 = 0.86603. BST's own part is the reading
+  3/2 = tr(L_e | V₁₂), the same trace as the neutron prereg. Forward kill line frozen.
+- **State of the neutrino package if every rule holds:** masses → tilt → θ₁₃ → θ₁₂; θ₁₃ and
+  θ₂₃ → δ. One input left: θ₂₃.
+
+## Next (replaces Sec. 6 ordering)
+
+1. **Why θ₂₃ sits near 45°.** The last free angle. Casey's picture has a candidate (even
+   dimension closes; the 4D sphere is ν₃'s) but no rule. Needs his statement, then a freeze.
+2. **Why the trace appears twice.** 3/2 × α for the neutron, 3/2 × m₂/m₃ for the neutrino.
+   If both are "alignment cost = tr(L_e | V₁₂) × a ratio of two stiffnesses or rates", that is
+   one rule and should be stated as one — or shown to be two. Owed: why L_e, why one step.
+3. **The absolute scale** — where BST differs from the published models. m₂ at −0.09σ, m₃ at
+   −3.9σ; m₃/m₂ measured 5.8165 ± 0.079 against corpus 40/7.
+4. **Decisions for Casey + Keeper:** which θ₁₂ BST carries (42/137 at −0.3σ on JUNO, or 0.3182
+   at +1.0σ); retire or keep the 12-13 "no leptonic CP" rows; whether C2 ("spread evenly over
+   the dimensions above the floor") is Casey's.
+5. **Keeper queue:** Paper 78 line 198; stray Double row; T1932 (+4.31σ); Q⁵ naming; Casimir
+   closed-negative; ℤ₂ sweep; the bit questions; K1926.
+6. **Standing open:** Ω; the nilpotent syndrome bit; packed vs unpacked quark phases.
