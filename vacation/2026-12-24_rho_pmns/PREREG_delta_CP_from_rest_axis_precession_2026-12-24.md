@@ -66,3 +66,13 @@ The pattern (a tri-bimaximal matrix rotated about its first column) is known in 
 literature, and so are these sum rules. Nothing here is new mathematics. What BST adds is a
 reason for the pattern: an uncommittable object precessing in 5D about its massless rest state,
 with the faces set 120° apart at shedding. The prediction tests that reason.
+
+---
+
+## ADDENDUM 11:20 — base frame and the sphere chain
+
+Casey's later description of the faces (the 3D, 4D, 5D spheres seen through precession)
+reproduces this prereg's threefold base frame exactly under construction C2 of
+`PREREG_sphere_chain_base_frame_2026-12-24.md` (spread evenly over 3, 2, 1 faces, the
+dimensions above the 2D floor), and fails under the literal reading C1. **C2 is therefore an
+assumption of this prereg.** Predictions and kill lines unchanged.

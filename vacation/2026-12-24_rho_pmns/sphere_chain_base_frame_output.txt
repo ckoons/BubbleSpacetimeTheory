@@ -1,0 +1,12 @@
+C2 orthonormal: True
+C2 |U|^2:
+[[0.6667 0.3333 0.    ]
+ [0.1667 0.3333 0.5   ]
+ [0.1667 0.3333 0.5   ]]
+TBM |U|^2:
+[[0.6667 0.3333 0.    ]
+ [0.1667 0.3333 0.5   ]
+ [0.1667 0.3333 0.5   ]]
+C2 equals TBM up to relabelling: True
+C1 (block, nu1 unmixed) can equal TBM for some angle: False
+C1 gives theta12 = theta13 = 0 for every angle
