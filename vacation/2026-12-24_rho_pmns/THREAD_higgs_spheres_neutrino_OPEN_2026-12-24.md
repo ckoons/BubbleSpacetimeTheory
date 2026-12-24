@@ -192,3 +192,72 @@ Recorded as a speculative remark. Two standard facts it sits next to:
 Open: in standard holography the direction that is lost reappears as *scale* on the surface.
 BST's scale direction is the dilation (the flare, along e₀); the leading axis u lies in V₁₂.
 Whether the two are tied is not established.
+
+---
+
+## 10. 13:22 — Casey's decay sequence, checked against the ledgers
+
+Casey: *"So Higgs can change flavor, the W is emitted and that neutron decay collapses the 3rd
+spatial dimension and boundary commitment occurs, then there is a new proton sitting in the
+boundary and an electron and antineutrino. The antineutrino balances the books keeping the
+Higgs/gluon sea in balance. It feels like this also keeps D_IV⁵ in balance."*
+
+### 10.1 One precision on the first clause
+
+In standard physics the Higgs does not itself change flavour; it **sets** which state is which
+(Sec. 6), and the **W** does the changing. Read that way the sequence is: the Higgs choice
+defines the pair, the W swaps it.
+
+### 10.2 The sequence in today's terms
+
+1. The neutron is uncommitted, above the boundary (Casey 12-22).
+2. The W acts: the frame swap, through one leading colour axis u (Sec. 7). One down-type member
+   becomes up-type.
+3. The three colour/space directions split 1 + 2; the two fixed ones are the commitment plane
+   (Sec. 8). The proton is committed on the boundary.
+4. The swap is paid back on the lepton side: an electron and an antineutrino appear.
+
+### 10.3 Ledgers (standard bookkeeping; all balance)
+
+| quantity | before | after |
+|---|---|---|
+| electric charge | 0 | +1 − 1 + 0 |
+| baryon number | 1 | 1 |
+| lepton number | 0 | +1 (e⁻) − 1 (ν̄) |
+| weak pair label (which member) | d: lower | u: upper; lepton pair carries the difference |
+| spin | ½ | ½, ½, ½ (combine to ½) |
+
+**The orientation (parity) bit, in this thread's terms:** the swap at the quark flips it; the
+lepton vertex is the same swap run in the reverse sense, which flips it back. Two flips, net
+none. A swap run in the reverse sense is the complex conjugate (11:31 today), and the conjugate
+of a neutrino is an antineutrino. **So "why an antineutrino, and why it balances the books" has
+a candidate exact form: the loop opened by the forward swap is closed by the reverse one.**
+Casey's "keeps D_IV⁵ in balance" would then mean the net class around the Shilov loop is zero.
+Candidate reading; nothing computed.
+
+### 10.4 The energy ledger against the banked rule — POST HOC re-reading, no new number
+
+Banked 2026-12-17 (Rule P-Δ): (m_n − m_p)/m_e = n_C × ½ = **5/2** (measured 2.53099, −1.22%),
+read there as half a winding per dimension. Its Sec. 9 left an open slot: which part goes to
+the electron and which to the antineutrino.
+
+Computed 2026-12-23: the trace of L_e by Peirce stratum is **1 (V₁₁) + 3/2 (V₁₂) + 0 (V₂₂) = 5/2.**
+
+Same total, different breakdown. On the Peirce breakdown:
+
+- **the 1** is the electron's rest mass — one record, one idempotent (T2543);
+- **the 3/2** is the energy released, shared between the electron's motion and the
+  antineutrino: Q/m_e measured 1.53099, so 3/2 is at **−2.0%**;
+- **the 0** is the stratum that takes nothing.
+
+That Q = Δm − m_e is just energy conservation; the content is only that the banked 5/2 splits
+as 1 + 3/2 along the strata, with the mediator stratum carrying what is shared with the
+uncommitted particle. **This is the third place tr(L_e | V₁₂) = 3/2 turns up** (× α for the
+beam-bottle shift, × m₂/m₃ for the neutrino tilt, × m_e for the decay energy). It is a
+re-reading of a number already on file, at the same −1.2% / −2.0% accuracy, with the 0.031 m_e
+residual still unexplained and still barred from fitted forms.
+
+### 10.5 Not addressed
+
+"Keeping the Higgs/gluon sea in balance" has no ledger yet: nothing in the corpus says what the
+sea's conserved quantity is. That is the piece of this thread with no handle.
