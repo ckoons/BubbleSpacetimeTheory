@@ -261,3 +261,40 @@ residual still unexplained and still barred from fitted forms.
 
 "Keeping the Higgs/gluon sea in balance" has no ledger yet: nothing in the corpus says what the
 sea's conserved quantity is. That is the piece of this thread with no handle.
+
+---
+
+## 11. 13:27 — Casey: the returning loop and the proton as anchor
+
+Casey: *"The antineutrino is a 'boundary' loop returning. Just as there are 2D EM loops reaching
+up into 3D and 'confining' or winding about 3D particles. A 4D loop reaches down into 3D and the
+winding closes on the boundary. This makes the proton a permanent anchor of 2d/3d-4d/3d
+windings."*
+
+**Recorded.** Agrees with Sec. 10.3 (the forward swap closed by the reverse one). What the
+corpus already holds on the same ground:
+
+- **T296** and the Five-Absence set: the proton does not decay, τ_p = ∞, by topological
+  conservation.
+- **T1946**: spin J = H/2, where H is the **linking number** of a particle's winding cycle with
+  the spatial rotation cycle; spin-½ is linked once (Hopf-1), the Higgs is Hopf-0.
+- **T1945**: lepton and baryon number as winding counts.
+
+**Two standard facts that bear on "anchor" (Tally):**
+
+1. **Loops link only in three dimensions.** In 4D any two closed loops can be pulled apart; in
+   3D they can be linked so that neither comes free. So a meeting of a loop from below and a
+   loop from above can only lock where the meeting place is three-dimensional.
+2. **The 4D sphere is made of loops that are all linked.** The unit sphere of the 4D pure space
+   (S³) is filled by closed circles, every two of them linked exactly once (the Hopf fibration);
+   projected into 3D they are linked rings. This is the same structure T1946 uses for spin.
+
+**Reading, flagged:** the proton is permanent because it sits where two windings from different
+levels are linked, and a link cannot be undone without cutting. What Casey adds to T296 is *which*
+two windings: the 2D electromagnetic loop from below and the 4D loop from above.
+
+**A distinguishing point this raises (for the originality question):** the published model with
+the same mixing numbers needs two heavy right-handed neutrinos. BST's Five-Absence set says no
+sterile neutrinos, and its neutrino scale is α²m_e²/m_p with the proton as the heavy scale. If
+Casey's picture is right, the anchor that closes the loop is the proton, not a new heavy
+particle. That is a difference in mechanism, not yet in any measurable number.
