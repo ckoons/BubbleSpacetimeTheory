@@ -677,3 +677,41 @@ closed object outside" is not.
 
 **Not understood yet (asked):** what "reach down to the full electron" should compute.
 Nothing run.
+
+---
+
+## 26. 14:26 — a calculation that involves the electron
+
+Casey: *"It means run a calculation that involves the electron. I'm sure the 3D to 2D windings
+are 'complete'; the 4D to 3D windings wrap the proton and touch the point electron in 3D.
+Essentially the neutron decay is a commitment all the way down from 4D through 3D, and the 3D
+to 2D commitment happens at the same time."*
+
+**Choice of calculation, disclosed:** corpus electron rows are const_036 (g−2 = α/2π, Schwinger;
+T295; two-loop T1448 IDENTIFIED "matched, not derived"), const_041 (n−p difference, tier S),
+const_129 (Rydberg). I chose g−2 because today's rule has exactly one electron-side quantity,
+the closure angle per winding, and g−2 is an angle per turn. The n−p residual (+1.24%) was
+already known to me and is not second order in α, so I did not use it.
+
+**Standard fact:** in a g−2 measurement the spin gains an extra angle 2π·a_e per orbit.
+
+```
+closure angle per winding (today's rule)      = alpha      = 0.007297353 rad
+spin's extra angle per orbit, measured, 2pi*a_e =            0.007286310 rad
+ratio = 0.998487  (1 - 0.2074 alpha) ; QED 2-loop says 1 + 2*C2*alpha/pi = 1 - 0.2091 alpha
+cos(alpha) - 1 = -2.66e-05  (second order: cannot supply a first-order-in-alpha shortfall)
+```
+
+**Reading (post hoc; the leading term is Schwinger's 1948 result, nothing new numerically):**
+the closure angle the bridge needed, α per winding, **is** the angle by which the electron's
+spin runs ahead per turn. So "why is the closure angle α" has a measured answer: it is the one
+angle the electron visibly fails to close by, each time round. Same α, same object, two
+independent appearances (the G bridge at second order; the moment at first order).
+
+**Where it stops:** the measured angle is short of α by 0.2074 α (relative), which is QED's
+two-loop term (0.2091 α; the rest is three-loop). That shortfall is **first order** in α. The
+cosine rule only gives second order, so today's rule does **not** produce it. The corpus's
+T1448 matches that coefficient but does not derive it. Recorded as the limit of the reading.
+
+**Casey's picture against this:** "the 4D to 3D windings ... touch the point electron" would be
+the natural place for a first-order term (a touch, not a closure). Not computed; no rule.
