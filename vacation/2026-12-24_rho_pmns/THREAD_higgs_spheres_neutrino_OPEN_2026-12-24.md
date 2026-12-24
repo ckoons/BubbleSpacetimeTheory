@@ -435,3 +435,41 @@ So a natural answer: **the S⁴ part of the boundary is tiled by the 1920 reflec
 the volume of the whole domain is π⁵ divided by the number of tiles. The circle part carries the
 137 positions (12-15). Whether a boundary cell is "one reflection cell times one step of the
 circle" is a candidate, not established.
+
+---
+
+## 16. 13:44 — "5D holds an analog of the substrate; perhaps the position half of position/momentum"
+
+Casey: *"I'm thinking 5D holds an analog of the substrate. Perhaps the position half of
+position/momentum."*
+
+**Corpus first.** Position and momentum exist as operators on the Bergman space: T2419
+(position M_z) and T2422 (momentum P_z), "Heisenberg-like pair", commutator a Toeplitz-type
+operator (registry lines ~8477-8497). The corpus has **no** mention of the Heisenberg group
+(0 files), and does not say which piece of the geometry is "the position half".
+
+**Two standard facts that bear on it (root data only, nothing fitted).**
+
+(a) *The 5D boundary is the position side.* In the tube picture z = x + iy, the boundary is the
+x-space ℝ⁵ (the addition group N₅ of P₁, Sec. "legs = P₁", 12-23). A boundary function extends
+into the interior exactly when its Fourier transform lives on the cone (Paley-Wiener for tube
+domains). The cone here is the forward light cone of signature (1,4). So: **position = the 5D
+boundary; momentum = the cone; and "extends inside" = "energy positive, momentum inside the
+light cone".** That is Casey's statement in standard form, with the momentum half placed.
+
+(b) *The commutation rule itself sits in the other parabolic.* Grade the B₂ roots by (1,1):
+the short roots e₁ and e₂ (multiplicity 3 each) get grade 1, the long root e₁+e₂
+(multiplicity 1) gets grade 2. So the 7-dimensional N of P₂ is 3 + 3 + 1 with
+[grade 1, grade 1] landing in the single grade-2 direction: **a Heisenberg group — three q's,
+three p's, one centre.** The 3 is the SO(3) of the Levi (the V₁₂ = space/colour 3); the q-triple
+and p-triple are rotated into each other by the GL(2) of the Levi, i.e. by the 2D group. By
+contrast N₅ of P₁ is abelian (no root has an e₁-coefficient of 2), so positions add and
+commute there.
+
+**Reading (Tally's, not banked):** the 5D side holds positions that simply add; the pairing of
+position with momentum, and the one central direction that plays the role of the unit of
+action, belong to the 2D-indexed parabolic. Dimension count 3 + 3 + 1 = 7 = g is noted and
+**not** claimed as an explanation (N of P₂ has dimension 2(n−2)+1 for any n).
+
+**For Keeper/Lyra:** whether T2419/T2422's commutator is the restriction of this Heisenberg
+centre is checkable and unchecked.
