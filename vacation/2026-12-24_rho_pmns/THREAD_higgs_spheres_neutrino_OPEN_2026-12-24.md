@@ -580,3 +580,26 @@ second order, the right size, but **not** a whole number of α² and of the oppo
 bridge's correction. So "one α² per closure" does not transfer as stated. Either 2D and 3D
 closures weigh differently, or the proton residual is a different effect, or the bridge match is
 a coincidence. Recorded as a tension, nothing fitted.
+
+---
+
+## 21. 14:08 — "2D Euclidean, 3D hyperbolic Lorentzian"
+
+Casey, on whether 2D and 3D closures weigh differently: *"2D Euclidean 3D hyperbolic lorenzian"*
+
+**What this gives for free (standard):** closing a loop through a small angle x costs cos x
+≈ 1 − x²/2 in a Euclidean plane and cosh x ≈ 1 + x²/2 in a Lorentzian one. Same size, opposite
+sign, both second order. So a 3D-only object (the proton) gets a **positive** second-order
+term and a Euclidean closure a **negative** one. The proton residual is positive (+0.354 α²).
+The sign pattern is right without any choice.
+
+**What it does not give (and why nothing is frozen):**
+- With equal weights, the bridge's three 2D closures and three 3D closures would **cancel** at
+  second order. The bridge needs −6 α² in total. So the weights cannot be equal and opposite.
+- Unknowns: the 2D weight, the 3D weight, and how many 3D closures the proton has. Data: two
+  numbers (−6.10 ± 0.21 and +0.354). Any pair of weights fits. **No test exists yet.**
+- cos/cosh with angle α gives coefficient 1/2, not 1.
+
+**Needed from the geometry, before any number:** the closure angle on each side (is it α, or α
+times a named integer?), and the proton's closure count. Then both numbers are predicted with
+nothing free, and one of them is a real test. The G prereg stays post hoc until then.
