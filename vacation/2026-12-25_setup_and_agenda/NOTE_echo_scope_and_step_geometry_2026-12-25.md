@@ -42,3 +42,51 @@ Split the constants file once, at random, with the seed committed before looking
 explore freely (what the residuals look like in units of α and α²; whether rational rows
 behave differently), half B untouched. Any pattern found in A is frozen and tested once on B.
 This keeps one clean test available instead of spending all the data on a first look.
+
+---
+
+## Addendum 12:20 — "a mathematical representation" of 3D objects as projections of 2D objects
+
+Casey 12:11 (verbatim): *"I understand experimental data, I was thinking if 3D objects are
+projections of 2D objects besides the proton, we might/should find a mathematical
+representation."*
+
+So the "polynomial for each object" is not a fit to residuals. It is the function that
+represents the object. **That representation exists and is classical** (standard harmonic
+analysis; nothing here is new or fitted):
+
+**The chain.** The levels are the nested spheres S¹ ⊂ S² ⊂ S³ ⊂ S⁴ (rotation groups
+SO(2) ⊂ SO(3) ⊂ SO(4) ⊂ SO(5); thread Sec. 28). A mode on the circle is a whole-number
+winding k. Lifting it one level (induction; "projection up" in Casey's sense) gives exactly
+the modes on the 2-sphere with that winding: one for each ℓ ≥ |k|, and each is a **polynomial**
+in the height on the sphere (Legendre). Lifting again gives polynomials on the 3-sphere, then
+on the 4-sphere (Gegenbauer). An object at the top is labelled by a ladder of whole numbers
+k ≤ ℓ ≤ n ≤ p, one per level, and its function is the product of one polynomial per level.
+The rule k ≤ ℓ ≤ n ≤ p is Frobenius reciprocity: it says which lower objects can appear inside
+which higher ones.
+
+| level | sphere | polynomial family | index (n−2)/2 | spread-out object's projection on an axis |
+|---|---|---|---|---|
+| 2D | circle S¹ | Chebyshev (cos kθ) | 0 | 2/π = 0.6366 |
+| 3D | S² | Legendre | 1/2 | 1/2 |
+| 4D | S³ | Gegenbauer, index 1 (hydrogen's shells, corpus R5) | 1 | 4/(3π) = 0.4244 |
+| 5D | S⁴ | Gegenbauer, index 3/2 | 3/2 | 3/8 |
+
+**Two observations (standard facts, flagged because they touch earlier work):**
+- The index of the boundary's 4-sphere is **3/2 = (5 − 2)/2**, the same (n − 2)/2 that gave
+  tr(L_e | V₁₂) = 3/2 (12-23). Same n = 5, same count (half the directions transverse to the
+  chosen axis). So "the trace that keeps appearing" is the index of the boundary sphere's own
+  polynomials. An identity of the structure, not a coincidence of numbers.
+- The corpus's g_A derivation (March) is one entry of the last column: it used the circle's
+  2/π (times two). The column shows what the same projection is at each level: 2/π, 1/2,
+  4/(3π), 3/8. Which level the decay samples is exactly the kind of choice Casey's rule says
+  must be shown, not assumed.
+
+**What this gives that fitting cannot:** the coefficients (overlaps between a lower object and
+a higher one) are fixed numbers, computable in closed form, with no data in them. A
+"polynomial for each object" then means: assign the object its ladder (k, ℓ, n, p) from the
+corpus's labels, write its function, and read off projections and selection rules.
+
+**Not done:** assigning ladders to the electron, proton, neutron, neutrino. Needs the corpus's
+labels checked first (K1953: electron k = 1; proton the first bulk state) and Casey's ruling on
+which level each lives at (12-24: proton and electron at the 2D/3D boundary; neutrino at 4D).
