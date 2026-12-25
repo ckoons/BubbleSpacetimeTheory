@@ -90,3 +90,15 @@ corpus's labels, write its function, and read off projections and selection rule
 **Not done:** assigning ladders to the electron, proton, neutron, neutrino. Needs the corpus's
 labels checked first (K1953: electron k = 1; proton the first bulk state) and Casey's ruling on
 which level each lives at (12-24: proton and electron at the 2D/3D boundary; neutrino at 4D).
+
+**Prior ground in the corpus (found after writing the above; 102 notes mention these
+polynomials).** The corpus already uses this machinery in places: K1320 (a flavour ladder
+derived two ways, one via Gegenbauer); K1929 (Fock's hydrogen carried through the compact
+boundary; the minimal representation is hydrogen in four space dimensions); and, most to the
+point, an open item on **"holographic operators" from the 5-dimensional domain to the
+4-dimensional one, with Gegenbauer coefficients** (Kobayashi–Pevzner; Labriet), marked as
+owing a parameter from Grace and a build from Elie. That item is the rigorous form of Casey's
+"projection between dimensions" at the level of the whole domain, not just its boundary
+spheres. So the representation Casey asks for is partly in hand and partly a queued task; what
+is new today is only putting the ladder, the table of projection factors, and the 3/2 identity
+side by side.
