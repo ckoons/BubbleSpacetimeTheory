@@ -1526,3 +1526,12 @@ Post hoc and uncounted: (5/3)·cos 40° = 1.27674 (+0.6σ best measurement); req
   nine-fold structure is on record. Coincidence unless Casey's picture supplies ninths.
   g_A values verified against the PDG listing.
 See vacation/2026-12-25_setup_and_agenda/RESULT_form_Q_the_40_degrees_and_constraints_audit_2026-12-25.md.
+
+---
+
+## 58. 2026-12-25 — refinement of Secs. 6-7 from the explicit lepton four
+A turn inside the (v,u) plane only changes phases on the spinor; it is charge-neutral and is
+not the W. The W is a turn of a neutral direction (leading u, or frame v) **into the 2D
+circle**: it changes the 2D winding, hence the charge, by one and takes ν_L ↔ e_L.
+Sec. 37's "right-handed neutrino in the four" is barred by the corpus (T1949 and others).
+See vacation/2026-12-25_setup_and_agenda/NOTE_the_lepton_four_2026-12-25.md.
