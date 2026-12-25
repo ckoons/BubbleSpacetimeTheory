@@ -43,3 +43,12 @@ it counts, and the rule would then have to explain why the same doubling is abse
 ## Recorded, Casey 21:17
 - The Z as the 3D "base mass"; its energy "off" because of the higher-dimension scale.
 - No gravitons: gravity is the boundary condition for electromagnetism.
+
+## Recorded, Casey 21:23
+"I sort of think the gluon (maybe Higgs) is a film in a 'mass' dimension and relate to
+inertia coupling."
+Tally's notes: (a) standard physics agrees on the size: nearly all of a nucleon's mass is
+gluon-field energy, a few percent comes from the Higgs via quark masses; (b) the corpus has
+colour as "imported", not among the ten rotations (T2567), so where the gluon sits in the
+geometry is an open slot this idea would fill; (c) if the film lives along the centre axis
+(tonight's "mass" turns), that is a candidate source for the gluon-only doubling. Not shown.
