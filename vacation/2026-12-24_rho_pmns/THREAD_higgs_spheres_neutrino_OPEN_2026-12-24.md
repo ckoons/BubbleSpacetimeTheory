@@ -1512,3 +1512,17 @@ PREREG/RESULT_gA_literal_readings_family. Eight literal readings, 0 hits (neares
 Post hoc and uncounted: (5/3)·cos 40° = 1.27674 (+0.6σ best measurement); required angle
 40.02° ± 0.03°; Casey's 12-17 cap "about 40°" by eye. **Question for Casey: is the cap exactly
 40°, and what in the geometry fixes it?**
+
+---
+
+## 57. 2026-12-25 — corrections from the constraints audit
+- **Sec. 28, corrected:** "one integer per level" was my overstatement. The true statement is
+  that each step of SO(5) ⊃ SO(4) ⊃ SO(3) ⊃ SO(2) is multiplicity-free; a state carries
+  2 + 2 + 1 + 1 = 6 labels down the chain. Open check (i) there is answered: the corpus's two
+  labels are the top pair.
+- **Sec. 16, qualified:** the extension statement holds for square-integrable boundary values.
+- **Sec. 15.7, qualified:** π⁵/1920 is in Hua's normalisation.
+- **Sec. 56, the 40°:** searched the structure's own angles; none is 40°; only 2π/9 fits and no
+  nine-fold structure is on record. Coincidence unless Casey's picture supplies ninths.
+  g_A values verified against the PDG listing.
+See vacation/2026-12-25_setup_and_agenda/RESULT_form_Q_the_40_degrees_and_constraints_audit_2026-12-25.md.
