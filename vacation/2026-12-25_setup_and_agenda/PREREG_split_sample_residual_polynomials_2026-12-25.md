@@ -25,3 +25,16 @@ coefficient more often than a smooth distribution would give; (iii) whether pure
 differ from rows containing π. Anything seen is a *candidate*, to be frozen and tested once on
 half B. Known already and therefore not evidence: m_p/m_e, the Planck bridge, the Higgs field
 strength, g_A, the neutron-proton difference, the electron's g−2.
+
+---
+## AMENDMENT 12:22 — made before any residual has been seen
+The first run used 1 row of 102: the filter demanded `observed_uncertainty`, and that field is
+**empty in 100 of the 102 half-A rows** (`uncertainty_status`: "ABSENT — no sigma may be
+computed from this row"). **My statement to Casey at 11:42 that "195 of 196 rows carry a
+measured uncertainty" was wrong:** the field exists in 195 rows; it is filled in almost none.
+No residual was printed by the first run (the one surviving row is consistent with zero).
+Change: the "|r| > 3σ" filter cannot be applied and is dropped. All half-A rows of tier D or I
+with numeric, non-zero `bst_value` and `observed_value` and not retired/superseded are
+tabulated. Consequence, stated now: some listed residuals will be within their (unrecorded)
+measurement error, so the table over-counts "real" misses; rows whose observed value is given
+to few digits are flagged by the number of significant figures instead. Split unchanged.

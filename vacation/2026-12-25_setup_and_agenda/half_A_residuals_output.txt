@@ -1,0 +1,11 @@
+half A rows: 1 used, 101 skipped (tier/status/non-numeric); half B: 94 rows held out
+real residuals (|r| > 3 sigma): 0 ; consistent with zero or exact: 1
+
+name                                          t           r     sig_r    c1=r/a   c2=r/a^2  has pi
+
+|r| by decade: {}
+within 15% of alpha             (7.297e-03): 0 of 0
+within 15% of alpha/(2sqrt2)    (2.580e-03): 0 of 0
+within 15% of alpha^2           (5.325e-05): 0 of 0
+within 15% of alpha^2/(2sqrt2)  (1.883e-05): 0 of 0
+c1 within 0.1 of a non-zero whole number (|c1|>0.3): 0 of 0 with |c1|>0.3
