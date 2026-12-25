@@ -171,3 +171,41 @@ theorem hypotheses.
   as readings. No frozen prediction depends on it.
 - Casey 11:03: *"Fine. I'll not be as concerned. The cost is Shannon theory."*
 - Two marks made (12-20 summary: "floor"; draft paper v0.1: framing).
+
+---
+
+## Addendum 11:15 — Casey's rule for using theorems as tools, and one application
+
+Casey 11:08 (verbatim): *"ATG combined all three sub areas of math and added information
+theory. While that's 'my typical' approach it complicates proofs. I knew that and still want
+to treat every result as a tool. Specialists tend to stick to their specialties because it's
+familiar ground. What I need to do is 'when using a theorem, verify any overstatements are
+properly constrained'; if a constraint must be applied, or two or more are applied, make sure
+it's shown simultaneously."*
+
+**The rule as a checklist (proposed wording; for Keeper/Cal to adopt or amend as a standing
+rule in the referee log — I have not edited the log):**
+1. Name the theorem and write out its hypotheses in full, not from memory.
+2. For each hypothesis, point to where our object is shown to satisfy it.
+3. If the statement we want is wider than the theorem's, write the constraint that narrows it.
+4. If two or more constraints are needed, exhibit **one** object (or one quantity) on which
+   all of them hold together. Separate demonstrations on separate objects do not count.
+Companion to the 12-23 rule "name the source of every integer".
+
+**One application, done today (reading only; no corpus file edited).**
+- Tool: the Selberg trace formula on Γ(137)\D_IV⁵ (used in Papers 75, 78, 81; 89 notes name
+  the quotient).
+- Hypothesis that matters: the simple form of the formula (discrete spectrum against closed
+  geodesics) is for a **compact** quotient. For a non-compact one of finite volume there are
+  extra terms: a continuous spectrum and contributions from the cusps.
+- Our object: for every rational quadratic form of signature (5,2) the quotient is
+  **non-compact**. Reason (standard, Meyer's theorem): an indefinite rational form in five or
+  more variables always has a rational null vector, and a rational null vector gives a cusp.
+  This holds whichever Q is chosen, so it does not wait on fixing Q.
+- What the papers show: Paper 75 mentions cusps (9 times), Eisenstein series and the
+  continuous spectrum. **Paper 78 and Paper 81 do not mention any of them**; Paper 81's
+  Theorem 7.1 invokes "the Selberg trace formula for Γ(N_max)\D_IV⁵" directly.
+- Under the rule: Papers 78 and 81 use the tool with an unshown constraint. Either the
+  statements are restricted to the discrete (cuspidal) part and say so, or the cusp and
+  continuous terms are carried. Flag for Keeper/Lyra. Not a claim that their conclusions are
+  wrong; a claim that the constraint is not shown where the theorem is used.
