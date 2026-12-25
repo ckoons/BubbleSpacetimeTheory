@@ -104,3 +104,16 @@ the 7 is interesting it's not dim+1 it's dim+rank vs rank sort of saying a 5D 'm
 - Caution: "2 = charge windings" must not be read as charge on the phase circle (K1687).
   The 2 here is rank. A mechanism still needs a norm in which weak counts 5+2 and
   hypercharge counts 2. Not derived.
+
+## Part 4 — "2 is the boundary value" (Casey 20:54), recorded
+Casey (verbatim): "2 is the 'boundary' value. Its rank in shadow. Every polarity to me feels
+like another circuit/charge".
+
+- Standard support: a massless particle (on the light cone) has its polarities in the 2D plane
+  across its motion, so exactly 2; a massive one has 3. "2 is the boundary value" is that.
+- Count of polarities in the electroweak sector (standard): photon 2, W+ 3, W- 3, Z 3,
+  Higgs 1; total 12. Massive-vector polarities 9; photon 2.
+- POST HOC, a count not a mechanism: 2/9 = photon polarities / massive-vector polarities;
+  12 equals Casey's 6+4+2 (12-24). The 7 has no reading as a count here other than 9 − 2.
+  Two readings of 2/9 are now on the table (mass-squared shares; polarity counts); neither
+  is derived and they are not shown to be the same statement.
