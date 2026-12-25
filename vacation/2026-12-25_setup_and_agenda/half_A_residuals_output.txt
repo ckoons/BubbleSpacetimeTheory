@@ -1,11 +1,47 @@
-half A rows: 1 used, 101 skipped (tier/status/non-numeric); half B: 94 rows held out
-real residuals (|r| > 3 sigma): 0 ; consistent with zero or exact: 1
+half A: 42 rows tabulated, 60 skipped; half B: 94 rows held out (not computed)
+exact agreement as stored (r = 0): 8 ; non-zero residual: 34
 
-name                                          t           r     sig_r    c1=r/a   c2=r/a^2  has pi
+name                                           t           r   c1=r/a  c2=r/a^2  sf pi
+Proton magnetic moment                         D  +1.276e-06   +0.000     +0.02   8 pi
+W boson width                                  D  -4.796e-06   -0.001     -0.09   4 pi
+Monatomic adiabatic exponent                   D  +1.800e-05   +0.002     +0.34   5 -
+Proton-to-electron mass ratio                  D  +1.883e-05   +0.003     +0.35  12 pi
+Cabibbo angle                                  D  -3.555e-05   -0.005     -0.67   5 -
+Fill fraction (Godel self-knowledge limit)     D  +5.236e-05   +0.007     +0.98   3 pi
+NH3 bond angle                                 D  -6.493e-05   -0.009     -1.22   4 -
+Pion-nucleon coupling g_πNN                    I  -1.255e-04   -0.017     -2.36   4 pi
+Higgs VEV (gravity-ruler-anchored form)        I  +1.340e-04   +0.018     +2.52   5 pi
+CKM CP phase                                   I  -2.608e-04   -0.036     -4.90   3 -
+Classical electron radius                      D  -2.838e-04   -0.039     -5.33   5 -
+Higgs boson mass (Route B)                     D  -6.383e-04   -0.087    -11.99   5 pi
+Charm quark mass (y_charm = α)                 D  +7.880e-04   +0.108    +14.80   3 -
+CKM element |V_ud|                             D  -9.737e-04   -0.133    -18.28   5 -
+cos²θ_W Weinberg angle (refined)               I  -1.157e-03   -0.159    -21.73   4 -
+Proton-pion mass ratio m_p/m_π                 I  +1.251e-03   +0.171    +23.49   5 pi
+Scalar spectral tilt n_s (Planck inflation)    D  +1.449e-03   +0.199    +27.22   4 -
+Electron g-2 anomalous moment                  D  -1.513e-03   -0.207    -28.41   9 pi
+Kaon mass                                      D  -1.664e-03   -0.228    -31.25   6 pi
+Kaon-pion decay constant ratio f_K/f_π         I  -1.667e-03   -0.228    -31.30   4 pi
+P/S wave velocity ratio                        D  +1.674e-03   +0.229    +31.44   4 -
+Tau-to-electron mass ratio                     I  -1.814e-03   -0.249    -34.07   6 pi
+BR(Z → invisible)                              I  -2.000e-03   -0.274    -37.56   4 -
+Jarlskog invariant                             I  +2.604e-03   +0.357    +48.90   3 -
+Up quark mass                                  D  -3.690e-03   -0.506    -69.29   3 -
+Wolfenstein rho-bar                            I  +5.629e-03   +0.771   +105.71   3 -
+Strange quark mass                             D  -5.812e-03   -0.796   -109.14   3 -
+Charm quark mass                               D  -6.026e-03   -0.826   -113.17   3 -
+Top quark mass (boundary saturation, y_t=1)    I  -7.471e-03   -1.024   -140.30   4 -
+Rho meson mass                                 D  -8.467e-03   -1.160   -159.00   5 pi
+Reactor neutrino mixing angle                  I  -9.901e-03   -1.357   -185.93   2 -
+Scalar amplitude                               I  -1.222e-02   -1.675   -229.55   4 -
+QCD string tension                             I  +1.305e-02   +1.789   +245.15   2 -
+Omega meson mass m_ω                           I  -1.420e-02   -1.946   -266.63   5 -
 
-|r| by decade: {}
-within 15% of alpha             (7.297e-03): 0 of 0
-within 15% of alpha/(2sqrt2)    (2.580e-03): 0 of 0
-within 15% of alpha^2           (5.325e-05): 0 of 0
-within 15% of alpha^2/(2sqrt2)  (1.883e-05): 0 of 0
-c1 within 0.1 of a non-zero whole number (|c1|>0.3): 0 of 0 with |c1|>0.3
+|r| by decade: {'1e-6': 2, '1e-5': 5, '1e-4': 7, '1e-3': 17, '1e-2': 3}
+sign: 12 positive (measured above BST), 22 negative
+within 15% of alpha             (7.297e-03): 1 of 34
+within 15% of alpha/(2sqrt2)    (2.580e-03): 1 of 34
+within 15% of alpha^2           (5.325e-05): 1 of 34
+within 15% of alpha^2/(2sqrt2)  (1.883e-05): 2 of 34
+c1 within 0.1 of a non-zero whole number: 2 of 11 rows with |c1| > 0.3 (chance ~20%)
+pi rows: median |r| = 6.38e-04 (n=13) ; non-pi rows: median |r| = 2.00e-03 (n=21)
