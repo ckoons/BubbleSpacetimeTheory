@@ -89,3 +89,18 @@ and hypercharge weighs 2 (or the reverse) in some norm the geometry owns. Not fo
   5·m_p/(8α); T1922 has 514·π⁵·m_e; backlog IP-5 says 80369. Three values on file.
 - For Grace/Cal: the two seams Lyra raised 09-14 (row 19 "3/13 RETIRED" vs T1919) still
   look open from here.
+
+## Part 3 — Casey's reading of 7/9 and 2/9 (20:50), recorded
+Casey (verbatim): "Well the 7/9 and 2/9 look like a mass vs charge split, charge is 2 windings
+the 7 is interesting it's not dim+1 it's dim+rank vs rank sort of saying a 5D 'mass'".
+
+- In the pole-mass scheme this is literally what the two numbers are: 7/9 = m_W²/m_Z² (a mass
+  statement), 2/9 = 1 − m_W²/m_Z² = e²/g² (a charge statement). Of nine units of the Z's
+  mass-squared, seven are the W's (weak coupling) and two are hypercharge's. So
+  g² : g'² = 7 : 2 = (n_C + rank) : rank. The identity rank + g = N_c² is Cal's (05-28).
+- Post hoc link, corpus numbers only: T1933 has m_H/m_W = 14/9 = 2 × 7/9. So on the corpus's
+  own identifications, m_H = 2·m_W·(m_W²/m_Z²): the Higgs mass is the W mass times twice the
+  mass share. Two rows sharing one fraction, not an independent test.
+- Caution: "2 = charge windings" must not be read as charge on the phase circle (K1687).
+  The 2 here is rank. A mechanism still needs a norm in which weak counts 5+2 and
+  hypercharge counts 2. Not derived.
