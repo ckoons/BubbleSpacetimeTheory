@@ -52,3 +52,12 @@ gluon-field energy, a few percent comes from the Higgs via quark masses; (b) the
 colour as "imported", not among the ten rotations (T2567), so where the gluon sits in the
 geometry is an open slot this idea would fill; (c) if the film lives along the centre axis
 (tonight's "mass" turns), that is a candidate source for the gluon-only doubling. Not shown.
+
+## Recorded, Casey 21:26
+"The gluon/higgs seem to be 'accounting' for motion of 3D particles."
+Tally's notes (standard physics, not derived here): rest mass is trapped light-speed motion in
+both cases. Gluon case: massless gluons and nearly massless quarks moving at about c inside
+the proton; their confined energy is the mass. Higgs case: a massive electron is a left and a
+right piece, each moving at c, swapped by the Higgs direction (tonight's e_L <-> e_R turn);
+the swap rate is the mass. With no graviton and gravity as geometry, weight is the same
+ledger read by an observer held off free fall, so inertia = weight needs no second number.
