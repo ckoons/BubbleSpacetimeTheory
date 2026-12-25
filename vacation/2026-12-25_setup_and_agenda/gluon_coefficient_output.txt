@@ -1,0 +1,13 @@
+measured m_W^2/m_Z^2 = 0.77679  (PDG 2025 masses, as looked up 21:20)
+
+flavours  coefficient b0   b0/b0(3)   vs measured
+   3           9        1.0000    +28.74%   
+   4        25/3        0.9259    +19.20%   
+   5        23/3        0.8519     +9.66%   <- in force at the Z mass
+   6           7        0.7778     +0.13%   <- in force only above the top mass
+
+Is b0(3) = N_c^2 and b0(6) = N_c^2 - 2 special to three colours?
+   N_c=2: b0(3 flavours) = 16/3  (N_c^2 = 4);  b0(6) = 10/3
+   N_c=3: b0(3 flavours) = 9  (N_c^2 = 9);  b0(6) = 7
+   N_c=4: b0(3 flavours) = 38/3  (N_c^2 = 16);  b0(6) = 32/3
+   N_c=5: b0(3 flavours) = 49/3  (N_c^2 = 25);  b0(6) = 43/3
