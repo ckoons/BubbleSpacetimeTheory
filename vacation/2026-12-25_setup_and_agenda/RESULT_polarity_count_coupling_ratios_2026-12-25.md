@@ -61,3 +61,15 @@ the proton; their confined energy is the mass. Higgs case: a massive electron is
 right piece, each moving at c, swapped by the Higgs direction (tonight's e_L <-> e_R turn);
 the swap rate is the mass. With no graviton and gravity as geometry, weight is the same
 ledger read by an observer held off free fall, so inertia = weight needs no second number.
+
+## Recorded, Casey 21:28
+"Are they first order and second order terms for 'conformal' spacetime?"
+Tally's answer (standard physics): yes in a precise sense. A theory with no masses is
+scale-free (conformal); mass is the trace of the stress tensor, which measures the breaking.
+For a proton the trace has exactly two terms: (1) quark masses × quark density, the Higgs
+term, present already classically; (2) the gluon term, (beta function / 2g) × G², absent
+classically and produced only by quantum effects (the trace anomaly), starting at one loop.
+"Order" = order in loops, not in alpha. Sizes are reversed: term (2) carries nearly all the
+proton's mass. Corpus link, not derived here: the one-loop coefficient with six flavours is
+11 − 4 = 7, noted in the registry as g = 7 (T2046 text citing T1788). SO(4,2), the conformal
+group of spacetime, sits inside SO(5,2) (T1947).
