@@ -106,3 +106,59 @@ single integer meeting both bounds. Claim: ATG never proves this.
   the commitment itself, where a half-turn of phase and a flip of direction are one point of
   the boundary. To be stated per location (the two kinds of boundary piece, and the 2D and 5D
   record sites), and proved by exhibiting the quantity, not by contradiction.
+
+---
+
+## Addendum 11:10 — what OpenAI's repository itself says is and is not machine-checked
+
+Casey 10:53: *"So I looked for an airtight proof of OpenAI ATG and didn't find one. I thought it
+best to ask and so far nobody claims to know."*
+
+Read today: github.com/openai/math, shallow clone, last commit 2026-12-19 (25d68c0): README.md,
+CONTENTS.md, lean/docs/379.md, 382.md, 384.md, lean/ComparatorChallenges/{README.md,
+Schanuel.lean, Schanuel.json, ExtendedRiemannHypothesis.lean, .json}. **Not done:** building
+the Lean project or running the checker (far beyond this workspace); reading the PDFs'
+theorem hypotheses.
+
+### How their verification is set up
+- For each checked result there is a "challenge" file that states the theorem using only the
+  public Mathlib library, with the proof left blank, and a configuration naming the solution
+  module and the **permitted axioms: propext, Quot.sound, Classical.choice** (Lean's three
+  standard ones; nothing added). A separate tool (leanprover/comparator) checks that the
+  solution proves exactly that statement with only those axioms.
+- Examples read: `riemannHypothesis : RiemannHypothesis` (Mathlib's own definition);
+  `extended_riemann_hypothesis` for every number field; `schanuel` (transcendence degree of
+  z and exp z at least n for ℚ-independent z). None takes a tensor-geometry structure as a
+  hypothesis.
+
+### What follows for the "unverified setup" worry
+- **For the end theorems the worry does not apply, if the check passes.** They are
+  unconditional statements in Mathlib's vocabulary. An unconditional theorem cannot be
+  vacuous because some internal structure is empty: whatever tensor machinery the proof uses
+  had to be constructed and its properties proved inside Lean, with no extra axioms, or the
+  final statement could not be reached. The only "setup" left is Mathlib's definitions of ℂ, ζ
+  and so on, and the human judgment that those are the right objects.
+- Classical.choice is permitted, so proofs by contradiction are allowed. Inside a development
+  with no added axioms and no hypotheses, a contradiction argument cannot draw its
+  contradiction from an empty setup; there is none.
+- **For arithmetic tensor geometry as a general theory, Casey's finding matches their own
+  scope note.** lean/docs/382.md says the checked statements do not cover the papers' general
+  tensor bounds or the adelic comparison of Hodge filtrations (paraphrase). So the general
+  theorem the counter lemma is about (the floor for all realisations) is not among the
+  independently checkable statements. lean/docs/379.md: for the Euclidean paper, Lean
+  constructs the prices in finite dimension and proves the mean-width / half-perimeter value;
+  the infinite-dimensional extension and several stronger bounds are listed as unformalized.
+- The README says the collection is at different stages of verification, about 42% of
+  top-line results formalized, and that unformalized results "could have issues".
+- There is a third paper I had not seen: "Simultaneous adelic comparison and arithmetic
+  tensor geometry" (2026-12-14). Its abstract says one geometric functional and one
+  probability law per prime work for every tensor at every positive scale. That is the
+  "simultaneous" question addressed directly, in a paper, not (per the scope notes) in a
+  checked statement. Not read.
+
+### Net
+1. "Lean passes only because Lean does not verify the setup" is not right for RH, ERH or
+   Schanuel as they are stated there: no setup is assumed in those statements.
+2. "There is no airtight, independently checkable proof of ATG's general bounds" is consistent
+   with what the repository says about its own coverage.
+3. Whether the checker actually passes on the current commit, I have not verified.
