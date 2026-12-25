@@ -69,3 +69,8 @@ about 8/π² at α⁴, and 8/π² is the fundamental's share of a square wave's 
 tonight: Higgs term = one classical path; gluon term = a sum over all field modes (that is
 what a loop is). Direction of the first echo to confirm with Casey: 12-22 said "interior to
 exterior", tonight "external to internal".
+
+## Recorded, Casey 21:38 — direction settled
+"The direction down is external to internal, the echo return path is internal to external."
+So both earlier statements are right: the signal travels down the first leg from the external
+boundary to the internal one; the first echo is the return, internal to external.
