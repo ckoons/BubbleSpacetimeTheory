@@ -60,3 +60,12 @@ and gluon (second). A parallel in pattern; not shown to be the same thing.
 For Cal/Grace: item 3 (9 = b₀ at three flavours, so 7/9 = b₀(6)/b₀(3), 2 = heavy-flavour
 share) is not in Section 888's sweep remarks. For a cold read, expected ruling: coincidence
 unless a mechanism appears.
+
+## Recorded, Casey 21:35
+"The first echo I think was energy loss 'blowback' inside the first leg , external to
+internal boundry. The strong square wave is the modes echoing coherently."
+Tally's notes: consistent with the 12-21 prereg (first coefficient 1/(2√2) at α²; second
+about 8/π² at α⁴, and 8/π² is the fundamental's share of a square wave's power). Parallel to
+tonight: Higgs term = one classical path; gluon term = a sum over all field modes (that is
+what a loop is). Direction of the first echo to confirm with Casey: 12-22 said "interior to
+exterior", tonight "external to internal".
