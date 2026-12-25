@@ -54,3 +54,13 @@ G1-G4 as checked in NOTE_ATG_axioms_G1-G4_for_BST_2026-12-20, with Casey's two r
 [BT] D. Bryant and P. F. Tupper, Diversities and the geometry of hypergraphs, Discrete Math. Theor. Comput. Sci. 16 (2014), no. 2, 1-20 (arXiv 1312.5408).
 [Str] V. Strassen, The asymptotic spectrum of tensors, J. Reine Angew. Math. 384 (1988), 102-152.
 [Ste] S. A. Stepanov (1969); [Bom] E. Bombieri, Counting points on curves over finite fields, Sem. Bourbaki 430 (1974).
+
+---
+**Marked 2026-12-25 (Tally, on Casey's "Fine") — framing to change before any v0.2:**
+1. Cite as established only the geometric prices (distance for two sites, half-perimeter /
+   mean width for several): Shannon's bit count times a geometric width. These are what our
+   calculations use.
+2. Present the arithmetic link (size against divisibility; the product formula for tensors;
+   any "floor") as conjecture or as OpenAI's unformalized claim, not as a theorem we inherit.
+3. The six-condition gate of 12-19 (is BST a model of their theory?) was never passed; say so.
+See vacation/2026-12-25_setup_and_agenda/NOTE_setup_nonvacuity_ATG_and_BST_2026-12-25.md.

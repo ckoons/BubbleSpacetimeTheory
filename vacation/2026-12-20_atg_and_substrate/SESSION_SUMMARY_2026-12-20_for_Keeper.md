@@ -44,3 +44,13 @@ PREREG_gap_density_vs_r_2026-12-20 (signed off by Casey 09:54).
 5. Optional: BST predictions catalog in grant-proposal format (claim, evidence and tier, frozen test, data needed, cost, fit for dissertation/postdoc/lab).
 
 Also from this evening's chat (S): seas as labels on one 2D substrate (columns in one table; couplings = cross-column constraints); each dimension holds separate labels reaching down to phase (Kaluza-Klein precedent); rank of K = SO(5) x SO(2) is 3 simultaneous labels (noted, not tied to N_c).
+
+---
+**Marked 2026-12-25 (Tally, on Casey's "Fine"):** line "the three-commit unit costs 1.5 bits
+(ATG floor)". The value 1.5 (half the perimeter of the unit triangle) stands: it is the
+geometric price, which OpenAI's scope note (lean/docs/379.md) lists as constructed and proved in
+Lean in finite dimension. The word "floor" (nothing can do better) borrows their general
+arithmetic bound, which their own scope note (lean/docs/382.md) places outside the checked
+statements. Read "1.5 bits (the geometric price)". Casey 12-25: "The cost is Shannon theory" —
+bits shared (log of the alphabet) times the width they are shared across.
+See vacation/2026-12-25_setup_and_agenda/NOTE_setup_nonvacuity_ATG_and_BST_2026-12-25.md.

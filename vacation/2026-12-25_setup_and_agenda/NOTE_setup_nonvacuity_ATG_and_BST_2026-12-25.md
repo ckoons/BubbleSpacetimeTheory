@@ -162,3 +162,12 @@ theorem hypotheses.
 2. "There is no airtight, independently checkable proof of ATG's general bounds" is consistent
    with what the repository says about its own coverage.
 3. Whether the checker actually passes on the current commit, I have not verified.
+
+---
+
+## Addendum 11:05 — does BST use the tensor geometry? Casey's ruling
+- Corpus proper (notes/, data/, play/, Guide/, Curriculum/): no use. Vacation work: ~30 files,
+  12-19 onward; calculations use only the geometric price; the arithmetic side appears only
+  as readings. No frozen prediction depends on it.
+- Casey 11:03: *"Fine. I'll not be as concerned. The cost is Shannon theory."*
+- Two marks made (12-20 summary: "floor"; draft paper v0.1: framing).
