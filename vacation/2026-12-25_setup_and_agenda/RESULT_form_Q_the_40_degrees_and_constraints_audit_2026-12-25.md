@@ -104,3 +104,49 @@ reason for ninths, that reverses this.
 
 **Count:** 14 tools examined; 6 fine as used; 3 needed a qualifier added (5, 7, 12); 1 was my
 own overstatement, corrected (4); 4 are real gaps in corpus papers or toys (1, 2, 3, 10).
+
+---
+
+## Part 2, continued (11:16-11:35) — Casey: 40° was an eyeball; look at the math; probably 45°
+
+Casey 11:16 (verbatim): *"40 was an 'eyeball approximation'. We should look at the math. I'd
+probably look at 45 degrees."*
+
+**So the 40° is withdrawn as a source** (by its author). (5/3)·cos 40° is closed as a
+coincidence.
+
+**What the math in the corpus is (read: notes/BST_AxialCoupling_gA.md, March 2026).** The
+corpus value 4/π is derived as the projection of circular motion on the S¹ fibre onto the
+straight decay axis: twice the average of |cos θ| round the circle. The factor of two is
+argued two ways in that note (both helicities; a "Landé factor"), i.e. loosely.
+
+**45° is already what the corpus has.** 4/π is exactly one over 45° measured in radians
+(π/4). So "look at 45°" and "the corpus value" are the same number. And (5/3)·cos 45° is the
+1.1785 that failed in yesterday's frozen family.
+
+```
+corpus 4/pi = 1.27324 = 1/(pi/4): one over the 45-degree angle in radians
+(5/3) cos 45 = 1.1785  (in yesterday's frozen family as 5/3 / sqrt2: FAIL, 7.7% low)
+best single (PERKEO III)  : angle with g_A = 1/angle: 44.888 +/- 0.020 deg ; (g_A / (4/pi) - 1) = +0.00249 = (0.341 +/- 0.060) alpha
+PDG average               : angle with g_A = 1/angle: 44.924 +/- 0.046 deg ; (g_A / (4/pi) - 1) = +0.00170 = (0.233 +/- 0.140) alpha
+POST HOC candidate (4/pi)(1 + alpha/(2 sqrt2)) = 1.27652 : +0.20 sigma best, +0.87 sigma average
+simple coefficients inside the +/-1 sigma window of the best value: 1/pi=0.318, 1/3=0.333, 1/(2 sqrt2)=0.354, 3/8=0.375, 2/5=0.400
+```
+
+**Where that leaves g_A:** the 45° value is 0.25% low (5.7σ against the best measurement;
+1.7σ against the average, whose error is inflated because the experiments disagree). Put as an
+angle: the data want 44.89° ± 0.02°, not 45°. Put as a correction: (0.34 ± 0.06) × α, first
+order.
+
+**POST HOC observation, not adopted:** BST's first echo coefficient (12-21: one half times the
+45° projection, 1/(2√2) = 0.354) lies inside that window; (4/π)(1 + α/(2√2)) = 1.27653 is
++0.2σ from the best value. But so do 1/π, 1/3, 3/8 and 2/5: the window is wide. And on 12-21
+the echo entered at α², here it would have to be α¹; no reason on record. **This is a size
+match, not a test.** The next experiments aim at a few parts in 10⁴ on g_A, which would
+narrow the window to about ±0.015 and separate these.
+
+**Under Casey's rule (constraints):** the March derivation samples the whole circle with equal
+weight on S⁴ × S¹; the boundary is (S⁴ × S¹)/ℤ₂ (the ℤ₂-dropping flag of 12-23), and the
+factor of two is exactly the kind of step that the quotient decides. That is the place to look
+at the math: redo the projection on the quotiented boundary, state where the two comes from,
+and only then ask what correction is left.
