@@ -215,3 +215,15 @@ Tally's notes (exact statements; the last is this morning's result):
    both members of each mirror pair as vibrations). So for the three-quark vibrations both
    senses are present; they can be paired into three complex directions without changing the
    count of states.
+
+## 12. Recorded, Casey 12:08 — handedness
+"This is the 5D chirality, I think the 3D physics is probably one handed too ."
+
+Tally's notes: "one-handed" can mean three different things, and they have different answers.
+(a) Sense round the time circle: one only, for all physics (positive energy; corpus Lecture 4).
+(b) Mirror reflection in space: the weak force is one-handed; the strong and electromagnetic
+    forces are mirror-symmetric to high precision, and the corpus agrees (T1964: the strong
+    force's mirror-breaking angle is zero; T1978 predicts a neutron electric dipole moment far
+    below current bounds). This morning's count also needs both senses of each quark vibration.
+(c) Matter versus antimatter: the universe's contents are one-handed (matter only).
+So: yes for (a) and (c), yes for the weak force in (b), no for the strong force in (b).
