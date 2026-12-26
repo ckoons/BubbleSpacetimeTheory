@@ -1,0 +1,5 @@
+order of W(B2): 8
+swap bit (does it permute?): kernel size 4, normal True, element orders [1, 2, 2, 2]
+orientation bit (determinant -1?): kernel size 4, normal True, element orders [1, 2, 4, 4]
+centre: [(np.int64(1), np.int64(0), np.int64(0), np.int64(1)), (np.int64(-1), np.int64(0), np.int64(0), np.int64(-1))]
+elements of order 4 (quarter turns): 2
