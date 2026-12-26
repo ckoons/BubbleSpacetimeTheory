@@ -244,3 +244,27 @@ readings of 'curvature = sqrt(2) x i' (imaginary = negative curvature), by the u
 - Model assumed: constant negative curvature over the whole flat, area of a geodesic disc.
   Casey's picture has curvature at the edge only (flat inside); that is a different
   calculation and needs the width of the curved rim.
+
+## 12. Casey 12:35 — a little half bubble
+"I figured a pi term cancels, the 'curvature' of the external boundaries is a little half
+bubble. Over the plank area. Height sqrt(2)"
+
+Tally's notes (exact geometry, no data):
+```
+bubble (spherical cap) with base radius a and height h:
+   curved area = pi (a^2 + h^2);  flat base = pi a^2;  curved/base = 1 + h^2/a^2   (pi cancels)
+with height sqrt(2): extra area = 2/a^2 of the base, i.e. exactly 2 pi in absolute terms whatever the base
+a full half bubble (hemisphere) of height sqrt(2): base radius sqrt(2); curved area = 4 pi, base area = 2 pi
+   Casey 12-20: commitment circle area = 4 pi (a flat disc of radius 2)
+```
+- **The π does cancel**, as Casey figured: the curved area of a bubble over its flat base
+  is 1 + (height/base radius)², a pure number.
+- **A bubble of height √2 adds exactly 2π of area, whatever its base.** (π(a² + 2) − πa².)
+- **A full half bubble of height √2 has curved area exactly 4π**, the commitment-circle area
+  Casey gave on 12-20, standing on a base of 2π. So the flat circle of radius 2 and the half
+  bubble of height √2 are the same area: one could be the other inflated.
+- Not computed: the effect on 137. That needs two things Casey has not said: the base radius
+  in the same unit as the √2 (a full half bubble has base √2 and doubles the area, which is
+  far too much for a 0.036 correction; a shallow one would do), and how many cells carry a
+  bubble (one, the rim only, or all 137). I have deliberately not tried combinations.
+- This replaces Section 11's model (the whole flat evenly curved), which was mine.
