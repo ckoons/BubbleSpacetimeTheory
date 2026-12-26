@@ -1,0 +1,16 @@
+1. The four ways three-quark swaps can act on two internal directions
+   doublet rule, swap 1: eigenvalues [-1.  1.]  (one direction kept, one flipped; axis at 0 deg)
+   doublet rule, swap 2: eigenvalues [-1.  1.]  (one direction kept, one flipped; axis at 60 deg)
+   doublet rule, swap 3: eigenvalues [-1.  1.]  (one direction kept, one flipped; axis at 120 deg)
+   two different swaps in a row = a rotation by 120 degrees (det +1)
+   operations in all: 6  (3 flips + 2 rotations + identity)
+   other rules: neither direction changes; one changes sign under every swap; both change sign under every swap (= a half-turn, and then two swaps = nothing)
+
+2. The six turns that tip an internal axis into space
+   under 3D rotations: l(l+1) = [np.float64(2.0), np.float64(2.0), np.float64(2.0), np.float64(2.0), np.float64(2.0), np.float64(2.0)] -> two space-vectors
+   under the internal turn: charges = [np.float64(-1.0), np.float64(-1.0), np.float64(-1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)] -> an internal doublet for each spatial direction
+   so the six = (3 spatial) x (2 internal): the same type as the quark model's six vibration directions
+
+3. The internal turn itself under a swap (a flip of one internal direction)
+   flipped turn = -turn ? True -> odd under every swap
+   count of directions: SO(5) has 10 turns; 3 are ordinary rotations; 6 tip an axis into space; 1 is the internal turn

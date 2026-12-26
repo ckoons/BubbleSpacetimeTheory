@@ -1,0 +1,98 @@
+# NOTE — the swap rule, the six tipping turns, and a correction to the five-direction table (2026-12-26 11:15)
+
+Tally with Casey. Not corpus. Sections 1-3 are exact mathematics. Section 4 is a correction of
+my previous note. Section 5 is post hoc and labelled.
+
+## Casey (10:57, verbatim)
+"So do you think for the swap rule both directions are used each swap or just one, we might
+have two polarity swaps, note how the 6 matches the winding count so it might be how the 4D
+and 5D knots are tied?"
+
+## Output
+```
+1. The four ways three-quark swaps can act on two internal directions
+   doublet rule, swap 1: eigenvalues [-1.  1.]  (one direction kept, one flipped; axis at 0 deg)
+   doublet rule, swap 2: eigenvalues [-1.  1.]  (one direction kept, one flipped; axis at 60 deg)
+   doublet rule, swap 3: eigenvalues [-1.  1.]  (one direction kept, one flipped; axis at 120 deg)
+   two different swaps in a row = a rotation by 120 degrees (det +1)
+   operations in all: 6  (3 flips + 2 rotations + identity)
+   other rules: neither direction changes; one changes sign under every swap; both change sign under every swap (= a half-turn, and then two swaps = nothing)
+
+2. The six turns that tip an internal axis into space
+   under 3D rotations: l(l+1) = [np.float64(2.0), np.float64(2.0), np.float64(2.0), np.float64(2.0), np.float64(2.0), np.float64(2.0)] -> two space-vectors
+   under the internal turn: charges = [np.float64(-1.0), np.float64(-1.0), np.float64(-1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)] -> an internal doublet for each spatial direction
+   so the six = (3 spatial) x (2 internal): the same type as the quark model's six vibration directions
+
+3. The internal turn itself under a swap (a flip of one internal direction)
+   flipped turn = -turn ? True -> odd under every swap
+   count of directions: SO(5) has 10 turns; 3 are ordinary rotations; 6 tip an axis into space; 1 is the internal turn
+```
+
+## 1. One direction per swap
+There are exactly four ways swaps of three identical things can act on two directions.
+Only one treats the three quarks even-handedly and uses both directions: **each swap flips
+one direction and keeps the other, and the three swaps flip along three lines 60° apart.**
+- **Two swaps in a row are a rotation by 120°.** That is Casey's "two polarity swaps": two
+  flips make a turn, not a flip.
+- Six operations in all: three flips, two rotations, the identity. It is the symmetry of an
+  equilateral triangle in the internal plane (the three quarks at 120°; compare the triangle
+  touching three points of the commitment circle, 12-22).
+- "Both directions flip every swap" is a half-turn of the internal plane; then two swaps do
+  nothing and the three quarks cannot be told apart by it. It is allowed mathematically but
+  carries no triangle.
+
+## 2. Casey's six
+The six turns that tip an internal axis into space (three for the 4D axis, three for the
+centre axis; this morning's "4D wobble" and "5D precession") transform as
+**(3 spatial) × (2 internal)**: each one has a spatial direction AND an internal polarity.
+That is exactly the type of the standard quark model's six vibration directions (two
+relative coordinates, three directions each, the pair mixed by swaps).
+**So the 4D wobble and the 5D precession are the two relative vibrations, and the swap rule
+of Section 1 is what ties them together.** That is "how the 4D and 5D knots are tied", as
+mathematics.
+Count: 10 turns = 3 ordinary rotations + 6 tipping turns + 1 internal turn.
+
+## 3. The seventh
+The one remaining turn rotates the two internal axes into each other. It is a scalar in
+space (no angular momentum, parity unchanged) and it is **odd under every swap**.
+
+## 4. Correction to the previous note (parity-mixed bands)
+There I counted vibrations as 3 spatial **plus** 2 internal (a sum: 5). Casey's six is
+3 **times** 2 (a product: 6). They are different structures, and the sum fails a test I
+should have run before writing it up:
+- The first excited band is complete in the listings: five nucleon-type and two Δ-type
+  negative-parity states. That pattern is the signature of a vibration that is a
+  space-vector AND a swap-doublet at once.
+- In the sum, a negative-parity quantum is a space-vector only. If it is even under swaps the
+  band would be two nucleon-type and three Δ-type states including a low Δ with spin 5/2
+  (none is listed below 1900); if odd, two nucleon-type states only. Neither is what is
+  listed, for any internal swap rule.
+- **So the five-direction sum cannot be the vibration structure of the first band. The
+  product can, and it is the standard one.** The "post hoc match" of the previous note's
+  Section C stands only for its positive-parity half (below).
+The count test of this morning is unaffected (it compared totals), but its reading changes:
+"five" there was a scaling, and this note says the right native count for tipping
+vibrations is six.
+
+## 5. What survives, post hoc
+Seven directions of vibration = six tipping (negative parity, space-vector × doublet) plus
+one internal turn (positive parity, no angular momentum). The first band would then hold the
+complete negative-parity set **and one positive-parity state type at about the same
+height** — which is where N(1440) sits (501 above the proton against 581 and up).
+- Sharp consequence of Section 3, stated before checking anything: because the internal
+  turn is odd under swaps, its one-quantum state can be nucleon-type but **not** Δ-type.
+  So if N(1440) is the internal turn, Δ(1600) is not its partner and must be something else.
+  The standard reading makes them partners. That is a real difference and it is checkable
+  against how the two decay; I have not looked.
+- Seven = dim SO(5)/SO(3) = g. Noted, not leaned on.
+- This gives no reduction in the number of states: with six tipping directions the count is
+  the quark model's (plus the internal-turn states). So the "missing levels" are not
+  explained by this structure. If there is a 3D cutoff it has to come from somewhere else:
+  the tipping space is closed and curved (ten turns minus four, a finite space), not a flat
+  six-dimensional one, and on a closed space high bands hold fewer states than on a flat
+  one. That count is computable and is the natural next step.
+
+## 6. Flags
+- For Keeper/Cal: previous note Section B/C corrected here; please read the two together.
+- Open for Casey: winding counts 6, 4, 2 (12-24). Here 6 = tipping turns. The 4 and the 2
+  are not identified in this note.
