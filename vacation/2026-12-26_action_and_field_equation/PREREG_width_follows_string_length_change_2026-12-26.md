@@ -38,3 +38,24 @@ One line of geometry, nothing adjustable.
 2. Pass rule: broader than every neighbour (proposed, strict), or broader than the median
    neighbour (looser).
 3. Whether to include one- and two-star states (proposed: no).
+
+---
+
+# FROZEN 2026-12-26 11:37 (Asia/Shanghai)
+
+Casey 11:35: "Your choices are fine." So: window 150 MeV; strict pass rule (broader than
+every neighbour); three- and four-star states only.
+
+Fixed before any lookup:
+1. **Breathing-type** = states the Particle Data Group's quark-model review assigns to the
+   second-band multiplet with no orbital angular momentum and a fully symmetric spatial
+   pattern (written (56, 0+) with band index 2). The other no-angular-momentum multiplet of
+   that band (70, 0+) is a doublet-type pattern and is NOT breathing-type. I expect the
+   breathing-type list to be N(1440) and Δ(1600); the review decides, not me.
+2. **Neighbours** = established states of the same type (nucleon with nucleon, Δ with Δ)
+   whose nominal mass is within 150 MeV, excluding the state itself and ground states.
+3. **Width** = the Particle Data Group's central Breit-Wigner width estimate for each state.
+4. **Verdict**: per state PASS if its width exceeds every neighbour's; overall PASS if all
+   breathing-type states pass, MIXED if some, FAIL if none.
+5. Label: NOT BLIND (disclosed above). Expected by me: nucleon passes, Δ close or fails.
+6. No change of window, list or rule after the lookup.
