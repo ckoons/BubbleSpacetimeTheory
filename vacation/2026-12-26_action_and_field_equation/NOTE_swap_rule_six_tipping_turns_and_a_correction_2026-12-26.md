@@ -96,3 +96,26 @@ height** — which is where N(1440) sits (501 above the proton against 581 and u
 - For Keeper/Cal: previous note Section B/C corrected here; please read the two together.
 - Open for Casey: winding counts 6, 4, 2 (12-24). Here 6 = tipping turns. The 4 and the 2
   are not identified in this note.
+
+## 7. Recorded, Casey 11:06 — the winding picture of confinement
+"What I'm seeing is interesting, in 3D the confinement of quarks has one leg of each winding
+going through a pole of each quark, and the return path through the center of the
+configuration. That seems to me to show the center of the quark configuration exerts the
+entire binding energy to all quarks and the single winding through each quark contribute 1/3,
+this is the highly energetic highly curved environment and the gluons sort of feed off this
+energy."
+
+Tally's notes (looked up 11:07):
+- This is the Y-junction picture, and lattice calculations support it: the three-quark
+  binding energy grows with the minimal total length of three tubes meeting at one central
+  point (Takahashi, Suganuma et al., arXiv hep-lat/0006005, 0204011, 0401001), with the same
+  tension per leg as the single tube in a quark-antiquark pair. The alternative, tubes
+  running pairwise between quarks, is disfavoured at long distance.
+- The three legs of a minimal Y meet at 120°. The swap rule of Section 1 is a 120° triangle
+  in the internal plane. Same triangle seen in space and inside; not shown to be the same
+  object.
+- Corpus: BST_BaryonCircuit_ContactIntegral.md (March) has a Z₃ baryon circuit with the
+  three-point contact integral still open; T1945 has baryon number as a trefoil cycle count.
+  Casey's "return path through the centre" is a statement about where that circuit closes.
+- "Each winding contributes 1/3": with equal tension per leg and a symmetric arrangement
+  each leg holds one third of the confining energy. Consistent; not a new number.
