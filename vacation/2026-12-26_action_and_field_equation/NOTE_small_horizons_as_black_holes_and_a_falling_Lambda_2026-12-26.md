@@ -63,3 +63,27 @@ G comes out wrong by that factor, which is a clean test.
   tracks H² through history.
 - **For Casey:** how fast does Λ fall in your picture? The equation turns any answer into a
   prediction for how matter density departs from simple dilution.
+
+## 4. Casey 12:13 — the area law from information theory
+"I agree and if we analyse this with information theory we will get our entropy vs area 'law'"
+
+Prior ground: vacation/2026-12-20_atg_and_substrate/NOTE_perimeter_law_vs_Bekenstein_2026-12-20.md
+already has S = (commitments on the skin) × (bits per commitment) and the cell size it
+implies. Casey's recorded inputs (12-20): 2 bits per commitment; commitment circle area 4π
+(radius 2) in substrate units; the substrate scale "just below Planck".
+```
+area law needs: cell area = 4 x (bits per commitment) x ln 2 Planck areas = 5.5452 l_P^2 for 2 bits
+as a bare disc: radius 1.3286 l_P;  if that radius is 2 substrate units: unit = 0.6643 l_P
+as a disc in hexagonal packing (gaps counted): radius 1.2652 l_P;  unit = 0.6326 l_P
+Newton's constant as a count: G hbar/c^3 = (cell area)/(4 ln 4) = (cell area)/5.5452
+```
+The chain, end to end, with today's pieces:
+closed loops cross a boundary → each crossing is a record ON the boundary → the count scales
+with area, not volume → 2 bits each → entropy per area → (Section 1: every small horizon is
+a black-hole patch, count local) → Clausius on every patch → Einstein's equation with
+G ħ/c³ = (cell area)/(4 ln 4).
+**So Newton's constant is the commitment cell's area in other units.** With Casey's radius 2
+the substrate unit is 0.66 Planck lengths (0.63 if the packing's gaps count), which agrees
+with his "just below Planck" — but that is one equation for one unknown: it defines the unit,
+it does not test anything. A test needs the unit from somewhere else. The corpus's route is
+the ladder m_e = 6π⁵ α¹² m_Pl, which is identified (0.065%), not derived.
