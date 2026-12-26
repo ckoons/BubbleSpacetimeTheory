@@ -1,0 +1,18 @@
+Black hole (Schwarzschild) written in distance rho from its horizon:
+  time part   -g_tt = rho**2/(4*r_s**2) x [1 + -1/(4*r_s**2) rho^2 + ...]
+  radial part  g_rr = 1 + rho**2/(4*r_s**2)
+  sphere part  r^2  = r_s**2 + rho**2/2 + rho**4/(16*r_s**2)
+Flat-space horizon of an accelerated observer (Rindler): -g_tt = kappa^2 rho^2, g_rr = 1, flat transverse plane
+  => same form with kappa = 1/(2 r_s); every correction is of relative size (rho/r_s)^2 or (L/r_s)^2
+
+Size of the corrections for a patch of size L seen from distance rho = L:
+  L = 1 m, r_s = 6.37e+06 m (black hole the size of the Earth): (L/r_s)^2 = 2.5e-14
+  L = 1 m, r_s = 9.46e+15 m (black hole one light-year across): (L/r_s)^2 = 1.1e-32
+  L = 1e-15 m, r_s = 1 m (proton-sized patch, 1 m black hole): (L/r_s)^2 = 1.0e-30
+
+If Lambda falls with time, the derived equation forces energy to appear in matter:
+   d(rho_matter)/dt + 3H(rho+p) = - (dLambda/dt) c^2 / (8 pi G)
+   today: rho_Lambda = 5.845e-27 kg/m^3, rho_matter = 2.688e-27 kg/m^3, H0 = 2.184e-18 /s, q0 = -0.528
+   IF Lambda tracked H^2 exactly: -dLambda/dt / Lambda = 2(1+q)H = 2.064e-18 /s = 0.065 per billion years
+   energy handed to matter: 3.808e-28 kg/m^3 per billion years = 0.23 proton masses per m^3 per billion years
+   = 14% of today's matter density per billion years
