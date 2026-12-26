@@ -65,3 +65,15 @@ Tally's notes:
   exponentially with the scale fixed at 156.4 MeV, and the mass where the listed count falls
   away from that curve is the cutoff. Weakness known in advance: the exponential comes with
   a prefactor whose form must be fixed before looking, or the test is tunable.
+
+## Casey 12:01 (verbatim) — the conviction behind the day's thread
+"You see I suspect a single quantized rule, set by boundary conditions underlies all
+'physics'."
+
+Tally's candidate wording of that rule, offered to Casey, not adopted: "the number of phase
+turns recorded on the boundary is stationary", with the boundary conditions being (i) whole
+turns only, (ii) the half-turn identification of the Shilov boundary, (iii) the swap rule for
+identical parts. Today's score toward it: action and field equation both follow from the
+count (standard results, re-read); two frozen tests failed (film pressure with lift cost;
+three-direction count), one mixed (widths), one nominal pass not counted (five-direction
+count). Open: every coupling strength; any dynamics for matter.
