@@ -51,3 +51,23 @@ Tally, standard geometry, nothing compared with 137.036:
 - 3D -> 2D (circle to two points): the two points are the two ends, i.e. one sign bit.
 - Sizes: unit-sphere measures 2 pi^2, 4 pi, 2 pi, 2. All step ratios are order one. No small
   ratio has been named, so no test of the 0.036 is defined. NOT run.
+
+## Casey 13:28 — a projection effect that sets the scale, like the electron's mass in each dimension?
+Verbatim: "What I wonder is do we have a projection effect to set the scale like the energy or
+'mass' of the electron in each dimension."
+
+Tally: the corpus ladder m_e = 6 pi^5 alpha^12 m_Pl already has this shape if the twelve powers
+are split by Casey's 12-24 statement (thread line 887: proton and electron share 6, the 4D
+boundary items share 4, the 5D boundary share 2). Descriptive arithmetic only; the order
+(5D first) is my choice; nothing is compared with a measurement except the last line, which
+is the known ladder (+0.033%).
+  after the 5D boundary (2):        m_Pl alpha^2  = 6.50e14 GeV
+  after the 4D boundary (2+4):      m_Pl alpha^6  = 1.84e6 GeV
+  after 3D (2+4+6):                 m_Pl alpha^12 = 2.78e-7 GeV;  x 6 pi^5 = 0.5112 MeV
+- So each projection multiplies the scale by alpha per winding. The small ratios the ladder
+  supplies are alpha^2, alpha^4, alpha^6 (per dimension) or alpha (per winding).
+- Sizing only, no fit attempted: the fraction 0.036/137 = 2.6e-4 sits between alpha (7.3e-3)
+  and alpha^2 (5.3e-5). No single rung gives it bare; it would need a coefficient, and the
+  coefficient would have to be named before computing.
+- Where 6 pi^5 sits among the three steps is unassigned.
+- 6.5e14 GeV and 1.8e6 GeV are not claimed to be physical thresholds. BST forbids GUT.
