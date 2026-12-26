@@ -210,3 +210,10 @@ steps of 1/sqrt(137.036) from the electron's wavelength to the Planck length: 20
   Casey to say which.
 
 (Corrected 12:33: my first version of Section 9 said 'about 27 steps' and the script line said 'leaving 17.89'; both were arithmetic slips of mine. The net is 24 − 3.06 = 20.9.)
+
+## 10. Casey 12:29 — "sqrt(2) x i"
+"I think it's sqrt(2) x i."
+Recorded verbatim. Not interpreted: Tally asked what "it" is (the factor per crossing, the
+width of the gap, or the answer to A-versus-B). Exact facts only: i is a quarter turn, so
+twelve or twenty-four of them return to 1; √2 taken twelve times is 64 and twenty-four times
+is 4096; i√2 = (1+i)² / √2, and 1+i is the 45° diagonal of a unit square.
