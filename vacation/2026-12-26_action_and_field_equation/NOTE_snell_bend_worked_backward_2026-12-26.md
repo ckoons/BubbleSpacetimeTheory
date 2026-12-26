@@ -145,3 +145,25 @@ Tally:
 - Sizing only: the bend's leftover against the measured value is -1.2e-7 of 137, which is
   0.31 alpha^3 or 43 alpha^4. If the next rung (4 windings, alpha^4) were to supply it, its
   coefficient would have to be about 43. Not fitted, not pursued.
+
+## Casey 17:44 — "What happens for all windings, there are 6 for the proton."
+Exploratory arithmetic; output six_windings_output.txt. The combination rule is NOT defined
+by Casey yet; both simple rules are shown. Six windings = three two-winding bends.
+
+- ADD (three bends at alpha^2): 14.8 alpha^2 = 7.9e-4 relative; m_p/m_e would move by 1.45.
+  The alpha^2 term on file is 0.3535 alpha^2 (moves it 0.035) and fits to under 1 sigma.
+  ADD is excluded by the data, by a factor of about 40.
+- MULTIPLY (three bends compounded): 120 alpha^6 = 1.8e-11 relative; m_p/m_e moves by
+  3.3e-8 = 1.0 sigma of CODATA 2022. Not excluded, not detectable today.
+- Bare alpha^6 (coefficient 1): 2.8e-10 in m_p/m_e, 0.009 sigma. Negligible.
+
+Consequence for the 12-21 frozen predictions (NOT edited): they assume no alpha^6 term
+(depth <= 2, "below the floor") and differ from each other by 6.3e-9. A compounded bend of
+3.3e-8 would be five times that spread. If Casey holds that the six-winding bend exists for
+the proton, its sign and coefficient must be frozen in an addendum before any sharper
+measurement, or the mode-count test is confounded. If depth <= 2 holds, there is no such
+term and the frozen file stands as is. The two positions conflict; Casey to decide.
+
+Third possibility, Casey's own words at 17:42: the proton "sits on the drumhead". Then the
+bend belongs to what turns up INTO the drumhead, not to the proton, and no bend term enters
+m_p/m_e at all.

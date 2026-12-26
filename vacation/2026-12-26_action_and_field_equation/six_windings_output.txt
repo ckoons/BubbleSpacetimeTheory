@@ -1,0 +1,7 @@
+bend per 2 windings: (pi^2/2) alpha^2 = 2.6278e-04
+proton, 6 windings = three 2-winding bends:
+  ADD at alpha^2: 3 x (pi^2/2) alpha^2 = 14.80 alpha^2 = 7.884e-04 relative; shifts m_p/m_e by 1.448
+     measured alpha^2 coefficient on file: 0.3535 (shift 0.0346); so ADD is excluded by a factor 42
+  MULTIPLY: ((pi^2/2) alpha^2)^3 = 120.2 alpha^6 = 1.815e-11 relative; shifts m_p/m_e by 3.33e-08 = 1.04 sigma of CODATA 2022
+  bare alpha^6 = 1.510e-13 relative; shift 2.77e-10 = 0.009 sigma
+  12-21 frozen alternatives differ by 6.3e-9 in m_p/m_e
