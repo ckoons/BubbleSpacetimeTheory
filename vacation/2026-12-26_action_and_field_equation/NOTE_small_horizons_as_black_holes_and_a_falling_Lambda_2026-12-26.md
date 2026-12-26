@@ -352,3 +352,30 @@ for comparison: smooth dome 0.032 per perimeter tube; measured 0.036
   lowers the value of any eventual match. I am stopping here until the comparison is defined
   in one sentence by Casey: "137.036 = (this) divided by (that)". Then one frozen
   calculation.
+
+## 17. Casey 12:47 — use the physics of a soap bubble
+"Use the physics of a soap bubble."
+
+Tally's notes (standard surface-tension physics; exact):
+```
+height the surface climbs at the wall: sqrt(2(1 - sin(contact angle))) L = 1.4142 L for complete wetting (= sqrt(2))
+extra length of the curved surface over the flat one, per unit length of wall: 0.5858 L   (exact: 2 - sqrt(2) = 0.5858)
+distance from the wall at which the surface has dropped to a tenth of its height: 1.88 L  (beyond that it is flat)
+where three soap films meet they always meet at 120 degrees (Plateau)
+```
+- **Casey's three statements are one textbook result.** "Height √2" (12:35), "the sides
+  curve up, the centre stays flat" (12:45) and "soap-bubble physics" (12:47) describe a
+  surface under tension meeting a wall it wets completely: flat in the middle, climbing at
+  the edge to exactly √2 times one length, the length at which surface tension balances
+  whatever pulls the surface back flat (for a liquid, its weight; here, to be named).
+- **So the unit of the √2 is fixed: that balance length.** And the shape is fixed too, with
+  no choices of mine: the surface is flat beyond about two such lengths from the edge.
+- Exact: the curved surface is longer than the flat one by (2 − √2) of that length for every
+  unit length of rim.
+- Plateau's rule (three films meet at 120°) is the same rule as this morning's three strings
+  meeting at 120° at the centre of the proton (minimal total length).
+- Not done, on purpose (Section 16): no further try at 0.036. For the record, the old
+  area-sharing rule with this profile gives about 0.41 per perimeter tube, the same
+  overshoot as Section 16.
+- Needed from Casey: what plays the part of the liquid's weight (what pulls the boundary
+  back flat), since that sets the balance length; and the one-sentence comparison.
