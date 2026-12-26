@@ -246,3 +246,10 @@ Tally's notes:
   trefoil sat in ordinary space, a spatial mirror would change it, which the strong force's
   mirror symmetry forbids. So the trefoil's handedness has to be internal. Worth a sentence
   in that row.
+
+## 14. Recorded, Casey 12:11 — the one-line summary
+"We have 'chiral' loops crossing boundaries with constraints."
+Tally's unpacking against today's notes: loops = closed windings (cannot break, only
+reconnect); chiral = they carry a sense (one sense round the time circle; one cyclic order of
+the internal triangle); crossing boundaries = each lift costs the same per node, and what
+crosses is one-handed; constraints = whole turns, the half-turn identification, the swap rule.
