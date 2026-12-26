@@ -43,3 +43,15 @@ Zenodo only on Casey's explicit go. 34. January Lean work.
 
 ## Frozen and waiting on experiment (nothing to do)
 Echo mode count (12-21): needs m_p/m_e about five times sharper.
+
+## Casey 18:20 — "Bst has an F1 algebra correct?"
+Corpus read: T1385 (BST is F_1-geometry; "adds language not constraints"; |Q^5(F_1)| = C_2 = 6),
+T1808 (modularity collapses to rank = 2 at q = 1, Proved), T1809 (extension to all primes,
+CONDITIONAL), Paper 78 Sec. 2.3 (Weyl group as G(F_1), order 8, signed permutations), our
+12-23 addendum (W(B_2) = three bits: one swap, two signs).
+Constraint to carry with it (rule of 12-25): F_1 is not a field and has no single agreed
+definition; what the corpus has is the q = 1 dictionary (Weyl group for the group, Euler
+characteristic for the point count). By T1385's own words it adds no constraint. T1809 is
+conditional. Earlier flags on Papers 78/81 stand.
+Pointer, post hoc: the two sign bits (Z/2)^2 have four states, the same count as today's
+two bits per commitment; the swap is today's half turn on two points.
