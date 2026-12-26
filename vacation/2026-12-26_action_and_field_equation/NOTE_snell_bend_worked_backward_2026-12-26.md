@@ -34,3 +34,24 @@ motivation) but did not confirm who first wrote this one.
 - Fails exactness at 788 sigma. Same standing as the corpus G relation (29 sigma): an
   identification at best. Residual in the leg -0.023%: not chased.
 - Flag for Cal: known numerology; check prior art before any use.
+
+## Casey 13:43 — four turns outward, four back from 5D; 720 degrees
+Verbatim: "Yes think this way four turns on the trajectory outward and then 4 back from 5D.
+720 degrees." (The "Yes" answers: half a turn per 137 steps.)
+
+Tally's reading, flagged as a reading: each "turn" is the half turn of one leg; four legs
+outward = 4 x 180 = 720 degrees = one spinor closure; four legs back = a second closure.
+(Alternative not adopted: eight quarter turns = 720 in total. To confirm with Casey.)
+
+Consequences, arithmetic only:
+- Four legs = 4 x 137 = 548 steps for 720 degrees. Same 548 as the spinor return already
+  written above, reached independently from Casey's count.
+- The bend is per leg, so the ratio per leg stays sqrt(137^2 + pi^2)/137. Putting all four
+  half turns into one run of 137 would give sqrt(137^2 + 16 pi^2) = 137.58: fails. So "per leg"
+  is forced by the number, i.e. chosen after seeing. Not blind.
+- Count check, post hoc: 8 legs (4 out, 4 back) and this morning's 24 crossings give 3
+  crossings per leg. Casey 12-24: "Three crossings met twice." Whole numbers agree; no test.
+- Forward check on the electron-to-Planck ladder has NO power: the helix value differs from
+  the measured 1/alpha by 1.2e-7, which moves the ladder by 1.5e-6, far below its 0.033%
+  residual. Stated so nobody runs it and calls it a pass.
+- Open: which four legs. There are three steps between 2D and 5D, not four.
