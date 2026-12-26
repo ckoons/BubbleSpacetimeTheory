@@ -289,3 +289,24 @@ if cells are full half bubbles (base radius sqrt(2), curved area 4 pi) separated
   excess of 2/56 = 1/28 = 0.0357 against the measured 0.0360 (0.8% short). I did not derive
   the 56; I solved for it. Recorded so that no later "derivation" landing on 1/28 is
   mistaken for a blind result.
+
+## 14. Casey 12:39 — a shallow dome; 136 tubes plus the enclosing one in the base
+"It's a shallow dome. Perhaps the 136 tubes plus the one big enclosing tube fit in the base."
+
+Tally's notes (exact):
+```
+shallow dome of height sqrt(2) over a round base; areas in units of one tube's cross-section (pi r^2, r = 1):
+   base holds 137 tube areas: dome's curved area = 137+2 = 139 tube areas  (excess 1.46%)
+   base holds 135 tube areas: dome's curved area = 135+2 = 137 tube areas  (excess 1.48%)
+can 136 separate round tubes sit inside a base of 137 tube areas?  no: equal circles cover at most 90.69% of any region,
+   so 136 of them need a base of at least 150.0 tube areas (more in a round base, where the rim wastes space)
+```
+- A dome of height √2 always adds exactly 2 tube areas to its base (Section 12).
+  So a base of 137 gives a dome of 139; **a base of 135 gives a dome of exactly 137.**
+- Prior ground: Casey's own split 137 = 135 + 2 (12-2026: the 2 = the two opposite charge
+  loops, the 135 = 27 × 5). With height √2 the dome formula IS that split: base 135, height
+  squared 2. Exact arithmetic on Casey's numbers from different days; not a test.
+- Geometric limit: 136 separate round tubes cannot sit inside a base of only 137 tube areas
+  (they need at least 150). So either the tubes are not separate round discs (superimposed
+  modes), or "fit in the base" is a count and not a packing.
+- Still not obtained: the 0.036. Both readings give whole numbers.
