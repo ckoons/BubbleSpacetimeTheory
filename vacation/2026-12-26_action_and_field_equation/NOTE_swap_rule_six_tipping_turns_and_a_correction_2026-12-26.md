@@ -192,3 +192,26 @@ string breaks at about 1.25 fm: energy stored in one string of that length = sig
   picture the windings are closed circuits (out through a quark, back through the centre),
   and a closed circuit cannot break; it can only pinch into two closed circuits. So in BST
   string breaking has to be reconnection.**
+
+## 11. Recorded, Casey 12:05 — mirror opposites collapsing
+"I suspect some 'turns' or exchanges don't occur and likely we have 3 in 3D with their mirror
+opposites collapsing into one , like the electron going around the circle in two direction
+being indecernable."
+
+Tally's notes (exact statements; the last is this morning's result):
+1. **Swaps.** The six operations of Section 1 fall into three kinds once mirror images are
+   merged: the identity; a flip (the three flips are the same kind); a 120° rotation (the
+   clockwise and anticlockwise ones are mirror images of each other).
+2. **Tipping turns.** Under the internal turn the six carry charge +1 three times and −1
+   three times (output of Section 2): they are three directions, each with the internal
+   circle traversed one way or the other. Six real directions = three complex ones. The
+   corpus already writes the spatial triple as ℂ³ (Lecture 9, V₁₂).
+3. **"Some turns don't occur."** On the time circle the corpus has exactly this: only one
+   sense occurs, because the clock's values are bounded below (Lecture 4; the derived
+   "single-chirality positive-energy spectrum" of the state block). That is "absent", not
+   "indiscernible": the two senses are distinguishable and one is missing.
+4. **Limit, from this morning's frozen count:** reading the collapse as "only three vibration
+   directions" is the rule P that was killed (the first excited band is complete, which needs
+   both members of each mirror pair as vibrations). So for the three-quark vibrations both
+   senses are present; they can be paired into three complex directions without changing the
+   count of states.
