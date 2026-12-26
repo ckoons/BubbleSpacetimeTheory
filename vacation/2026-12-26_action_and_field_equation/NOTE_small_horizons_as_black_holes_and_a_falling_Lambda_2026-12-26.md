@@ -104,3 +104,34 @@ Tally's notes:
   factor of α. The 12-24 post hoc form [(α cos α)]¹² (a closure angle α at each of twelve
   closures, projected) reproduces G within 0.5 sigma; a defect is an angular deficit, so the
   defect picture has a natural place for an angle per defect. Not derived.
+
+## 6. Casey 12:22 — defects are where the windings close
+"I actually see the defects as 'finitely small' points where each winding turns/closes."
+So the two twelves of Section 5 are one, on Casey's word.
+
+Tally's notes (exact):
+```
+turning by 60 degrees at each defect: does the object come back to itself after k defects?
+   k   total turn   ordinary direction (vector)   spinor (needs 720)
+   1       60 deg        no                       no
+   2      120 deg        no                       no
+   3      180 deg        no                       no
+   4      240 deg        no                       no
+   6      360 deg        returns                  sign flipped
+   8      480 deg        no                       no
+  10      600 deg        no                       no
+  12      720 deg        returns                  returns
+```
+- Each defect of a six-neighbour tiling turns whatever is carried round it by 60°. An
+  ordinary direction is back after six. **A spinor (the electron's kind of object, which
+  needs two full turns) is back only after twelve.** So twelve = 720° / 60°: the double turn
+  counted in sixths. Six comes from the tiling, two from the double turn.
+- Equivalently: a tiled sphere can carry a spinor at all only because its defects total 720°.
+- This is Casey's "electron turns twice" (12-21) and "12 windings" (12-17, 12-24) as one
+  statement. In corpus integers 12 = C₂ × rank.
+- Link, noted: the corpus relation has G ∝ α²⁴ and m_e/m_Pl ∝ α¹². If each closure has two
+  contact points (in and out; Casey 12-2026: "emission's two-point contact"), twelve closures
+  are twenty-four contacts.
+- **Forced:** the twelve, given a six-neighbour tiling, a closed sphere and a spinor.
+  **Not forced by anything here:** that each closure costs one factor of α; the prefactor
+  6π⁵; the cos α projection of 12-24.
