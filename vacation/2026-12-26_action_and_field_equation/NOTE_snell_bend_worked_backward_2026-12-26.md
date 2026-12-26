@@ -189,3 +189,20 @@ the bent value 137.036.
 Standing: option 3 is consistent with everything on file and conflicts with nothing. It
 has made no new prediction. The rule needs one case where "sits" versus "travels" is decided
 BEFORE the number is looked at.
+
+## Casey 17:49 — "Yes. This is progress. Can we say 'echos' contribute to the running?"
+("Yes" = pull the marking list: PREREG_sits_or_travels_marking_list_2026-12-26.md.)
+
+Tally's answer, no computation:
+- Not yet as a claim. The echoes on file are fixed numbers in m_p/m_e. Running means a value
+  that changes with the energy of the probe. Nothing on file gives the echo a dependence on
+  energy or leg length.
+- Kinship that is fair to state: in standard physics the running of alpha comes from loops,
+  i.e. round trips, each costing a power of alpha. An echo is a round trip. Same kind of
+  object; framing, not result.
+- Direction agrees: the bend has the inner count (137) below the outer value (137.036), and
+  the measured 1/alpha falls from 137.036 at long distance to about 127.9 at the Z mass
+  (value used in the 12-25 polarity test). Size: the bend is 0.036 of a total drop of 9.1.
+- What a claim needs: a rule for how the bend or echo grows as the leg shortens, frozen
+  before comparing with 127.9. Corpus status unchanged: the weak mixing angle at the Z mass
+  is OPEN; E1 fired.
