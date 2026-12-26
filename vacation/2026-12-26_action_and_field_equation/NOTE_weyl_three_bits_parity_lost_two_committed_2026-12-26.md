@@ -54,3 +54,31 @@ Consequences and tensions, stated not resolved:
 - Dial steps: quarter turn = i, half turn = -1 = two steps. Casey 17:42 has the bend's half
   turn for two windings, so one winding = one quarter turn fits there. But then twelve
   windings = three full turns (1080 degrees), not the 720 of 13:43. Open.
+
+## Casey 18:36 — "Two colors are two bits."  CORRECTION of my 18:34 reading
+Two independent bits is the FIRST row of the table: the two sign flips, (Z/2)^2. Inside this
+group that is what remains only when the lost bit is the SWAP. So my reading of "the norm"
+as the determinant (which leaves the quarter-turn dial) was wrong for Casey's picture.
+
+Reading that makes both of Casey's sentences true together:
+- In the field sense a norm is an element times its swapped partner (its conjugate). The swap
+  is what the norm is built from. Lose the swap and the norm can no longer be formed: "the
+  norm is lost". The lost bit is the swap = the frame swap of 12-23 (it generates the
+  boundary's loop and reverses orientation) = Casey's leading axis / parity bit.
+- What remains: two sign flips, one per axis, independent. Four states: none, A, B, both.
+  "Two colours are two bits."
+- This is the 12-23 addendum's split (one swap bit, two sign bits) with the roles now named
+  by Casey. Consistent with it; no change to the group facts above.
+
+What follows, group facts:
+- "Both flipped" is the half turn, the centre. Still committed.
+- The quarter turn is NOT among the committed states: it is a swap times one sign flip, so it
+  needs the lost bit. In this reading a quarter turn is a transition (it uses the frame
+  swap, which Casey identifies with the W), not a record. Casey's 12-20 "recording quarter
+  turns" should be re-read in that light; to confirm with him.
+- One winding = one sign flip, two windings = both = half turn: fits 17:42 (the bend's half
+  turn for two windings). Flips undo themselves in pairs, so the 1080-versus-720 tension at
+  18:34 came from treating windings as dial steps and is withdrawn with that reading.
+
+Still not shown: that the two sign flips ARE colours. Colour is imported in the corpus
+(T2567: SU(3) not derived). The identification is Casey's; the count agrees.
