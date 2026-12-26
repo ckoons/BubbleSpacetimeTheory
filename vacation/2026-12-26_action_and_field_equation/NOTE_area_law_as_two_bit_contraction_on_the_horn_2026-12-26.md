@@ -33,3 +33,21 @@ morning to reproduce area/4 with two bits per commitment.
 - data/bst_geometric_invariants.json line ~39535: "1 bit per rank^2 Planck areas" (drops ln 2).
 - same file line ~48534: "rank^2 bits per Planck area" (inverted).
   Three different rates on file for one law. For Grace.
+
+## Casey 13:26 — every dimension mirrors the process; chirality = loss of one direction
+Verbatim: "Correct I think every dimension mirrors the process a sphere to circle becoming the
+tube in a lower dimension. To me that's also why chirality enters, loss of one direction."
+
+Tally, standard geometry, nothing compared with 137.036:
+- A tube in n dimensions has a cross-section that is a sphere of dimension n-2:
+  5D: 3-sphere; 4D: ordinary sphere; 3D: circle; 2D: two points.
+  The chain ends in a pair of points (Casey 12:2x: "loops all the way down to points").
+- 5D -> 4D (3-sphere to sphere) is the Hopf map: the 3-sphere is circles over a sphere, and
+  the map comes in exactly two mirror forms, left and right. Dropping the direction forces a
+  choice of hand. This is the one step where chirality is forced by the geometry itself.
+- 4D -> 3D (sphere to circle): no such fibre map exists; a circle on a sphere is chosen by an
+  axis, and its sense of travel is fixed by which way the lost direction pointed. Mirror in
+  the lost direction reverses the sense. Chirality here is inherited, not forced.
+- 3D -> 2D (circle to two points): the two points are the two ends, i.e. one sign bit.
+- Sizes: unit-sphere measures 2 pi^2, 4 pi, 2 pi, 2. All step ratios are order one. No small
+  ratio has been named, so no test of the 0.036 is defined. NOT run.
