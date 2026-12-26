@@ -135,3 +135,31 @@ Tally's notes:
 - "It vibrates": the centre's own vibration is a separate degree of freedom from the six
   quark vibrations. Lattice work treats it as an excitation of the gluon field itself.
   Not yet placed in today's count of ten turns; candidate: the seventh (internal) turn.
+
+## 9. Recorded, Casey 11:23 — sympathetic synchronisation
+"I think the gluon field is energized by the vibrations like a sympathetic synchronization of
+clocks. It's just adding energy to the gluon field sort of the ether dampening local
+vibration."
+
+Tally's check (a toy, not a model of the proton): three equal oscillators on one shared
+support, with only the support able to lose energy.
+```
+three clocks on one beam: modes (decay rate, frequency, pattern of the three, motion of the beam)
+   decay -0.000  freq 0.000  net pull on beam 1.500  beam moves 0.500
+   decay -0.000  freq 1.000  net pull on beam 0.000  beam moves 0.000
+   decay -0.000  freq 1.000  net pull on beam 0.000  beam moves 0.000
+   decay  0.240  freq 0.000  net pull on beam 1.438  beam moves 0.507
+   decay  0.680  freq 2.492  net pull on beam 0.178  beam moves 0.346
+phases 0, 120, 240 degrees: net pull = 0.0
+```
+- **Two patterns never decay**: the ones whose pulls on the support cancel (for three, the
+  120° patterns). They leave the support still, so nothing reaches the medium.
+- **The pattern with all three in step shakes the support and is damped.** Its energy goes
+  into the medium.
+- The undamped pair is the swap-doublet of Section 1. So for each spatial direction, the two
+  doublet vibrations survive and the in-step one feeds the field: 9 = 6 surviving + 3 damped,
+  and the 6 are this morning's six.
+- Reading for the listings, NOT checked: sharp lines should be patterns with no net pull on
+  the centre; vibrations that pump the centre should be broad or absent. The lowest excited
+  nucleon is usually read as an in-step (breathing) vibration and is, as far as I recall,
+  much broader than its neighbours. Widths not looked up today.
