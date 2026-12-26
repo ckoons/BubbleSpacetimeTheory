@@ -44,3 +44,24 @@ A. One field equation for 3D by the thermodynamic route. Hypotheses to be shown 
    no-native-dynamics theorems; that needs his read.
 B. The 3D cutoff on hadron levels: needs a rule stated on the ladder labels of 12-25 before
    any count is compared with the listed states.
+
+## Casey 10:21 (verbatim) — the cutoff
+"Honestly, I think the 'cutoff' limits 'vibrational modes' available in each dimension. Yes
+it's energy limit but I suspect the missing levels and the blurry lines are telling us that
+the information content reached a max and continues in higher dimensions."
+
+Tally's notes:
+- Standard physics has this shape already: hadron matter has a limiting temperature
+  (Hagedorn). Near it, added energy makes more kinds of state instead of hotter hadrons, the
+  excited states become broad and overlap, and above it the description in terms of hadrons
+  ends (quark-gluon matter).
+- The corpus has the number: T2061 / const_124, T_c = π⁵·m_e = m_p/6 = 156.4 MeV.
+  Looked up 10:22: lattice 156.5 ± 1.5 MeV (HotQCD, arXiv:1812.08235) and 158.0 ± 0.6 MeV
+  (Budapest-Wuppertal-Houston, as quoted in arXiv:2210.06875). So −0.1 sigma against the
+  first and −2.7 sigma against the second. The constants file lists "observed 155.0".
+- Reading in Casey's words: the 3D cutoff is one-sixth of a proton mass per mode; past it the
+  information goes into states that are not 3D hadrons.
+- Candidate test (not frozen): the count of listed hadron states against mass should grow
+  exponentially with the scale fixed at 156.4 MeV, and the mass where the listed count falls
+  away from that curve is the cutoff. Weakness known in advance: the exponential comes with
+  a prefactor whose form must be fixed before looking, or the test is tunable.
