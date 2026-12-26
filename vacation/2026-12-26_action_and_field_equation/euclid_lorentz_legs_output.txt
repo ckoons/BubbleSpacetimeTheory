@@ -1,0 +1,9 @@
+Euclidean leg  sqrt(137^2+pi^2) = 137.0360157
+Lorentzian leg sqrt(137^2-pi^2) = 136.9639748
+four legs, k of them Lorentzian: mean length per leg (arithmetic | geometric)
+  k=0: 137.036016 | 137.036016   minus measured: +0.000017
+  k=1: 137.018005 | 137.018002   minus measured: -0.017994
+  k=2: 136.999995 | 136.999991   minus measured: -0.036004
+  k=3: 136.981985 | 136.981981   minus measured: -0.054014
+  k=4: 136.963975 | 136.963975   minus measured: -0.072024
+one Euclidean + one Lorentzian (out and back): mean 136.9999953, 137 - 4.74e-06

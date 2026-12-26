@@ -69,3 +69,31 @@ Consequences, arithmetic only:
   circle. So a loop closes after half a turn of the circle, not a whole one. The pi in
   sqrt(137^2 + pi^2) would be that closure. This answers "why half"; "why unit radius"
   stays open.
+
+## Casey 13:47 — with Euclidean and Lorentzian transitions taken into account?
+Verbatim: "Right. If it takes Euclidean and Lorenzian transitions into account how does the
+value look?" ("Right" confirms: points, 2D, 3D, 4D, 5D.)
+
+Exploratory, target known, not blind. Output: euclid_lorentz_legs_output.txt.
+A Lorentzian leg changes the sign in Pythagoras: interval^2 = (along)^2 - (sideways)^2.
+What that does depends on WHICH quantity is the 137.
+
+Assignment A: 137 is the leg's own count (the invariant, "inner" length; a clock carried
+along the path) and pi is the sideways displacement. Then the outside measure is
+sqrt(137^2 + pi^2) in BOTH signatures (Euclidean: hypotenuse; Lorentzian: time dilation,
+t^2 = tau^2 + x^2). Any mix of Euclidean and Lorentzian legs gives the same 137.036016.
+
+Assignment B: 137 is the outside measure and the leg's own count is asked for. Then a
+Lorentzian leg gives sqrt(137^2 - pi^2) = 136.963975. Four legs, k Lorentzian, mean per leg:
+  k=0 137.036016 | k=1 137.018005 | k=2 136.999995 | k=3 136.981985 | k=4 136.963975
+Casey's 12-24 assignment (2D Euclidean; 3D, 4D, 5D Lorentzian) is k=3: 136.982. Wrong side.
+One Euclidean with one Lorentzian averages to 137 - 4.7e-6: the pair cancels to the integer.
+
+Reading:
+- Casey's standing statement is 137 = committed inner count, 137.036 = measured outside.
+  That is Assignment A, so the transitions leave the value unchanged. Consistent, but it
+  adds no new evidence and does not touch the residual (+0.000017, 788 sigma).
+- Assignment B would break the match unless all four legs were Euclidean.
+- Sign caution: thread 12-24 Section 21 used projection factors (cos shortens, cosh
+  lengthens). Here path lengths are compared. The two conventions carry opposite signs for
+  the same geometry; state which is in use every time.
