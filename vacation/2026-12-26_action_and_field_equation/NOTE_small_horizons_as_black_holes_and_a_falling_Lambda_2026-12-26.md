@@ -217,3 +217,30 @@ Recorded verbatim. Not interpreted: Tally asked what "it" is (the factor per cro
 width of the gap, or the answer to A-versus-B). Exact facts only: i is a quarter turn, so
 twelve or twenty-four of them return to 1; √2 taken twelve times is 64 and twenty-four times
 is 4096; i√2 = (1+i)² / √2, and 1+i is the 45° diagonal of a unit square.
+
+## 11. Casey 12:30 — "You asked for boundary curvature"
+So Section 10's "sqrt(2) x i" is the curvature of the flat's edge, answering my request in
+the reply about the 0.036. Imaginary curvature = negative (hyperbolic) curvature.
+
+POST HOC (I worked rough values before writing this down; nothing here is a prediction):
+```
+needed: curvature radius 207.69 commitment radii = 1.5160 x 137 = 17.744 x sqrt(137)   (negative curvature; positive would give less than 137)
+readings of 'curvature = sqrt(2) x i' (imaginary = negative curvature), by the unit used:
+   radius sqrt(2) commitment radii            area ratio    7537.2789   excess over 137: +7400.2789  (measured excess +0.0360)
+   radius sqrt(2) x sqrt(137)                 area ratio     142.7609   excess over 137: +5.7609  (measured excess +0.0360)
+   radius sqrt(2) x 137                       area ratio     137.0414   excess over 137: +0.0414  (measured excess +0.0360)
+   curvature sqrt(2) per commitment radius    area ratio     6.56e+06   excess over 137: +6555423.3348  (measured excess +0.0360)
+   curvature sqrt(2) per sqrt(137)            area ratio     161.2149   excess over 137: +24.2149  (measured excess +0.0360)
+   curvature sqrt(2) per 137                  area ratio     137.1655   excess over 137: +0.1655  (measured excess +0.0360)
+```
+- **Sign: right.** Negative curvature makes a disc hold more than its flat area, so the
+  ratio exceeds 137, as measured. Positive curvature would give less.
+- **Size: needs a unit, and no reading lands on it.** Curvature is "per length", and the
+  number √2 does not say per which length. The reading "radius √2 × 137 commitment radii"
+  gives an excess of +0.041 against the measured +0.036: right order, 15% too large. The
+  others are far off.
+- The curvature radius that would give 137.036 exactly is 207.7 commitment radii
+  (1.516 × 137). Recorded as the requirement, not as a result.
+- Model assumed: constant negative curvature over the whole flat, area of a geodesic disc.
+  Casey's picture has curvature at the edge only (flat inside); that is a different
+  calculation and needs the width of the curved rim.
