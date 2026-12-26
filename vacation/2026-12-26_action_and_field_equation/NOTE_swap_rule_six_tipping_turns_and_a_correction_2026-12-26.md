@@ -163,3 +163,32 @@ phases 0, 120, 240 degrees: net pull = 0.0
   the centre; vibrations that pump the centre should be broad or absent. The lowest excited
   nucleon is usually read as an in-step (breathing) vibration and is, as far as I recall,
   much broader than its neighbours. Widths not looked up today.
+
+## 10. Recorded, Casey 11:27-11:28 — collapse, string length, breaking
+"I sort of wonder what keeps windings from collapsing, are they repulsive or something
+interesting. I think the string length has an effect on the total energy a 3D particle can
+'maintain'."
+"Is string breaking similar to magnetic lines reconnecting?"
+
+Tally's notes (standard physics; string-breaking distance looked up 11:29, Bali et al.,
+arXiv hep-lat/0505012 and hep-lat/0512018):
+```
+balance of squeeze cost (hbar c / r) against string pull (sigma r), per leg:
+   size r = sqrt(hbar c / sigma) = 0.471 fm;   energy at balance = 838 MeV (crude: ignores the short-range attraction and a constant)
+string breaks at about 1.25 fm: energy stored in one string of that length = sigma x L = 1112 MeV
+   in units of the corpus scale pi^5 m_e = 156.4 MeV: 7.11;  in proton masses: 1.19
+```
+- **What stops collapse is not repulsion; it is the cost of squeezing.** Confining a quark
+  to a smaller region costs energy in inverse proportion to the size (Heisenberg). The string
+  pulls in, the squeeze cost pushes back, and the balance sets the size: about 0.47 fm per
+  leg from the lattice tension alone. Casey's "Heisenberg resolution" again.
+- **String length caps the energy a hadron can hold.** A string breaks when it holds enough
+  energy to make a new quark-antiquark pair. The lattice finds the breaking distance at
+  about 1.25 fm, i.e. about 1.1 GeV stored per string. Above that an excited state falls
+  apart into two hadrons instead of ringing. This is a concrete form of the "3D cutoff".
+- **Breaking and reconnection.** Magnetic lines never end, so they can only swap partners.
+  The standard strong-force string ends on quarks, so it "breaks" by making a new pair of
+  ends. Seen from the ends it is a reconnection: one string becomes two. **In Casey's
+  picture the windings are closed circuits (out through a quark, back through the centre),
+  and a closed circuit cannot break; it can only pinch into two closed circuits. So in BST
+  string breaking has to be reconnection.**
