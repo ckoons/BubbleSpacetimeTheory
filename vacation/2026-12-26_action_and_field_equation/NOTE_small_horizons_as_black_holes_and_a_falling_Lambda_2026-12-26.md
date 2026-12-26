@@ -310,3 +310,22 @@ can 136 separate round tubes sit inside a base of 137 tube areas?  no: equal cir
   (they need at least 150). So either the tubes are not separate round discs (superimposed
   modes), or "fit in the base" is a count and not a packing.
 - Still not obtained: the 0.036. Both readings give whole numbers.
+
+## 15. Casey 12:43 — the rim is shared with the perimeter tubes
+"Assume the outer curved area of the base is shared with the tubes on the perimeter."
+
+Most literal reading, computed AFTER the fact (I know the target 0.036; this is exploration,
+not a test). Choices that are mine and could be otherwise: the perimeter ring is one tube
+diameter wide; the perimeter tubes are the ones that fit touching the rim from inside.
+```
+dome of height sqrt(2); tubes of radius 1; areas in tube areas. Perimeter ring = outermost band one tube diameter wide.
+  base   tubes round the rim   dome's extra area over the ring   per perimeter tube   (whole dome's extra 2, per perimeter tube)
+  135       33.31 -> 33             1.0693                       0.0324              0.0606
+  137       33.58 -> 33             1.0635                       0.0322              0.0606
+measured excess over 137: 0.0360
+```
+- Forced by geometry: 33 tubes fit round the rim of a base of 135 or 137 tube areas.
+- The dome's extra area is not spread evenly: about half of the extra 2 sits over the
+  perimeter ring. Shared among the 33 perimeter tubes it is about 0.03 each.
+- Verdict: right size, not equal. 0.031 against 0.036 is 13% short; sharing the whole 2
+  gives 0.061, 70% over. Neither is a match and I am not adjusting the ring to make one.
