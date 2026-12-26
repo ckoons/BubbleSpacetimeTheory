@@ -1,0 +1,6 @@
+state (A,B) -> A + iB : modulus, phase
+  (+1,+1): 1.414214, 45 deg, norm 2
+  (-1,+1): 1.414214, 135 deg, norm 2
+  (-1,-1): 1.414214, 225 deg, norm 2
+  (+1,-1): 1.414214, 315 deg, norm 2
+walk round the square (one flip per step):  (+,+) -B-> ... each step 90 deg; flips alternate A,B,A,B (Gray code)

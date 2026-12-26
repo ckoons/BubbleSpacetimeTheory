@@ -82,3 +82,21 @@ What follows, group facts:
 
 Still not shown: that the two sign flips ARE colours. Colour is imported in the corpus
 (T2567: SU(3) not derived). The identification is Casey's; the count agrees.
+
+## Casey 18:38 — "Look at the phase based on the value of the two 'colors'."
+Output: two_colour_phase_output.txt. Elementary; nothing fitted, nothing compared with data.
+Write the two bits as signs A, B and read them as one complex number A + iB:
+  (+,+) 45 deg | (-,+) 135 deg | (-,-) 225 deg | (+,-) 315 deg; modulus sqrt(2); norm 2.
+- The four committed states sit at 45 degrees plus quarter turns. The 45 degree offset is
+  forced: no state lies on an axis.
+- Flipping ONE colour moves the phase by a quarter turn; flipping BOTH by a half turn.
+  So the record does change by quarter turns in phase (Casey 12-20), even though the quarter
+  turn as a group element needs the lost swap. Both statements stand; my 18:36 "re-read"
+  remark is resolved this way.
+- Going once round, the flips alternate A, B, A, B: one bit changes per step (a Gray code).
+  Four flips = one full turn of phase; eight = 720 degrees.
+- Modulus sqrt(2), norm 2. Post hoc resonances with today, counts only: the 45 degree twist;
+  the height sqrt(2); the dome's 135 + 2. The 5D step (two windings = two flips) is a half
+  turn, as in the bend. NOT claimed as derivations.
+- In number terms the four states are the unit multiples of 1 + i, the Gaussian prime of
+  norm 2. The "lost norm" is that 2.
