@@ -193,7 +193,7 @@ electron's minimum wavelength (Compton): 2.4263e-12 m;  reduced: 3.8616e-13 m;  
 reduced wavelength / Planck length = 2.3892e+22
 commitment cells (5.545 Planck areas each) inside a disc of the reduced wavelength: 3.23e+44  (6.47e+44 bits)
 steps of 1/sqrt(137.036) from the electron's wavelength to the Planck length: 20.945
-   of which the factor 6 pi^5 accounts for 3.055, leaving 17.890
+   the alpha^12 gives 24 steps down; the factor 6 pi^5 gives 3.055 steps back up; net 24 - 3.055 = 20.945
 ```
 - Standard physics: an electron cannot be confined below its Compton wavelength (trying
   makes new pairs), so that is its minimum wavelength. Casey's gap is that wide.
@@ -201,10 +201,12 @@ steps of 1/sqrt(137.036) from the electron's wavelength to the Planck length: 20
   circle". With the gap at the electron's wavelength, the electron's 2D area is about
   3 × 10⁴⁴ of the area-law's commitment cells. So there are two scales, the electron's and
   the substrate's, and the corpus ladder is exactly the ratio between them:
-  about 27 steps of 1/√137.036 in length, of which 6π⁵ accounts for 3.06 and the α¹²
-  accounts for 24.
+  about 20.9 steps of 1/√137.036 in length: the α¹² gives 24 steps down and the 6π⁵
+  gives 3.06 steps back up.
 - So the twenty-four crossings can be read two ways, and they are different claims:
   (A) all at the electron's own scale, a product of twenty-four chances;
   (B) nested, each crossing a step down in scale by 1/√137, a ladder of twenty-four rungs
   from the electron's wavelength to the substrate cell.
   Casey to say which.
+
+(Corrected 12:33: my first version of Section 9 said 'about 27 steps' and the script line said 'leaving 17.89'; both were arithmetic slips of mine. The net is 24 − 3.06 = 20.9.)
