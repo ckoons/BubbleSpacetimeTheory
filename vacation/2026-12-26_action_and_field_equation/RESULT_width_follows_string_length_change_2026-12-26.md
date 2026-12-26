@@ -81,3 +81,32 @@ string tension of the strong force: 1.426e+05 N;  ratio to the largest force: 4.
 - The strong string is weaker than the largest force by about (proton mass / Planck mass)²,
   i.e. the same hierarchy as the corpus's G-m_e relation. Expected, since the tension is set
   by the proton's scale; noted, not a result.
+
+## Recorded, Casey 11:56
+"Every dimension has an analog description. A standing wave limited by boundary conditions
+one 5D flux tube connects all through dimensions. The 'scale' of 3D. I think is the boundary
+curvature compared to 'flat' and the 'cost' of lifting into a new dimension is paid through
+passing the 'surface tension'."
+
+Tally's note — the exact counterpart on the chain of spheres (12-25 ladders):
+```
+standing wave with k nodes on each sphere of the chain (wave-equation value, sphere of unit radius)
+   k   circle S1   S2 (3D)   S3 (4D)   S4 (5D)   cost of each lift
+   1         1         2         3         4      1, 1, 1
+   2         4         6         8        10      2, 2, 2
+   3         9        12        15        18      3, 3, 3
+   4        16        20        24        28      4, 4, 4
+   5        25        30        35        40      5, 5, 5
+general: value on the d-sphere = k^2 + (d-1) k ;  flat part k^2, curvature part (d-1) k ;  each lift costs exactly k
+```
+- "Every dimension has an analog description": the standing waves at each level are the same
+  family of polynomials with the index shifted by one (12-25).
+- "One tube through all dimensions": one state carries one label per level, each limited by
+  the one above (p ≥ n ≥ ℓ ≥ |μ|). The limits are the boundary conditions.
+- "Curvature compared to flat": the value splits exactly into a flat part k² and a curvature
+  part (d−1)k.
+- "The cost of lifting is paid at the surface": lifting a k-node wave by one dimension costs
+  exactly k, the same at every step. A constant price per node per crossing is what a
+  surface tension is.
+Not shown: which k belongs to which particle, and that the spheres share one radius as a
+physical scale (they do as mathematics, being nested in one object).
