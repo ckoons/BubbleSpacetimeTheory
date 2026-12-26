@@ -51,3 +51,33 @@ Tally's notes:
   between quarks is the inverse-square kind (the lattice fit has exactly that term); at long
   distance the field lines are squeezed into a tube instead of spreading, usually explained
   by the vacuum acting on them as a superconductor acts on magnetic field.
+
+## Recorded, Casey 11:50
+"Correct on 'strong force' I think it's an EM boundary 'condition' . Imagine this every
+particle is an endpoint of a tube . I. 3D the boundary exerts a limit on the 'speed of
+causality/light' the end of the tube confines due to this limit, and force held in the
+standing wave is limited. The 'string' strong force is the binding of quarks to the flat
+boundary. The windings pass though the flux tube in every dimension."
+
+Tally's notes (standard physics named; nothing derived):
+```
+largest force the field equation allows, c^4/(4G) = c^4/(rank^2 G): 3.026e+43 N
+coupling in the field equation 8 pi G/c^4 = 2 pi / (that force): 2.0766e-43 = 2.0766e-43
+string tension of the strong force: 1.426e+05 N;  ratio to the largest force: 4.71e-39
+(proton mass / Planck mass)^2 = 5.91e-39;  ratio of the two ratios = 0.80
+```
+- **A limit on speed gives a limit on force.** The field equation of this morning has a
+  largest force, c⁴/4G, and its coupling is exactly 2π divided by that force. The 4 is the
+  same rank² as in the area law. So "the boundary limits the speed, and the force a standing
+  wave can hold is limited" is already inside the equation.
+- **Endpoints on a boundary, body of the string in the higher dimensions** is the
+  holographic picture of confinement (Maldacena 1998 and after): quarks sit on the boundary,
+  the string between them dips into the extra dimension; where the bulk is scale-free the
+  pull is inverse-square, and where the bulk has a floor the string runs along it and the
+  pull becomes constant. The lattice fit has exactly those two terms. Depth in the bulk acts
+  as a position-dependent speed of light seen from the boundary, which is Casey's "limit on
+  the speed of causality". The group of that bulk, SO(4,2), sits inside SO(5,2) (T1947).
+  BST does not derive this; the corpus says the geometry gives no dynamics.
+- The strong string is weaker than the largest force by about (proton mass / Planck mass)²,
+  i.e. the same hierarchy as the corpus's G-m_e relation. Expected, since the tension is set
+  by the proton's scale; noted, not a result.
