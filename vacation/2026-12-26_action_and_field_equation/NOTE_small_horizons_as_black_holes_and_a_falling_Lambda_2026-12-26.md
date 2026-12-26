@@ -326,6 +326,6 @@ measured excess over 137: 0.0360
 ```
 - Forced by geometry: 33 tubes fit round the rim of a base of 135 or 137 tube areas.
 - The dome's extra area is not spread evenly: about half of the extra 2 sits over the
-  perimeter ring. Shared among the 33 perimeter tubes it is about 0.03 each.
-- Verdict: right size, not equal. 0.031 against 0.036 is 13% short; sharing the whole 2
+  perimeter ring (1.07 of it). Shared among the 33 perimeter tubes it is 0.032 each.
+- Verdict: right size, not equal. 0.032 against 0.036 is 10% short; sharing the whole 2
   gives 0.061, 70% over. Neither is a match and I am not adjusting the ring to make one.
