@@ -97,3 +97,33 @@ Reading:
 - Sign caution: thread 12-24 Section 21 used projection factors (cos shortens, cosh
   lengthens). Here path lengths are compared. The two conventions carry opposite signs for
   the same geometry; state which is in use every time.
+
+## Casey 13:51, 13:53 — park the projection; can the echo timing give the "combined" frequency?
+13:51: "Ok, I think we will pursue the projection more later. If we solved everything I'd be
+surprised. The 'framing' is essential to get physics 'experiments' to show us the math.
+d_IV^5 is unreasonably good, so we can save things for later."
+13:53: "Can we get the 'combined' frequency from the echo timing? I suspect we just need to
+know how the square wave echo and earlier echo 'reveal' more."
+
+Read first: RESULT_echo_single_rule (12-21), PREREG_echo_soft_hard_future_predictions (12-21),
+NOTE_echo_scope_and_step_geometry (12-25). On file: m_p/m_e = 6 pi^5 (1 + c1 alpha^2 +
+c2 alpha^4), c1 = 1/(2 sqrt 2) (soft, 45 degrees), c2 = -8/pi^2 (hard, square wave); no single
+reflection rule gives both; echoes belong to the proton only (Casey 12-25).
+
+Tally, arithmetic and reading only; nothing fitted:
+- Timing in today's picture: one leg = 137 steps = half a turn. Out and back = 274 steps =
+  one full turn; two round trips = 548 steps = 720 degrees. So the first echo (alpha^2)
+  arrives after 360 degrees and the second (alpha^4) after 720.
+- That is a possible answer to the 12-21 question "why soft first, hard second": at 360 a
+  spinor has not closed; at 720 it has. NOT derived. The measured signs are + then -, and I
+  have not shown the spinor sign gives that order. Open.
+- Combined frequency: fundamental = one turn per 274 steps. A square (hard) return holds only
+  odd multiples of it, amplitudes 4/(pi n). How many exist is exactly what the 12-21 prereg
+  froze (all, 136 odd, or the odd ones up to 135) and a sharper m_p/m_e will decide. So the
+  echo timing does give the combined spectrum, and its test is already frozen. Nothing new
+  can be scored today.
+- Same size, same pi: the bend's fractional excess is (pi^2/2) alpha^2 = 4.93 alpha^2 (to
+  leading order; exact form gives 4.937). The second echo is 8/pi^2. Their product is 4
+  exactly. Arithmetic identity between a known coincidence and a post hoc expression; noted,
+  not used.
+- Scope: the echoes are in m_p/m_e, the bend is in alpha. Tying them is a new claim.
