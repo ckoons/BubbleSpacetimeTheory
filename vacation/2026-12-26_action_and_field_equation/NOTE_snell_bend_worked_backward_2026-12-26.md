@@ -167,3 +167,25 @@ term and the frozen file stands as is. The two positions conflict; Casey to deci
 Third possibility, Casey's own words at 17:42: the proton "sits on the drumhead". Then the
 bend belongs to what turns up INTO the drumhead, not to the proton, and no bend term enters
 m_p/m_e at all.
+
+## Casey 17:47 — "Try 3" (the proton sits on the drumhead and has no bend of its own)
+Consistency checks only; every number was already known. Output: option3_checks_output.txt.
+
+Rule under option 3: what sits on the drumhead is counted in 137; what travels a leg carries
+the bent value 137.036.
+
+1. The proton's base, 6 pi^5, contains no alpha. Nothing to bend. Consistent by construction.
+2. The echoes travel a leg, so they must use the bent value. Data:
+     alpha = 1/137.035999177 : m_p/m_e +0.7 sigma
+     alpha = 1/sqrt(137^2+pi^2): +0.4 sigma (indistinguishable from the line above)
+     alpha = 1/137 exactly    : +568 sigma
+   So the echoes use the outside value, decisively. Consistent with the rule; it would have
+   been a clear failure of "everything on the drumhead uses 137".
+3. The electron ladder (twelve windings, all travelling): 137.036 gives +0.032%, 137 gives
+   +0.348%. Twelve compounded bends = -0.315%, which is the whole difference. This is the
+   same fact as "the ladder wants the measured alpha"; not new evidence.
+4. The 12-21 frozen predictions stand unchanged: no alpha^6 bend term, depth <= 2 kept.
+
+Standing: option 3 is consistent with everything on file and conflicts with nothing. It
+has made no new prediction. The rule needs one case where "sits" versus "travels" is decided
+BEFORE the number is looked at.

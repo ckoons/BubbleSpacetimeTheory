@@ -1,0 +1,6 @@
+echo alpha = outside value 137.035999177: m_p/m_e = 1836.152673449  (+0.7 sigma)
+echo alpha = helix value sqrt(137^2+pi^2): m_p/m_e = 1836.152673440  (+0.4 sigma)
+echo alpha = inner count 137 exactly: m_p/m_e = 1836.152691614  (+568.4 sigma)
+ladder 6 pi^5 alpha^12 m_Pl with outside 137.035999177: +0.032%
+ladder 6 pi^5 alpha^12 m_Pl with inner 137: +0.348%
+twelve bends compounded: -0.315%
