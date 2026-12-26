@@ -31,3 +31,26 @@ and the commitment "recording quarter turns" (12-20) (the four-step clock).
 The count (3 - 1 = 2) is confirmed. The identification of the bits with colours is NOT
 shown: the sign flips come from the domain's root system, and nothing here ties them to
 colour. The open check stays open, now sharpened to: independent bits or a four-step clock?
+
+## Casey 18:34 — "The norm. Each dimension contracts to the previous. The norm is lost"
+Tally's reading (flagged as a reading; standard algebra, nothing computed against data):
+- On the group of the square the multiplicative norm is the determinant, +1 or -1. Losing it
+  means keeping the elements of norm one: the rotations. That is the SECOND row of the table
+  above: Z/4, the four-position dial of quarter turns.
+- Same thing in number form: the four rotations are the units 1, i, -1, -i of the Gaussian
+  integers, all of norm one; the eighth-order group is those four together with conjugation.
+  The lost bit is conjugation (the mirror).
+- "Each dimension contracts to the previous": the norm-one elements of the reals, the complex
+  numbers and the quaternions are two points, the circle and the 3-sphere; the sphere is the
+  3-sphere divided by the circle (the Hopf map). That is exactly the chain of tube
+  cross-sections recorded at 13:26. The corpus's finite algebra is C + H + R (T2567): the
+  same three number systems.
+- So in this reading every step down keeps the phase and drops the size, and what is
+  committed is a position on a dial, not two independent switches.
+
+Consequences and tensions, stated not resolved:
+- "Two colours as recorded bits" (independent) is not what this gives. Either the two colours
+  are read off the dial's four positions, or that earlier statement needs revisiting.
+- Dial steps: quarter turn = i, half turn = -1 = two steps. Casey 17:42 has the bend's half
+  turn for two windings, so one winding = one quarter turn fits there. But then twelve
+  windings = three full turns (1080 degrees), not the 720 of 13:43. Open.
