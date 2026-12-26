@@ -158,3 +158,26 @@ as a barrier: ln(1/alpha) = 4.9202; per crossing 2.4601
 - Corpus caution: the falsifier register's E1 ("α is not the bare geometric vertex; the
   forced candidate computes to 8π³/3") closed the volume-reading class of derivations. A gap
   transparency is a different kind of reading, but it has not been checked against E1's scope.
+
+## 8. Casey 12:26 — the gap is the electron's 2D area
+"It's the '2D area' of the electron."
+
+Prior ground (not new today): Casey 12-18, the flat's edge is at √137 commitment radii;
+Casey 12-19, "√137 is the 2D-to-3D length in the boundary; we square it to make it a number
+for the interior", read then as the Born rule (boundary amplitude squared = interior count).
+With today's picture these become one statement:
+- the electron's 2D area is one commitment circle; the flat it sits in is 137 of them;
+- probability of bridging = ratio of areas = 1/137; amplitude per crossing = ratio of
+  radii = 1/√137;
+- twenty-four crossings (twelve gaps, up and down) give (1/137)¹².
+```
+amplitude per crossing if it is one commitment radius over the flat's radius: 1/sqrt(137) = 0.085436;  sqrt(alpha measured) = 0.085425
+   6 pi^5 x (1/137 exactly)^12 = 4.20004e-23   vs measured m_e/m_Planck 4.18546e-23: +0.348%   (G then off by -0.693%)
+   6 pi^5 x (1/137.036 (measured))^12 = 4.18682e-23   vs measured m_e/m_Planck 4.18546e-23: +0.033%   (G then off by -0.065%)
+```
+- With 137 exactly the relation is off by +0.35% (G by −0.7%); with the measured 137.036 it
+  is the corpus's +0.03% (G +0.065%). So the integer picture carries the relation to under
+  one percent and the 0.036 carries the rest. Casey's reading of the 0.036 is curvature /
+  running (12-22); not derived.
+- Not reopened here: why the flat holds exactly 137 commitment circles (Casey 12-20: answered
+  to his satisfaction, N_max).
