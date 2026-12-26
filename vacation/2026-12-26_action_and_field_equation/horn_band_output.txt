@@ -1,0 +1,5 @@
+band starts at s=0.0 L: band/tube = 2.164043
+band starts at s=0.7 L: band/tube = 2.164043
+band starts at s=3.0 L: band/tube = 2.164043
+3/ln 4 = 2.164043  (logarithmic mean of 4 and 1)
+137 x ratio = 296.47  vs 137.036
