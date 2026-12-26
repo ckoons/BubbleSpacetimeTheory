@@ -55,3 +55,17 @@ Consequences, arithmetic only:
   the measured 1/alpha by 1.2e-7, which moves the ladder by 1.5e-6, far below its 0.033%
   residual. Stated so nobody runs it and calls it a pass.
 - Open: which four legs. There are three steps between 2D and 5D, not four.
+
+## Casey 13:45 — "Correct. 0D to 5D 4 boundaries."
+- Half turns per leg confirmed ("Correct").
+- Counting by ones, 0D to 5D is five steps. Four boundaries requires the levels to be
+  points, 2D, 3D, 4D, 5D (no separate 1D level; points go straight to the 2D substrate).
+  That is my reading; to confirm.
+- It matches the tube cross-section chain recorded at 13:26: 3-sphere (5D), sphere (4D),
+  circle (3D), two points (2D). Four cross-sections, one half turn on each. A half turn on
+  any of them is the antipodal map; on the two points it is the swap, i.e. the sign flip.
+- WHY HALF a turn, a corpus reason (post hoc): the Shilov boundary is (S^4 x S^1)/Z_2. The
+  Z_2 identifies a point with its antipode on S^4 taken together with half a turn of the
+  circle. So a loop closes after half a turn of the circle, not a whole one. The pi in
+  sqrt(137^2 + pi^2) would be that closure. This answers "why half"; "why unit radius"
+  stays open.
