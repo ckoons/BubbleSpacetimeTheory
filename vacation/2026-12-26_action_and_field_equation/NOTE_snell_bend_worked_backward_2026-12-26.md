@@ -127,3 +127,21 @@ Tally, arithmetic and reading only; nothing fitted:
   exactly. Arithmetic identity between a known coincidence and a post hoc expression; noted,
   not used.
 - Scope: the echoes are in m_p/m_e, the bend is in alpha. Tying them is a new claim.
+
+## Casey 17:42 — where each echo comes from; why the bend is alpha^2
+Verbatim: "The second echo is the coherent modes coming back from the circle, the first is the
+power loss echoing back from the junction of the horn. The arithmatic, the protons mass sits
+'on the drumhead, the twist / bend is a^2 because it turns upward into the 'drumhead' for 2
+windings."
+
+Tally:
+- Agrees with the mechanism frozen 12-21 (first: one soft pass at the first membrane; second:
+  all modes coherently off the drumhead) and with Casey 12-25 21:35 (first = blowback in the
+  first leg). Now located: first echo at the horn's junction, second from the circle.
+- "alpha^2 for 2 windings" agrees with the ladder reading recorded at 13:28: alpha per
+  winding, and the 5D boundary shares 2. So in Casey's picture the bend is the 5D step.
+- This is Casey's reason for tying the bend (in alpha) to the echoes (in m_p/m_e): both act
+  on the drumhead. Recorded as his claim; the scope caution above stands until tested.
+- Sizing only: the bend's leftover against the measured value is -1.2e-7 of 137, which is
+  0.31 alpha^3 or 43 alpha^4. If the next rung (4 windings, alpha^4) were to supply it, its
+  coefficient would have to be about 43. Not fitted, not pursued.
