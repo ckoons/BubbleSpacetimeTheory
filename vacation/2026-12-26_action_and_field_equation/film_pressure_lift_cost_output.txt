@@ -1,0 +1,5 @@
+unit (hbar c / R) = 234.6 MeV;  m_p = 938.254 MeV
+   k = 6 (frozen)             lift cost  161.9 MeV (17.3% of m_p)  P1 cell   pressure   76.1 MeV/fm^3 = 1.22e+34 Pa  (x0.122 of 1e35)  FAIL
+   k = 6 (frozen)             lift cost  161.9 MeV (17.3% of m_p)  P3 bubble pressure   43.3 MeV/fm^3 = 6.94e+33 Pa  (x0.069 of 1e35)  FAIL
+   k = 1 (sensitivity only)   lift cost   28.9 MeV ( 3.1% of m_p)  P1 cell   pressure   13.6 MeV/fm^3 = 2.17e+33 Pa  (x0.022 of 1e35)  FAIL
+   k = 1 (sensitivity only)   lift cost   28.9 MeV ( 3.1% of m_p)  P3 bubble pressure    7.7 MeV/fm^3 = 1.24e+33 Pa  (x0.012 of 1e35)  FAIL
