@@ -183,3 +183,28 @@ amplitude per crossing if it is one commitment radius over the flat's radius: 1/
   to his satisfaction, N_max).
 
 (Sign corrected 12:30: G goes as the square of the ratio, so both G figures are positive. My script printed the inverse square.)
+
+## 9. Casey 12:27 — the electron's minimum wavelength covers the gap
+"Think this way, the electrons minimum wavelength covers the gap"
+
+Tally's notes:
+```
+electron's minimum wavelength (Compton): 2.4263e-12 m;  reduced: 3.8616e-13 m;  Planck length: 1.6163e-35 m
+reduced wavelength / Planck length = 2.3892e+22
+commitment cells (5.545 Planck areas each) inside a disc of the reduced wavelength: 3.23e+44  (6.47e+44 bits)
+steps of 1/sqrt(137.036) from the electron's wavelength to the Planck length: 20.945
+   of which the factor 6 pi^5 accounts for 3.055, leaving 17.890
+```
+- Standard physics: an electron cannot be confined below its Compton wavelength (trying
+  makes new pairs), so that is its minimum wavelength. Casey's gap is that wide.
+- **Correction to Section 8.** There I wrote "the electron's 2D area is one commitment
+  circle". With the gap at the electron's wavelength, the electron's 2D area is about
+  3 × 10⁴⁴ of the area-law's commitment cells. So there are two scales, the electron's and
+  the substrate's, and the corpus ladder is exactly the ratio between them:
+  about 27 steps of 1/√137.036 in length, of which 6π⁵ accounts for 3.06 and the α¹²
+  accounts for 24.
+- So the twenty-four crossings can be read two ways, and they are different claims:
+  (A) all at the electron's own scale, a product of twenty-four chances;
+  (B) nested, each crossing a step down in scale by 1/√137, a ladder of twenty-four rungs
+  from the electron's wavelength to the substrate cell.
+  Casey to say which.
