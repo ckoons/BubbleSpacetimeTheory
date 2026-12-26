@@ -268,3 +268,24 @@ a full half bubble (hemisphere) of height sqrt(2): base radius sqrt(2); curved a
   far too much for a 0.036 correction; a shallow one would do), and how many cells carry a
   bubble (one, the rim only, or all 137). I have deliberately not tried combinations.
 - This replaces Section 11's model (the whole flat evenly curved), which was mine.
+
+## 13. Casey 12:37 — the gaps are flat
+"I assume the gaps sqrt(7) are not curved."
+
+The geometry as Tally now holds it, all Casey's numbers, for him to correct:
+commitment circle = flat disc of radius 2, area 4π (12-20) = half bubble of height √2
+(today; same area, exact); gaps of √7 between them, flat (today); the flat's edge at √137
+commitment radii (12-18); the bubble stands "over the Planck area" (today).
+```
+if cells are full half bubbles (base radius sqrt(2), curved area 4 pi) separated by flat gaps of sqrt(7), six-neighbour packing:
+   centre spacing 5.474; area per site 25.95; footprint 6.28 (24.2% of the site); flat gap 19.67
+   true area per site (bubble + flat gap) = 32.24 = 2.565 bubble areas
+   so 137 sites would be 351 bubble areas, not 137.036: adding up areas is not the rule
+```
+- So simply adding curved and flat areas does not give 137.036. The missing piece is a
+  definition, not a number: **which area divided by which area is 137.036?**
+- SEEN, and therefore unusable as a prediction from now on: while checking what base would
+  be needed I noticed that a bubble of height √2 on a base with radius² = 56 = 7 × 8 gives an
+  excess of 2/56 = 1/28 = 0.0357 against the measured 0.0360 (0.8% short). I did not derive
+  the 56; I solved for it. Recorded so that no later "derivation" landing on 1/28 is
+  mistaken for a blind result.
