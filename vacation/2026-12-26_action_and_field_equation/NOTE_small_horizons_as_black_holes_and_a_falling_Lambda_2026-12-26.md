@@ -329,3 +329,26 @@ measured excess over 137: 0.0360
   perimeter ring (1.07 of it). Shared among the 33 perimeter tubes it is 0.032 each.
 - Verdict: right size, not equal. 0.032 against 0.036 is 10% short; sharing the whole 2
   gives 0.061, 70% over. Neither is a match and I am not adjusting the ring to make one.
+
+## 16. Casey 12:45 — flat centre, sides curve up
+"The sides curve up into the dome the center stays flat."
+
+Tally's notes:
+```
+a tube of diameter 2 tilted at 45 degrees rises 1.4142 = sqrt(2) and covers 1.4142 = sqrt(2) of the base
+flat centre, sides tilted up at 45 degrees (one tube wide), height sqrt(2); areas in tube areas:
+   base 135: footprint of the sides 30.86, true area 43.65, extra 12.78  -> per perimeter tube (33) 0.387
+   base 137: footprint of the sides 31.11, true area 43.99, extra 12.88  -> per perimeter tube (33) 0.390
+for comparison: smooth dome 0.032 per perimeter tube; measured 0.036
+```
+- Exact and worth keeping: **a tube of diameter 2 tilted at 45° rises exactly √2.** So
+  "height √2" and Casey's standing 45° tilt are one statement if the perimeter tubes are the
+  tilted sides.
+- With a flat centre all the extra area is in the sides, and it is about 0.39 tube areas per
+  perimeter tube: ten times the measured 0.036. The smooth dome of Section 15 gave 0.032.
+- **So the rule "extra area shared among the perimeter tubes" gets worse as the shape gets
+  more specific. It is probably not the rule.** This is the fourth reading of the 0.036 I
+  have computed after the fact today (Sections 11, 13 seen-number, 15, 16). Each further try
+  lowers the value of any eventual match. I am stopping here until the comparison is defined
+  in one sentence by Casey: "137.036 = (this) divided by (that)". Then one frozen
+  calculation.
