@@ -71,3 +71,24 @@ is the known ladder (+0.033%).
   coefficient would have to be named before computing.
 - Where 6 pi^5 sits among the three steps is unassigned.
 - 6.5e14 GeV and 1.8e6 GeV are not claimed to be physical thresholds. BST forbids GUT.
+
+## Casey 13:31 — 5D down, back up by projection; the 45 degree twist as a prism
+Verbatim: "5D down, but we might come back up via projection. Imagine if the 45 degree twist
+is like a prism that projects outward to the next dimension spreading the 'light'"
+
+Tally, standard geometry and optics only; nothing computed against 137.036:
+- Order confirmed: 5D first (2), then 4D (4), then 3D (6).
+- Down and up: fits this morning's count of 24 crossings as 12 gaps down and 12 back up.
+  Down is contraction (alpha per winding); up is projection (spreading).
+- A round tube cut by a plane at 45 degrees leaves an elliptical footprint of area sqrt(2)
+  times the tube's cross-section; a length projected at 45 degrees changes by sqrt(2).
+  Same sqrt(2) as the tube rise and the dome height (Sections 12-17 of the horizons note).
+- Prism fact: a 45 degree face reflects totally when the speed ratio across it exceeds
+  sqrt(2). At exactly sqrt(2) the ray leaves along the surface (grazing). So "45 degrees
+  with sqrt(2)" is the threshold between passing through, running around the surface
+  (Casey 13:00: the patch "around" the surface), and being confined. Post hoc resonance,
+  not a derivation.
+- A prism spreads only if the speed depends on the mode (dispersion). In this picture that
+  would be the mode number. Not defined yet.
+- Possible definition of the fraction, NOT run: 0.036 = what the upward projection fails to
+  undo of the downward contraction. Needs the speed ratio and the spread rule named first.
