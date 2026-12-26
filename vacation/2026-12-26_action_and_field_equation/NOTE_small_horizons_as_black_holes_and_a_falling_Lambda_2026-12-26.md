@@ -87,3 +87,20 @@ the substrate unit is 0.66 Planck lengths (0.63 if the packing's gaps count), wh
 with his "just below Planck" — but that is one equation for one unknown: it defines the unit,
 it does not test anything. A test needs the unit from somewhere else. The corpus's route is
 the ladder m_e = 6π⁵ α¹² m_Pl, which is identified (0.065%), not derived.
+
+## 5. Casey 12:17 — why twelve
+"Sort of two reasons, 1. The circles tiling the shower [sphere] have 12 defects, 2. Dimensions
+count loops all the way down to points."
+
+Tally's notes:
+- Reason 1 is a theorem (Euler). Cover a closed surface with six-neighbour sites and let some
+  sites have five neighbours: the number of five-neighbour sites is 6 × (Euler number of the
+  surface). Sphere: 6 × 2 = 12, always, at any size. Torus: 6 × 0 = 0. Each defect carries a
+  turn deficit of 60°, and 12 × 60° = 720° is the sphere's total curvature.
+  Consequence to keep straight: the twelve belongs to a SPHERE. The flat substrate (a torus in
+  Casey's 12-2026 notes) needs none. So the twelve factors would sit where a sphere is tiled.
+- Reason 2 is Casey's count of 12-24: boundary pairs share 6, 4 and 2 windings (sum 12).
+- Open: whether these are one twelve or two; and why each of the twelve carries exactly one
+  factor of α. The 12-24 post hoc form [(α cos α)]¹² (a closure angle α at each of twelve
+  closures, projected) reproduces G within 0.5 sigma; a defect is an angular deficit, so the
+  defect picture has a natural place for an angle per defect. Not derived.
