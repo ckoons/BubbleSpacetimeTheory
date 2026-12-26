@@ -135,3 +135,26 @@ turning by 60 degrees at each defect: does the object come back to itself after 
 - **Forced:** the twelve, given a six-neighbour tiling, a closed sphere and a spinor.
   **Not forced by anything here:** that each closure costs one factor of α; the prefactor
   6π⁵; the cos α projection of 12-24.
+
+## 7. Casey 12:24 — the defects are gaps the electron bridges
+"The spinor travels up and down the loop, in a way the 'defects' are potential gaps the
+'electron' bridges."
+
+Tally's notes:
+```
+sqrt(alpha) = 0.08542 (amplitude per crossing);  alpha = 0.007297 (up and down)
+as a barrier: ln(1/alpha) = 4.9202; per crossing 2.4601
+24 crossings: alpha^12 = 2.2803e-26;  times 6 pi^5 = 4.1868e-23  (m_e/m_Planck measured 4.1854e-23)
+```
+- Standard physics has the matching statement: the amplitude for a charged particle to make
+  one electromagnetic contact is the square root of α (about 0.085); a there-and-back is α.
+- "Up and down the loop" crosses each of the twelve gaps twice: twenty-four crossings, each
+  with amplitude √α. That is α¹², the power in the corpus relation for m_e/m_Planck, and its
+  square is the α²⁴ in G.
+- Reframing of what is still open: if a defect is a gap that is bridged, α is the gap's
+  transparency. For a simple barrier, transparency = exp(−2 × decay rate × width), so the
+  geometry has to supply (decay rate × width) = ln(1/α)/2 = 2.46 per crossing. One local
+  number.
+- Corpus caution: the falsifier register's E1 ("α is not the bare geometric vertex; the
+  forced candidate computes to 8π³/3") closed the volume-reading class of derivations. A gap
+  transparency is a different kind of reading, but it has not been checked against E1's scope.
