@@ -227,3 +227,22 @@ Tally's notes: "one-handed" can mean three different things, and they have diffe
     below current bounds). This morning's count also needs both senses of each quark vibration.
 (c) Matter versus antimatter: the universe's contents are one-handed (matter only).
 So: yes for (a) and (c), yes for the weak force in (b), no for the strong force in (b).
+
+## 13. Recorded, Casey 12:09 — the windings have a sense
+"Note how windings find a quark in one direction and all share the center in another."
+
+Tally's notes:
+- That is an orientation: out through a quark, back through the centre, the same for all
+  three. Reversing it (in through the quarks, out at the centre) is the antiparticle. In
+  standard terms the three tubes of a proton all point the same way relative to the junction
+  and those of an antiproton the other way.
+- A spatial mirror does not reverse "out" and "in". So this sense is meaning (c) of Section 12
+  (matter versus antimatter), not meaning (b). It lets the proton be one-handed as matter
+  while the strong force stays mirror-symmetric in space.
+- Link to Section 11: the two 120° rotations of the internal triangle are mirror opposites.
+  One cyclic order is matter, the other antimatter; in bulk only one occurs.
+- For Keeper: T1945 has baryon number as a trefoil count. A trefoil is a handed knot (its
+  mirror image is a different knot) but reversing its direction gives the same knot. If the
+  trefoil sat in ordinary space, a spatial mirror would change it, which the strong force's
+  mirror symmetry forbids. So the trefoil's handedness has to be internal. Worth a sentence
+  in that row.
