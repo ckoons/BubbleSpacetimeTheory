@@ -1,0 +1,4 @@
+PRIMARY  area stretch, disc of one Planck area                 1/alpha = 137.02652  excess 0.02652  (-26% vs measured 0.03600)
+sens.    rim-length stretch, same disc                         1/alpha = 137.05304  excess 0.05304  (+47% vs measured 0.03600)
+sens.    area stretch, area-law cell (5.545 Planck areas)      1/alpha = 137.14700  excess 0.14700  (+308% vs measured 0.03600)
+sens.    area stretch, radius = substrate unit 0.6643 l_P (SEEN) 1/alpha = 137.03677  excess 0.03677  (+2% vs measured 0.03600)
