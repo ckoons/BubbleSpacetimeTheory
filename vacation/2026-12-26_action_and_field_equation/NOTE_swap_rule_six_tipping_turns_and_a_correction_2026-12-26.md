@@ -119,3 +119,19 @@ Tally's notes (looked up 11:07):
   Casey's "return path through the centre" is a statement about where that circuit closes.
 - "Each winding contributes 1/3": with equal tension per leg and a symmetric arrangement
   each leg holds one third of the confining energy. Consistent; not a new number.
+
+## 8. Recorded, Casey 11:11
+"I see the center pulling the one string and that pulls all the quarks inward the inward force
+is stronger than any one quark's outward pull but the center doesn't shorten it vibrates."
+
+Tally's notes:
+- Force balance at a three-leg junction (standard): each leg pulls with the same tension;
+  at 120° any two legs together pull exactly as hard as the third (two legs at 120 deg against the third: 1.0000000000000002 x tension).
+  So no single quark can drag the centre toward itself, and the centre's total pull (three
+  legs) is three times what any one quark feels. That is Casey's sentence in numbers.
+- Size, from the lattice tension 0.89 GeV/fm: tension per leg 1.426e+05 N = 14.5 tonnes-force; three legs 43.6.
+- "Doesn't shorten": the tension of such a tube does not depend on its length (a string,
+  not a spring), so pulling harder does not relax it; energy just grows with length.
+- "It vibrates": the centre's own vibration is a separate degree of freedom from the six
+  quark vibrations. Lattice work treats it as an excitation of the gluon field itself.
+  Not yet placed in today's count of ten turns; candidate: the seventh (internal) turn.
