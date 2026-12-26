@@ -45,3 +45,24 @@ Tally's note, so the loose wording of my question does not carry a number throug
 - A possible reason for a quarter, noted and not adopted: Casey 12-20 has the commitment
   recording quarter turns ("the quaternion state"); a quarter of the circle per quarter turn.
   Post hoc.
+
+## Casey 13:00 — horn geometry; the patch "around" the surface; two bits = one of four states, a contraction?
+Verbatim: "We have the horn geometry. What is the external boundary patch, that is 'around' the
+surface. One thought if we commit 2 bits we are committing one of four states, is there a
+'contraction'?"
+
+Tally, standard geometry only, nothing computed against 137.036:
+- On the hyperbolic horn (pseudosphere, curvature length L; our 12-21 notes use it as the cusp
+  funnel) the patch "around" the surface is a band (collar), not a disc. Circumference at
+  distance s down the horn: 2 pi L exp(-s/L). Area of everything beyond that circle:
+  2 pi L^2 exp(-s/L) = L x circumference. The pi cancels in area/circumference (Casey 12:2x
+  expected a pi to cancel; in my disc it did not).
+- Contraction: yes, and it is exactly logarithmic. Area remaining falls by e per length L, so
+  halving costs L ln 2 and quartering costs L ln 4. Distance down the horn in units of L is
+  the information in natural units. Committing two bits (one of four states) = a move of
+  L ln 4 = area 4 -> 1. That is the commitment circle (4 pi) contracting to the unit disc (pi).
+- Sign: toward the throat contracts, toward the mouth stretches. An excess over 137 needs the
+  outside to be the larger. Consistent with 137 = committed/inner count, 137.036 = outer.
+- Status: this is an information reason for the quarter, different from the quarter-turn
+  lead, but given AFTER the 0.0368 line was seen. Not blind. The frozen test used a disc,
+  not a band; a band test would be a new prereg with L and the band's ends named first.
