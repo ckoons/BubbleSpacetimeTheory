@@ -1,0 +1,7 @@
+measured 1/alpha = 137.035999177 +- 2.1e-08; fractional excess over 137 = 2.627677e-04
+BACKWARD: right triangle, one leg 137, hypotenuse measured -> other leg = 3.140871
+  pi = 3.141593; leg/pi - 1 = -0.0230%
+  bend angle = atan(leg/137) = 1.3133 deg = 0.022922 rad
+FORWARD (known coincidence): sqrt(137^2+pi^2) = 137.036015720; excess 0.036016 vs 0.035999 (+0.046% of excess)
+  off by 1.65e-05 = 1.21e-07 relative = 788 sigma
+  half turn per 137 steps = full turn per 274 steps; spinor return (two turns) per 548
