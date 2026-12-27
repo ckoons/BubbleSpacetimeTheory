@@ -48,3 +48,28 @@ Tally, standard Fourier facts:
 - Open and decisive: SIZE. The second echo is alpha^4 in m_p/m_e; the bend is alpha^2.
   Coherent equal modes would give N^2 (about 1/alpha^2 for N near 137), but a square wave's
   harmonics fall off, so their in-step sum grows slowly. Unresolved.
+
+## 4. Casey 12:06 — circularly polarized light from the perimeter; the two bits projected back
+Verbatim: "I believe the circular perimeter of the external commitment area emits circularly
+polarized light. The light passes back through the surface of the boundary tube. The electron
+might absorb the energy or return to ground state on its own the effect is the phase written
+(2 bits) is projected back to balance the (let's call it) the wave equation."
+
+Tally, standard facts and readings; nothing computed against data:
+- Circular light is two perpendicular components a quarter turn apart. Read only their SIGNS
+  and you get two bits (A, B) that step through (+,+), (-,+), (-,-), (+,-): one bit changes
+  per quarter turn. This is exactly a quadrature encoder (Gray code). Same four states as the
+  two-colour phase of 12-26.
+- In a quadrature pair, WHICH CHANNEL LEADS gives the direction of rotation. Swapping A and B
+  reverses it. So the handedness of the light is the swap bit = the lost parity bit, and
+  Casey's earlier phrase "leading axis = parity bit" is the encoder's rule. Structural match,
+  tier 2, first reading.
+- Circular light carries one unit of angular momentum per quantum. Absorbing it flips an
+  electron's spin (a change of one unit). Standard selection rule; fits "the electron might
+  absorb".
+- "Balance": writing two bits is an entropy change of ln 4. With a horizon temperature T the
+  Clausius relation (the input to the field equation, 12-26) gives heat T ln 4 per
+  commitment. Reading: the emitted light is that heat. No number; T not specified here.
+- A charge circling a ring radiates circular light along the axis, linear in the plane, and
+  at 45 degrees an ellipse with axis ratio 1/sqrt 2. Noted only.
+Open: the light's strength (size question of Section 3); the index at each boundary.
