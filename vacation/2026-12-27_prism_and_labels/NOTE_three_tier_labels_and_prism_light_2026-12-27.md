@@ -236,3 +236,34 @@ of time is a second constant. Signatures as Casey gave them on 12-24: 4D is (3,1
 - Entropy: multiply bits by ln 2.
 Not shown: that physical entropy at each level IS these bits. That is the identification to
 test, e.g. against the area law's coefficient at each level.
+
+## 11. Casey 12:53 — "What's the total in your estimation ... 1D through 5D?"
+Verbatim: "I don't need to stick to 'my bits'. What's the total in your estimation. How much
+information is 'comitted' at 1D through 5D?" (Also a remark that physicists now say humans
+will not lead the search in four or five years; not recorded as physics.)
+
+Same rule as Section 10. 1D added: one axis sign, and with its direction constant, 0 free.
+  level   axis signs   free bits
+  1D      1            0
+  2D      2            1
+  3D      3            2
+  4D      4            2
+  5D      5            3
+Tally's estimate, with the choice stated:
+- Levels are nested (5D contains 4D contains 3D ...), so adding axis signs across levels
+  (15) double counts. Not a meaningful total.
+- If "committed" means what is free at the top with nothing counted twice: 3 bits (5D), or 5
+  in the full seven-direction space.
+- If each boundary crossing is its own commitment, recording the upper level's free bits on
+  the level below (Casey 12-26: four boundaries): 3 + 2 + 2 + 1 (+ 0) = 8 bits for one full
+  descent. This is the one that matches Casey's picture of repeated commitment, and it is my
+  estimate for "information committed, 1D through 5D": EIGHT BITS, one byte.
+- Observation (tower_total_output.txt): 8 bits = 8 ln 2 = 5.545 natural units, the same
+  number as the area-law cell in Planck areas (4 ln 4). So at one natural unit per Planck
+  area the cell's mouth holds exactly the chain's 8 bits, and its throat holds the 2 recorded
+  at the 3D-to-2D step. The 4 in "area over 4" would be 8 / 2: whole descent over the one
+  recorded step.
+  Label: four totals were computed (15, 8, 5, 3) and one matches; the chain reading was
+  preferred for a stated reason before the match was noticed, but I cannot exclude that the
+  preference was influenced. Tier 2 with count 4. A third candidate source for the area
+  law's 4 (after 2^2 states and the corpus's rank^2). For Cal.

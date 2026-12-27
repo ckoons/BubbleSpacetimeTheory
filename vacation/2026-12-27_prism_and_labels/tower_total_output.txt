@@ -1,0 +1,2 @@
+axis signs total 15 ; free bits along the chain 8 ; top level alone 3
+8 bits in natural units = 8 ln 2 = 5.545177444479562 ; area-law cell 4 ln 4 = 5.545177444479562
