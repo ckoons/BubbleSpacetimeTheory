@@ -131,3 +131,29 @@ commitment, cell 4 ln 4 Planck areas). Output: commitment_bounds_output.txt.
   A comparison target would have to be named first.
 Missing for a calculation of the light's strength: which temperature belongs to the
 commitment circle of the electron/proton tube, and the rate of commitments.
+
+## 7. Casey 12:26 — energy proportional to mass; rate about 1e60 per second; temperature shared
+Verbatim: "Total power exceeds solar output , big range. I figured it was proportional to
+electron or proton mass. Hard to say about commitments per second probably about 10^60 near
+average. Temperature probably shared by tube and all circles."
+
+Tally (output rates_output.txt):
+- "Proportional to mass" and "temperature shared" are already one statement in the corpus:
+  T_c = pi^5 m_e and m_p = 6 pi^5 m_e give T_c = m_p / 6. Six windings, each holding one unit
+  of the shared temperature: the proton's mass is six times its tube's temperature. That is
+  equipartition over the six windings (reading of two corpus formulas; no new number).
+  Measured m_p / 6 = 156.38 MeV; lattice value for the transition 156.5 +- 1.5 (12-25 note).
+- Then one commitment on the proton's tube costs (ln 4 / 6) m_p = 0.231 m_p = 216.8 MeV.
+- The electron's tube: no temperature on file. If the same rule held it would be m_e divided
+  by its number of windings; not defined, not computed.
+- Rates. One phase turn per h / (rest energy): electron 1.24e20 per s, proton 2.27e23 per s
+  (12-26 action count). Planck rate 1.9e43 per s. So 1e60 per s cannot be one particle; it
+  must be a total over many.
+- 1e60 per s at one proton rest energy each = 1.5e50 W = 1.7% of the maximum power c^5/4G.
+  The power bound divided by a proton rest energy is 6e61 per s, so Casey's figure sits
+  under the bound by a factor of 60.
+- Coincidence to note, not use: the age of the universe is 8e60 Planck times.
+- For a stable particle the light is not net output: Casey 12:06 has it passing back and
+  balancing. Circulating power, rest energy times turn rate: electron 1.0e7 W, proton
+  3.4e13 W. Net emission zero.
+To confirm with Casey: is 1e60 per second a total for the universe, and per what volume?

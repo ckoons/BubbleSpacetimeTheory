@@ -1,0 +1,6 @@
+turns per second (rest energy / h): electron 1.236e+20, proton 2.269e+23; Planck rate 1.855e+43
+max power / rest energy: electron 1.11e+65 per s, proton 6.03e+61 per s
+1e60 per s x proton rest energy = 1.50e+50 W = 1.7% of max power; x electron = 8.19e+46 W
+age of universe in Planck times = 8.08e+60
+circulating power (rest energy x turn rate): electron 1.01e+07 W, proton 3.41e+13 W
+corpus: T_c = pi^5 m_e = m_p(BST)/6 -> measured m_p/6 = 156.38 MeV; E per commitment = (ln4/6) m_p = 0.2310 m_p
