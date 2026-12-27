@@ -157,3 +157,24 @@ Tally (output rates_output.txt):
   balancing. Circulating power, rest energy times turn rate: electron 1.0e7 W, proton
   3.4e13 W. Net emission zero.
 To confirm with Casey: is 1e60 per second a total for the universe, and per what volume?
+
+## 8. Casey 12:29 — 1e60 per second is the whole universe; use the proton mass
+Verbatim: "Correct I read your question as 'in this universe in one second'. Let's use proton
+mass." Output: universe_rate_output.txt. Arithmetic from Casey's two inputs plus standard
+cosmological numbers (H0 = 67.4, baryon fraction 0.049, q = -0.53); nothing fitted.
+
+- Strength: 1e60 per s x one proton rest energy = 1.5e50 W (1.7% of c^5/4G; 4e23 suns).
+  With the per-commitment figure (ln 4 / 6) m_p: 3.5e49 W.
+- What that rate means per proton: about 9e79 baryons in the observable universe, so each
+  proton commits once per 9e19 s = about 200 ages of the universe. Under 1e60 per s a
+  typical proton has never committed.
+- Two anchored rates for comparison:
+    every proton commits once per phase turn:  2e103 per s
+    growth of the Hubble horizon's area, in two-bit cells: 3e104 per s
+  These two are within a factor of about 17 of each other and 43-44 powers of ten above
+  1e60. Their near-agreement is the known closure relation (total rest energy x H is of
+  order c^5/G), not new evidence.
+- Horizon heat flow T dS/dt = 1.7e52 W, at the scale of the maximum power.
+Question for Casey: is a commitment rare (1e60 per s, most protons never) or is it every
+turn of every proton (1e103 per s, matching the horizon's growth to a factor of 17)? The
+light's strength differs by 43 powers of ten between the two.
