@@ -1,0 +1,10 @@
+Planck length 1.6163e-35 m; Planck energy 1.9561e+09 J = 1.2209e+19 GeV
+area per commitment (mouth) 4 ln4 l_P^2 = 5.5452 l_P^2 = 1.449e-69 m^2; throat ln4 l_P^2 = 1.3863 l_P^2
+energy per commitment = T x ln 4 (Clausius / Landauer)
+  cosmic horizon (H0=67.4): kT = 3.666e-53 J; E = 5.082e-53 J = 3.172e-34 eV
+  Unruh, per m/s^2 of acceleration: E = 7.761e-44 J per (m/s^2)
+  solar-mass black hole: kT = 8.516e-31 J; E = 1.181e-30 J = 7.369e-12 eV = 0.0000 E_P
+  Planck-mass black hole: kT = 7.783e+07 J; E = 1.079e+08 J = 6.734e+26 eV = 0.0552 E_P
+  Planck acceleration c^2/l_P: E = ln4/(2 pi) E_P = 0.2206 E_P = 2.694e+18 GeV
+  corpus temperature T_c = pi^5 m_e = 156.4 MeV: E = 216.8 MeV
+max force c^4/4G = 3.026e+43 N; max power c^5/4G = 9.071e+51 W

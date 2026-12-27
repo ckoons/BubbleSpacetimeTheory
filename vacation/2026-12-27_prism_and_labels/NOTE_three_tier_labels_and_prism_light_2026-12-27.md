@@ -103,3 +103,31 @@ Flag: two different groups of order 8 are now in play, the square's group (the W
 12-23) and the quaternion group (spinor lift of the three half turns). Both have the same
 four-state quotient by their centre. Which one BST means where should be stated. For Lyra/Cal.
 Tier: structural match, tier 2, first reading. No number involved.
+
+## 6. Casey 12:19 — a framework for the strength of the light; bounds on energy and area
+Verbatim: "In order to calculate 'the strength of light' we need a framework, is it
+proportional to area Of commitment) or to the odd/even modes. What is the upper and lower
+bound on the energy of commitment and area."
+
+Framework (standard: Clausius/Landauer, Unruh, Hawking; inputs from 12-26: 2 bits per
+commitment, cell 4 ln 4 Planck areas). Output: commitment_bounds_output.txt.
+- AREA per commitment is fixed: 5.545 Planck areas at the mouth (1.45e-69 m^2), 1.386 at the
+  throat. Lower bound: one cell. No upper bound: N commitments, N cells.
+- ENERGY per commitment is NOT fixed: E = T x ln 4, with T the temperature of the boundary
+  where it is written (set by the local acceleration).
+    lowest: the cosmic horizon, 3.2e-34 eV
+    solar-mass black hole: 7.4e-12 eV
+    Planck-mass black hole: 0.055 Planck energies
+    highest: Planck acceleration, ln 4 / (2 pi) = 0.22 Planck energies (2.7e18 GeV)
+  A range of about 61 powers of ten.
+- TOTAL light = (number of commitments) x T ln 4 = (area / cell) x T ln 4. So: proportional
+  to AREA for how much, with TEMPERATURE as the scale. The MODES (odd/even) say how that
+  energy is distributed in frequency, not how much there is. Both enter, in different roles.
+- Rate bounds: force c^4/4G = 3.0e43 N (12-26), power c^5/4G = 9.1e51 W.
+- The one temperature the corpus has for hadrons: T_c = pi^5 m_e = 156.4 MeV (const_124).
+  With it, E = T_c ln 4 = 216.8 MeV per commitment. Tier 2 by construction (both ingredients
+  fixed before, count 1), but NOT compared with anything here: the strong-interaction scale
+  is quoted anywhere from roughly 200 to 350 MeV depending on convention, too wide to test.
+  A comparison target would have to be named first.
+Missing for a calculation of the light's strength: which temperature belongs to the
+commitment circle of the electron/proton tube, and the rate of commitments.
