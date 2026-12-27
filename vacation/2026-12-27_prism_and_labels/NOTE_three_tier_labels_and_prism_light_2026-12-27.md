@@ -205,3 +205,34 @@ Casey's structural point stands without those numbers:
   the time-like handedness fixed (the connected group the corpus actually uses) = 5. These
   are g, C_2 and n_C. NOT evidence: the three integers are n + 2, n + 1 and n by definition,
   so this is a dictionary (what each integer counts in bits), not a test.
+
+## 10. Casey 12:40 — "4D has 2 free bits"; verify 4D and 5D
+Verbatim: "I was thinking 4D has 2 free bits. We know 2D & 3D, we need to 'verify' 4D and 5D
+for bits / entropy."
+
+Rule (the one already written in Section 9, before this message): one sign per axis; a
+handedness that is constant removes one bit; in a space with a time-like part, the direction
+of time is a second constant. Signatures as Casey gave them on 12-24: 4D is (3,1), 5D is
+(4,1). Enumerated (free_bits_by_dimension_output.txt):
+
+  level  signature  axis signs  free bits
+  2D     (2,0)      2           1
+  3D     (3,0)      3           2
+  4D     (3,1)      4           2
+  5D     (4,1)      5           3
+  full   (5,2)      7           5
+
+- 4D: 2 free bits. Casey's statement, made before the count, under a rule written before the
+  statement. Tier 1 in form, though it is elementary arithmetic and not a measurement. The
+  two constants in 4D are handedness and the direction of time.
+- 5D: 3 free bits under the same rule. Not previously stated by either of us.
+- 3D: 2 free of 3, as on 12-26.
+- 2D: under this rule the bare substrate has ONE free bit, the half turn (both signs
+  together). The two-bit record written on it is 3D's two free bits. Consistent with
+  "commitment is 3D to 2D", but it means "2D has 2" needs care: 2 axis signs, 1 free.
+- Sums, noted, not adopted (two arrangements now tried): Casey's 2 + 3 + 2 = 7 uses 2D total,
+  3D total, 4D free. The free bits of 3D, 4D, 5D are 2, 2, 3, also 7. The full space has 7
+  axis signs and 5 free.
+- Entropy: multiply bits by ln 2.
+Not shown: that physical entropy at each level IS these bits. That is the identification to
+test, e.g. against the area law's coefficient at each level.

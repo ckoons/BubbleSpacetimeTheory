@@ -1,0 +1,6 @@
+level  signature  axis signs(bits)  handedness fixed  both orientations fixed (free bits)
+2D     (2,0)      2                 1                 1
+3D     (3,0)      3                 2                 2
+4D     (3,1)      4                 3                 2
+5D     (4,1)      5                 4                 3
+full   (5,2)      7                 6                 5
