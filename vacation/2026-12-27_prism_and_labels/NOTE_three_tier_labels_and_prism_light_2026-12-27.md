@@ -73,3 +73,33 @@ Tally, standard facts and readings; nothing computed against data:
 - A charge circling a ring radiates circular light along the axis, linear in the plane, and
   at 45 degrees an ellipse with axis ratio 1/sqrt 2. Noted only.
 Open: the light's strength (size question of Section 3); the index at each boundary.
+
+## 5. Casey 12:15 — handedness is a CONSTANT, not a lost bit; black holes and the third dimension
+Verbatim: "Yes. I believe because of the D_IV^5 we have chirality decided in 5D and our
+'real' domain has handedness pre decided. It's not a 'lost' bit it's a 'constant'. That also
+lines up with the idea that one out of three spacial dimensions are lost when a black hole
+collapses, we lose/ignore the constant 'sign' of 3D"
+
+Tally, standard facts (group theory; nothing against data). Terminology changed: "constant
+bit", not "lost bit". A constant carries zero information, so the count 3 - 1 = 2 stands.
+- Agrees with 12-26 13:26: the 5D to 4D step (3-sphere over sphere) comes in two mirror forms
+  and forces a choice of hand.
+- With handedness constant, the allowed MOTIONS are the rotations only (a single sign flip is
+  a mirror and would reverse the hand). The four STATES are still two sign bits. So: states =
+  two independent bits ("two colours are two bits"); motion = quarter-turn steps in one fixed
+  direction ("recording quarter turns"); determinant fixed at +1 ("the norm"). All three of
+  Casey's 12-26 statements hold together. My two readings of 18:34 and 18:36 were each half
+  of this.
+- Three dimensions: give each axis a sign. Constant handedness means the product of the three
+  signs is fixed. That leaves exactly four states = two free bits; the third sign is
+  determined by the other two. This is Casey's "one of three dimensions is lost": the third
+  axis carries no information once the hand is fixed. A 2D record loses nothing.
+- Those four states are the identity and the half turns about the three axes. Three axes,
+  three colours; one is always determined by the other two (the "leading axis").
+- Spinor form: the same four, lifted to spinors, are the quaternion units 1, i, j, k up to
+  sign. A half turn in space is a quarter turn for the spinor. Casey 12-20 called the
+  commitment's record "the quaternion state"; this is that statement.
+Flag: two different groups of order 8 are now in play, the square's group (the Weyl group,
+12-23) and the quaternion group (spinor lift of the three half turns). Both have the same
+four-state quotient by their centre. Which one BST means where should be stated. For Lyra/Cal.
+Tier: structural match, tier 2, first reading. No number involved.
