@@ -178,3 +178,30 @@ cosmological numbers (H0 = 67.4, baryon fraction 0.049, q = -0.53); nothing fitt
 Question for Casey: is a commitment rare (1e60 per s, most protons never) or is it every
 turn of every proton (1e103 per s, matching the horizon's growth to a factor of 17)? The
 light's strength differs by 43 powers of ten between the two.
+
+## 9. Casey 12:35 — the "2 : 3 ratio"; three bits in 3D; 2 + 3 + 2 = 7 up the tower
+Verbatim: "Ignore my guess. Yours opens real calculation. Notice the 2 : 3 ratio, that's
+exactly the commitment effect. 3 bits of entropy in 3D for each commitment. We can probably
+show that up the dimensional tower the total is 2 + 3 + 2 = 7"
+
+CORRECTION to carry: the two anchored rates were 2e103 and 3e104 per s. Their ratio is about
+1 : 17, not 2 : 3; the 2 and the 3 are leading digits at different powers of ten.
+The factor depends on what is counted (output rate_ratio_conventions_output.txt), horizon
+growth in cells divided by energy turning at its own rate:
+  baryons only 16.5 | all matter 2.6 | everything 0.81   (observable volume, two-bit cells)
+  with three-bit cells: 11.0 | 1.7 | 0.54.   Hubble volume instead: 27 to 540.
+Six conventions shown; none chosen. "Everything, observable volume, two-bit cells" is within
+20% of one, which is the closure relation again. Count of alternatives: 6 (+3 volumes).
+
+Casey's structural point stands without those numbers:
+- Three axis signs in 3D = three bits; constant handedness leaves two free. Two recorded out
+  of three: "2 : 3".
+- 2 + 3 + 2 = 7. The geometry's defining space has seven directions: the two of the circle,
+  the three of space, and the two further axes (the 4D axis and the centre axis of 12-25/26).
+  One sign per direction gives seven bits and 2^7 = 128 states. The corpus already has
+  128 = 2^g (function catalogue) and 137 = 128 + 9 (T1384). Reading; which "2" is which is to
+  be confirmed with Casey.
+- Constants: all seven signs free = 7; overall handedness fixed = 6; both the space-like and
+  the time-like handedness fixed (the connected group the corpus actually uses) = 5. These
+  are g, C_2 and n_C. NOT evidence: the three integers are n + 2, n + 1 and n by definition,
+  so this is a dictionary (what each integer counts in bits), not a test.

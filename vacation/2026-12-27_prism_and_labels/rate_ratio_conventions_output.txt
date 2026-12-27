@@ -1,0 +1,5 @@
+R_obs/R_Hubble = 3.206
+horizon growth (in cells) divided by (energy content turning at its own rate E/h):
+  baryons only (0.049)   observable volume: 2-bit cells  16.48 | 3-bit cells  10.99 ;  Hubble volume: 2-bit   543.0
+  all matter (0.315)     observable volume: 2-bit cells   2.58 | 3-bit cells   1.72 ;  Hubble volume: 2-bit    85.0
+  everything (1.0)       observable volume: 2-bit cells   0.81 | 3-bit cells   0.54 ;  Hubble volume: 2-bit    26.8
