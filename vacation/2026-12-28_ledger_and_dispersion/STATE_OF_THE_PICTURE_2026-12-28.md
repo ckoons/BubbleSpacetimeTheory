@@ -114,3 +114,28 @@ New tension raised by F2 (not resolved):
   neutron decay, or collapse is a different kind of commitment.
 Still open after F: what the commitment is at the other levels (the "top" one at 4D, the
 "bottom" one at 2D); D3 to D7.
+
+## G. Casey 20:26 — a black hole is a jam
+Verbatim: "Nothing writes 'black hole' commitments, that's a jam. No new comittments once the
+surface is fully tiled by protons."
+
+Definition recorded: a black hole is not a commitment being written; it is the state in
+which the surface is fully tiled and no further commitment can be written.
+
+Tally's check (jam_tiling_output.txt; standard numbers, nothing fitted):
+- Agrees with the standard outside view: to a distant observer everything that falls in is
+  seen frozen on the horizon, never crossing it. "Tiled on the surface" is that.
+- The count needs a tile size, and neither candidate on file works for a real black hole.
+  One solar mass: 1.2e57 nucleons; horizon area 1.1e8 m^2.
+    two-bit cells (5.5 Planck areas):  7.6e76 cells   -> 6e19 cells per nucleon (too few protons)
+    proton-sized tiles:                4.9e37 tiles   -> 2e19 nucleons per tile (too many protons)
+  The two misses are each about the Planck mass over the proton mass (1.3e19), one above and
+  one below. That is the usual scaling of stellar masses, not a new result.
+- The mismatch grows with size: cells per nucleon is proportional to the mass. Cells and
+  nucleons are equal only at 3.1e10 kg, where the horizon is 0.055 proton radii across.
+- So for "fully tiled by protons" to hold for astrophysical black holes, the area per
+  proton must grow in proportion to the hole's mass (9e-50 m^2 at one solar mass; ten times
+  that at ten). Equivalently: each proton accounts for about 1e20 bits at one solar mass.
+  The area law's bits are then not one two-bit record per proton.
+Open: what sets a proton's tile on a jammed surface, and what the 1e20 bits per proton are
+if no commitment writes them.

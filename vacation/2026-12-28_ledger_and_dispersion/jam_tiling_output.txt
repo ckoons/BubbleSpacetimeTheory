@@ -1,0 +1,10 @@
+one solar mass: horizon radius 2.954e+03 m, area 1.097e+08 m^2, nucleons 1.19e+57
+   two-bit cells on the horizon 7.57e+76  -> cells per nucleon 6.4e+19
+   proton-sized tiles (pi r_p^2) 4.94e+37 -> nucleons per tile 2.4e+19
+   area per nucleon 9.22e-50 m^2 = 3.5e+20 Planck areas
+ten solar masses: horizon radius 2.954e+04 m, area 1.097e+10 m^2, nucleons 1.19e+58
+   two-bit cells on the horizon 7.57e+78  -> cells per nucleon 6.4e+20
+   proton-sized tiles (pi r_p^2) 4.94e+39 -> nucleons per tile 2.4e+18
+   area per nucleon 9.22e-49 m^2 = 3.5e+21 Planck areas
+mass at which cells = nucleons exactly: 3.124e+10 kg, horizon radius 4.64e-17 m = 0.055 proton radii
+Planck mass / proton mass = 1.301e+19
