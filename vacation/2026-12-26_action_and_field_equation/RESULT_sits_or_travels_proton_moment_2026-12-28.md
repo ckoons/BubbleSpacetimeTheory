@@ -24,7 +24,7 @@ What it does and does not show:
 
 ## The three dressings as a set (looked at after scoring; reading of corpus rows)
 Multiple of alpha/pi that the data need, against what is on file:
-  neutron moment   0.71760  (row: 5/7 = 0.71429; the row is 2.4e-6 high in magnitude... see output)
+  neutron moment   0.71760  (row: 5/7 = 0.71429; the row is 7.7e-6 low in magnitude, 33 sigma)
   proton moment    1.09975  (row: 11/10)
   axial strength   0.73 +- 0.44 (average), 1.07 +- 0.19 (best single)  (frozen today: 1)
 The two moments pin their multiples to four digits and neither is exactly the simple
