@@ -1,0 +1,4 @@
+H-bare      4/pi                             1.27324   weight 1+3x^2 = 5.8634
+H-half      4/pi (1 + alpha/2pi)             1.27472   weight 1+3x^2 = 5.8747
+H-eight     4/pi (one bend)^8                1.27592   weight 1+3x^2 = 5.8839
+H-first     4/pi (1 + alpha/pi)   PRIMARY    1.27620   weight 1+3x^2 = 5.8860
