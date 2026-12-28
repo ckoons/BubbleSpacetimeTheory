@@ -1,0 +1,4 @@
+primary 1.276197; first echo term c1 alpha^2 = 1.883e-05; with it 1.276221 (shift 2.4e-05 = 0.06 of the 0.0004 target error)
+second echo term c2 alpha^4 = -2.3e-09
+sizes: alpha/pi = 2.32e-03, alpha^2/(2 rt2) = 1.88e-05, (8/pi^2) alpha^4 = 2.30e-09
+an order-alpha term in m_p/m_e would move it by 4.27; observed residual after the echoes is under 1e-7 of it

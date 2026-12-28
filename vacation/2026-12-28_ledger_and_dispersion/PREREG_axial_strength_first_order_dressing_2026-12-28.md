@@ -41,3 +41,19 @@ after this date, with total uncertainty 0.0004 or better.
 - If the published value is dressed differently from the convention above (some analyses
   quote a strong-interaction-only value), compare like with like and state the conversion.
 Failures are kept.
+
+## AMENDMENT LOG
+### 2026-12-28 11:49 — coefficient confirmed by Casey; first echo
+Casey: "Assume one out and one back.. does the first echo have any impact?"
+- Coefficient: alpha/pi stands, as one alpha/2pi out and one back. Logged honestly: this
+  reason was given after the fit was known (I had named it as a possibility at 11:46). It
+  is now the stated rule; it does not make the present agreement evidence.
+- First echo (gA_first_echo_output.txt): if it enters as it does in the proton's mass, as
+  (1 + alpha^2 / (2 sqrt 2)), the value moves from 1.276196 to 1.276220, a shift of 2.4e-5
+  = 0.06 of the 0.0004 target error. No measurable impact. The second echo is 2e-9.
+  The frozen primary stays 1.27620; "with first echo" = 1.27622 is recorded and cannot be
+  told apart from it.
+- Pattern, noted: bare, then alpha/pi (2.3e-3), then alpha^2/(2 sqrt 2) (1.9e-5), then
+  (8/pi^2) alpha^4 (2.3e-9). The proton's mass has NO order-alpha term (one would move
+  m_p/m_e by 4.3); the decay strength does. Consistent with 12-26: the proton's base sits,
+  what travels is dressed.
