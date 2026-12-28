@@ -68,3 +68,22 @@ Tally. Approach only; one number is disclosed as SEEN. Output five_particles_sca
    108.4 MeV. Nearest known masses: muon 105.66 (+2.6%), charged pion 139.57 (-22%). No
    target was named beforehand and several masses lie in that range, so this is not a test.
    Recorded so it cannot later be presented as a prediction.
+
+## Casey 10:45 — "I suspect the W is 'winding energy'"
+Tally, standard physics and reading; nothing fitted:
+- In the decay ledger the W is the one entry that is borrowed and returned: 157,279 electron
+  masses for about 8e-27 s, reaching 0.0025 fm (about 1/340 of the proton's radius). Reading
+  "winding energy" as the energy borrowed to open the gap the windings pass through agrees
+  with Casey 12-25 ("virtually opening a gap the windings enter").
+- Standard result: the price of the loan sets how rare the commitment is. The decay rate
+  falls as the fourth power of (energy available / W mass): (0.782 MeV / 80,369 MeV)^4 =
+  9e-21. That is why a free neutron lasts 878 s, about 2e26 proton turns, although the
+  natural rate at that energy is 1e21 per s.
+- Bearing on 12-27's open question (is commitment rare, or every turn?): this is a
+  commitment that is measured to be rare, with the rarity set by the W. Two kinds may need
+  separating: the proton's standing echo (every turn, balanced, no net output) and a decay
+  (rare, a net entry in the ledger).
+- Corpus: const_012 W boson mass 80.361 GeV, tier PD; 12-25 flag stands (three values on
+  file). No winding formula for the W is on file that I found. Not attempted here.
+To define before any number: winding energy per winding, or for all of them; and of which
+level's windings (2 at 5D, 4 at 4D, 6 at 3D).
