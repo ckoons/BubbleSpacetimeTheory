@@ -74,3 +74,32 @@ agreement. But the top step, 5D to 4D, records 3, which would give 8 / 3. Either
 step is not an area-law step, or the count is wrong there, or it is a prediction that
 differs from standard gravity in five dimensions. This is the place the reasoning can be
 tested or broken.
+
+## Addendum 2026-12-28, Casey 10:28 — 5D is special: no boundary at the top; the imaginary five balance a ledger
+Verbatim (physics part): "No I think 5D may be special in that 'at the top it doesn't have a
+boundary'. I think the other 5 (imaginary) dimensions are virtually descended simply to
+balance a ledger."
+
+Corpus, read before answering: T2625 (Three-Sector Theorem, candidate D1; Cal H1 PASS) and
+the registry entry near line 11111. The domain is the tube R^{1,4} + i Omega, Omega the
+forward light cone of R^{1,4}. The Shilov boundary is R^{1,4} itself. A boundary datum
+extends into the forward tube or the backward tube, never both; there is no third extension.
+
+How Casey's two sentences sit on that:
+- "No boundary at the top": the five real directions are R^{1,4}, unbounded. They ARE the
+  boundary of the domain; nothing sits above them.
+- "The imaginary five": every real datum has an imaginary extension, confined to one cone.
+  The choice of the forward cone is the constant direction of time used in the bit count.
+- Forward / backward tube = the two one-sided extensions = out and back (12-26: four out,
+  four back). Reading.
+
+Effect on the count (resolves the 12-28 tension by its first option):
+- The top step is not an area-law step. Its 3 free bits are not recorded on a boundary.
+- 8 = 3 (free at the top, unrecorded) + 5 (recorded below: 2 + 2 + 1).
+- The recorded 5 equals the number of imaginary directions; the real side is 5 axis signs =
+  3 free + 2 constants. Ledger 5 against 5.
+- "8 / 2 = 4" at the 3D-to-2D and 4D-to-3D steps is unchanged.
+Label: the corpus theorem is solid. The 3 + 5 split is a count that fits, found after
+Casey's statement; alternatives tried on this total now 5. Tier 2, count 5. Not evidence
+until something distinguishes "recorded 5" from another number.
+Signature note: the corpus writes R^{1,4}; Casey's (4,1) is the same space.
