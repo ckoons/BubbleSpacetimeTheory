@@ -35,3 +35,8 @@ rule. It is recorded so the weakness is on file.
 
 Scoring, if Casey marks row 5: evaluate the row with 137 and with 137.035999177; the marked
 choice passes if it is the closer of the two AND within 1e-6 of the measured value.
+
+## MARK RECEIVED 2026-12-28 20:10 CST — Casey: "Let's say sit." (row 5, proton magnetic moment)
+Recorded and committed before the row is evaluated. Measured value to be used: CODATA 2022,
+2.79284734463(82) nuclear magnetons. "Within 1e-6" is read as relative (a part in a
+million), as in the power statement above.
