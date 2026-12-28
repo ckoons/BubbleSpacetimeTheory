@@ -1,0 +1,5 @@
+mass frequencies (m c^2 / h): neutron 2.27186e+23 Hz, proton 2.26873e+23 Hz, electron 1.2356e+20 Hz, W 1.943e+25 Hz
+neutron minus proton (beat): 3.1273e+20 Hz = 2.5310 x electron
+corpus neutrino 0.0494 eV: 1.194e+13 Hz, wavelength 25.1 microns
+energy to hold an electron inside 0.84 fm: about 235 MeV, against 1.293 MeV available
+corpus n-p: 91/36 = 2.5278 electron masses (-0.13%)

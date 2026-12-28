@@ -185,3 +185,32 @@ The test (same time = massless; slower = mass phase):
   as Casey's step 3: the electron's mass, scaled by electron over proton, times alpha^2
   (two windings). Reading of an existing row, not new evidence.
 Open: at which step, and at which boundary, the neutrino picks up its mass phase.
+
+## Casey 11:06 — the neutrino was in a mass phase inside the neutron; decay as wave segmentation
+Verbatim: "I think the neutrino was 'in' a mass phase while a neutron. If everything is a
+'standing wave' the mass was due to frequency, and wave segmentation may be the 'virtual
+process' of decay."
+
+Tally, standard physics and reading (frequencies_output.txt); nothing fitted:
+- Mass is a frequency (rest energy over h); this is the 12-26 action count. Neutron
+  2.2718e23 Hz, proton 2.2687e23 Hz. Their difference, the beat, is 3.127e20 Hz = 2.531
+  times the electron's frequency. The decay's ledger is that beat: 1 for the electron,
+  1.531 passed on.
+- Segmentation = one frequency dividing into several whose sum is the original, with the
+  phases matching at the join. Engineers know it as a mixer or parametric splitting:
+  frequencies add up (energy) and wave numbers add up (momentum).
+- The W as the "virtual process": re-segmenting a standing wave is a switching event, and a
+  fast switch contains high frequencies that are not steady modes. A switch lasting 8e-27 s
+  has a bandwidth of 1.9e25 Hz, the W's frequency. Transient, not a mode: that is what
+  "virtual" means in standard language.
+- CONSTRAINT (rule of 12-25): the neutron is not a proton with an electron and a neutrino
+  sitting inside. That model was tried in the 1920s and failed: holding an electron inside
+  0.84 fm costs about 235 MeV against 1.29 available, and the spins do not add up. So "in a
+  mass phase while a neutron" has to mean a component of the standing pattern, not a
+  constituent.
+- That reading is allowed by the books: the electron and the antineutrino carry lepton
+  number +1 and -1, so as a pair they are a zero entry. A credit and a debit that cancel
+  until the segmentation separates them. Consistent with the ledger of 10:36.
+- Corpus neutrino mass 0.0494 eV as a frequency: 1.2e13 Hz, a 25 micron wavelength.
+  Curiosity only.
+- Corpus n - p row: 91/36 = 2.5278 electron masses (-0.13%); flag of 12-25 stands.
