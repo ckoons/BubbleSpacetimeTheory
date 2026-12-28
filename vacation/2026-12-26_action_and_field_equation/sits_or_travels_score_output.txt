@@ -1,0 +1,7 @@
+SIT    137             2.792843836   minus measured -3.508e-06   relative -1.256e-06   (-4279 sigma)
+TRAVEL 137.035999177   2.792845716   minus measured -1.629e-06   relative -5.831e-07   (-1986 sigma)
+--- the three dressings, with the measured alpha (looked at only after the mark was scored) ---
+neutron moment row: -1.91302807  measured -1.91304276  relative -7.68e-06  (+33 sigma)
+multiple of alpha/pi the data need: neutron 0.71760 (row has 5/7 = 0.71429); proton 1.09975 (row has 11/10)
+  axial, average: 0.730 +- 0.440 (frozen: 1)
+  axial, best single: 1.072 +- 0.189 (frozen: 1)
