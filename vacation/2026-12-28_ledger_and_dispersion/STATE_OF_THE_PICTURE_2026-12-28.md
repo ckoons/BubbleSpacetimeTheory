@@ -75,3 +75,42 @@ D7. Level of each particle (proposal of 12-28 not confirmed).
 The whole-number skeleton is coherent and agrees with measured facts about the decay. The
 quantitative content beyond standard physics is thin: tier 1 so far is one pass (an
 arithmetic count) and three fails. The picture is ahead of its tests.
+
+## F. Definitions given by Casey, 12-28 20:22 (these settle D1 and D2)
+Verbatim: "The 137 is 136 + 1 , modes and port. That's communication through the boundary.
+Commitment is 'writing information to the 'lower dimension' substrate. It's neutron decay in
+3D. The two bits are 'information' of the changes seen / encoded in the quarks."
+
+F1. 137 = 136 modes + 1 port: communication through the boundary. (Agrees with Casey 12-22.)
+F2. COMMITMENT = writing information to the lower-dimension substrate. In 3D it is neutron
+    decay. So the proton's standing echoes are not commitments (they lock it to the
+    boundary); the rare, W-priced event is. This settles D1 and the 12-27 question "rare or
+    every turn": rare.
+F3. THE TWO BITS = the information of the change in the quarks.
+
+Tally's check of F3 against standard physics (no fit; tier 2, count 1):
+- In the decay one quark changes type, and its spin is acted on in exactly four ways: left
+  alone, or turned half a turn about one of three axes. Those are the decay's four
+  operators (one "Fermi", three "Gamow-Teller").
+- "Left alone plus a half turn about each of three axes" is the four-state set of 12-27
+  (12:15): the identity and the three half turns; as spinors, the quaternion units.
+- Angular momentum is conserved, so whichever of the four acted on the quark is what the
+  electron and antineutrino carry away as their joint spin state (one opposed, three
+  aligned). The record in the quarks and the two emitted spins are the same two bits.
+  D2 is settled for the decay. The identification with COLOUR is not part of this and stays
+  Casey's separate statement.
+
+Prior art for F1 (for Cal): "136 + 1" has a famous history. Eddington argued for 136, then
+137, as a count (the independent entries of a symmetric 16 x 16 array, plus one). It was
+dropped when the measured value turned out not to be whole. In Casey's reading 137 is a
+count and 137.036 is what is measured outside, so the objection lands differently, but the
+history should be cited wherever 136 + 1 is used.
+
+New tension raised by F2 (not resolved):
+- If commitment in 3D is neutron decay only, the number of commitments is at most the number
+  of nucleons. A black hole of one solar mass has about 1e57 nucleons' worth of matter but
+  an entropy of about 1e77. The area law's count exceeds the available neutron decays by
+  twenty powers of ten. Either a black hole's bits are written by something other than
+  neutron decay, or collapse is a different kind of commitment.
+Still open after F: what the commitment is at the other levels (the "top" one at 4D, the
+"bottom" one at 2D); D3 to D7.
