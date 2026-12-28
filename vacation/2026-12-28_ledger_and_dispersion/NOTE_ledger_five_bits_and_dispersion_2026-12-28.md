@@ -103,3 +103,31 @@ Label: tier 2, count 1 for today. Disclosure: I flagged this row on 12-25 for it
 the 8 in mind when the eight bits were counted. Both are small integers, so the chance of a
 coincidence is not small. For Cal: does 8 = total bits of a descent survive as the origin
 of the row's 8?
+
+## Casey 10:51 — the W's virtual energy is cumulative, like the potential before a lightning strike
+Verbatim: "I think the W 'virtual' energy is cumulative , like a potential collapse when a
+lightning strike occurs. Two 'charges' between the source and sync are balanced. So W comes
+from the potential differences in the 2D-3D and 3D-4D boundaries."
+
+Tally. Corpus read: const_007 (v = m_p^2 / (7 m_e) = 246.12 GeV, tier D), const_012 (W),
+const_112. Standard physics and reading; nothing fitted.
+- In electrical terms energy = charge x potential difference. The standard mechanism for the
+  W's mass has exactly that form: the vacuum carries a standing field strength (246 GeV) and
+  the W's mass is the weak charge times it (m_W / v = 0.3264 measured; the corpus's two rows
+  give 35 / (48 pi^5 alpha) = 0.3265). So Casey's capacitor picture is the standard
+  mechanism in other words; the corpus already has the "voltage" as a derived row.
+- "Cumulative over two boundaries": potential steps in series add. Casey's claim is that the
+  standing potential is the sum of the step at the 2D-3D boundary and the step at the 3D-4D
+  boundary. The two values are not defined yet. If they were equal each would be 123.1 GeV.
+  SEEN and not used: the Higgs mass is 125.2 GeV (the near-equality of that mass and half the
+  field strength is a known coincidence), and m_p / alpha is 128.6 GeV.
+- CONSTRAINT from data: the energy cannot be cumulative in TIME. Decays follow the
+  exponential law: a neutron that has survived 800 s is no likelier to decay in the next
+  second than a new one. A charge-up-then-strike model would show ageing. So "cumulative"
+  must mean summed across the boundaries, with the potential always standing and the strike
+  a constant small chance per turn.
+- "Two charges balanced between source and sink": in the decay the W carries one unit of
+  charge from the neutron side to the electron; the proton is left with +1 and the electron
+  takes -1. The ledger closes.
+- Bits: the two boundaries Casey names record 2 + 2 = 4 of the five; the corpus's 5/8 uses
+  all five. Whether the bottom bit (2D) belongs to the W is open.
