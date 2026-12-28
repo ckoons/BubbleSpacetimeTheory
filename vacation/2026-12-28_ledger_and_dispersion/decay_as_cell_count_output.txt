@@ -1,0 +1,7 @@
+end point 2.5310 m_e; available to share 1.5310 m_e = 0.7823 MeV
+pure cell count f0 = 1.6361   (textbook 1.633 without the electric correction, 1.6887 with)
+electron's average share of the motion: 0.5925 m_e = 303 keV = 38.7% ; most likely 247 keV
+W price 2 pi^3 hbar/(G_F^2 m_e^5) = 8611 s
+count = V_ud^2 (1+3 lambda^2) f (1+RC) = 0.9482 x 5.8799 x 1.6887 x 1.03886 = 9.780
+lifetime = price / count = 880.5 s   (measured 878.4 +- 0.5)
+spin channels: 1 + 3 = 4 if lambda = 1; measured weight 1 + 3 lambda^2 = 5.880
