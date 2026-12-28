@@ -131,3 +131,18 @@ const_112. Standard physics and reading; nothing fitted.
   takes -1. The ledger closes.
 - Bits: the two boundaries Casey names record 2 + 2 = 4 of the five; the corpus's 5/8 uses
   all five. Whether the bottom bit (2D) belongs to the W is open.
+
+## Casey 10:52 — "Funny if gluons and Higgs are the 'ground plane'"
+Tally, standard facts and reading:
+- The Standard Model has exactly two fields that are non-zero everywhere in empty space: the
+  Higgs field (246 GeV) and the gluon field's condensate (hadron scale, a few hundred MeV).
+  Everything else averages to zero. A reference level present everywhere is what a ground
+  plane is.
+- Roles: the gluon background supplies nearly all of the proton's mass; the Higgs background
+  supplies the W's and the electron's. Two backgrounds, two scales, and Casey 10:51 has two
+  potential steps. Corpus link between the scales: v = m_p^2 / (7 m_e), i.e. the Higgs level
+  is the proton level times (m_p / 7 m_e) = 262.
+- A ground plane carries the return current as a mirror image under the signal (method of
+  images): equal and opposite. That is the ledger of 10:36 in circuit terms. Reading only.
+- Agrees with Casey 12-25: gluon and Higgs "account for" the motion of 3D particles; a film
+  in a mass dimension.
