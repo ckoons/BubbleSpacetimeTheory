@@ -87,3 +87,19 @@ Tally, standard physics and reading; nothing fitted:
   file). No winding formula for the W is on file that I found. Not attempted here.
 To define before any number: winding energy per winding, or for all of them; and of which
 level's windings (2 at 5D, 4 at 4D, 6 at 3D).
+
+### CORRECTION (same session): there IS a formula on file, and it reads as winding energy
+I wrote above that I found no winding formula for the W. Wrong: I had only printed the row's
+name. The row (const_012, T290, tier PD) is m_W = n_C m_p / (8 alpha).
+- m_p / alpha is the proton's mass with one factor of alpha undone. With "alpha per winding"
+  (12-26 ladder) that is the proton one winding up: 128.6 GeV. Casey's "winding energy".
+- The coefficient is 5/8. This morning's count, made before I read this row today: 5 recorded
+  bits out of 8 in a descent. The corpus's own ruling (K1283) says the 5, m_p and alpha are
+  forced but "the 8 is NOT uniquely forced". The descent count would supply that 8.
+- Value with measured inputs: 80.361 GeV against a world average of 80.369 +- 0.013
+  (-0.6 sigma). W_winding_output.txt.
+Label: tier 2, count 1 for today. Disclosure: I flagged this row on 12-25 for its value
+(three W masses on file), so I cannot claim never to have seen the formula; I did not have
+the 8 in mind when the eight bits were counted. Both are small integers, so the chance of a
+coincidence is not small. For Cal: does 8 = total bits of a descent survive as the origin
+of the row's 8?
