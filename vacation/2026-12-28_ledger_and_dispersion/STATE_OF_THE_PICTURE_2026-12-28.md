@@ -139,3 +139,32 @@ Tally's check (jam_tiling_output.txt; standard numbers, nothing fitted):
   The area law's bits are then not one two-bit record per proton.
 Open: what sets a proton's tile on a jammed surface, and what the 1e20 bits per proton are
 if no commitment writes them.
+
+## H. Casey 20:29 — commitment needs free area; with none, time stops
+Verbatim: "There must be a free commitment area on the black hole boundary or no commitments.
+Time stops."
+
+Recorded as a rule: a commitment needs free area on the boundary; where none is free there
+are no commitments, and time stops there.
+
+Tally (standard general relativity; restatement, not new evidence;
+free_area_and_clock_rate_output.txt):
+- Agrees with the standard result: seen from outside, clocks at a horizon stop.
+- It can be made exact everywhere, not only at the horizon. Outside a mass the square of the
+  clock rate is 1 - r_s / r (r_s the horizon radius of that mass, r where the clock sits).
+  If the TILED fraction of the surface at r is r_s / r, then
+        (clock rate)^2 = free fraction of the commitment area.
+- r_s / r is the enclosed mass divided by the most that surface could hold before jamming.
+  So "tiled fraction" = how close the surface is to a jam. At a horizon it is 1.
+- This answers the open tile question of section G: each proton tiles, of any surface of
+  radius r around it, the fraction (its own gravitational radius, 2.5e-54 m) / r, and the
+  fractions add. That is Newton's potential in other words (the potential is minus half the
+  tiled fraction, in units of c^2). The tile grows with the surface, as section G required.
+- Why the SQUARE of the rate: a rate goes with a length and the free fraction is an area.
+  Reading; not derived.
+- Numbers: Earth's surface is tiled to 1.4 parts in a billion; the Sun's to 4 in a million;
+  a neutron star's to about a third.
+Status: consistent with general relativity exactly, because it is general relativity
+restated. It adds no new number. What it adds is one meaning for three things: gravity's
+potential, the slowing of clocks, and the jam.
+Fits Casey 12-25: gravity is the boundary condition; no gravitons.

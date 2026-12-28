@@ -1,0 +1,4 @@
+proton's gravitational radius 2 G m_p / c^2 = 2.484e-54 m
+Earth's surface: tiled fraction 1.392e-09; free 0.999999998608; clock rate 0.999999999304
+Sun's surface: tiled fraction 4.246e-06; free 0.999995753906; clock rate 0.999997876951
+neutron star surface (1.4 suns, 12 km): tiled fraction 3.446e-01; free 0.655365764076; clock rate 0.809546641075
