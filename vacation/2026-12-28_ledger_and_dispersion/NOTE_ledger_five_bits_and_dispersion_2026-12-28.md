@@ -214,3 +214,27 @@ Tally, standard physics and reading (frequencies_output.txt); nothing fitted:
 - Corpus neutrino mass 0.0494 eV as a frequency: 1.2e13 Hz, a 25 micron wavelength.
   Curiosity only.
 - Corpus n - p row: 91/36 = 2.5278 electron masses (-0.13%); flag of 12-25 stands.
+
+## Casey 11:12 — no "duality"; particles as solitons / standing waves; h counts stored information
+Verbatim: "Exactly, I never liked 'duality' I thought it was a sloppy 'definition' an EM wave
+can be decomposed. Particles are solitons essentially. Just a 'standing wave'. in a mass
+phase to me is 'part of a wave with given frequency', and call it discrete counting by
+planks constant a quantized 'amount' of what we call information is stored."
+
+Definition recorded (Casey's): "in a mass phase" = being part of a wave with a given
+frequency.
+
+Tally, standard physics:
+- Agrees with the modern view: a particle is a quantized excitation of a field; "duality"
+  is historical shorthand, not a second kind of thing.
+- h as a count of information is standard: in statistical mechanics one distinguishable
+  state occupies a cell of size h per degree of freedom; the number of cells is the number
+  of states and its logarithm is the entropy. One phase turn = one unit of action h (12-26
+  action count). So frequency x time counts cells.
+- Solitons: for baryons this has a pedigree. In Skyrme's model the proton is a topological
+  soliton and baryon number is a winding number; it reproduces nucleon properties to about
+  30%. The corpus has baryon number as a knot count (T1945). Same family of idea.
+- Constraint to carry: a stable localized wave needs something to hold it, either a
+  nonlinearity or a boundary/topology. In Casey's picture the boundaries do it. And for the
+  electron, scattering finds no size down to about 1e-18 m while its wavelength is 2.4e-12 m;
+  any standing-wave account has to give both (Casey 12-26: a particle is the end of a tube).
