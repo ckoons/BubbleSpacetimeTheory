@@ -146,3 +146,42 @@ Tally, standard facts and reading:
   images): equal and opposite. That is the ledger of 10:36 in circuit terms. Reading only.
 - Agrees with Casey 12-25: gluon and Higgs "account for" the motion of 3D particles; a film
   in a mass dimension.
+
+## Casey 11:01 — neutron decay IS commitment: a balanced circuit; the sequence; a test
+Verbatim: "I am serious, I just use humor to direct conversation in a friendly way. I think
+'neutron decay' is commitment and a perfectly balanced EM circuit that an electrical
+engineer recognizes. The sequencing of the decay is perhaps the key, we have standard
+physics saying first the W, which neutralizes a potential, the neutron aligned and fell from
+its lattice to a commitment 'hole' allowing a electron to pass the boundary and connect the
+windings, the neutrino is shed as the electron passes (here is a test if 'same' time of
+electron and neutrino the neutrino is emitted massless, if neutrino slower then it has a
+mass phase). The two echos lock the proton to the boundary."
+
+Casey's sequence, numbered:
+ 1. The W comes first and neutralizes a potential.
+ 2. The neutron aligns and falls from its lattice into a commitment hole; an electron can
+    pass the boundary and connect the windings.
+ 3. The neutrino is shed as the electron passes.
+ 4. The two echoes lock the proton to the boundary.
+
+Against standard physics (no fit):
+- Order agrees: the W is the first step; the electron and the antineutrino come from the
+  one event that ends it.
+- Three ledgers balance in the decay: charge (0 = +1 - 1 + 0), energy (2.531 = 1 + 1.531 in
+  electron masses), and lepton number (electron +1, antineutrino -1). The neutrino was
+  proposed in 1930 precisely to balance the energy and spin books of this decay.
+- Step 4 agrees with the echo files (12-21, 12-26).
+
+The test (same time = massless; slower = mass phase):
+- Direct timing cannot be done: for a neutrino of 0.05 eV at 0.4 MeV the lag is 3e-23 s per
+  metre.
+- The same question has been answered two other ways. (a) Oscillation: neutrinos change
+  type in flight, which is interference between mass phases; observed, so at least two
+  masses are non-zero. (b) The electron's maximum energy in beta decay falls short by the
+  neutrino's mass; laboratory limit below about half an eV.
+- Verdict in Casey's terms: slower; it has a mass phase. The massless branch is excluded.
+- Corpus agrees and has values (tier S): const_061 m3 = (10/3) alpha^2 m_e^2 / m_p =
+  0.0494 eV; const_062 m2 = (7/12) alpha^2 m_e^2 / m_p = 0.00865 eV. The common form reads
+  as Casey's step 3: the electron's mass, scaled by electron over proton, times alpha^2
+  (two windings). Reading of an existing row, not new evidence.
+Open: at which step, and at which boundary, the neutrino picks up its mass phase.
