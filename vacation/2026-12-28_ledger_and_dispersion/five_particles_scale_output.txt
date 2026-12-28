@@ -1,0 +1,10 @@
+in electron masses (the corpus's interior unit):
+  proton 1836.153   (6 pi^5 = 1836.118)
+  neutron minus proton 2.5310  (1.2933 MeV)
+  W 157279
+  neutrino: order 9.8e-08 (from the larger measured splitting, about 0.05 eV; absolute mass not measured)
+neutron decay ledger, in electron masses:
+  debit 2.5310 = electron realized 1.0000 + passed on as motion 1.5310 (0.7823 MeV)
+shared temperature of the proton tube pi^5 m_e = 156.38 MeV = 306.02 m_e
+  per bit (ln 2): 108.39 MeV;  per two bits (ln 4): 216.78 MeV;  five bits: 542.0 MeV
+  SEEN: one bit at that temperature = 108.4 MeV; muon 105.66 (+2.6%), charged pion 139.57 (-22.3%)

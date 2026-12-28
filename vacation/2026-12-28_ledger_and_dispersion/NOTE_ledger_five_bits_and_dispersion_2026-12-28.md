@@ -38,3 +38,33 @@ Five recorded bits, one per degree of freedom: 2 at the top commitment (4D), 2 i
   1/alpha = 127.9 at the Z mass. Tier 1 if the spectrum is frozen first.
 Needed from Casey before any number: the energies of the modes (in units of what), their
 strengths (square-wave weights or equal), and which modes count (odd, even, both).
+
+## Casey 10:38, 10:43, 10:44 — geometry under both; how do we scale the 2D commitment?
+10:38: "For me thermodynamics and information theory are physics and math, geometry
+underlies both"
+10:43: "Exactly, how do we 'scale' the 2D commitment? With what we have: a proton, electron,
+neutron, and W." 10:44: "Neutrino"
+
+Tally. Approach only; one number is disclosed as SEEN. Output five_particles_scale_output.txt.
+
+1. The corpus already names the two rulers (CLAUDE.md orientation; K1953): the boundary is
+   measured in Planck units, the interior in electron masses, and the ladder
+   m_e = 6 pi^5 alpha^12 m_Pl is the bridge. So the 2D commitment is scaled as: AREA in
+   Planck areas (5.545 per two bits), ENERGY in electron masses.
+2. The five objects in electron masses: proton 1836.15; neutron minus proton 2.5310; W
+   157,279; neutrino of order 1e-7 (only splittings are measured); electron 1.
+3. The one process that contains all five is neutron decay, and it is a commitment seen one
+   event at a time. Its ledger, in electron masses: debit 2.5310 = 1.0000 realized as the
+   electron + 1.5310 passed on as motion and shared with the neutrino. The W never appears
+   in the totals: borrowed and returned (a virtual entry; Casey 12-25: the W "prepares the
+   commitment"). This is Casey's "values passed through and realized values", with numbers.
+4. To turn that into energy per bit at each level, each particle needs a level. Proposal
+   from Casey's earlier statements, to confirm:
+     5D (3 free bits, no boundary): W (virtual)
+     4D, top commitment (2 bits):  neutrino (12-24: on the 4D boundary)
+     3D (2 bits):                  proton and neutron (committed / not yet committed)
+     2D, bottom commitment (1 bit): electron (12-26: "the 2D area of the electron")
+5. SEEN, disclosed: one bit at the proton tube's shared temperature is pi^5 ln 2 m_e =
+   108.4 MeV. Nearest known masses: muon 105.66 (+2.6%), charged pion 139.57 (-22%). No
+   target was named beforehand and several masses lie in that range, so this is not a test.
+   Recorded so it cannot later be presented as a prediction.
