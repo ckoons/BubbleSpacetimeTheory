@@ -676,3 +676,28 @@ the strong force, LOOSE where it is an analogy only. Nothing fitted.
    "position is an index"; 12:13 today: 5D fixes the 3D position. Three numbers of position
    = three unrecorded bits. And a cell that stores one of four charge levels stores two
    bits (Casey 12-26: "one of four states").
+
+## 25. Casey 14:39 — momentum per area is recorded; position is an index
+Verbatim: "The 'momentum' per area is recorded. Position is an index and 'it is applied' as
+the boundary stream is selected." and "Stream=area".
+
+Recorded as a DEFINITION (Casey's). It corrects my item 5 of section 24 in one respect:
+what the cell stores is momentum per area, not only "two bits"; position is the address,
+applied when the boundary area is selected. It keeps the rest (the address is not stored).
+
+On file already, same statement (Casey 12-20): "position is an index; the substrate
+contains the energy-momentum tensor and combines it (probably by phase) into the projected
+position." Today 14:06: "motion seems to be the cumulative changes of position through
+momentum"; one bit per area axis says whether it shifted.
+Reading that follows (tier 2, count 1; nothing computed):
+- Two area axes, one bit each (shifted this tick or not) = the two recorded bits. The third
+  direction, normal to the area, is the constant one (handedness), unrecorded.
+- Section 16's count: three numbers of position (the index, unrecorded) and three of
+  motion (recorded as they change). Agrees.
+- Textbook: momentum and energy crossing an area, per area, is exactly what the
+  energy-momentum tensor is. Jacobson (1995; on file 12-26) gets Einstein's field equation
+  from three ingredients: energy-momentum flux through an area, entropy proportional to
+  that area, and heat = temperature x entropy. Casey's picture now has all three as
+  definitions: momentum per area recorded; entropy = circles in the 2D substrate (11:41);
+  one commitment costs T ln 4 (12-27). So "3D dynamics is just thermodynamics" (Casey
+  11:16 today) is that derivation, with the recording as its content.

@@ -43,6 +43,10 @@ in the 2D substrate. The projection up is the ordinary nuclear reaction proton t
 boundary and is the hold (mass); light is the massless mode. 5D: the W, never realized;
 nothing held. Guess (Casey's word): the 3D, 4D and 5D spheres each leave one direction,
 realized as the quarks in 3D.
+Recorded content (Casey 12-29 14:39): momentum per area. Position is an index, applied when
+the boundary area ("stream") is selected. Commitment diameter = the proton wavelength.
+The strong force = EM held on the boundary; solid-state physics is the working language
+(RECOUNT sections 19-25; ONE_PAGE_the_commitment_circuit_2026-12-29.md).
 
 ## Frozen and waiting on data
 Echo mode count (12-21). Axial strength 1.27620 with three alternatives (12-28).
