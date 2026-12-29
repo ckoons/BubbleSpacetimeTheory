@@ -146,3 +146,33 @@ Open: whether the record on the boundary stays when the proton leaves (does it l
 in the proton lattice with the two bits still written?), which decides if a flip writes or
 erases. And what in the picture fixes 2.22 MeV and 28.3 MeV (12-24 Sections on helium; the
 2.22 fm band is an open agenda item).
+
+## 7. Casey 11:35 — the circle is permanent; held, then released and packed
+Verbatim: "The 2D substrate 'commitment circle' is permanent. I don't know but suspect
+protons only commit on binding to the boundary, and the 2D circle is held until 'released'
+when the proton turns back into a neutron and the 2D substrate 'packs'."
+
+Corpus read first (not assumed):
+- K1732 (2026-08-20, banked, Casey's own reframe): a particle holds a PERMANENT record iff
+  it is the lightest carrier of a superselected charge. "Permanence is a property of the
+  charge, not the particle." RECORD: electron (charge), proton (baryon number), BOUND
+  nucleons. DIE: free neutron ("the nucleon record needs binding").
+- T68 Step 3 (BST_AC_Theorems.md): "commitments can't be undone. That's the law."
+- BST_Boundary_Packing_Loops ... 2026-11-29: bound neutrons locked by neighbours; inside
+  nuclei the ordering can flip (beta-plus, electron capture).
+- K1922 collision (1): a bound proton does emit neutrinos (electron capture, the Sun).
+
+Reading that makes "permanent" and "released" agree (tier 2, count 1, nothing fitted):
+- The circle is the record. It is never unwritten (T68).
+- The proton HOLDS the circle while it sits on the boundary. On the flip to a neutron the
+  baryon number stays with the nucleon, which is now bound, so still a record carrier
+  (K1732). The electric charge leaves: a positron out, or an electron back in through the
+  boundary (electron capture = Casey's 12-28 decay sequence run exactly backwards).
+- So what is released is the hold, not the record. The circle stays and packs.
+Answer to the question of sections 5 and 6: the record is left behind. A flip writes or
+keeps; it never erases. The universe only collects.
+
+Consequence for the jam (12-28, STATE section G): matter in collapse turns into neutrons, so
+"fully tiled by protons" cannot be the literal end state. With today's statement the jam
+reads: no free area left, counting circles HELD by protons and circles already PACKED.
+Open, asked of Casey: does a packed circle still take up commitment area?
