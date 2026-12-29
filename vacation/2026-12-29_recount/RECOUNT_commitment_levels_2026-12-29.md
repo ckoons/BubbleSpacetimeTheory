@@ -500,3 +500,43 @@ no weight as tests). Sources: K1732, the checks of today, textbook facts.
    Left open by b: the volume is not what holds the position either, since the neutron has
    it and holds none. The hold must come from the charge (Casey 12-29 11:30: the proton
    "binds to the boundary"; corpus prompt 2026-10-07: "charge = stickiness to the boundary").
+
+## 19. Casey 14:06 — the strong force as EM bound to the boundary
+Verbatim: "Honestly, I see EM. It's 'massless' yet matter appears because 'confinement'
+holds the standing wave/soliton. The 'quantized' information content "can't" be spread, but
+in3 D it is 'updated'. Motion seems to be the 'cumulative' changes of position through
+'momentum' along three 3D axies. The "Koons tick" is so fine that one bit is needed to
+determine if one or both area axies are 'shifted'. Now the 'strong force' looks to be
+special, but what 'confines' a photon, its frequency/energy which can be measured in
+momentum and phase in 3D? Each photon is 'discrete' each soliton is also 'discrete'. What
+we call the 'strong force' is 'binding quarks' and the nuclei bindings are called
+'spillover'. I think its 'binding' to the boundary, mass is essentially the 'gluon' ground
+plane and 2D boundary 'gluing the quarks to the surface of the boundary."
+
+On file already (Casey 12-26): the strong force is an EM boundary condition; the string is
+the binding of quarks to the flat boundary; one flux tube through all dimensions. 12-28:
+gluons and Higgs may be the ground plane. Corpus const_123: string tension
+m_p sqrt(N_c/(rank g)) = 434 MeV against 440 (1.3%, tier I).
+
+Textbook facts that agree (none fitted; tier 2, count 1 each):
+ a. About 99% of the proton's mass is NOT the quarks' own masses (they add to about 9 MeV
+    of 938). It is the energy of nearly massless fields held in a small region. Light in a
+    mirrored box has inertia in the same way. = "massless, yet matter appears because
+    confinement holds the standing wave".
+ b. Confinement IS field lines that cannot spread: they form a tube whose energy grows with
+    its length. = "the quantized content can't be spread".
+ c. Plain electromagnetism confines when it cannot spread: in one space dimension it gives
+    a force that does not fall with distance (Schwinger 1962); on a surface, in its compact
+    form, it confines (Polyakov 1977). So putting the field on the 2D boundary puts it
+    where EM is already known to confine.
+ d. The standard picture of the confining vacuum is a superconductor that squeezes the
+    field into a tube ('t Hooft, Mandelstam). A superconductor is a ground plane.
+ e. Nuclear binding is the leftover of the force between quarks. = "spillover".
+ f. Recording changes and summing them to get position is an incremental encoder; the 5D
+    level fixing the position (12:13) is its reference mark. The fine tick is the condition
+    under which a two-channel (quadrature, 12-27) encoder never misses a step.
+What the picture still has to produce (measured, not optional):
+ g. The force between quarks gets WEAKER at short distance. Plain EM gets stronger.
+ h. The carriers of the force act on each other (seen in three- and four-jet events).
+    In the textbook g follows from h. The geometry supplies a count of three and ordinary
+    rotations only (Spine L2; today's check C3 failed).
