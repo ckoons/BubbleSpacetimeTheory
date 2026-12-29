@@ -1,0 +1,3 @@
+neutron mass cycles per mean life: 1.996e+26; chance of completing per cycle: 5.01e-27
+alpha^12 = 2.280e-26; ratio (chance per cycle)/alpha^12 = 0.22
+textbook smallness on file: (Q/m_W)^4 = 9e-21

@@ -728,3 +728,28 @@ spin_correlations_output.txt):
 In device terms this is coincidence addressing: a cell is written only when its two select
 lines are both active. Here the two lines are alignment (4D) and free area (2D).
 Open: what sets the long wait (880 s) in these terms.
+
+## 27. Casey 14:44 — alignment is slow because of 5D precession
+Verbatim: "Allignment is mostly slow because of 5D precession."
+
+Recorded as Casey's answer to the open item of section 26 (what sets the 880 s wait).
+On file (Casey 12-26): the centre axis barely precesses in 3D, wobbles more in 4D, and
+precesses fully in 5D; decay is tied to 5D spin alignment (12-21).
+
+Facts that bear on it (nothing fitted; tier 2, count 1 each; alignment_wait_output.txt):
+- Size of the wait: the neutron completes about 2.0e26 of its own mass cycles per mean
+  life, so the chance of completing in any one cycle is about 5e-27. That is the number a
+  precession account has to produce. (Index check: twelve factors of alpha is 2.3e-26,
+  4.5 times too large. Not a match; not claimed.)
+- A rotation in four space directions (the 5D level is (4,1)) has TWO independent planes
+  of rotation, each with its own rate. The axis returns to a given direction only when both
+  angles are right at once. Two rates that do not divide evenly make that rare. Two
+  independent planes = rank 2.
+- This is again a coincidence of two conditions (section 26), now inside the alignment.
+- The decay law is exponential: the chance per second is constant, with no memory. A
+  simple one-rate precession would give regular windows instead. Two unrelated rates give
+  an effectively random coincidence, which is what an exponential law needs.
+- Engineer's version: power passes between two waveguides only while their phases match;
+  off match it sloshes back. Precession keeps the neutron off match most of the time.
+Open: the two rates. And the textbook's account of the same smallness is the W's barrier,
+(Q/m_W)^4 = 9e-21 times the count of final states; the two accounts have to agree.
