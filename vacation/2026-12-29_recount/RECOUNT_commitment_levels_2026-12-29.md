@@ -112,3 +112,36 @@ so it carries the same two bits.
 
 Not settled: whether Casey means (A), (B), or both; and whether a flip from proton to
 neutron ERASES a record or writes a new one.
+
+## 6. Casey 11:30 — the reverse step in BST terms
+Verbatim: "Let's use bst. The proton leaves its boundary lattice and jumps to an available
+neutron lattice 'hole' the energy is enormous perhaps because something 'closes' the
+boundary channel. The extra energy comes from a sort of reverse 'weak force' transition
+releasing the quarks from the boundary and allowing them to 'reconfine' to mass"
+
+Recorded as Casey's mechanism for proton -> neutron:
+ 1. the proton leaves its boundary lattice;
+ 2. it jumps to an available hole in the neutron lattice;
+ 3. a reverse weak transition releases the quarks from the boundary;
+ 4. they reconfine to mass; the energy is large, perhaps because the boundary channel closes.
+
+Against standard nuclear physics (proton_to_neutron_ledger_output.txt; no fit; tier 2,
+count 1, structural):
+- Two lattices. In a nucleus protons and neutrons fill SEPARATE sets of levels. A proton
+  turns into a neutron only when an empty neutron level is available to receive it. "An
+  available neutron lattice hole" is that rule.
+- The weak step is cheap and rare; the large energy is the reconfinement. Turning a proton
+  into a free neutron COSTS 1.293 MeV. In a star the first step releases only 0.42 MeV, and
+  only because the new neutron binds at once (deuteron binding 2.22 MeV pays the cost). The
+  rest of the chain, all strong-force binding, releases 13.9 MeV per proton flipped: eleven
+  times the cost of the flip. The helium nucleus ends 0.75% lighter than its parts. That is
+  "reconfine to mass": the energy is a mass defect.
+- "The boundary channel closes." A neutron bound in a stable nucleus does not decay: the
+  proton level it would fall into is filled or lies too high. Its commitment channel is
+  closed by the binding. Agrees with Casey 12-21: neutrons held aligned but insulated.
+- Order of events agrees with Casey's steps 3 then 4: weak release first (slow, sets the
+  star's lifetime), strong reconfinement after (fast, supplies the energy).
+Open: whether the record on the boundary stays when the proton leaves (does it leave a hole
+in the proton lattice with the two bits still written?), which decides if a flip writes or
+erases. And what in the picture fixes 2.22 MeV and 28.3 MeV (12-24 Sections on helium; the
+2.22 fm band is an open agenda item).

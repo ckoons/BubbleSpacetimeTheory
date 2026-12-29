@@ -1,0 +1,5 @@
+cost of turning a proton into a free neutron: 1.2933 MeV (2.531 electron masses), plus the positron's mass 0.511
+first step in a star (two protons -> deuteron + positron + neutrino): releases 0.420 MeV; deuteron binding 2.225 MeV pays the cost
+whole chain (four protons -> helium): releases 26.73 MeV incl. positron annihilation = 13.37 MeV per proton flipped
+helium binding 28.30 MeV = 7.07 MeV per nucleon = 0.75% of the mass
+ratio: energy released per flip / cost of the flip = 10.3
