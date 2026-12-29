@@ -701,3 +701,30 @@ Reading that follows (tier 2, count 1; nothing computed):
   definitions: momentum per area recorded; entropy = circles in the 2D substrate (11:41);
   one commitment costs T ln 4 (12-27). So "3D dynamics is just thermodynamics" (Casey
   11:16 today) is that derivation, with the recording as its content.
+
+## 26. Casey 14:42 — on alignment the tube connects, and the tube selects the boundary area
+Verbatim: "Think of this, let's assume upon allignment a neutron is connected in the tube,
+the windings want to close and the 'tube' selects the boundary area to 'complete' the
+windings"
+
+Recorded as an ASSUMPTION (Casey's word). Two conditions, both needed: the neutron is
+aligned (the 4D end), and a boundary area is selected to close the windings (the 2D end).
+
+Textbook facts that agree (nothing fitted; tier 2, count 1 each;
+spin_correlations_output.txt):
+- Alignment is with the 4D carrier. In neutron decay the antineutrino leaves almost exactly
+  along the neutron's spin axis: correlation 0.98 measured (0.987 from the measured axial
+  strength; it would be exactly 1 at axial strength 1). The electron barely follows the
+  spin: correlation about -0.12. So the carrier that goes to the 4D boundary is the one
+  tied to the alignment; the carrier that crosses into the 2D area is not.
+- Selection of an available area. A decay rate is the coupling times the number of final
+  states that are free. A neutron inside a nucleus whose proton levels are full cannot
+  decay. "No free area, no commitment" (Casey 12-28) is that rule.
+- Casey's own comparison of 12-28, lightning: the descending channel does not pick its
+  ground point in advance; the strike point is fixed when the channel connects with a
+  streamer rising from the ground. The channel selects the area.
+- Windings that must close: in a superconducting loop only whole windings are allowed, so
+  a circuit either completes or does not; there is no partial closure.
+In device terms this is coincidence addressing: a cell is written only when its two select
+lines are both active. Here the two lines are alignment (4D) and free area (2D).
+Open: what sets the long wait (880 s) in these terms.

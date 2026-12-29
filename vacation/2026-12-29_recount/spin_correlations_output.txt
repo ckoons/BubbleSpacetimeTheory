@@ -1,0 +1,3 @@
+neutrino-spin correlation B = 2 l (l+1)/(1+3 l^2) = 0.9871  (measured 0.9807 +- 0.0030)
+electron-spin correlation A = -2 l (l-1)/(1+3 l^2) = -0.1195  (measured about -0.119)
+B would be exactly 1 at l = 1
