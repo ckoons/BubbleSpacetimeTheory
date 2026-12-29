@@ -261,3 +261,28 @@ Not settled (asked of Casey): what the 4D record is held BY. The 3D record is he
 proton. Candidates on file: the Higgs sphere (Casey 12-24), or mass itself ("in a mass
 phase", 12-28: inside the cone = has a clock). My section 4 proposal (4D adds order, not
 bits) fits either.
+
+## 11. Casey 11:55 — the Higgs sphere sits on both sides of the 4D boundary
+Verbatim: "I suspect the Higgs sphere on both sides of the 4D boundary."
+
+Recorded as Casey's answer to "what holds the 4D record". It follows his own pattern at the
+level below: the electron is "in both positions at once" (12-24), on the 2D boundary and a
+point on the external one.
+
+Against textbook physics and the corpus (nothing fitted; tier 2, count 1 each):
+- The Higgs field has four real parts. Three end up inside the W+, W- and Z (the carriers
+  the table of section 10 puts at 5D); one stays as the Higgs particle seen in 3D. That is
+  a field on both sides. Corpus T2520 has the same split: the four-part piece (2,2) under
+  left x right SU(2), plus (1,1).
+- The directions in which the Higgs field can point at fixed strength form a three-sphere:
+  the same shape as the 5D row. The Higgs particle is the motion ACROSS that sphere.
+- Mass is the Higgs tying a particle's left-handed half to its right-handed half. The weak
+  force acts on the left half only (constant handedness). So "held on both sides" = has
+  mass = is inside the light cone = has a clock ("in a mass phase", Casey 12-28). My two
+  candidates in section 10 were one answer.
+- The neutrino has one handedness only (Casey 12-25: no right-handed neutrino). It cannot
+  be held on both sides. It stays on the cone and carries no permanent record (K1732). Its
+  small mass in the corpus is the Majorana kind (K1731), which needs no right-handed half.
+Recurrence logged, not claimed: three of the Higgs's four parts go up to the carriers; the
+descent count has three unrecorded bits at 5D (12-27). Count 1.
+Open, asked of Casey: the 4D release. Is it mass turning into light?
