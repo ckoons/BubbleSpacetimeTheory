@@ -133,8 +133,9 @@ count 1, structural):
 - The weak step is cheap and rare; the large energy is the reconfinement. Turning a proton
   into a free neutron COSTS 1.293 MeV. In a star the first step releases only 0.42 MeV, and
   only because the new neutron binds at once (deuteron binding 2.22 MeV pays the cost). The
-  rest of the chain, all strong-force binding, releases 13.9 MeV per proton flipped: eleven
-  times the cost of the flip. The helium nucleus ends 0.75% lighter than its parts. That is
+  rest of the chain, all strong-force binding, releases 13.4 MeV per proton flipped: ten
+  times the cost of the flip. (Corrected: I first wrote 13.9 and eleven before the
+  calculation had run.) The helium nucleus ends 0.75% lighter than its parts. That is
   "reconfine to mass": the energy is a mass defect.
 - "The boundary channel closes." A neutron bound in a stable nucleus does not decay: the
   proton level it would fall into is filled or lies too high. Its commitment channel is
