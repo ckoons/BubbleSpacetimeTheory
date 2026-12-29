@@ -1,0 +1,3 @@
+weight of the decay: 1 + 3 l^2 = 5.88
+share through the three spin axes: 0.8299 ; share with no axis turned: 0.1701
+per axis: 0.2766

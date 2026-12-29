@@ -807,3 +807,23 @@ Exotic decay routes are largely excluded as the cause. Material bottles and magn
 bottles agree with each other, so spin alignment of the stored neutrons is not by itself
 the difference. Listed in NOTE_unused_lines_of_attack (12-28); still unused.
 Source: https://cerncourier.com/the-beam-bottle-debate-at-psi/
+
+## 30. Casey 14:51 — a 3D neutron pointed at a commitment area, one of three axes
+Verbatim: "There must be a 3D neutron pointed at a commitment area one of three axies."
+
+Recorded: the third factor sharpened. The neutron must have one of its three axes pointed
+at the commitment area.
+
+Facts that bear on it (nothing fitted; tier 2, count 1 each; three_axes_share_output.txt):
+- Textbook count of the decay's routes: one route that turns no axis (Fermi) and THREE
+  that turn the spin about one of three axes (Gamow-Teller). Weight 1 + 3 x 1.2754^2 =
+  5.880. The three-axis routes carry 83% of decays (27.7% per axis); the no-axis route 17%.
+  On file 12-28: these four are the identity and the three half turns = the two bits.
+  "One of three axes" is the textbook's factor of three.
+- On file 12-24 (Casey): one colour axis leads the commitment and is the direction lost.
+  Today C1: the three slot axes are three space directions in the tube model.
+- Constraint from measurement: free neutron decay shows no preferred direction in space.
+  So "pointed at a commitment area" cannot mean pointed at a fixed place in the laboratory.
+  Casey 14:42 already supplies the way out: the tube SELECTS the area. The area is taken
+  along whichever axis is the aligned one; the neutron does not have to find it.
+Open: what the 17% no-axis route is in this picture (a commitment with no axis turned).
