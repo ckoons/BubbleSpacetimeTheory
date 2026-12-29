@@ -593,3 +593,31 @@ capped_wavelength_output.txt):
 Not shown: that the commitment area's size IS the proton wavelength (the corpus radius is
 4 reduced wavelengths, diameter 1.68 fm), and the gradual weakening inside (section 20).
 Source: arXiv hep-lat/0505012; hep-lat/0512018.
+
+## 22. Casey 14:23 — amplitude or purely 2D length; the commitment diameter is the proton wavelength
+Verbatim: "I think we probably need to see if 'amplitude' of the 3D wave has any effect on
+quarks or if it's purely 2D length.
+Now, is the '3D boundary surface commitment diameter' the proton wavelength, yes of course.
+I just wonder if amplitude sets a 'height limit' of confinement,"
+
+Recorded: Casey states the commitment diameter IS the proton wavelength (1.321 fm).
+
+1. Amplitude or purely length: there is a known discriminator, already measured in
+   first-principles computation (nothing fitted; tier 2, count 1):
+   the energy of the tube is (tension x length) + constant - (pi/24) x (number of sideways
+   directions the tube can vibrate in) / length  (Luscher). The last term is the effect of
+   the tube's sideways vibration, i.e. of amplitude, and it is universal.
+     tube free to vibrate only within the 2D surface (one sideways direction):  pi/24
+     tube free to vibrate in the surface AND in height (two directions):        pi/12
+   Luscher and Weisz 2002 confirmed the string value in three and in four dimensions; for
+   our space that is pi/12. So the height direction counts: not purely 2D length.
+2. Recurrence (index: 4/pi). The corpus charge radius is 4 reduced wavelengths, so the
+   charge DIAMETER is 8/(2 pi) = 4/pi = 1.273 proton wavelengths. 4/pi is the amplitude of
+   the fundamental of a square wave (echo coefficients 12-21; g_A bare value). Pure
+   arithmetic of a corpus row; count 1; not claimed as a mechanism.
+3. A height limit exists in the textbook as a temperature: above about 156 MeV confinement
+   melts (corpus const_124: m_p/6). As a length that is 6 reduced wavelengths = 1.26 fm =
+   3/pi of the wavelength; the computed tube-breaking distance is about 1.25 fm (section
+   21). Two different limits, in length and in agitation, at the same size. Count 1.
+Asked of Casey: is "height" the direction off the 2D boundary into 3D?
+Sources: arXiv hep-lat/0207003 (Luscher, Weisz).

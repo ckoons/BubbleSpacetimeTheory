@@ -1,0 +1,5 @@
+proton wavelength (Casey 14:23: the commitment diameter): 1.3214 fm
+corpus charge radius 4 reduced wavelengths: 0.8412 fm -> diameter 1.6825 fm
+diameter / wavelength = 8 / (2 pi) = 4/pi = 1.27324
+tube correction per sideways direction pi/24 = 0.1309; one direction 0.1309, two directions 0.2618
+melting temperature, corpus m_p/6 = 156.4 MeV <-> length 1.262 fm = 0.955 wavelengths (3/pi)
