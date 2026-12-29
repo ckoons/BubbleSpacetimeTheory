@@ -66,3 +66,49 @@ records into a history.
 Tier 2, count 1 (first reading; ingredients fixed 12-27). Not shown: which particle carries
 the order (Casey 12-24 places the neutrino at the 4D boundary); what, if anything, is the
 price of this step.
+
+## 5. Casey 11:24 — "Are new neutrons projected by 2D? Why/how?"
+Verbatim: "Let's start at a different place. 'Are new neutrons projected by 2D?'. Why/how?
+Let's 'assume that the 'universe collects new information'. Either there is a sufficient
+number of nucleons or not. We're all neutrons created in the big bang? No, they pop into
+existence as virtual particles, just canceling quickly - except at high gravity gradients."
+
+Corpus read: T2213 (neutron-to-proton ratio 1/g = 1/7 and helium fraction 1/rank^2 = 1/4 at
+the end of nucleosynthesis); T342, T459 (stellar nucleosynthesis in the timeline); 12-24
+thread Section 28 (projection up and commitment down are a matched pair at every level) and
+Section 33 (the proton sits on the 2D boundary). Numbers: new_neutrons_output.txt.
+
+Two different things "new neutrons" can mean, and what known physics says of each:
+
+(A) New neutrons out of the vacuum (new baryons).
+- The mechanism exists in standard physics: a strong enough gravity gradient can pull a
+  virtual pair apart before it cancels.
+- Threshold for nucleons: about 4e48 per s^2. A neutron star's surface has 2e8; a
+  solar-mass horizon 1e10. Only a horizon smaller than a proton (mass below about 1e11 kg)
+  reaches it. None is known today.
+- It makes a neutron AND an antineutron. Net new neutrons need a bias toward matter.
+  Casey's constant handedness could be that bias; not shown.
+
+(B) New neutrons made from protons (the weak event run backwards).
+- This is observed, continuous, and driven by gravity: stars turn protons into neutrons as
+  they burn hydrogen; collapse turns nearly all of them.
+- Rate: the Sun converts 1.8e38 protons per second. With a present stellar output of about
+  4e8 suns per cubic megaparsec (assumed; good to a factor of a few), the observable universe
+  converts about 9e59 per second.
+- Casey 12-27 12:26 estimated "about 10^60" commitments per second in the universe. I set
+  that aside then because it implied each proton commits only once in 200 ages of the
+  universe. It is the measured order of the stellar weak rate. Correction to my 12-27
+  handling: his number was right for this process. Label: Casey's figure was stated first;
+  the process to compare it with was chosen by me today, and I had compared it with two
+  other rates before (count 3).
+- In Casey's terms (12-24): the proton sits on the 2D boundary; turning it back into a
+  neutron lifts it off. That is a projection from 2D to 3D, the reverse of commitment.
+
+On "a sufficient number of nucleons": under (B) the events are flips of nucleons that
+already exist. At today's rate about 4e77 have happened in stars, half a percent of the
+nucleons present; the first three minutes account for many more. The supply is not used up.
+Each flip, in either direction, is the same weak event with the same four spin operations,
+so it carries the same two bits.
+
+Not settled: whether Casey means (A), (B), or both; and whether a flip from proton to
+neutron ERASES a record or writes a new one.

@@ -1,0 +1,10 @@
+nucleon reduced Compton wavelength 2.103e-16 m
+gravity gradient needed to pull a virtual nucleon pair apart: about 4.1e+48 per s^2
+   Earth surface: 3.1e-06 per s^2
+   neutron star surface: 2.2e+08 per s^2
+   horizon, one solar mass: 1.0e+10 per s^2
+horizon small enough to reach it: radius below 1.49e-16 m, mass below 1.0e+11 kg
+Sun: 8.94e+37 helium nuclei per s -> 1.79e+38 protons turned into neutrons per s
+assumed stellar luminosity density 4e8 suns per Mpc^3 x observable volume 1.21e+13 Mpc^3 = 1.9e+48 W
+-> weak conversions in stars, whole observable universe: about 8.7e+59 per s
+   over 13.8 billion years at that rate: 3.8e+77; nucleons present: about 9e79
