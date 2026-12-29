@@ -838,3 +838,21 @@ free neutron decays, and some nuclear decays use it alone (spin 0 to spin 0). Un
 reading those are flips that end in a proton or a neutron WITHOUT a new record. The purely
 no-axis nuclear decays that are measured best all turn a proton into a neutron, which in
 Casey's terms is the release direction (section 7), not a write. Not claimed; noted.
+
+## 32. Casey 14:53 — "Axial alignment to within 50.x% of a commitment area"
+Verbatim as headed. Recorded: the alignment need not be exact; the axis must come within
+50.x% of a commitment area. The "x" is Casey's placeholder. This replaces my either/or of
+section 30 and the working reading of section 31: the condition is a tolerance, not a
+separate no-axis route.
+
+One geometric reading, computed AFTER knowing the measured split, so TIER 3 until tested
+elsewhere (axis_tolerance_output.txt). Not Casey's; offered to find out what he means:
+- three perpendicular axes, either end; a commitment area in a random direction;
+  "aligned" = within a fixed angle of some axis; overlap measured as cos^2 of the angle.
+- at exactly 45 degrees (overlap 50.0%) the aligned fraction is 3(1 - 1/sqrt2) = 87.9%,
+  leaving 12.1%;
+- the measured split (83.0% through an axis, 17.0% not) needs overlap 52.3% (43.7 deg).
+- every direction is within 54.7 degrees of some axis (overlap at least 33.3%).
+So under this reading 50.x would be 52.3, and the 17% are the directions that fall between
+the axes. Chosen because it lands near 50 (cos, not cos^2, would give 72%): that is the
+fitted ingredient. Asked of Casey: what the percentage is a percentage OF, and what fixes x.
