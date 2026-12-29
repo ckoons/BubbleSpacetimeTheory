@@ -1,0 +1,18 @@
+C1. Peirce split of the tube's real form R^{1,4} (T2625): product (t,x)o(s,y) = (ts + x.y, t y + s x)
+   c o c = c: True
+   eigenvalues of multiplication by c: [0.  0.5 0.5 0.5 1. ]
+   the half-eigenspace (the slot) has dimension 3 and its time and chosen-space components are 0.0
+   so: slot = the three space directions other than the chosen one; frame plane = time + chosen space direction
+   descent (4,1)->(3,1)->(2,1)->(1,1) drops three space directions and leaves that plane: 5 - 3 = 2 = rank
+
+C2. Which combinations of slot axes lie in K-types with lambda_2 = 0 (A1: only those have a boundary value)
+   single axis        : Casimir [4.] -> (1,0), lambda_2 = 0: HAS a boundary value
+   length, trace part : Casimir [0.] -> (0,0), lambda_2 = 0: HAS a boundary value
+   length, other part : Casimir [10.] -> (2,0), lambda_2 = 0: HAS a boundary value
+   volume (all three) : Casimir [6.] -> (1,1), lambda_2 = 1: NO boundary value
+   area of the frame plane: Casimir [6.] -> (1,1): the same type as the volume (they are duals in five dimensions)
+
+C3. How the five real directions turn under the slot's rotations, against what the colour group needs
+   slot rotations on the five directions: Casimir eigenvalues [-0. -0.  2.  2.  2.] -> 1 + 1 + 3
+   colour group's eight under its rotations: Casimir eigenvalues [0.5 0.5 0.5 1.5 1.5 1.5 1.5 1.5] -> 3 + 5 (2 = rotations, 6 = the five others)
+   needed for S3: the five directions as one five-fold piece (Casimir 6 five times). Found: 0, 0, 2, 2, 2.
