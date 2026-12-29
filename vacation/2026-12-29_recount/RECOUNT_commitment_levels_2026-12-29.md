@@ -286,3 +286,28 @@ Against textbook physics and the corpus (nothing fitted; tier 2, count 1 each):
 Recurrence logged, not claimed: three of the Higgs's four parts go up to the carriers; the
 descent count has three unrecorded bits at 5D (12-27). Count 1.
 Open, asked of Casey: the 4D release. Is it mass turning into light?
+
+## 12. Casey 11:57 — one Higgs sphere, a 3D portion and a 4D portion; light is the massless mode
+Verbatim: "Let's assume thd 3D and 4D portions of a 'single' Higgs sphere occupies both
+boundary sides. 'Light' is the 'massless' mode."
+
+Recorded as an ASSUMPTION (Casey's word). Against textbook physics and corpus rows read
+today (const_011, const_145, const_012, const_013); nothing fitted; tier 2, count 1 each:
+- Textbook: of the four force carriers at this level, three take mass from the Higgs (W+,
+  W-, Z) and exactly one combination stays massless: the photon. "Light is the massless
+  mode" is the textbook statement.
+- Why one stays massless: the Higgs field points somewhere on its sphere. Turning the
+  sphere about the axis through that point leaves it unchanged. Those turns form a CIRCLE.
+  That circle is electric charge. D_IV^5 has exactly one circle, the SO(2), which Casey
+  reads as time and charge (12-21/23).
+- The massless mode is a mixture of the two kinds of turn (circle kind and three-sphere
+  kind). Its shares are the weak mixing angle. Corpus const_145: 7/9 and 2/9, 0.12% from
+  the measured on-shell value. Casey 12-25: 2 is the boundary value (charge), 7 the mass.
+  With today's assumption the 7/9 : 2/9 split is how the one sphere divides between its two
+  portions. This gives the open agenda item "weak mixing angle mechanism" a concrete form.
+- 4D release, as I read Casey's sentence (to confirm): a held record leaves the hold as
+  the massless mode. Mass becomes light; the record is not unwritten.
+FLAG for Grace/Cal: two rows for the same angle (const_011 = 3/13 against the running
+value; const_145 = 7/9 against the on-shell value). The Z row const_013 = 91.55 GeV is
+0.40% high, while the corpus's own 7/9 with its own W gives 80.361 x sqrt(9/7) = 91.12 GeV,
+0.07% low. The Z row does not use the better of the corpus's two angle rows.
