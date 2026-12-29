@@ -24,6 +24,7 @@ An entry records where the thing appears, not that the appearances are proven to
 | 5 | n_C; recorded bits (2 + 2 + 1); imaginary directions; free bits of the full space | 12-27, 12-28 |
 | | 5/8 in the W mass; 5/7 in the neutron moment's dressing; 1 - 5/137 spectral tilt | const_012, const_044, const_016 |
 | 6 | C_2; the proton's windings; points of the quadric over F_1 | T1385 |
+| 6 | dimensions of the three level shapes: three-sphere 3 + sphere 2 + circle 1 | 12-29, count 1 |
 | | proton tube temperature = m_p / 6 | const_124 with m_p = 6 pi^5 m_e |
 | | neutron moment bare value 6/pi | const_044 |
 | | decay weight 1 + 6 x (8/pi^2) | 12-28 axial draft |

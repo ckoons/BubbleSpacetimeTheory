@@ -11,6 +11,8 @@ work. Keep this brief under one page.
 4. vacation/2026-12-26_action_and_field_equation/AGENDA_open_items_as_of_2026-12-26_evening.md
 5. vacation/2026-12-28_ledger_and_dispersion/NOTE_unused_lines_of_attack_2026-12-28.md
 6. vacation/INDEX_of_recurrences.md — look numbers up here BEFORE judging a match.
+7. vacation/2026-12-29_recount/RECOUNT_commitment_levels_2026-12-29.md (sections 5 to 14:
+   the commitment at each level, as Casey settled it on 12-29).
 
 ## Standing rules (Casey's)
 - Read the corpus before answering or asking. Grep the registry and data/ first. A question
@@ -33,6 +35,14 @@ work. Keep this brief under one page.
 137 = 136 modes + 1 port. Commitment = writing information to the lower-dimension substrate;
 in 3D it is neutron decay. Two bits = the change in the quarks. A black hole is a jam: no
 free area, no commitments, time stops. Handedness is a constant, set at 5D.
+Settled 12-29 (Casey): the 2D circle is permanent; a proton commits on binding to a
+boundary position and holds it; on the flip back to a neutron the position is given back
+and the circle stays packed; a new commitment makes a NEW circle, so entropy counts circles
+in the 2D substrate. The projection up is the ordinary nuclear reaction proton to neutron.
+4D: the neutrino leaves on the light cone; one Higgs sphere sits on both sides of the 4D
+boundary and is the hold (mass); light is the massless mode. 5D: the W, never realized;
+nothing held. Guess (Casey's word): the 3D, 4D and 5D spheres each leave one direction,
+realized as the quarks in 3D.
 
 ## Frozen and waiting on data
 Echo mode count (12-21). Axial strength 1.27620 with three alternatives (12-28).
@@ -40,7 +50,8 @@ Echo mode count (12-21). Axial strength 1.27620 with three alternatives (12-28).
 ## Most useful next steps
 a. Null control: false-positive rate of our structural matches (never run).
 b. Untunable mathematics checks (agenda F), ideally in Lean.
-c. What the commitment is at the 4D and 2D levels; the dimension ladder written down once.
+c. The 5D level in the same four steps (write, hold, release, stop); then the weak mixing
+   share 7/9 : 2/9 as the split of the one Higgs sphere between its two portions.
 d. Hyperon axial strengths as an unseen family.
 
 ## Known traps

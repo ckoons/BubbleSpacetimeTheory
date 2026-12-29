@@ -337,3 +337,24 @@ the three weak carriers, and colour is a separate group. The suspicion says the 
 are one three. Tier 2 as a structural suspicion, count 1; not shown.
 Correction to my flag in section 12: const_011 is already RETIRED in the corpus (K739:
 the angle runs). The remark about the Z row stands as an observation only.
+
+## 14. Casey 12:05 — three spheres, one direction each
+Verbatim: "The 3rd 4D and 5D spheres leave one 'direction' that realizes as quarks in 3D is
+just a guess" (read as: the 3D, 4D and 5D spheres).
+
+Recorded as a GUESS, Casey's word. He means three separate spheres, one per level, not the
+three directions of the one three-sphere (my section 13 form is withdrawn as his meaning;
+its supporting counts stand as facts).
+
+What on file agrees (no computation, nothing fitted; tier 2, count 1):
+- Tube cross-sections (12-26): 5D three-sphere, 4D sphere, 3D circle, 2D two points. Three
+  steps down, and each step loses exactly ONE direction. Casey 12-26: "every dimension
+  mirrors the process ... loss of one direction."
+- Casey 12-24: in the 3D commitment one colour axis leads and is the direction lost (the
+  parity bit). The guess extends that same rule to the two steps above.
+- Three steps, three lost directions, three colours (N_c = 3).
+- Casey 12-24: the 3D, 4D and 5D spheres are three different masses.
+- Textbook: a single quark is never seen alone in 3D; only all three together (or a pair)
+  appear. A direction lost at a step cannot be seen by itself. Consistent, not a test.
+Index entry: the three shapes have dimensions 3 + 2 + 1 = 6 (C_2; the proton's six windings).
+Not shown: that the three lost directions are the SAME three as the colour directions.
