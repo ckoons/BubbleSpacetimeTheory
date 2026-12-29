@@ -218,3 +218,46 @@ numbers must agree; it is a consistency check, not a test. What it does: answers
 item of section 8. The cells are not "something besides nucleon flips": each nucleon's mass
 energy is spent as about 6e19 commitments at the horizon's price, on reused positions.
 The colder the horizon, the cheaper each commitment and the more of them per nucleon.
+
+## 10. Casey 11:49 — the 4D and 5D commitments, assembled from what is on file
+Verbatim: "Yes. We now have a 'Normal' observed nuclear reaction as the 'projection' . I
+might wonder why the 7:1 proton:neutron ratio but unless you have a great idea let's look
+at 4D and 5D commitment."
+
+On 7:1 (no great idea; one recurrence, logged in the index): corpus T2213 gives n/p = 1/g
+= 1/7. Seven protons to one neutron is one neutron in EIGHT nucleons, and helium = 2/8.
+Eight is the number of states of three bits. Untested, count 1, not pursued today.
+
+One event, three levels. Casey 12-24: "neutron decay is a commitment all the way down from
+4D through 3D", "projection up and commitment down at every level". The table uses only
+statements already on file (Casey 12-24 to 12-28; sphere chain S4 > S3 > S2 and Hopf, 12-24;
+tube cross-sections, 12-26; T2520; T2625; K1732). Nothing fitted.
+
+| | 3D into 2D | 4D into 3D | 5D into 4D |
+|---|---|---|---|
+| carrier that crosses | electron | neutrino (Casey: the 4D version of the electron) | W (Casey: 5D, virtual) |
+| shape written | circle | sphere (Casey: the Higgs particle is the commitment sphere) | three-sphere |
+| what holds it | proton on a boundary position | not settled | nothing: no boundary at the top (Casey 12-28) |
+| free bits (12-27) | 2 | 2 | 3, unrecorded |
+| constant | handedness | handedness, direction of time | handedness is DECIDED here |
+| standard physics | charge; four spin operators | neutrino leaves on the light cone, always one handedness | weak group SU(2) is a three-sphere; only the left-handed one acts |
+
+Structural matches (tier 2, count 1 each, all textbook facts):
+- 4D: a particle on the light cone is a point on the BOUNDARY of the forward cone (the
+  tube model's Omega, T2625); massive particles are inside it. The neutrino in the decay is
+  on that boundary to a part in 1e7 or better. "A point on the external 4D boundary" (Casey
+  12-24) is that statement. A direction on the light cone is a point on a sphere: the shape
+  the table asks for at 4D.
+- 5D: the three-sphere IS the group SU(2), the weak force's group. The four-dimensional
+  rotations split into a left and a right SU(2) (T2520); only one is used, which is the
+  constant handedness. The Hopf map from the three-sphere to the sphere (on file 12-24,
+  12-26) is the step 5D into 4D and is where the handedness is fixed.
+- 5D holds nothing: the W in neutron decay is never realized (the decay has 1.3 MeV against
+  80 GeV). "No boundary at the top" and "the W is virtual" are the same statement.
+- Release at 4D: the neutrino never binds. K1732: it carries no permanent record. So the 4D
+  write holds no position, and there is no jam at 4D. Only the 2D positions can fill.
+
+Not settled (asked of Casey): what the 4D record is held BY. The 3D record is held by a
+proton. Candidates on file: the Higgs sphere (Casey 12-24), or mass itself ("in a mass
+phase", 12-28: inside the cone = has a clock). My section 4 proposal (4D adds order, not
+bits) fits either.

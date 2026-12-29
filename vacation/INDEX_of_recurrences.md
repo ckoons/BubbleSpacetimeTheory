@@ -17,6 +17,7 @@ An entry records where the thing appears, not that the appearances are proven to
 | | proton charge radius = 4 reduced Compton wavelengths | const_045 |
 | | 8 bits of a descent / 2 recorded | 12-27 eight-bit result |
 | 8 | bits in one descent (3 + 2 + 2 + 1) | 12-27 |
+| 8 | one nucleon in eight is a neutron after the first minutes (n/p = 1/7, T2213); helium fraction 2/8 | 12-29, untested |
 | | the 8 in m_W = 5 m_p / (8 alpha), ruled "not uniquely forced" | const_012, K1283 |
 | | order of the square's group (Weyl group) | Paper 78; 12-23 addendum |
 | | 8/pi^2, second echo | 12-21 echo result |
