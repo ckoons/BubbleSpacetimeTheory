@@ -1,0 +1,4 @@
+nucleons per proton-sized tile, solar-mass horizon: 2.41e+19
+tiles equal nucleons only at 2.41e+19 solar masses (tiles go as M^2, nucleons as M)
+two-bit cells per proton-sized tile: 1.53e+39; fraction of a tile a packed cell would keep: 6.5e-40
+two-bit cells per nucleon: 6.36e+19

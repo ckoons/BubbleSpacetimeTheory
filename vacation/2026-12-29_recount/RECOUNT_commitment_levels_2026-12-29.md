@@ -176,3 +176,24 @@ Consequence for the jam (12-28, STATE section G): matter in collapse turns into 
 "fully tiled by protons" cannot be the literal end state. With today's statement the jam
 reads: no free area left, counting circles HELD by protons and circles already PACKED.
 Open, asked of Casey: does a packed circle still take up commitment area?
+
+## 8. Casey 11:37 — the area is given back
+Verbatim: "The area is given back. The surface can 'recommit' until time stops."
+
+- WITHDRAWN: my reading in section 7 that the jam counts held plus packed circles. Casey's
+  answer makes the jam count HELD circles only. "Fully tiled by protons" (12-28) is literal.
+- Check against numbers already on file (held_vs_packed_output.txt; nothing new fitted):
+  a solar-mass horizon has room for 4.94e37 proton-sized tiles and the mass is 1.19e57
+  nucleons, 2.4e19 nucleons per tile. Tiles go as M^2 and nucleons as M, so tiles are
+  fewer than nucleons for every black hole below 2.4e19 solar masses, i.e. all of them.
+  So at the jam only a sliver of the nucleons can be protons holding a circle; the rest
+  must be in the released state. Standard physics: collapse turns matter into neutrons.
+  The two statements agree.
+- Record permanent AND area returned means the packed record is stored without holding
+  commitment area. Proposal (Tally, not Casey; tier 2 if accepted, count 1): the packed
+  record is the two-bit cell of the area law (4 ln 4 Planck areas, 12-26 note), which is
+  6.5e-40 of a proton tile. Then the horizon's entropy counts packed records and the jam
+  counts held tiles: two different counts, which is the "black-hole entropy vs jam"
+  tension listed open on 12-28.
+- Still open under the proposal: 6.4e19 two-bit cells per nucleon. A nucleon would have to
+  be written about 6e19 times, or the cells record something besides nucleon flips.
