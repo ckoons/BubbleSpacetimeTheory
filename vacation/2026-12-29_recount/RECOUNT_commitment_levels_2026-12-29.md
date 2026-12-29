@@ -827,3 +827,14 @@ Facts that bear on it (nothing fitted; tier 2, count 1 each; three_axes_share_ou
   Casey 14:42 already supplies the way out: the tube SELECTS the area. The area is taken
   along whichever axis is the aligned one; the neutron does not have to find it.
 Open: what the 17% no-axis route is in this picture (a commitment with no axis turned).
+
+## 31. Casey 14:52 — "No"
+Verbatim: "No". Answer to my either/or question of section 30 (is the no-axis route a real
+commitment, or should every commitment go through an axis). AMBIGUOUS as asked; my fault
+for putting two questions in one. Working reading, to be confirmed: the no-axis route is
+NOT a commitment; every commitment goes through an axis.
+What that reading has to face (textbook, measured): the no-axis route is real. It is 17% of
+free neutron decays, and some nuclear decays use it alone (spin 0 to spin 0). Under the
+reading those are flips that end in a proton or a neutron WITHOUT a new record. The purely
+no-axis nuclear decays that are measured best all turn a proton into a neutron, which in
+Casey's terms is the release direction (section 7), not a write. Not claimed; noted.
