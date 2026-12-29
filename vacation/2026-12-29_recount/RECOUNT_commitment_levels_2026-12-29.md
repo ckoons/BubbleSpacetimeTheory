@@ -540,3 +540,31 @@ What the picture still has to produce (measured, not optional):
  h. The carriers of the force act on each other (seen in three- and four-jet events).
     In the textbook g follows from h. The geometry supplies a count of three and ordinary
     rotations only (Spine L2; today's check C3 failed).
+
+## 20. Casey 14:13 — the wavelength sets where the force is strong
+Verbatim: "The wavelength of light explains 'where' the force is strongest. Light in 3D
+'spreads out' too. Within one wavelength there is no interference , upon proper separation
+the interference pattern 'pushes' dispersing elements together."
+
+Recorded as Casey's mechanism for owed fact g of section 19 (the force is weaker at short
+distance): inside one wavelength there is no interference and so no push; at the proper
+separation the interference pattern pushes the parts back together.
+
+Textbook facts that agree (none fitted; tier 2, count 1 each):
+- Optical binding (Burns, Fournier, Golovchenko 1989; a laboratory effect): objects in a
+  light field are pushed by the interference of the light they scatter into stable
+  separations set by the wavelength. Interference binding at a wavelength is real.
+- Near field and far field: closer than about a wavelength over 2 pi a source's field is
+  quasi-static; the wave pattern only exists beyond that.
+- Deep scattering: probed at wavelengths much shorter than the proton, the quarks act as
+  nearly free. Free inside, bound outside, with the changeover near 1 fm.
+Scale (numbers computed, not fitted): the proton's own wavelength is 1.32 fm (its reduced
+wavelength 0.210 fm). The strong force's measured scale, 200 to 330 MeV, is a length of
+0.6 to 1.0 fm. The corpus proton radius is 4 reduced wavelengths = 0.841 fm (measured
+0.841), diameter 1.68 fm. So "one wavelength" of the proton and the size at which the force
+turns on are the same order, within a factor of about two. Which wavelength Casey means is
+asked of him.
+What the measurement adds: the weakening is gradual, a slow logarithm of the distance, not
+a sharp edge at one wavelength. Its coefficient is 11 - 2 n_f/3, which is 7 with six kinds
+of quark; corpus seed lines 120 and 241: beta_0 = g (Toy 1660). The mechanism would have to
+give that slow form. Owed fact h (the carriers act on each other) is untouched.
