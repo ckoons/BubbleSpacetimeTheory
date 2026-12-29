@@ -637,3 +637,42 @@ History (textbook): the mass mechanism was first proposed from superconductors (
 confinement is a superconductor run backwards. The resemblance is where the machinery came
 from.
 Offered: a device cross-section drawing of the circuit (layers, via, well, ground plane).
+
+## 24. Casey 14:34 — "The questions you asked are answered by semiconductor physics."
+Recorded verbatim. Tally then applied solid-state physics to each open joint of the one
+page. Marked EXACT where the solid-state result is the same physics the textbook uses for
+the strong force, LOOSE where it is an analogy only. Nothing fitted.
+
+1. Gradual weakening inside the wavelength.  EXACT.
+   A medium's response depends on distance: no screening inside a spacing, full response
+   far away, with a slow (logarithmic) changeover. The SIGN for the strong force comes from
+   magnetism of spinning carriers in a medium, the same two terms as for electrons in a
+   metal: spin alignment (paramagnetic) against orbital circulation (diamagnetic, minus one
+   third). For a carrier of spin S the weight is (2S)^2 - 1/3: spin 1 gives 11/3, spin 1/2
+   gives 2/3 (Nielsen 1981, "Asymptotic freedom as a spin effect"). With three colours and
+   six kinds of quark the slope is 11 - 4 = 7, the corpus's g. A paramagnetic vacuum
+   anti-screens, so the force weakens at short distance.
+2. The carriers act on each other.  EXACT in kind.
+   Vibrations of a lattice scatter off each other whenever the lattice is not perfectly
+   linear: three-phonon and four-phonon processes. Three- and four-jet events are the same
+   statement about the strong field. Casey 12-26: gluons are emergent in 3D.
+3. Which size is the commitment diameter.  EXACT in kind.
+   A junction has several lengths, each a different measurement: the well width, the
+   breakdown length, the melting (ionization) condition, the measured charge profile.
+   - Breakdown: when the potential gained across a gap exceeds the gap, carrier pairs are
+     created and cancel the field (Zener). Tube breaking is that, with the gap = the mass
+     of a new pair. Casey 14:17: "the mass effect counters the gain of potential".
+   - Melting: bound pairs dissolve when the screening length drops below their size (Mott).
+     The melting of confinement is described the same way.
+   - The charge radius is a root-mean-square of a profile, not an edge.
+   So four nearby sizes are expected, not one.
+4. How far the neutron falls.  LOOSE.
+   A charge near a ground plane is pulled to it by its image; a neutral object is not, and
+   sits at about its own size above the surface. Charge = stickiness to the boundary
+   (corpus 2026-10-07). The neutron's height of about one radius (Casey 12-21) is the right
+   order for that; no number derived.
+5. The three unrecorded 5D bits.  LOOSE.
+   A memory cell does not store its own address; the address lines select it. Casey 12-20:
+   "position is an index"; 12:13 today: 5D fixes the 3D position. Three numbers of position
+   = three unrecorded bits. And a cell that stores one of four charge levels stores two
+   bits (Casey 12-26: "one of four states").
