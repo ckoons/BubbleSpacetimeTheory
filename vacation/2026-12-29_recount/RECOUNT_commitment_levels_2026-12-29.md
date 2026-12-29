@@ -425,3 +425,40 @@ circle at 3D). Plain geometry, nothing fitted; tier 2, count 1:
   at 4D carries time and charge (12-21/23).
 Not shown: that the three lost directions are the three colours, or that they are the
 motion half. Only the counts agree.
+
+## 17. Casey 12:18 — "Want to suggest how we unify quarks/colors/directions in 3D?"
+Casey confirmed (12:18 "Yes") that the leftover direction at each level is the one of 12:05.
+
+Corpus read first (Spine Lectures 2 and 5; seed lines 66-71):
+- The object supplies a three-dimensional SLOT and the number three (N_c = n_C - rank).
+  The slot carries the complexified vector of SO(3): three real directions, each with an
+  imaginary partner.
+- The geometry's own group on the slot is U(1) x SO(3), dimension FOUR (Elie toy 5751).
+  The colour group has dimension EIGHT. It does not embed. "No continuous colour factor."
+- Reading the slot's SO(3) as a colour rotation was a slot error, corrected in August.
+  The bridge that would make 3 = colours a mechanism is proved absent (F4).
+- A1 (derived): no two-row state has a boundary value. Coloured states never reach the
+  boundary where records are made.
+- The strong dynamics are imported (#108).
+
+SUGGESTION (Tally's; an approach to agree, nothing computed, nothing claimed):
+ S1. A colour is an axis of the slot. The three axes are the three directions lost in the
+     descent, one per step (Casey 12:05, 12:13). Rotating the slot is an ordinary rotation
+     of directions, not a change of colour charge: consistent with the August correction.
+ S2. Colourless means "does not depend on which axis is which". Three axes have exactly two
+     such combinations: a LENGTH (one axis against its partner: quark and antiquark) and a
+     VOLUME (all three: three quarks). Textbook: the only hadrons are those two kinds. The
+     volume has a sign, and the sign is a handedness; Casey 12-27: handedness is a constant.
+ S3. The eight. The colour group's eight split, under the rotations of the slot, as
+     3 rotations + 5 others. The geometry supplies the 3 (and one phase); the missing piece
+     is the 5. Our descent count is 8 = 3 unrecorded + 5 recorded (12-27/28). Suggestion:
+     the missing five are the five recorded bits, i.e. the strong force's missing part is
+     supplied by commitment, not by the geometry.
+Checks, cheap, untunable, in this order; each can fail:
+ C1. Does the slot split as one direction per descent step? (Geometry only.)
+ C2. Does A1 let exactly the length and the volume reach the boundary, and nothing else?
+ C3. Do the five real directions turn, under the slot's rotations, as the "5 others" must?
+     Known risk: the obvious reading gives 1 + 3 + 1, not the required five-fold piece;
+     this may be the very obstruction Cal recorded (Sections 946, 950). If so S3 fails and
+     is logged as a failure.
+Recurrence for the index: 8 = 3 + 5 twice (descent bits; colour group under rotations).
