@@ -25,6 +25,7 @@ An entry records where the thing appears, not that the appearances are proven to
 | | 5/8 in the W mass; 5/7 in the neutron moment's dressing; 1 - 5/137 spectral tilt | const_012, const_044, const_016 |
 | 6 | C_2; the proton's windings; points of the quadric over F_1 | T1385 |
 | 6 | dimensions of the three level shapes: three-sphere 3 + sphere 2 + circle 1 | 12-29, count 1 |
+| 6 | = 3 position (sphere 2 + circle 1 + point 0) + 3 lost directions (one per step); a point particle has 3 numbers of position and 3 of motion | 12-29, count 1 |
 | | proton tube temperature = m_p / 6 | const_124 with m_p = 6 pi^5 m_e |
 | | neutron moment bare value 6/pi | const_044 |
 | | decay weight 1 + 6 x (8/pi^2) | 12-28 axial draft |

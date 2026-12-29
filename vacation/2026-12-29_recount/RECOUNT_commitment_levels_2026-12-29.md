@@ -397,3 +397,31 @@ channels are 1/9 for each lepton family and 6/9 for quark pairs (measured 0.1086
 colours.
 Open: what the three unrecorded bits ARE (three of the Higgs's four parts go to W+, W-, Z:
 section 11), and where the position half Casey spoke of on 12-24 is kept.
+
+## 16. Casey 12:13 — 5D fixes the 3D position: point, circle, sphere
+Verbatim: "5D should 'fix' the 3D position essentially as a point in 3D a circle in 4D and
+a sphere in 5D."
+
+Recorded as Casey's statement. It answers the item left open in section 15 (where the
+position half of 12-24 is kept): position is fixed from 5D and appears as a sphere there,
+a circle at 4D, a point at 3D.
+
+Put beside the shapes of section 10 (written shapes: three-sphere at 5D, sphere at 4D,
+circle at 3D). Plain geometry, nothing fitted; tier 2, count 1:
+- Each written shape is the position shape of the same level plus ONE more direction:
+    5D  three-sphere (3) = sphere (2) + 1    (exact: the Hopf map, on file 12-24 and 12-26)
+    4D  sphere (2)       = circle (1) + 1    (a circle of latitude, plus the latitude)
+    3D  circle (1)       = point (0)  + 1
+- The "+1" at each level is the one direction lost at that step: Casey's guess of 12:05
+  (three lost directions, realized as the quarks).
+- Counts: position 2 + 1 + 0 = 3; lost directions 1 + 1 + 1 = 3; total 6.
+  A point particle in three-dimensional space has exactly six numbers: three of position
+  and three of motion. Casey 12-24: the 5D substrate holds "perhaps the position half of
+  position/momentum". The count splits 6 into that half and the other half.
+- Three unrecorded bits at 5D (12-27) against three numbers of position: same three, as a
+  count. T2555: the boundary keeps one half and drops the other.
+- Prior art, stated plainly: Kaluza and Klein (1920s): a point of ordinary space is a
+  circle one dimension up, and motion round that circle is electric charge. Casey's circle
+  at 4D carries time and charge (12-21/23).
+Not shown: that the three lost directions are the three colours, or that they are the
+motion half. Only the counts agree.
