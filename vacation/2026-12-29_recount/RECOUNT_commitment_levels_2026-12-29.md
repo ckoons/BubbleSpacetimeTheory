@@ -856,3 +856,32 @@ elsewhere (axis_tolerance_output.txt). Not Casey's; offered to find out what he 
 So under this reading 50.x would be 52.3, and the 17% are the directions that fall between
 the axes. Chosen because it lands near 50 (cos, not cos^2, would give 72%): that is the
 fitted ingredient. Asked of Casey: what the percentage is a percentage OF, and what fixes x.
+
+## 33. Casey 14:57 — no reason to record null; a full 3/4/5 process and a neutron meeting a W
+Verbatim: "Your 'no axis comittment' might touch the boundary but there is no proven reason
+to write/record null information. You need a full 3/4/5 process snd a neutron encountering
+a W. Maybe the W strikes a neighbor?"
+
+Recorded: (i) a no-axis event may touch the boundary but records nothing; (ii) a commitment
+needs the whole 3D/4D/5D process and a neutron meeting a W; (iii) a guess: in the no-axis
+case the W strikes a neighbour.
+
+What on file and in the textbook bears on it (nothing fitted; tier 2, count 1 each;
+null_route_output.txt):
+- Casey 14:06 today already excludes the null: "one bit is needed to determine if ONE OR
+  BOTH area axes are shifted". Two yes/no axes have four states; "one or both" names the
+  three that are not "neither": A only, B only, both. Those are the three half turns (the
+  third is the first two done together). The null state is the identity: no change.
+- The no-axis route changes only the charge (neutron to proton). Every decay does that, so
+  it is a constant and carries no information (same argument as handedness, 12-27).
+- Information in "which route": 1.97 bits with the measured split (17 / 27.7 / 27.7 / 27.7),
+  exactly 2 if the four were equal. If the null writes nothing, an axis route records
+  log2(3) = 1.585 bits and 17% of decays record nothing.
+- "The W strikes a neighbour": in the textbook the no-axis operator is a SUM over all the
+  nucleons of a nucleus, and the nuclear decays that use it alone go to a collective state
+  of the whole nucleus. Separately, the W acting on two nucleons at once (two-body currents)
+  is the accepted cause of much of the reduced axial strength measured inside nuclei.
+  A free neutron has no neighbour; its 17% is then the open case.
+CONSEQUENCE to decide (flag): if the null is never written, a commitment has three states,
+not four. The area-law cell was counted with four (ln 4, 12-26). Either the cell's count
+includes the unwritten state, or the cell is ln 3. Asked of Casey.

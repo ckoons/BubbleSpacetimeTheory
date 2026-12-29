@@ -1,0 +1,4 @@
+four routes: no axis 0.1701, each axis 0.2766
+information in which route was taken: 1.9733 bits (2 exactly if the four were equal, i.e. axial strength 1)
+if the null route writes nothing: each axis route records log2(3) = 1.5850 bits; average over all decays 1.3154 bits
+three non-null states of two yes/no axes: A only, B only, both
