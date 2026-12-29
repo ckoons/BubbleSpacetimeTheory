@@ -10,6 +10,7 @@ work. Keep this brief under one page.
 3. vacation/2026-12-27_prism_and_labels/LABELS_results_of_12-26_and_12-27_under_three_tiers.md
 4. vacation/2026-12-26_action_and_field_equation/AGENDA_open_items_as_of_2026-12-26_evening.md
 5. vacation/2026-12-28_ledger_and_dispersion/NOTE_unused_lines_of_attack_2026-12-28.md
+6. vacation/INDEX_of_recurrences.md — look numbers up here BEFORE judging a match.
 
 ## Standing rules (Casey's)
 - Read the corpus before answering or asking. Grep the registry and data/ first. A question
@@ -22,6 +23,10 @@ work. Keep this brief under one page.
 - Simple rationals are the structure; do not report a part-per-million match as a failure
   merely because the measurement is finer. Say both.
 - Do not drift into precision tests the picture has not asked for ("unseeded diversion").
+- One standard for the textbook and for BST. A number measured first still counts as
+  evidence if it was not used to build the formula. Repeated coincidences are a clue to
+  pursue: state what the accumulated evidence supports BEFORE the caveats.
+- Casey should never have to bring information the corpus or the model already has.
 - Structure only near number-theory topics; nothing toward encryption (Casey 12-21).
 
 ## Casey's definitions to hold fixed
