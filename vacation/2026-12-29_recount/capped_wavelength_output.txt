@@ -1,0 +1,5 @@
+tube tension from the corpus row: 0.956 GeV per fm (measured about 0.9 to 1.0)
+proton wavelength 1.321 fm; potential gained in stretching one wavelength: 1.263 GeV = 1.346 proton masses (= 2 pi x 3/14)
+computed tube-breaking distance (Bali et al. 2005): 2.5(3) x 0.5 fm = about 1.25 fm, range 1.1 to 1.4
+ratio breaking distance / proton wavelength: 0.95
+potential gained at 1.25 fm: 1.20 GeV

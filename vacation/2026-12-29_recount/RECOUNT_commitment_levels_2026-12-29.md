@@ -568,3 +568,28 @@ What the measurement adds: the weakening is gradual, a slow logarithm of the dis
 a sharp edge at one wavelength. Its coefficient is 11 - 2 n_f/3, which is 7 with six kinds
 of quark; corpus seed lines 120 and 241: beta_0 = g (Toy 1660). The mechanism would have to
 give that slow form. Owed fact h (the carriers act on each other) is untouched.
+
+## 21. Casey 14:17 — the wavelength is capped by the commitment area; mass counters the gain
+Verbatim: "Thinking another way, the wavelength is 'capped' inside a boundary comittment
+area. If the quarks separate from the boundary they have 'gained potential' and could
+spread across a boundary commitment area, the 'mass effect' counters the gain of potential."
+
+Recorded as Casey's answer to "which wavelength": the one capped by the commitment area.
+
+Textbook and computed facts that agree (nothing fitted; tier 2, count 1 each;
+capped_wavelength_output.txt):
+- A wave held in a region has a longest wavelength set by the region's size, and its energy
+  falls if the region grows. Something must push back or it spreads. In the textbook bag
+  picture of the proton that push is the pressure of the surrounding vacuum.
+- Pulling quarks apart gains potential at a steady rate, about 0.9 to 1.0 GeV per fm
+  (corpus row const_123 gives 0.956).
+- The gain does not go on. At about 1.25 fm (first-principles computation, Bali et al.
+  2005: 2.5(3) times a 0.5 fm reference length, with quarks heavier than the real ones)
+  it is cheaper to make new mass, and the tube breaks into two bound particles. The gained
+  potential becomes mass. = "the mass effect counters the gain of potential".
+- Scale: breaking distance about 1.25 fm (range 1.1 to 1.4); proton wavelength 1.32 fm;
+  ratio 0.95. Potential gained over one proton wavelength with the corpus tension:
+  2 pi x 3/14 = 1.35 proton masses.
+Not shown: that the commitment area's size IS the proton wavelength (the corpus radius is
+4 reduced wavelengths, diameter 1.68 fm), and the gradual weakening inside (section 20).
+Source: arXiv hep-lat/0505012; hep-lat/0512018.
