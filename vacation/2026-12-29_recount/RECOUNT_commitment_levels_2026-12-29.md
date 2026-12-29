@@ -753,3 +753,28 @@ Facts that bear on it (nothing fitted; tier 2, count 1 each; alignment_wait_outp
   off match it sloshes back. Precession keeps the neutron off match most of the time.
 Open: the two rates. And the textbook's account of the same smallness is the W's barrier,
 (Q/m_W)^4 = 9e-21 times the count of final states; the two accounts have to agree.
+
+## 28. Casey 14:47 — the cicada rule
+Verbatim: "It's like 13 and 17 year cicadas , you wait for both in about 200 years."
+
+Recorded as Casey's rule for the alignment wait: two periods with no common factor
+coincide only at their product (13 x 17 = 221).
+- What it fixes: the mean wait. In neutron mass cycles the product of the two periods
+  has to be about 2.0e26 (if the two are of similar size, about 1.4e13 cycles each). No
+  match looked for; this is the target a model of the two rates must hit.
+- Prime periods give the longest wait for their size (Casey 12-21: prime gaps are the
+  longest geodesics).
+CORRECTION to my section 27: I wrote that two unrelated steady rates give an effectively
+random coincidence and so a memoryless law. That is wrong. Two steady clocks, whether their
+periods are whole numbers (cicadas) or not, return to alignment at regular or nearly
+regular intervals (for two steady rates the return times take at most three values:
+Slater's three-gap theorem). They cannot by themselves give the exponential law that is
+measured (13.5% of neutrons left after two mean lives, 5% after three; a single fixed wait
+would leave none).
+Where the memoryless part can come from, in Casey's own two conditions (section 26): the
+OTHER condition, the selection of a free area. The textbook gets the exponential law from
+a single state emptying into a continuum of final states; in neutron decay the electron
+and antineutrino share the energy in a continuum of ways (12-28: 1 fixed + 1.531 shared).
+Proposal (Tally's; tier 2 if accepted, count 1): the two clocks set HOW LONG on average;
+the continuum of ways to close sets that the wait has no memory. Open: whether Casey sees
+it that way, and the two periods.

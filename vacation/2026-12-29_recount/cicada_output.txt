@@ -1,0 +1,3 @@
+13 x 17 = 221 years (no common factor, so the first joint year is the product)
+cycles per mean life 1.996e+26; if two periods of similar size, each about 1.41e+13 cycles
+survival if every neutron had ONE fixed wait T (uniform start): linear to zero at T; observed: exponential, 13.5% left after two mean lives, 5% after three
