@@ -778,3 +778,32 @@ and antineutrino share the energy in a continuum of ways (12-28: 1 fixed + 1.531
 Proposal (Tally's; tier 2 if accepted, count 1): the two clocks set HOW LONG on average;
 the continuum of ways to close sets that the wait has no memory. Open: whether Casey sees
 it that way, and the two periods.
+
+## 29. Casey 14:49 — the third factor: there must be a neutron
+Verbatim: "There is a third factor, their must be a neutron."
+
+Recorded: three conditions for a commitment, all at once: (1) alignment (two clocks, the
+cicada rule), (2) a free boundary area, (3) a neutron present at that tube.
+
+Reading (Tally's; tier 2, count 1; nothing computed): this is the carrier-lifetime rule of
+semiconductors. A free carrier is captured when it meets a trap that is empty and in the
+right state. Capture rate = (density of empty traps) x (capture cross-section) x (carrier
+speed); each carrier then has a constant chance per second, so the population decays
+exponentially, and the lifetime does not depend on how many carriers there are.
+Mapped: empty traps = free areas; cross-section = the alignment window; carrier = neutron.
+- The memoryless law (my question of section 28) then comes from the ENCOUNTER: a neutron
+  meets an aligned, free tube at random. The two clocks set the size of the window; the
+  random meeting gives the exponential. This replaces my proposal of section 28 unless
+  Casey says otherwise.
+- Consequences that match known facts: the lifetime is the same for one neutron or many;
+  a neutron in a nucleus with no free proton level does not decay (no empty trap); at the
+  jam there are no free areas and nothing decays (Casey 12-28).
+- It makes the rate depend on the surroundings in principle (density of free areas).
+Measured oddity to keep in view, NOT claimed as explained (status checked today): the
+neutron lifetime is 888.1 +- 2.0 s in beam experiments and 877.8 +- 0.3 s in bottle
+experiments, about a 5 sigma difference (workshop at PSI, September 2025; CERN Courier
+14 January 2026). Beam counts protons appearing; bottle counts neutrons disappearing.
+Exotic decay routes are largely excluded as the cause. Material bottles and magnetic
+bottles agree with each other, so spin alignment of the stored neutrons is not by itself
+the difference. Listed in NOTE_unused_lines_of_attack (12-28); still unused.
+Source: https://cerncourier.com/the-beam-bottle-debate-at-psi/
