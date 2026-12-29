@@ -1,0 +1,5 @@
+horizon temperature, one solar mass: 6.17e-08 K = 5.32e-12 eV
+energy of one commitment there, T ln 4 (rule of 12-27): 7.37e-12 eV
+proton mass energy / (T ln 4): 1.27e+20 commitments at the final temperature
+averaged over the hole's growth (T falls as 1/M): 6.36e+19 per nucleon
+two-bit cells per nucleon from the area law (on file): 6.36e+19

@@ -197,3 +197,24 @@ Verbatim: "The area is given back. The surface can 'recommit' until time stops."
   tension listed open on 12-28.
 - Still open under the proposal: 6.4e19 two-bit cells per nucleon. A nucleon would have to
   be written about 6e19 times, or the cells record something besides nucleon flips.
+
+## 9. Casey 11:41 — sites are reused, circles accumulate, entropy counts in the substrate
+Verbatim: "One thing. The 2D circle is packed, the boundary releases a proton->neutron ,
+and when a new commitment occurs at near the same boundary position, a new 2D commitment
+circle is 'created' so entropy counts in the 2D substrate."
+
+Recorded as Casey's rule (replaces my section 8 proposal about where the record lives):
+- two separate things: boundary POSITIONS (reusable; this is the area) and 2D CIRCLES
+  (one new circle per commitment, packed into the substrate, permanent);
+- entropy = number of circles in the 2D substrate = number of commitments ever made.
+  It can only rise (T68: commitments cannot be undone). That is the second law.
+
+Check with the rule of 12-27 (one commitment costs T ln 4), nothing new chosen
+(commitments_per_nucleon_output.txt): at a solar-mass horizon T ln 4 = 7.4e-12 eV; a
+nucleon's mass energy spent in commitments at that price, averaged over the hole's growth,
+is 6.36e19 commitments. The area law gives 6.36e19 two-bit cells per nucleon.
+HONEST LABEL: this is the first law of black-hole thermodynamics restated, so the two
+numbers must agree; it is a consistency check, not a test. What it does: answers the open
+item of section 8. The cells are not "something besides nucleon flips": each nucleon's mass
+energy is spent as about 6e19 commitments at the horizon's price, on reused positions.
+The colder the horizon, the cheaper each commitment and the more of them per nucleon.
