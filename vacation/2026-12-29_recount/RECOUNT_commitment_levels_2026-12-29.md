@@ -462,3 +462,41 @@ Checks, cheap, untunable, in this order; each can fail:
      this may be the very obstruction Cal recorded (Sections 946, 950). If so S3 fails and
      is logged as a failure.
 Recurrence for the index: 8 = 3 + 5 twice (descent bits; colour group under rotations).
+
+## 18. Casey 13:38 — pairs are not committable; the volume is discarded, only change is recorded
+Verbatim: "I don't know and I sort of doubt if a quark/antiquark hadron is 'committable'.
+They are bulk sates since they 'sit on the surface of the boundary and not fully in the
+boundary. What do you think.
+Likewise I assumed 'volume' is discarded by the 2D commitment, there only 'change' of
+hadrons (protons?) is recorded."
+
+Tally's view, asked for. All of it is reading AFTER the three checks (tier 2, count 1 each,
+no weight as tests). Sources: K1732, the checks of today, textbook facts.
+1. Pairs are not committable: agreed, and the corpus rule already says so. K1732: a
+   permanent record needs a conserved charge on its lightest carrier. A quark-antiquark
+   pair has baryon number zero, and any electric charge it has is carried more lightly by
+   the electron. Textbook: every such particle decays; none is stable.
+2. This removes the objection I raised at 12:23 run. "Has a boundary value" (the check) is
+   not "can commit" (K1732). The pair touches the boundary and has nothing to hold it
+   there. Its decay products are only things that are boundary values or the massless mode:
+   the neutral one goes to two photons, the charged one to leptons. Casey's "on the surface,
+   not fully in" fits.
+3. The two colourless combinations then differ exactly as observed:
+     length (pair):  has a boundary value, no conserved charge  -> dissolves into leptons
+                     and light;
+     volume (three): NO boundary value (computed), conserved    -> cannot turn into
+                     boundary things at all.
+   The second line is proton stability. Corpus: baryon number is an exactly conserved
+   winding; no proton decay (seed line 201; Cal 2026-08-22 table). The check gives the same
+   statement from the boundary side. Existing falsifiers apply unchanged (proton decay;
+   neutron-antineutron oscillation, pred_126).
+4. Volume discarded, change recorded: agreed, for two separate reasons.
+   a. A plane has no room for a three-dimensional volume. What survives in the plane is its
+      dual, one oriented unit of area, and the orientation is the constant handedness, which
+      carries no information (assumption A2 of the eight-bit result).
+   b. Neutron and proton have the SAME volume (three quarks each; baryon number 1 before
+      and after). So the volume cannot be what the decay records. What differs is one
+      quark's change, which is where the textbook's four decay operators act.
+   Left open by b: the volume is not what holds the position either, since the neutron has
+   it and holds none. The hold must come from the charge (Casey 12-29 11:30: the proton
+   "binds to the boundary"; corpus prompt 2026-10-07: "charge = stickiness to the boundary").
