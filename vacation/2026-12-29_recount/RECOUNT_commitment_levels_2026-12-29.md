@@ -311,3 +311,29 @@ FLAG for Grace/Cal: two rows for the same angle (const_011 = 3/13 against the ru
 value; const_145 = 7/9 against the on-shell value). The Z row const_013 = 91.55 GeV is
 0.40% high, while the corpus's own 7/9 with its own W gives 80.361 x sqrt(9/7) = 91.12 GeV,
 0.07% low. The Z row does not use the better of the corpus's two angle rows.
+
+## 13. Casey 12:02 — the three-sphere and the quarks
+Verbatim: "As you said the mixing mode includes a 'three sphere's d I suspect each is a
+'quark' in 3D"
+
+Wording to fix (mine): "three-sphere" is ONE object, a sphere whose surface has three
+dimensions. It is not three spheres. But it has exactly three independent directions of
+turn (the three half-turn axes of 12-28; as spinors, the quaternion units). Precise form of
+Casey's suspicion, to confirm with him: each of the three turning directions shows up in
+3D as one quark (one colour axis). On file: 12-24 leading colour axis = parity bit, the
+other two colours = the two recorded bits.
+
+Support read or computed today (mixing_from_quark_count_output.txt); nothing fitted:
+- Corpus const_145: the mixing share is g/N_c^2 = 7/9. The ninths are the colour count
+  squared. The other share is rank/N_c^2 = 2/9.
+- Corpus K739 (in const_011's note): the high-energy value of the mixing share is 3/8 and
+  is "fermion-content-forced". Textbook count for one family: weak side 1/2 from leptons
+  plus 3/2 from quarks (three colours) = 2; charge side 16/3; ratio 3/8. Three quarters of
+  the weak side is the quarks, each counted once per colour.
+- The charge ledger of one family closes only because quarks come in three:
+  3 x (2/3 - 1/3) + (0 - 1) = 0. Casey 12-28: "a perfectly balanced EM circuit".
+Against it, stated plainly: in the textbook the three directions of the three-sphere are
+the three weak carriers, and colour is a separate group. The suspicion says the two threes
+are one three. Tier 2 as a structural suspicion, count 1; not shown.
+Correction to my flag in section 12: const_011 is already RETIRED in the corpus (K739:
+the angle runs). The remark about the Z row stands as an observation only.

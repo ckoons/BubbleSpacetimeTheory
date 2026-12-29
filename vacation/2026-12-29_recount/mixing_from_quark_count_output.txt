@@ -1,0 +1,4 @@
+weak side, one family: leptons 1/2  quarks 3/2  total 2
+charge side, one family: 16/3   ratio = 3/8 (textbook high-energy mixing share)
+charge ledger of one family: 3*(2/3 - 1/3) + (0 - 1) = 0
+corpus const_145: g/N_c^2 = 7/9  so the other share is rank/N_c^2 = 2/9
