@@ -621,3 +621,19 @@ Recorded: Casey states the commitment diameter IS the proton wavelength (1.321 f
    21). Two different limits, in length and in agitation, at the same size. Count 1.
 Asked of Casey: is "height" the direction off the 2D boundary into 3D?
 Sources: arXiv hep-lat/0207003 (Luscher, Weisz).
+
+## 23. Casey 14:32 — "For me this resembles semiconductor engineering."
+Recorded verbatim. Meant seriously (standing note: humour and asides are steering).
+Mapping offered by Tally (analogy as a design guide, not evidence):
+ lattice sites and holes (Casey's own word, 11:30) | band gap = mass gap (Casey 12-24) |
+ ground plane = superconducting vacuum (12-28; section 19 d) | via between layers = the tube |
+ quantum well = the capped wave (section 21) | tunnelling under a barrier = the unrealized W
+ (decay has 1.3 MeV against 80 GeV) | floating-gate memory: write by tunnelling, hold,
+ erase returns the site = write, hold, release (sections 7-9) | effective mass in a crystal
+ = mass from the Higgs.
+History (textbook): the mass mechanism was first proposed from superconductors (Anderson
+1963); the nucleon-mass idea was modelled on the superconducting gap (Nambu, Jona-Lasinio
+1961); the "hole" is Dirac's idea reused in semiconductors; the standard picture of
+confinement is a superconductor run backwards. The resemblance is where the machinery came
+from.
+Offered: a device cross-section drawing of the circuit (layers, via, well, ground plane).
