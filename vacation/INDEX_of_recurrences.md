@@ -46,3 +46,4 @@ An entry records where the thing appears, not that the appearances are proven to
 Checks that already exist on whether such recurrences beat chance: the project's null model
 (toy 1543, cited in CLAUDE.md: BST about 3 sigma above random small-integer tuples). No such
 control has yet been run on the readings of 12-26 to 12-28 specifically.
+| 9 | mixing shares 7/9 and 2/9 (const_145, N_c squared); W channel shares 1/9 per lepton family, 6/9 quarks (3 + 2 x 3) | 12-29, count 1 |

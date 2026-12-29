@@ -358,3 +358,42 @@ What on file agrees (no computation, nothing fitted; tier 2, count 1):
   appear. A direction lost at a step cannot be seen by itself. Consistent, not a test.
 Index entry: the three shapes have dimensions 3 + 2 + 1 = 6 (C_2; the proton's six windings).
 Not shown: that the three lost directions are the SAME three as the colour directions.
+
+## 15. Casey 12:10 — the 5D level in the same four steps
+Verbatim: "Ok please look at 5D."
+
+On file for 5D (Casey): the W is a 5D virtual particle that arrives with the higher windings
+and opens the gap (12-25); handedness is decided here and is a constant (12-27); "at the
+top it doesn't have a boundary" and the imaginary five balance a ledger (12-28); a 5D
+substrate "records its half of the total information", perhaps the position half of
+position and momentum (12-24). Corpus: T2625 (the tube: five real directions plus the
+cone); T2555 (the boundary keeps the real half, drops the phase half);
+BST_Generations_As_Radial_Strata (2026-07-19): above the electroweak transition the Higgs
+condensate melts and the whole mass ladder exists only while it is on.
+
+Four steps (textbook facts; nothing fitted; tier 2, count 1 each):
+- WRITE. The W arrives and the handedness is applied. Handedness is the same every time,
+  so writing it records NO information (assumption A2 of the eight-bit result). That is
+  why the three free bits at 5D go unrecorded, with no extra rule.
+- HOLD. Nothing. If a W is ever realized it lasts 3.2e-25 s. In neutron decay it is never
+  realized. No boundary above, nothing to hold on.
+- RELEASE. A W lets go into an electron and an antineutrino: exactly the 3D carrier and
+  the 4D carrier of the table in section 10. The release of the top level IS the write of
+  the two levels below. Its other end is a quark pair: the change in the quarks that the
+  3D commitment records (Casey 12-28: "the two bits are the changes encoded in the quarks").
+- STOP. None by filling. The top has the opposite end state: above the electroweak
+  temperature the Higgs sphere points nowhere, nothing has mass, everything is on the
+  light cone, and a thing on the cone has no clock of its own.
+Two ends of time, then: at the bottom the jam (every 2D position held, no free area);
+at the top the melt (nothing held, no mass). In between, records are written.
+
+"Records its half" (12-24) against "no boundary" (12-28): reconciled by T2555 and the
+ledger. The real five are the half that can be kept; the imaginary five are the balancing
+column. 5D does not hold a record; it fixes which half is the record.
+
+Recurrence for the index (count 1, not claimed): a realized W's shares by counting
+channels are 1/9 for each lepton family and 6/9 for quark pairs (measured 0.1086 and
+0.674). Ninths again, as in 7/9 and 2/9; here 9 = 3 lepton families + 2 quark pairs x 3
+colours.
+Open: what the three unrecorded bits ARE (three of the Higgs's four parts go to W+, W-, Z:
+section 11), and where the position half Casey spoke of on 12-24 is kept.

@@ -50,8 +50,8 @@ Echo mode count (12-21). Axial strength 1.27620 with three alternatives (12-28).
 ## Most useful next steps
 a. Null control: false-positive rate of our structural matches (never run).
 b. Untunable mathematics checks (agenda F), ideally in Lean.
-c. The 5D level in the same four steps (write, hold, release, stop); then the weak mixing
-   share 7/9 : 2/9 as the split of the one Higgs sphere between its two portions.
+c. The weak mixing share 7/9 : 2/9 as the split of the one Higgs sphere between its two
+   portions; what the three unrecorded 5D bits are. (5D four steps done: RECOUNT section 15.)
 d. Hyperon axial strengths as an unseen family.
 
 ## Known traps
