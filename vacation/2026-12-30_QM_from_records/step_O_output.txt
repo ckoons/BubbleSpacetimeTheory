@@ -1,0 +1,8 @@
+O1 site entropies 1 bit, pair entropy H(p), mutual information 2 - H(p): worst miss 1.3e-15 (3000 random p)
+O3 per-axis mutual information minus (1 - h(q_i)): worst miss 6.3e-15
+   null known             H = -0.0000 bits ; mutual information = 2.0000 ; per axis [1.0, 1.0, 1.0] ; agree-odds per axis [0.0, 0.0, 0.0]
+   word 1 known           H = -0.0000 bits ; mutual information = 2.0000 ; per axis [1.0, 1.0, 1.0] ; agree-odds per axis [0.0, 1.0, 1.0]
+   nothing known          H = 2.0000 bits ; mutual information = 0.0000 ; per axis [0.0, 0.0, 0.0] ; agree-odds per axis [0.5, 0.5, 0.5]
+   three written, equal   H = 1.5850 bits ; mutual information = 0.4150 ; per axis [0.0817, 0.0817, 0.0817] ; agree-odds per axis [0.6667, 0.6667, 0.6667]
+   free-neutron routes    H = 1.9733 bits ; mutual information = 0.0267 ; per axis [0.0082, 0.0082, 0.0082] ; agree-odds per axis [0.5533, 0.5533, 0.5532]
+O5 ln 3 in bits: 1.5850
