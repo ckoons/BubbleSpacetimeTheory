@@ -1,0 +1,5 @@
+Q1 radial values recovered and (1-s1^2)(1-s2^2) identity: worst miss 5.9e-13 ; all such points inside: True
+Q2 disc points e + w e*: on the edge (defining function 0, s1 = 1, s2 = |w|): worst miss 1.8e-13 ; rim: both pinned, miss 1.5e-08 ; rim point = phase x real unit vector, miss 3.3e-16
+   every edge point with s2 < 1 lies on exactly such a disc (centre recovered from the point): worst miss 1.5e-14
+Q3 weights around e: [-0.0, 0.5, 0.5, 0.5, 1.0]  ; {e,e,e} = e: True  ; e* has weight 0: True
+Q4 family of discs: 7 real dimensions (10 - 3 constraints) ; disc: 2 ; edge: 9

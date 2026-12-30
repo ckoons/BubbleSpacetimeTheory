@@ -92,3 +92,8 @@ The objection is WITHDRAWN. What the count leaves is consistent with Casey's sta
 the horizon is where our 3D meets the object's interior, and "inside" is the object, not
 more space. STILL OWED (unchanged): the map, i.e. which 2D surface of the object is the
 horizon, written down, with one consequence checked (the 4).
+
+## Step Q (21:47): Casey 21:43 checked on the object. PASS.
+Edge of the object = one of two radial values pinned; what is left is a 2D disc through
+every edge point; three directions across it; rim = a circle on the record boundary.
+See RESULT_step_Q. The map now has a definite candidate: horizon cell = such a disc.
