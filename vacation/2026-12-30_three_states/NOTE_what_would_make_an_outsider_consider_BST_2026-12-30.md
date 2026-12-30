@@ -113,3 +113,41 @@ appear. A two-lattice account (Casey 12-24, 12-29) that gave THOSE would separat
 the simple shell model. Not attempted.
 FLAG for Lyra/Cal: Lecture 9 "not claimed: an Einstein equation on the object" against the
 12-26 and 12-29 thermodynamic assembly.
+
+## Addendum — Casey 14:36, the field equation exists; what is missing for QM
+Verbatim: "We can write the field equation. We did a couple of times before. Jacobson got
+thermodynamics to gr first , but we knew it was possible from bst and then agreed with him
+on review. What are we missing for QM?"
+
+CORRECTION (Tally): the field equation is on file: notes/BST_Field_Equation.md (March 2026,
+working note; "Einstein gave us the equation. Jacobson showed it's thermodynamic. BST
+identifies the substrate"), plus the 2026-08-08 capture and my own 12-26 note. I cited only
+the Spine's Lecture 9 line ("not claimed: an Einstein equation on the object") and did not
+look for the note. What is true: the working notes derive it; the vetted Spine (September)
+does not carry it as claimed. That is a status question for Keeper/Cal, not a missing
+derivation. Flag re-worded accordingly.
+
+What is missing for QM, from Lecture 3 (the corpus's own tier line and text):
+ 1. The single outcome. Process and odds are derived; WHICH outcome occurs is a boundary
+    datum. "Not claimed: the single outcome; that measurement is solved."
+ 2. Dynamics. Rule 3's carrier is the one generator J, and its forcing is only
+    structure-derived (Lecture 4). State block: the geometry "forces the kinematics ... and
+    none of the dynamics". No interaction Hamiltonian; couplings identified.
+ 3. The alpha-hole: after T2630 nothing in the dictionary gives a rate of order 1/137.
+ 4. Rule 5 (uncertainty) is an external theorem evaluated on the space: proved, and "not
+    distinctive".
+ 5. Rule 7 is derived for distinguishable subsystems only; identical particles rest on
+    rule 10 (matter is fermionic, a record is an idempotent).
+ 6. Rule 9 (signature) rests on an induced descent with the frame as input.
+ 7. The count: seven derived (two through an identification and a posit), one proved with
+    a caveat, one structure-derived, one identified; four named posits; "zero posits" is
+    retired. Cal's caveat on the edge reading of the Born rule (partly a restatement).
+ 8. Nothing distinctive to test: the one QM-specific prediction (the sub-Tsirelson ceiling)
+    fired at 41.9 sigma; what is recovered IS standard QM.
+How this week bears on 1 and 2 (readings, tier 2): a commitment needs alignment, a free
+area and a neutron at once, and the tube selects the area (12-29 sections 26-30). That is a
+candidate account of which outcome and when.
+FLAG (new): rule 8 says the writes resolve the identity, so the written outcomes' odds sum
+to one. Casey's decision of 12-30 says the null outcome occurs (17% of free-neutron decays)
+and is not written. Either the null sits outside the write tuple, or the written odds sum
+to less than one. For Lyra/Cal.
