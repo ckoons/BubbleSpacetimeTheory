@@ -1,0 +1,8 @@
+M1 W squared = +1: True ; e4 = -V W: True ; with the other handedness (-V) the same W gives -e4: True
+M2 at rest: energies [-1.0, -1.0, 1.0, 1.0] ; weight in the +i half for each state: [0.5, 0.5, 0.5, 0.5]
+M3 half weights minus (1 +- h v/c)/2: worst miss 9.3e-16 (2000 random momenta and masses)
+M4 net spin along the motion of what the -i half takes, plus v/c: worst miss 2.2e-11
+   v/c = 0.100: weights in the -i half for spin against / along the motion: 0.5500 / 0.4500 ; net -0.1000
+   v/c = 0.500: weights in the -i half for spin against / along the motion: 0.7500 / 0.2500 ; net -0.5000
+   v/c = 0.900: weights in the -i half for spin against / along the motion: 0.9500 / 0.0500 ; net -0.9000
+   v/c = 0.999: weights in the -i half for spin against / along the motion: 0.9995 / 0.0005 ; net -0.9990
