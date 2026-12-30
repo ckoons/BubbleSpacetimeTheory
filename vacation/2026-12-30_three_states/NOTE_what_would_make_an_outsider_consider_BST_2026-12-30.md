@@ -49,3 +49,22 @@ most: the neutrino sum landing at the floor with m_bb in its window; one 137-pla
 test; and the dark-energy rows surviving DESI DR3.
 Sources: arXiv 2503.14744; arXiv 2607.27410; JCAP01(2026)041; arXiv 2601.09791;
 arXiv 2603.25735; arXiv 2506.21542; arXiv 2506.19053; arXiv 2512.10585.
+
+## Addendum — Casey 14:11
+Verbatim: "Actually, bst predictions in material science are testable and valuable. Biology
+theory opens up areas of study. The geometry is 'unreasonably' good at explaining why
+mathematics fits physics.
+What I find 'interesting' is that Bst lets me listen to other scientific theories/results
+and quickly say, makes sense or bullshit - and here is why."
+
+Tally: accepted; my list above under-weighted the materials rows. They are the quickest to
+test and repeatable in many labs. One checked today: pred_099, no thermoelectric material
+above ZT = g/rank = 3.5. Highest measured bulk value found: 3.1 (polycrystalline tin
+selenide, 783 K); other recent records 1.35 to 2.6. A computed (not measured) 7.4 exists
+for nanoribbons. Holding. Not checked today: a 2019 thin-film claim near 5 that I recall as
+disputed; to be looked up before the row is called safe.
+Suggestion recorded: a dated log of Casey's quick calls on other results ("makes sense" or
+not, and why), made BEFORE the result is settled, so the filter can be scored. First
+entry already exists in effect: Casey 12-26 "Lambda varies over time", against corpus rows
+pred_046 and pred_125; the survey data currently lean Casey's way.
+Source: https://physicsworld.com/a/polycrystalline-thermoelectric-breaks-record-for-heat-conversion-efficiency/
