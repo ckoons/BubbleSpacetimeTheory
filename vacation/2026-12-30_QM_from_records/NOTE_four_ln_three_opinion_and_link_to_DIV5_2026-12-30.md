@@ -46,3 +46,12 @@ the numbers and must be included before any comparison.
 ## Checks to freeze (not run)
 C-a Does a hole with a cap in place of the singularity keep the mode limit T ln 3?
 C-b Is the echo rule frozen on 12-21 consistent with lines at 4 ln 3?
+
+## Casey 21:32 (verbatim): "It's natural in that we record 3D information on a 2D surface."
+Against tonight's checks: step N showed a written record registers on exactly two axes (an
+area) and the third is parity. The three written words are the three ways to choose
+which two of three axes register: the three orientations an area can have in three
+dimensions. So "3" = the number of ways a 2D record sits in 3D, and the cell is a piece
+of surface carrying one of three orientations: ln 3 per cell. This is the same 3 as the
+middle space (5 - 2) and the triplet; it is the most direct of the three wordings.
+(T2; one reading. The 4 is still general relativity's.)
