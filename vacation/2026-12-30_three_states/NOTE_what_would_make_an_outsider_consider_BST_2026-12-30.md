@@ -68,3 +68,15 @@ not, and why), made BEFORE the result is settled, so the filter can be scored. F
 entry already exists in effect: Casey 12-26 "Lambda varies over time", against corpus rows
 pred_046 and pred_125; the survey data currently lean Casey's way.
 Source: https://physicsworld.com/a/polycrystalline-thermoelectric-breaks-record-for-heat-conversion-efficiency/
+
+## Addendum — Casey 14:24
+Verbatim: "I'd say - no parameters except a unit/ruler , may be a good falsified. If
+geometry 'matches' physics it needs further testing."
+Recorded as Casey's standard: having nothing to adjust (beyond a ruler) is itself the
+falsifier; a match is a reason to test further, not to believe.
+Tally's two qualifications, from the corpus's own front page (data/bst_this_is.md): the
+count is one measured input (the colour count, which selects the object) plus one ruler,
+not a ruler alone; and the freedom that remains is not a parameter but the CHOICE of
+formula, so the falsifier has full force only where the formula was fixed before the
+number was looked at (tier 1; the Derived third of the register), and less where a formula
+was found by search (count of readings tried).
