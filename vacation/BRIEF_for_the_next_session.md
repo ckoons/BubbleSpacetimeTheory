@@ -48,7 +48,8 @@ IN PROGRESS 12-30: QM rederived from records (Casey's order: commitment as measu
 then correlations). Steps A to D done (complex amplitudes, squared odds, cosine correlation):
 vacation/2026-12-30_QM_from_records/. Step E done (comparator + clock + one log reproduce the statistics; timing check E4 FAILED:
 the cicada product cannot set a memoryless wait). Step F done (tick rules give the light cone, E^2 = p^2 + m^2, one handedness, Schrodinger when slow;
-F1e failed at my parameters; fixed axis order has a direction-dependent cost). Next: G (compare with Lecture 3).
+F1e failed at my parameters; fixed axis order has a direction-dependent cost). Step G done (row-by-row comparison with Spine Lecture 3; four questions Q1-Q4 for Lyra/Cal/Keeper).
+Next candidates: derive the product rule for two sites; position and momentum; forces.
 DECISION 12-30 (Casey): a commitment writes one of THREE states (first area axis, second,
 or both); the null is not written and the cell does not count it. ln 3, not ln 4. See
 vacation/2026-12-30_three_states/NOTE_three_states_per_commitment_2026-12-30.md.
