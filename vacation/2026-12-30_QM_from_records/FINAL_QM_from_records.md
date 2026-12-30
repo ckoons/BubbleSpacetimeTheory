@@ -1,5 +1,5 @@
-# Quantum mechanics from records: final statement, v1.7
-2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 adds step L: S2 from the geometry; v1.4 adds step M: frame, rest energy, v/c; v1.5: measurement as a definition, and what 'input' means for the frame; v1.6 adds step N: a record registers on two axes; v1.7 21:10: what the WHEN rule needs, and a correction to 4b). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
+# Quantum mechanics from records: final statement, v1.8
+2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 adds step L: S2 from the geometry; v1.4 adds step M: frame, rest energy, v/c; v1.5: measurement as a definition, and what 'input' means for the frame; v1.6 adds step N: a record registers on two axes; v1.7: what the WHEN rule needs, and a correction to 4b; v1.8 21:12: Casey's answer on which event is a write). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
 Every check was frozen and pushed before it was run; commit hashes are in the step files.
 
 ## 0. In one paragraph
@@ -104,10 +104,10 @@ write, interference can be brought back (as in eraser experiments); after one, n
 | need | status |
 |---|---|
 | W1 WHO can hold a permanent record | in hand, corpus K1732: a superselected charge on its lightest carrier (electron, proton, bound nucleons). The free neutron, muon, tau die; the photon and the neutrino hold none. "Permanence is a property of the charge, not the particle." |
-| W2 WHICH event is a write | OPEN, Casey's to say: (a) only the creation or binding of a record-holder (neutron decay; a proton binding to the boundary), or (b) every change to a record-holder's record ("only change is recorded"; "momentum per area is recorded"). (a) makes writes rare; a laboratory detector click would then not be one. (b) makes them everywhere. |
+| W2 WHICH event is a write | ANSWERED, Casey 21:07 (verbatim): "The substrate / commitment circles in 2D and the proton in 3D. Commitment to 2D is the 'write'. The 4D 'point in a circle' is position." So: the record-holders are the 2D circles and the 3D proton; a write is the creation of a 2D commitment circle; position is NOT written, it is held in 4D. HOW OFTEN, from Casey's statements on file (to be confirmed by him): entropy counts circles in the substrate (12-29), three states per commitment (12-30), so writes = entropy produced / ln 3, each costing T ln 3 of heat. A detector click produces many; a process that produces less than one is recoverable. |
 | W3 the CONDITIONS | partly: Casey's three for the free neutron (alignment, free area, pointed along an axis within tolerance). Not general. |
 | W4 the RATE | not derived. Memoryless given disturbance by the surroundings (step E follow-up); the mean (about 878 s for the neutron) is not computed. |
-| W5 agreement with what is seen | to be checked against two facts: (i) objects built of record-holders (atoms, large molecules) show interference, so holding a record cannot mean holding a recorded path; K1732's "a charge, not a state" allows this, but "position is an index" (Casey 12-29) must then not act as a path record; (ii) no experiment has yet shown a sharing that could not in principle be undone. |
+| W5 agreement with what is seen | to be checked against two facts: (i) objects built of record-holders (atoms, large molecules) show interference, so holding a record cannot mean holding a recorded path. RESOLVED IN PRINCIPLE by Casey 21:07: position is held in 4D and is not written. STILL TO CHECK: what is written is momentum per area (Casey 12-29); a momentum record fine enough to tell two paths apart by their recoil would end interference (the Bohr-Einstein recoiling slit), so the grain of the momentum record must be shown coarse enough; (ii) no experiment has yet shown a sharing that could not in principle be undone. |
 | W6 no signalling, any frame | in hand for the odds (E); must be rechecked once W2 is fixed. |
 
 ## 4c. Is the frame an input? (Casey 20:48: "D_IV^5 forces all")
@@ -132,7 +132,9 @@ Cost found, not a failure: the fixed axis order gives a direction-dependent spee
 order (F3d); an out-and-back order moves it to second order (after the fact).
 
 ## 6. Not derived
-Forces and couplings. The value of any mass. Which outcome occurs. Position and momentum.
+Forces and couplings. The value of any mass. Which outcome occurs. Position and momentum
+(candidate route, not run: position as a point on a circle and momentum as a whole-number
+record are Fourier partners; Weyl 1927, Schwinger 1960; S2 is its two-point case).
 A tick rule for motion with mass in three dimensions (the energy relation is in hand, L5).
 Identical particles. More than four sites (by the same argument, unchecked). The five writes of the
 lecture against three written plus a null (Q1).
