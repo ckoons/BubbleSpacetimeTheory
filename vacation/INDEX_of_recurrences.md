@@ -63,3 +63,4 @@ control has yet been run on the readings of 12-26 to 12-28 specifically.
 - 3 = 5 - 2 (12-30 step L): axes in the middle space of the cone in R^{1,k} = k - 1; three need five dimensions. 1 + 3 + 1 again (Lecture 2). 4 = three axes + frame direction (Dirac's four).
 - 2 (12-30 step N): axes that register in every written word (0 for the null; 1 and 3 impossible). 2 bits + parity again.
 - 0.0817 bits again (12-30 step O): per-axis mutual information when three written answers are equally likely = 1 - h(1/3); first seen 12-19 as shared label minus one-mark pattern. 2 bits = entropy + mutual information of the pair. 2 - log2(3) = 0.4150.
+- 4 ln 3 = 4.394 Planck areas and T ln 3 (12-30): Casey's three states per commitment; SAME as Hod 1998 / Motl 2002 (highly damped ringing of a non-rotating black hole). Not used to build ours. ln 4 - ln 3 = log(4/3) = 0.4150 bits = the null excluded = 12-19 gap per axis 0.0817.
