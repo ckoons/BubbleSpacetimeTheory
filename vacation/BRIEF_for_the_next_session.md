@@ -44,6 +44,8 @@ in the 2D substrate. The projection up is the ordinary nuclear reaction proton t
 boundary and is the hold (mass); light is the massless mode. 5D: the W, never realized;
 nothing held. Guess (Casey's word): the 3D, 4D and 5D spheres each leave one direction,
 realized as the quarks in 3D.
+IN PROGRESS 12-30: QM rederived from records (Casey's order: commitment as measurement,
+then correlations). Steps A and B done: vacation/2026-12-30_QM_from_records/. Next: C, D.
 DECISION 12-30 (Casey): a commitment writes one of THREE states (first area axis, second,
 or both); the null is not written and the cell does not count it. ln 3, not ln 4. See
 vacation/2026-12-30_three_states/NOTE_three_states_per_commitment_2026-12-30.md.

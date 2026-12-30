@@ -1,0 +1,30 @@
+STEP A
+ squares +1: True  pairs anticommute: True
+ A1 products: 8 elements, 8 independent
+ A2 V commutes with each axis: True ; V V = -1: True
+ A3 e1e2 = V e3: True ; e2e3 = V e1: True ; e3e1 = V e2: True
+ A4 idempotent: True ; exclusive: True ; add to one: True
+ A5 <e1>^2+<e2>^2+<e3>^2 over 2000 random states: min 1.000000, max 1.000000
+ C1 commuting axes (order does not matter): triple squared = +1 always (each axis squares to +1 and they commute); no square root of -1
+ C2 number of axes n | product of all central? | its square
+    n=2 | False | -1
+    n=3 | True | -1
+    n=4 | False | +1
+    n=5 | True | +1
+    n=6 | False | -1
+    n=7 | True | -1
+
+STEP B
+ B1 sign records, E(t) simulated vs 1-2t/pi: [(1.0, np.float64(1.0)), (0.669, np.float64(0.667)), (0.336, np.float64(0.333)), (0.001, np.float64(0.0)), (-0.331, np.float64(-0.333)), (-0.664, np.float64(-0.667)), (-1.0, np.float64(-1.0))]
+    largest S for the triangle: 2.0000
+ B2 single harmonic cos t: largest S = 2.82843 (2 sqrt 2 = 2.82843); angles relative to the first: [  0.  90. 225. 135.]
+ B3 E = (1-b) cos t + b cos 3t:
+    b = -0.20: largest S = 3.9598; largest |E| = 1.0392 (NOT admissible: exceeds 1)
+    b = -0.12: largest S = 3.5355; largest |E| = 1.0000 (admissible)
+    b = -0.10: largest S = 3.3941; largest |E| = 1.0000 (admissible)
+    b = -0.05: largest S = 3.1113; largest |E| = 1.0000 (admissible)
+    b = +0.00: largest S = 2.8284; largest |E| = 1.0000 (admissible)
+    b = +0.05: largest S = 2.5456; largest |E| = 1.0000 (admissible)
+    b = +0.10: largest S = 2.3626; largest |E| = 1.0000 (admissible)
+    b = +0.20: largest S = 2.3579; largest |E| = 1.0000 (admissible)
+ B4 triangle's harmonics: first 0.81057 (8/pi^2 = 0.81057), third 0.09006 (8/(9 pi^2) = 0.09006); all positive
