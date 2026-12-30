@@ -1,0 +1,3 @@
+even-parity words: [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)]
+minus the null: [(0, 1, 1), (1, 0, 1), (1, 1, 0)] -> flip every bit: [(1, 0, 0), (0, 1, 0), (0, 0, 1)] = one mark among three legs (the W pattern)
+shared record per unit: with the null (shared label) 1 bit; W pattern h(1/3) = 0.9183 bits; gap 0.0817
