@@ -74,3 +74,21 @@ OWED: the map. Which 2D surface in the object plays the horizon? Candidate (not 
  3 are the directions across it. If so: cell = a patch of that torus; its three states =
  the middle space. By the rule of 12-25 the object must be exhibited: the map written
  down and one consequence checked. Not done.
+
+## Casey 21:37 (verbatim): "How do you know the dimensions 'inside' a black hole?"
+I do not. CORRECTION: the objection "a hole's surface is 2 of 3, the object's boundary is
+5 of 10, so not the same shape" assumed the inside of a hole is ordinary 3D space. That
+is an extrapolation no observation supports:
+ - What is observed or derived from outside: the 3D exterior, the 2D horizon, entropy
+   proportional to its area.
+ - Even in general relativity the inside is not "3D space with a surface round it":
+   inside the horizon the radial direction becomes time, and the hole's volume depends on
+   how one slices it (it has no single value).
+ - The area law itself says the information is 2D, i.e. that the inside carries no
+   independent 3D content.
+ - Corpus and Casey: no singularity (a cap); a hole is a jam where no free commitment
+   area is left and time stops.
+The objection is WITHDRAWN. What the count leaves is consistent with Casey's statement:
+the horizon is where our 3D meets the object's interior, and "inside" is the object, not
+more space. STILL OWED (unchanged): the map, i.e. which 2D surface of the object is the
+horizon, written down, with one consequence checked (the 4).
