@@ -1,5 +1,5 @@
-# Quantum mechanics from records: final statement, v1.5
-2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 adds step L: S2 from the geometry; v1.4 adds step M: frame, rest energy, v/c; v1.5 20:55: measurement as a definition, and what 'input' means for the frame). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
+# Quantum mechanics from records: final statement, v1.6
+2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 adds step L: S2 from the geometry; v1.4 adds step M: frame, rest energy, v/c; v1.5: measurement as a definition, and what 'input' means for the frame; v1.6 21:05 adds step N: a record registers on two axes). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
 Every check was frozen and pushed before it was run; commit hashes are in the step files.
 
 ## 0. In one paragraph
@@ -31,6 +31,7 @@ S7 The unwritten state is not counted: three written states, one null. (Casey 12
 | step | from | result | label |
 |---|---|---|---|
 | L | T2625, T2565, G-x | The cone in R^{1,4} has one product (the spin factor). Around a frame its middle space has three directions; each squares to the identity, different ones multiply to zero: that is S2. Three axes because 5 - 2 = 3. The frame direction is a fourth such element; it needs 4 components (two handed halves) and exchanges them. (p.e + m e4)^2 = p.p + m^2. | D given G-x; B (Jordan-von Neumann-Wigner 1934; Dirac 1928) |
+| N | H, I | A record is a comparison between the two sites. The handedness ties the three comparisons, so the number of axes that register is 0 (the null) or 2 (a written word), never 1 or 3: a written record lives on two axes, an area; the third is the parity. For opposite handedness an axis registers where the motions are opposite along it. (Casey 21:00: "2 axies measure a difference.") | D |
 | M | L, S3 | The frame direction = -(handedness)(4D orientation): fixed, sign included (Casey: from 4D, chosen by handedness). At rest energy = mass and the state is half in each handed half (Casey: two halves squared to one value). Moving: half weights (1 +- h v/c)/2, so what one half takes has spin against the motion with strength v/c. | D; Dirac 1928 restated |
 | A | S2 | Three axes generate 8 independent elements (1+3+3+1). Their ordered product commutes with everything and squares to minus one: the imaginary unit IS the handedness. Works for 3 and 7 axes, no other count from 2 to 7. | D |
 | H | S2, S3, S5 | Two sites: 64 elements, split by handedness into two halves. With one handedness the pair has 4 = 2 x 2 states. The product rule is no longer assumed. Real numbers only. | D |
@@ -160,5 +161,5 @@ have. By Casey's standard it is a hypothesis that has survived its own checks so
 with three misses kept.
 
 ## Files
-PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J, K, L, M in this folder;
+PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J, K, L, M, N in this folder;
 NOTE_ATG_bearing_on_the_QM_build; vacation/CALLS_LOG.md (call 3).

@@ -1,0 +1,9 @@
+N1 (spin along i)^2 = (1+J_i)/2: True
+N2 null   registers on axes [0, 0, 0]  count 0
+N2 word 1 registers on axes [0, 1, 1]  count 2
+N2 word 2 registers on axes [1, 0, 1]  count 2
+N2 word 3 registers on axes [1, 1, 0]  count 2
+   registering on all three: space of dimension 0
+N3 weights against the formulas, worst miss 8.3e-16
+N4 both moving the same way along axis 3  weights null, word 1, word 2, word 3: [0.5, 0.0, 0.0, 0.5]
+N4 moving oppositely along axis 3         weights null, word 1, word 2, word 3: [0.0, 0.5, 0.5, 0.0]
