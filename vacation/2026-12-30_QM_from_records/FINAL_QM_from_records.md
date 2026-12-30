@@ -1,5 +1,5 @@
-# Quantum mechanics from records: final statement, v1.2
-2026-12-30 (v1.0 19:45; v1.1 20:05 adds step K; v1.2 20:15 keeps both routes to the squares rule). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
+# Quantum mechanics from records: final statement, v1.3
+2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 20:50 adds step L: S2 from the geometry). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
 Every check was frozen and pushed before it was run; commit hashes are in the step files.
 
 ## 0. In one paragraph
@@ -16,6 +16,9 @@ A = assumed; T2 = found in investigation, nothing adjusted.
 S1 A commitment writes a record. Writing it is the measurement. (Casey 12-30)
 S2 A record is two-valued along an axis; done twice it gives the same; there are three
    axes; done in the other order, two different axes give the opposite sign. (A-i, A-ii)
+   NOW DERIVED (step L) from the object's cone (T2625) and a frame (T2565), given G-x:
+   writes are sequential and associative, and the order-blind part of doing two is the
+   cone's own product.
 S3 Handedness is one constant. (Casey: decided in 5D)
 S4 Everything recorded carries error detection. (Casey 12-30)
 S5 Records go to one log. Entries made at different sites can go in either order.
@@ -25,6 +28,7 @@ S7 The unwritten state is not counted: three written states, one null. (Casey 12
 ## 2. The chain
 | step | from | result | label |
 |---|---|---|---|
+| L | T2625, T2565, G-x | The cone in R^{1,4} has one product (the spin factor). Around a frame its middle space has three directions; each squares to the identity, different ones multiply to zero: that is S2. Three axes because 5 - 2 = 3. The frame direction is a fourth such element; it needs 4 components (two handed halves) and exchanges them. (p.e + m e4)^2 = p.p + m^2. | D given G-x; B (Jordan-von Neumann-Wigner 1934; Dirac 1928) |
 | A | S2 | Three axes generate 8 independent elements (1+3+3+1). Their ordered product commutes with everything and squares to minus one: the imaginary unit IS the handedness. Works for 3 and 7 axes, no other count from 2 to 7. | D |
 | H | S2, S3, S5 | Two sites: 64 elements, split by handedness into two halves. With one handedness the pair has 4 = 2 x 2 states. The product rule is no longer assumed. Real numbers only. | D |
 | C | S2 + Gleason | Three perpendicular alternatives force odds = squared direction cosines. With two alternatives the classical rule also works. | B, needs A1; primary route |
@@ -68,7 +72,8 @@ Casey 20:12: keep both; the first set reads better.)
  The comparator's threshold (A2 of v1.0) is not a separate assumption about nature: once
    the rule holds by either route, a mechanism that reproduces it must use that threshold.
  (Kochen-Specker still applies: the OUTCOMES must depend on the surroundings.)
-A3 S2 itself: twice = same, and opposite sign on reordering.
+A3 G-x (replaces S2 as an assumption, step L): writes are sequential and associative;
+   the order-blind part of doing two is the cone's product. The frame is an input (T2565).
 A4 The mixing angle per tick and the unit on it (F). This is where mass enters, as a number
    put in.
 A5 The measured form of handedness in J (antineutrino along its motion, electron against).
@@ -87,10 +92,12 @@ order (F3d); an out-and-back order moves it to second order (after the fact).
 
 ## 6. Not derived
 Forces and couplings. The value of any mass. Which outcome occurs. Position and momentum.
+A tick rule for motion with mass in three dimensions (the energy relation is in hand, L5).
 Identical particles. More than four sites (by the same argument, unchecked). The five writes of the
 lecture against three written plus a null (Q1).
 
 ## 7. Borrowed results, named
+Jordan, von Neumann, Wigner 1934 and Faraut-Koranyi 1994 (the cone's product).
 Clifford 1878; Hestenes 1966 (the unit as a volume). Gleason 1957; Busch 2003.
 Bell 1964; Clauser-Horne-Shimony-Holt 1969; Tsirelson 1980. Kochen-Specker 1967.
 Zurek 2003, 2005 (squares from a shared pair; critics Barnum 2003, Schlosshauer-Fine 2005).
@@ -124,5 +131,5 @@ have. By Casey's standard it is a hypothesis that has survived its own checks so
 with three misses kept.
 
 ## Files
-PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J, K in this folder;
+PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J, K, L in this folder;
 NOTE_ATG_bearing_on_the_QM_build; vacation/CALLS_LOG.md (call 3).

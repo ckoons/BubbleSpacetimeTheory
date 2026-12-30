@@ -60,3 +60,4 @@ control has yet been run on the readings of 12-26 to 12-28 specifically.
 
 - 000, 011, 101, 110 again (12-30 step H): sign patterns of the three joint records of a pair; product of the three = the handedness. 64 = 32 + 32 (two handedness halves). Written words = one axis among three.
 - 1/3, 1/3, 1/3 (12-30 step I): word weights for two sites aligned along the diagonal of three axes; (1-m_k^2)/2 in general; null word weight (1-a.b)/4.
+- 3 = 5 - 2 (12-30 step L): axes in the middle space of the cone in R^{1,k} = k - 1; three need five dimensions. 1 + 3 + 1 again (Lecture 2). 4 = three axes + frame direction (Dirac's four).
