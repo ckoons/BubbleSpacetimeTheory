@@ -50,3 +50,4 @@ control has yet been run on the readings of 12-26 to 12-28 specifically.
 | 9 | mixing shares 7/9 and 2/9 (const_145, N_c squared); W channel shares 1/9 per lepton family, 6/9 quarks (3 + 2 x 3) | 12-29, count 1 |
 | 8 = 3 + 5 | descent bits (3 unrecorded + 5 recorded, 12-27/28); colour group under the slot's rotations (3 rotations + 5 others); geometry supplies only the 3 and a phase (Spine L2/L5) | 12-29, count 1, unchecked |
 | 4/pi | proton charge diameter (corpus r_p = 4 reduced wavelengths) = 4/pi proton wavelengths | 12-29, count 1, arithmetic of a corpus row |
+| 3 / log2 3 | states written per commitment (Casey 12-30); three axes; three colours; even-parity three-unit words minus the null (Casey 12-20); log2 3 bits in Spine Lecture 5 | 12-30, count 2 |
