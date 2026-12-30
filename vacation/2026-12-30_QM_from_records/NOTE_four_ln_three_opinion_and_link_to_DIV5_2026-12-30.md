@@ -55,3 +55,22 @@ dimensions. So "3" = the number of ways a 2D record sits in 3D, and the cell is 
 of surface carrying one of three orientations: ln 3 per cell. This is the same 3 as the
 middle space (5 - 2) and the triplet; it is the most direct of the three wordings.
 (T2; one reading. The 4 is still general relativity's.)
+
+## Casey 21:35 (verbatim): "To me this is isomorphic, in our 'reality' a 3D black hole records on its surface/boundary. In D_IV^5 we have the same geometry."
+Where this is exact, and what is still owed before "isomorphic" is earned (Tally):
+EXACT, the principle. On the object every interior state is fixed by its values on the
+ boundary (the Hardy space; corpus T2555: the boundary keeps the real half, 5 of 10
+ dimensions; Lecture 3: a measurement is a write to the boundary). That is the same
+ statement as "a hole records on its surface". On the object it is a theorem; for a hole
+ it is the standard conjecture.
+EXACT, the count. The object is 5 = 2 + 3: rank 2 and multiplicity 3 (the 1 + 3 + 1 split
+ has two "1"s and a middle 3). A surface is 2; what it records has 3 orientations.
+NOT THE SAME, as stated. A hole's surface is one dimension less than its inside (2 of 3).
+ The object's record-boundary is half (5 of 10), and it is not the edge in the ordinary
+ sense (that has 9). So the two are not the same shape by counting alone.
+OWED: the map. Which 2D surface in the object plays the horizon? Candidate (not checked
+ in the corpus tonight): for each frame, the two rank directions close into two circles
+ at the boundary, a 2D torus (Casey has long held the substrate is a torus); the middle
+ 3 are the directions across it. If so: cell = a patch of that torus; its three states =
+ the middle space. By the rule of 12-25 the object must be exhibited: the map written
+ down and one consequence checked. Not done.
