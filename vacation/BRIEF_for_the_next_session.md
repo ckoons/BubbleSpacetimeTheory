@@ -51,6 +51,7 @@ the cicada product cannot set a memoryless wait). Step F done (tick rules give t
 F1e failed at my parameters; fixed axis order has a direction-dependent cost). Step G done (row-by-row comparison with Spine Lecture 3; four questions Q1-Q4 for Lyra/Cal/Keeper).
 Step H done 12-30 (PASS): two sites combine from order-independence + one handedness, real matrices only; pair states = words 000, 011, 101, 110; ATG bearing in NOTE_ATG_bearing_on_the_QM_build.
 Open for Casey: are the unit's three legs (three commitments, 12-19) the same as the three axes of one pair (step H)?
+Step I done 12-30 (PASS): pair read by site (2 legs) or by axis (3 legs) is complementary; null-word weight (1-a.b)/4; aligned pair = three written words, null absent; equal thirds along the diagonal. Casey: 'one object in two directions'.
 Next candidates: three or more sites; position and momentum; forces.
 DECISION 12-30 (Casey): a commitment writes one of THREE states (first area axis, second,
 or both); the null is not written and the cell does not count it. ln 3, not ln 4. See

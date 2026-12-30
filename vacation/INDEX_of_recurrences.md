@@ -59,3 +59,4 @@ control has yet been run on the readings of 12-26 to 12-28 specifically.
 | 3 | least number of alternatives for which additive odds must be squares (Gleason); with 2 the triangle rule also works (step C3) | 12-30 |
 
 - 000, 011, 101, 110 again (12-30 step H): sign patterns of the three joint records of a pair; product of the three = the handedness. 64 = 32 + 32 (two handedness halves). Written words = one axis among three.
+- 1/3, 1/3, 1/3 (12-30 step I): word weights for two sites aligned along the diagonal of three axes; (1-m_k^2)/2 in general; null word weight (1-a.b)/4.
