@@ -1,0 +1,14 @@
+element  protons  most neutrons bound  neutrons per proton
+  H       1          2  (tritium)        2.000
+  He      2          6  (helium-8)        3.000
+  Li      3          8  (lithium-11)        2.667
+  Be      4         10  (beryllium-14)        2.500
+  B       5         14  (boron-19)        2.800
+  C       6         16  (carbon-22)        2.667
+  N       7         16  (nitrogen-23)        2.286
+  O       8         16  (oxygen-24)        2.000
+  F       9         22  (fluorine-31)        2.444
+  Ne     10         24  (neon-34)        2.400
+largest ratio: 3.0 (helium-8); nothing bound above 3
+one proton with 3 neutrons (hydrogen-4): not bound; helium-10 (ratio 4): not bound
+heavy stable nuclei: lead-208 1.537, uranium-238 1.587 ; 3/2 = 1.5
