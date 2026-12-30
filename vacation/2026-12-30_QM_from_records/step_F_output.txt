@@ -1,0 +1,20 @@
+RULE 1 (one line, two halves, mixing angle e)
+ F1a total after each of 200 ticks: min 1.00000000000000, max 1.00000000000001
+ F1b amount found beyond 200 cells after 200 ticks: 0.0e+00; farthest cell reached: 200
+ F1c wave number 0.01: rule's frequency 0.050989, sqrt(k^2+e^2) = 0.050990
+ F1c wave number 0.03: rule's frequency 0.058303, sqrt(k^2+e^2) = 0.058310
+ F1c wave number 0.10: rule's frequency 0.111766, sqrt(k^2+e^2) = 0.111803
+ F1c wave number 0.20: rule's frequency 0.206074, sqrt(k^2+e^2) = 0.206155
+ F1c wave number 0.30: rule's frequency 0.304014, sqrt(k^2+e^2) = 0.304138
+     worst relative miss 0.0408% PASS
+ F1d packet speed 0.96939 cells per tick; relativistic value 0.97014; miss 0.077% PASS
+     (width at the start: 20.15 cells)
+ F1e width after 4000 ticks 483.07 cells; Schrodinger value with mass e: 500.40; miss 3.464% FAIL
+     (with mass tan e = 0.2027 instead of e: 493.72; miss 2.158%)
+
+RULE 3 (three axes in order 1, 2, 3; no mass)
+ F3a keeps the total: True
+ |k| = 0.1: F3b largest relative miss from |k|: 2.00e-02 (ratio to |k|: 0.200); F3c spin along travel: +0.9985 to +1.0000; other choice: -1.0000 to -0.9985; F3d correction / (-k1k2k3/|k|) = 1.0000, largest leftover 3.9e-02 of it
+ |k| = 0.01: F3b largest relative miss from |k|: 1.92e-03 (ratio to |k|: 0.192); F3c spin along travel: +1.0000 to +1.0000; other choice: -1.0000 to -1.0000; F3d correction / (-k1k2k3/|k|) = 0.9999, largest leftover 3.8e-03 of it
+ |k| = 0.001: F3b largest relative miss from |k|: 1.92e-04 (ratio to |k|: 0.192); F3c spin along travel: +1.0000 to +1.0000; other choice: -1.0000 to -1.0000; F3d correction / (-k1k2k3/|k|) = 1.0000, largest leftover 3.8e-04 of it
+ largest possible size of k1k2k3/|k|^3 over directions: 0.1925

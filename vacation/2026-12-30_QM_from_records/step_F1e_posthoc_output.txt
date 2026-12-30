@@ -1,0 +1,4 @@
+e = 0.2, width 20, 4000 ticks: speed spread 0.125 of light; width 483.07, Schrodinger 500.40, miss 3.464%
+e = 0.1, width 80, 16000 ticks: speed spread 0.062 of light; width 994.21, Schrodinger 1003.19, miss 0.896%
+e = 0.05, width 400, 40000 ticks: speed spread 0.025 of light; width 1075.45, Schrodinger 1077.03, miss 0.147%
+e = 0.02, width 1000, 200000 ticks: speed spread 0.025 of light; width 5093.86, Schrodinger 5099.02, miss 0.101%

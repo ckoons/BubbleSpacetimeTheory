@@ -1,0 +1,3 @@
+|k| = 0.1: largest relative miss from |k|: 5.56e-04 (ratio to |k|^2: 0.056); spin along travel +0.999999 to +1.000000
+|k| = 0.01: largest relative miss from |k|: 5.55e-06 (ratio to |k|^2: 0.056); spin along travel +1.000000 to +1.000000
+|k| = 0.001: largest relative miss from |k|: 5.55e-08 (ratio to |k|^2: 0.056); spin along travel +1.000000 to +1.000000
