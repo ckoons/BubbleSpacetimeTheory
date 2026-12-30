@@ -1,5 +1,5 @@
-# Quantum mechanics from records: final statement, v1.0
-2026-12-30. Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
+# Quantum mechanics from records: final statement, v1.1
+2026-12-30 (v1.0 19:45; v1.1 20:05 adds step K). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
 Every check was frozen and pushed before it was run; commit hashes are in the step files.
 
 ## 0. In one paragraph
@@ -27,7 +27,8 @@ S7 The unwritten state is not counted: three written states, one null. (Casey 12
 |---|---|---|---|
 | A | S2 | Three axes generate 8 independent elements (1+3+3+1). Their ordered product commutes with everything and squares to minus one: the imaginary unit IS the handedness. Works for 3 and 7 axes, no other count from 2 to 7. | D |
 | H | S2, S3, S5 | Two sites: 64 elements, split by handedness into two halves. With one handedness the pair has 4 = 2 x 2 states. The product rule is no longer assumed. Real numbers only. | D |
-| C | S2 + Gleason | Three perpendicular alternatives force odds = squared direction cosines. With two alternatives the classical rule also works. | B, needs A1 below |
+| C | S2 + Gleason | Three perpendicular alternatives force odds = squared direction cosines. With two alternatives the classical rule also works. | B; a second route, needing Z1 only, is step K |
+| K | H, S2, S5 + Zurek | Squares from the pair: an exchange of two records at one site is undone at the other, so shared equal pieces have equal odds; unequal cases split into equal pieces by operations elsewhere; counting gives the square. Sharing is what forces it (unequal: best undoing 2 a0 a1 < 1). Product rule checked for 3 and 4 sites. | D given Z1, Z4, Z5 |
 | C4, H4 | S3, S4 | The three joint records of a pair multiply to the handedness. Allowed words: 000, 011, 101, 110 (zero parity). 000 = opposite on all three = the null. | D |
 | D, H5 | above | Exactly one pair state is opposite on all three axes. Its correlation is minus the cosine (to 1e-15) and the four-setting sum is 2.8284, the quantum maximum. "Same on all three" is impossible. | D |
 | B | Bell | Records fixed locally at each site give the triangle correlation and a sum of 2. They cannot reach 2.8284. | B, checked |
@@ -41,21 +42,22 @@ S7 The unwritten state is not counted: three written states, one null. (Casey 12
   lecture has the full space. Complementary.
 2 observables: a record is repeatable, exclusive, two-valued (A). Agree.
 3 evolution keeps the total: exact in the tick rules (F). Agree.
-4 odds are squares: Gleason, with the three axes as the reason it applies (C). For the
-  pair (4 states) Gleason applies directly.
+4 odds are squares: two routes. Gleason, with the three axes as the reason it applies
+  (C); and the pair's symmetry plus the log (K). The square, not another power, because
+  the allowed operations keep the sum of squares.
 5 uncertainty: no two axes sharp together (A). Position and momentum NOT done.
 6 arrow of time: not rebuilt. On file: the log only grows.
-7 composites: now derived for two sites (H). Three or more sites not checked.
+7 composites: derived for two sites (H); checked for three and four (K1).
 8 measurement: a write is the measurement; a sufficient mechanism exists (E); which
   outcome occurs is not derived.
 9 signature and CPT: put in (one cell per tick, three axes). The lecture is ahead.
 10 fermions: records are idempotents; identical particles not treated.
 
 ## 4. Assumptions still carried
-A1 Odds for an alternative do not depend on which other alternatives accompany it.
-   (Needed by Gleason. Kochen-Specker: the OUTCOMES must then depend on the surroundings.)
-A2 The comparator's threshold equals the squared overlap. The mechanism reproduces the
-   squares rule; it does not explain it.
+Z1 Records at a site have definite odds, fixed by the state alone. (Replaces A1 and A2
+   of v1.0 via step K. Critics of Zurek's route put its weight here.)
+Z4 Odds of exclusive records add and total one. Z5 Odds do not jump as the state varies.
+   (Kochen-Specker still applies: the OUTCOMES must depend on the surroundings.)
 A3 S2 itself: twice = same, and opposite sign on reordering.
 A4 The mixing angle per tick and the unit on it (F). This is where mass enters, as a number
    put in.
@@ -75,12 +77,13 @@ order (F3d); an out-and-back order moves it to second order (after the fact).
 
 ## 6. Not derived
 Forces and couplings. The value of any mass. Which outcome occurs. Position and momentum.
-Identical particles. Three or more sites. Why the squares (A2). The five writes of the
+Identical particles. More than four sites (by the same argument, unchecked). The five writes of the
 lecture against three written plus a null (Q1).
 
 ## 7. Borrowed results, named
 Clifford 1878; Hestenes 1966 (the unit as a volume). Gleason 1957; Busch 2003.
 Bell 1964; Clauser-Horne-Shimony-Holt 1969; Tsirelson 1980. Kochen-Specker 1967.
+Zurek 2003, 2005 (squares from a shared pair; critics Barnum 2003, Schlosshauer-Fine 2005).
 Bohm 1952 (a deterministic mechanism with one shared state exists). Feynman 1965
 (checkerboard); Bialynicki-Birula 1994 (three-axis rule); Weyl 1929; Dirac 1928.
 Cayley (the three-leg invariant). Arithmetic tensor geometry: geometric cost only; its
@@ -111,5 +114,5 @@ have. By Casey's standard it is a hypothesis that has survived its own checks so
 with three misses kept.
 
 ## Files
-PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J in this folder;
+PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J, K in this folder;
 NOTE_ATG_bearing_on_the_QM_build; vacation/CALLS_LOG.md (call 3).
