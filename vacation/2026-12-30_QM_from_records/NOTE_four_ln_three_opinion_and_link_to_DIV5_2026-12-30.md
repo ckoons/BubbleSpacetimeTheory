@@ -1,0 +1,48 @@
+# NOTE: "our 4 ln 3": an honest opinion, and whether it links naturally to D_IV^5
+(2026-12-30 21:35 by the clock, Tally. Casey 21:30: "what do you think of our 4 ln 3?";
+21:31: "Does it link naturally to D_IV^5". Numbers: four_ln_three_numbers_output.txt.
+Literature looked up tonight: Hod 1998/2003; Motl 2002; Motl-Neitzke 2003; Cardoso-Foit-
+Kleban 2019; Agullo et al. 2020-21.)
+
+## Opinion
+1. It is ONE number, ln 3. "T ln 3 per write" and "4 ln 3 Planck areas per cell" are the
+   same statement by the first law. The 4 is the Bekenstein-Hawking quarter.
+2. As a bare coincidence it is weak: counting states forces 4 ln k with k a whole number
+   (Bekenstein-Mukhanov; Hod), and k is small. Our notes used k = 4 until this morning.
+   Landing on k = 3 by luck is about one chance in three.
+3. What raises it above that: the FORM. Motl-Neitzke: the limit is T log(1 + 2 cos(pi j)),
+   j the spin of the disturbance. 1 + 2 cos(angle) is the trace of a turn on a triplet.
+   In the build the three written words ARE a triplet (step I), and in the object the
+   three axes are the middle space with the rotations acting on it (Lecture 2, Lecture 5).
+   j = 0 and j = 2 give 3; j = 1 gives -1; j = 1/2 gives 1.
+4. What lowers it:
+   - The modes are the infinitely damped ones: unobservable.
+   - The GR calculation gets its 3 from the region at and inside the horizon, near the
+     central singularity. The corpus black hole has NO singularity (pred_005: a cap). So
+     it is not automatic that the GR result carries over to the BST hole.
+   - For electromagnetic disturbances (j = 1) GR gives no ln 3. Casey: "gravity is the
+     boundary condition for EM". Which j applies in BST is open.
+   - Not universal across rotating and charged holes; Maggiore's reading gives 8 pi.
+5. Net: support, of modest weight, with one real structural hook (item 3) and one real
+   obstacle (the cap). Worth a frozen check, not a claim.
+
+## Does it link naturally to D_IV^5?
+- The 3: YES, three ways that are one. 3 = 5 - 2, the dimension of the middle space
+  (step L6). 3 = the written states of a commitment (Casey 12-30). 3 = the trace of the
+  identity on the triplet that the rotations act on.
+- The form 1 + 2 cos(pi j): natural as the character of that same middle space. Not
+  derived; a match of form.
+- The 4: NOT shown from the object. It is general relativity's normalisation (the 8 pi of
+  the field equation over the 2 pi of the temperature). The corpus field-equation note
+  takes Jacobson's route, which inherits it.
+- The minus sign in e^(omega/T) = -3: a full turn of a two-component state gives -1
+  (handedness squared, step A). A reading only.
+## What would make it a test
+If the area really comes in equal steps, a hole absorbs only at multiples of one line.
+For a non-rotating hole of 60 suns: 4 ln 2 -> 14.9 Hz; 4 ln 3 -> 23.5 Hz; 4 ln 4 ->
+29.7 Hz; 8 pi -> 134.6 Hz (ordinary ringing: 201 Hz). The corpus already predicts echoes
+(pred_005, delay 137 r_s/c). 4 ln 3 would fix their frequency content. Rotation changes
+the numbers and must be included before any comparison.
+## Checks to freeze (not run)
+C-a Does a hole with a cap in place of the singularity keep the mode limit T ln 3?
+C-b Is the echo rule frozen on 12-21 consistent with lines at 4 ln 3?

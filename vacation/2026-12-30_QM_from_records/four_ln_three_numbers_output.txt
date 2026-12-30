@@ -1,0 +1,13 @@
+alpha = 4 ln 2 = 2.773  M = 10 suns: basic absorption line 89.1 Hz
+alpha = 4 ln 2 = 2.773  M = 60 suns: basic absorption line 14.9 Hz
+alpha = 4 ln 3 = 4.394  M = 10 suns: basic absorption line 141.2 Hz
+alpha = 4 ln 3 = 4.394  M = 60 suns: basic absorption line 23.5 Hz
+alpha = 4 ln 4 = 5.545  M = 10 suns: basic absorption line 178.2 Hz
+alpha = 4 ln 4 = 5.545  M = 60 suns: basic absorption line 29.7 Hz
+alpha = 8 pi   = 25.133  M = 10 suns: basic absorption line 807.8 Hz
+alpha = 8 pi   = 25.133  M = 60 suns: basic absorption line 134.6 Hz
+lowest ordinary ringing mode, non-rotating, 60 suns: 201 Hz
+1 + 2cos(pi j), j = 0   (scalar): 3.000
+1 + 2cos(pi j), j = 0.5 (spin 1/2): 1.000
+1 + 2cos(pi j), j = 1   (electromagnetic): -1.000
+1 + 2cos(pi j), j = 2   (gravitational): 3.000
