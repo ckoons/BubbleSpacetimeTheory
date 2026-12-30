@@ -1,0 +1,115 @@
+# Quantum mechanics from records: final statement, v1.0
+2026-12-30. Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
+Every check was frozen and pushed before it was run; commit hashes are in the step files.
+
+## 0. In one paragraph
+Start from Casey's statement that writing a record IS the measurement, and that
+correlations are carried by what is written to one log. Seven statements about records
+(Section 1) plus named theorems (Section 7) give: complex numbers, the rule for combining
+two sites, odds as squares, the unique opposite pair and its cosine correlation at the
+quantum maximum, a deterministic mechanism that reproduces all of it and cannot do without
+the log, and the standard equations of motion as limits of tick rules. It does not give
+forces, masses, or which outcome occurs. Labels: D = derived here; B = borrowed theorem;
+A = assumed; T2 = found in investigation, nothing adjusted.
+
+## 1. The starting statements
+S1 A commitment writes a record. Writing it is the measurement. (Casey 12-30)
+S2 A record is two-valued along an axis; done twice it gives the same; there are three
+   axes; done in the other order, two different axes give the opposite sign. (A-i, A-ii)
+S3 Handedness is one constant. (Casey: decided in 5D)
+S4 Everything recorded carries error detection. (Casey 12-30)
+S5 Records go to one log. Entries made at different sites can go in either order.
+S6 One cell per tick. Motion is the cumulative change of position along three axes.
+S7 The unwritten state is not counted: three written states, one null. (Casey 12-30)
+
+## 2. The chain
+| step | from | result | label |
+|---|---|---|---|
+| A | S2 | Three axes generate 8 independent elements (1+3+3+1). Their ordered product commutes with everything and squares to minus one: the imaginary unit IS the handedness. Works for 3 and 7 axes, no other count from 2 to 7. | D |
+| H | S2, S3, S5 | Two sites: 64 elements, split by handedness into two halves. With one handedness the pair has 4 = 2 x 2 states. The product rule is no longer assumed. Real numbers only. | D |
+| C | S2 + Gleason | Three perpendicular alternatives force odds = squared direction cosines. With two alternatives the classical rule also works. | B, needs A1 below |
+| C4, H4 | S3, S4 | The three joint records of a pair multiply to the handedness. Allowed words: 000, 011, 101, 110 (zero parity). 000 = opposite on all three = the null. | D |
+| D, H5 | above | Exactly one pair state is opposite on all three axes. Its correlation is minus the cosine (to 1e-15) and the four-setting sum is 2.8284, the quantum maximum. "Same on all three" is impossible. | D |
+| B | Bell | Records fixed locally at each site give the triangle correlation and a sum of 2. They cannot reach 2.8284. | B, checked |
+| E | S5 | A deterministic mechanism suffices: a clock phase compared with a threshold, results entered in one log. It gives the odds, the cosine, 2.8285, no signalling, order-independence. Remove the log: 2.0000. | D (sufficiency), A2 below |
+| I | H | The pair read by site (2 legs) or by axis (3 legs) is one object in two directions (Casey). Nothing is unshared both ways. Null weight for two unshared sites = (1 - s1.s2)/4. Two sites pointed the same way: three written words, null absent; equal thirds along the diagonal. | D |
+| F | S6 | Tick rules keep the total exactly and have a strict light cone. In one dimension the limit is the Dirac equation, then Schroedinger at low speed; in three, the Weyl equation with ONE helicity. Mass is the tie between the two handed halves. | D for the limits; rules are B (Feynman, Bialynicki-Birula) |
+| J | I + measured handedness | Electron and antineutrino of neutron decay as the pair: the null route goes as 1 + (v/c)cos, the written routes as 1 - (v/c)cos/3; a = (1 - l^2)/(1 + 3 l^2). | D given inputs; same as the textbook |
+
+## 3. The ten rules of Lecture 3, as they stand in this build
+1 complex state space: WHY complex is derived (A); the space is small (2; pair 4). The
+  lecture has the full space. Complementary.
+2 observables: a record is repeatable, exclusive, two-valued (A). Agree.
+3 evolution keeps the total: exact in the tick rules (F). Agree.
+4 odds are squares: Gleason, with the three axes as the reason it applies (C). For the
+  pair (4 states) Gleason applies directly.
+5 uncertainty: no two axes sharp together (A). Position and momentum NOT done.
+6 arrow of time: not rebuilt. On file: the log only grows.
+7 composites: now derived for two sites (H). Three or more sites not checked.
+8 measurement: a write is the measurement; a sufficient mechanism exists (E); which
+  outcome occurs is not derived.
+9 signature and CPT: put in (one cell per tick, three axes). The lecture is ahead.
+10 fermions: records are idempotents; identical particles not treated.
+
+## 4. Assumptions still carried
+A1 Odds for an alternative do not depend on which other alternatives accompany it.
+   (Needed by Gleason. Kochen-Specker: the OUTCOMES must then depend on the surroundings.)
+A2 The comparator's threshold equals the squared overlap. The mechanism reproduces the
+   squares rule; it does not explain it.
+A3 S2 itself: twice = same, and opposite sign on reordering.
+A4 The mixing angle per tick and the unit on it (F). This is where mass enters, as a number
+   put in.
+A5 The measured form of handedness in J (antineutrino along its motion, electron against).
+
+## 5. Failed checks, kept
+E4  Random arrivals every tick with clocks 13 and 17: the wait is not memoryless.
+    (After the fact: memoryless when arrivals are rare or the surroundings disturb the
+    phase. Casey 15:46: the cicada remark was not a rule.)
+F1e Packet width 483.07 against 500.40: 3.5% against a 2% line. (After the fact: the miss
+    shrinks with smaller steps.)
+J3  With the 12-28 frozen axial strength 1.27620: a = -0.10681 against a mean of
+    -0.10505 +- 0.00076 from two experiments that disagree by 2.1: a miss at 2.3 on the
+    plain error, 1.1 widened. Measured strength: 2.0. Waiting on Nab.
+Cost found, not a failure: the fixed axis order gives a direction-dependent speed at first
+order (F3d); an out-and-back order moves it to second order (after the fact).
+
+## 6. Not derived
+Forces and couplings. The value of any mass. Which outcome occurs. Position and momentum.
+Identical particles. Three or more sites. Why the squares (A2). The five writes of the
+lecture against three written plus a null (Q1).
+
+## 7. Borrowed results, named
+Clifford 1878; Hestenes 1966 (the unit as a volume). Gleason 1957; Busch 2003.
+Bell 1964; Clauser-Horne-Shimony-Holt 1969; Tsirelson 1980. Kochen-Specker 1967.
+Bohm 1952 (a deterministic mechanism with one shared state exists). Feynman 1965
+(checkerboard); Bialynicki-Birula 1994 (three-axis rule); Weyl 1929; Dirac 1928.
+Cayley (the three-leg invariant). Arithmetic tensor geometry: geometric cost only; its
+arithmetic bound is conditional (Casey 12-25).
+
+## 8. Questions for the team
+Q1 (Lyra, Cal) Lecture 3's five writes against three written states plus an unwritten null.
+Q2 (Lyra) "Dimension at least 3" was struck as decoration for the Hardy space. In this
+   build it is the reason squares are forced. Put both on file.
+Q3 (Cal) The lecture's ceiling at 2.806 fired. This build gives 2.8284 and claims nothing
+   distinctive there. Its one distinctive consequence is the F3d cost.
+Q4 (Keeper) The tick "hbar/E" (K1920) must be the wave's period, not the cell.
+Q5 (Casey) Are the unit's three legs (three touching commitments, 12-19) and the three
+   axes of one pair the same object? Step I: same words, same 24 symmetries, same shape in
+   projection; not shown equal as placed tensors.
+Q6 (Cal) Does the lecture's derivation of rule 7 (kernel on D x D) agree with step H's
+   (order-independence + one handedness)? Two routes to one rule.
+
+## 9. What would count against this build
+A measured four-setting sum above 2.8284. A second helicity for the massless carrier.
+A direction-dependent speed excluded below the F3d second-order level once the cell is
+fixed. Any of S1-S7 withdrawn by Casey.
+
+## 10. Standing
+The build reproduces standard quantum mechanics for one and two sites from statements
+about records. It adds no evidence from measurement that the textbook does not already
+have. By Casey's standard it is a hypothesis that has survived its own checks so far,
+with three misses kept.
+
+## Files
+PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J in this folder;
+NOTE_ATG_bearing_on_the_QM_build; vacation/CALLS_LOG.md (call 3).

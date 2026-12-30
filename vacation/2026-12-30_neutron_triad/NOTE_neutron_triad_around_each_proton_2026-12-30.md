@@ -29,3 +29,10 @@ the other. Do only the two alike take a winding when the proton is alone?
 If each neutron's windings are shared between two protons, a full triad gives 3/2 = 1.5
 neutrons per proton. Lead-208 is 1.537, uranium-238 1.587. Shared among three: 1.
 Corpus: triton binding row exists (8.49 vs 8.482, tier I); deuteron row has no value.
+
+## Casey 19:36 (verbatim)
+"My bad. You are right also that now when we extend to helium we see the fuller 1.5 bonds
+with ability to 'capture' outer neutrons. I really wonder/suspect 'windings' are also
+nuclear bonds."
+Standing: windings = nuclear bonds is Casey's suspicion, untested. The 1.5 count is still
+tier 3 until a check is frozen.
