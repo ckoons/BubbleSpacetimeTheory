@@ -52,3 +52,39 @@ the even spread of a turning phase. What is Casey's: the log as the place where 
 sites are neighbours, and the comparator as the write.
 Label: demonstration of sufficiency, count 1. One real failure (E4) with a correction that
 bears on the decay picture.
+
+## Addendum — Casey 15:46 on the wait
+Verbatim: "I didn't mean a rule when noting nature gave cicadas a prime dormancy period.
+The neutron is 'real' it can be perturbed and influenced. The 'free neutron' alignment
+takes a 'random; amount of time, when you average them you get about 870-880 seconds. The
+alignment can be slowed by any method that impacts spin. The memory less part is 'what is
+the current state'. Precession just continues until impacted by the environment. I think
+the reason it takes so long is to allow the neutron to experience the environment, and when
+it decays that influence is factored into the result recorded."
+
+CORRECTION (Tally): I treated the cicada remark as a rule (RECOUNT section 28) and then
+set it against the memoryless law. It was an illustration. The conflict I reported is with
+my reading, not with Casey's picture. Withdrawn.
+
+Casey's picture, tested after the fact (step_E4_environment.py; not frozen; a
+demonstration, no weight as a test): two steady clocks, a narrow window on each, and a
+small random disturbance of the phases each tick.
+  no disturbance:            44% never align at all; the rest are not memoryless.
+  0.2% of a turn per tick:   all align; waiting after 1, 2, 3 means 0.370, 0.130, 0.045.
+  1% to 10% per tick:        all align; 0.364 to 0.368, 0.135, 0.050: memoryless.
+So "precession continues until the environment disturbs it" is sufficient for a memoryless
+wait, and with no environment a large share would never decay. "Memoryless = only the
+current state matters" is the textbook definition (a Markov process).
+
+Two links to known theorems (nothing fitted):
+- "The neutron is real" together with three alternatives per write (step C) forces the
+  outcome to depend on the surroundings of the write: Kochen and Specker 1967 prove that
+  fixed, surroundings-independent outcomes are impossible with three or more alternatives.
+  Casey's last sentence ("that influence is factored into the result recorded") is what the
+  theorem requires of any real-neutron account.
+- Step E3: for two sites the surroundings include the other site's record (the log).
+
+A testable consequence, logged as call 3 in vacation/CALLS_LOG.md: "the alignment can be
+slowed by any method that impacts spin". The standard theory says a magnetic field cannot
+change the lifetime measurably (the spin's energy in a field of several tesla is about
+1e-13 of the decay energy).

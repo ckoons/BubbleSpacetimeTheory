@@ -885,3 +885,8 @@ null_route_output.txt):
 CONSEQUENCE to decide (flag): if the null is never written, a commitment has three states,
 not four. The area-law cell was counted with four (ln 4, 12-26). Either the cell's count
 includes the unwritten state, or the cell is ln 3. Asked of Casey.
+
+## Correction appended 2026-12-30 (to sections 28 and 29)
+Casey 12-30 15:46: the cicada remark was an illustration, not a rule. My "target: the
+product of the two periods must be about 2.0e26" (section 28) is withdrawn. See
+vacation/2026-12-30_QM_from_records/RESULT_step_E_2026-12-30.md, addendum.

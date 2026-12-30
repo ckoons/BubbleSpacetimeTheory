@@ -36,3 +36,21 @@ on the day, with a source; never edit an entry after the fact, only append a dat
   data point and right now indistinguishable from error'." Standard he sets for a miss:
   more than one event, and better, independent confirmation by another experiment. A single
   event from one group does not score either way. Status unchanged: open.
+
+## Call 3 — the neutron's lifetime depends on what is done to its spin
+- Date of call: 2026-12-30 15:46. Verbatim: "The alignment can be slowed by any method that
+  impacts spin."
+- Reason: decay waits on a spin alignment that precesses until the environment disturbs it.
+- Standard expectation: no measurable dependence (spin energy in a field of several tesla
+  is about 1e-13 of the decay energy). So this is a call AGAINST the textbook.
+- Hit: the lifetime is shown to change with the magnetic field or other spin handling, in
+  one apparatus with only that changed, or the long beam value is confirmed in the same
+  strong field while low-field methods stay short. Miss: a strong-field measurement gives
+  the short value, or a deliberate field scan shows no change.
+- Status 2026-12-30 (checked): bottle methods 877.8 +- 0.3 s; the beam method that counts
+  protons held in a strong-field trap (NIST) 888.1 +- 2.0 s; a beam method that counts
+  electrons in a gas chamber with no such trap (J-PARC, arXiv 2412.19519) 877.2 +- 1.7
+  (stat) +4.0 -3.6 (sys) s, agreeing with the bottles and 2.3 sigma from the proton-trap
+  value. So the one long value is the one taken in the strongest field. One data point; the
+  usual explanation is an unrecognized error in the proton counting. Open.
+- Sources: https://arxiv.org/abs/2412.19519 ; https://cerncourier.com/the-beam-bottle-debate-at-psi/

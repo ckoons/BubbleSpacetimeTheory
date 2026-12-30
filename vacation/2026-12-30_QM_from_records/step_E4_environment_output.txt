@@ -1,0 +1,5 @@
+disturbance per tick 0.000 of a turn:  55.8% committed, mean wait    110.9 ticks; waiting after 1,2,3 means [0.5038 0.     0.    ]; worst miss 0.1359 not memoryless
+disturbance per tick 0.002 of a turn: 100.0% committed, mean wait    310.9 ticks; waiting after 1,2,3 means [0.3703 0.1295 0.0451]; worst miss 0.0058 memoryless
+disturbance per tick 0.010 of a turn: 100.0% committed, mean wait    376.1 ticks; waiting after 1,2,3 means [0.3642 0.1352 0.0499]; worst miss 0.0037 memoryless
+disturbance per tick 0.030 of a turn: 100.0% committed, mean wait    382.7 ticks; waiting after 1,2,3 means [0.3652 0.1362 0.05  ]; worst miss 0.0026 memoryless
+disturbance per tick 0.100 of a turn: 100.0% committed, mean wait    406.2 ticks; waiting after 1,2,3 means [0.3677 0.1354 0.0499]; worst miss 0.0002 memoryless
