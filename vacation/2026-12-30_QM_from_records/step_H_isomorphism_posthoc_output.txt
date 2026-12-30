@@ -1,0 +1,7 @@
+symmetries of the four words (leg permutations with bit flips): 24 = 6 permutations x 4 even flips
+half turn about axis 1 at site 1 only: joint records become [1, -1, -1] x original
+half turn about axis 2 at site 1 only: joint records become [-1, 1, -1] x original
+half turn about axis 3 at site 1 only: joint records become [-1, -1, 1] x original
+same half turn at BOTH sites: [1, 1, 1] x original (words unchanged)
+three perpendicular axes seen down their diagonal: angles [120. 120. 120.]  tip-to-tip distances [1.4142, 1.4142, 1.4142]
+rotations that map the axis set to itself: 24; acting on the three joint records only through the 6 permutations (the 4 half turns act on both sites and leave the words fixed)
