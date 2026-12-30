@@ -57,3 +57,5 @@ control has yet been run on the readings of 12-26 to 12-28 specifically.
 | 45 deg | spacing of the two sites' axes at which 2 sqrt 2 is reached (step B, B2) | 12-30 |
 | 000, 011, 101, 110 | the zero-parity words (Casey 12-20) = joint values of the three squared pair-sums of two two-valued records; 000 = total zero = the unwritten/no-axis route (QM from records, step C) | 12-30 |
 | 3 | least number of alternatives for which additive odds must be squares (Gleason); with 2 the triangle rule also works (step C3) | 12-30 |
+
+- 000, 011, 101, 110 again (12-30 step H): sign patterns of the three joint records of a pair; product of the three = the handedness. 64 = 32 + 32 (two handedness halves). Written words = one axis among three.

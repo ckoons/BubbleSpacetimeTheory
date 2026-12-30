@@ -1,0 +1,22 @@
+inputs: squares True  anticommute within site True  commute across sites True
+H1 independent elements: 64
+H2 V1,V2 central: True  V1^2=-1: True  V2^2=-1: True  Z^2=+1: True
+same-handed (Z=-1) : real dimension 8 -> complex 4
+   independent elements acting on it: 32 (4x4 complex = 32)
+   joint records commute: True  product = Z: True
+   pattern (-1, -1, -1) real dim 2 = complex 1
+   pattern (-1, 1, 1) real dim 2 = complex 1
+   pattern (1, -1, 1) real dim 2 = complex 1
+   pattern (1, 1, -1) real dim 2 = complex 1
+   opposite on all three : states 1  average = -cos, worst miss 8.9e-16  one-site averages max 5.6e-17  four-setting sum 2.8284
+   same on all three : impossible
+opposite-handed (Z=+1) : real dimension 8 -> complex 4
+   independent elements acting on it: 32 (4x4 complex = 32)
+   joint records commute: True  product = Z: True
+   pattern (-1, -1, 1) real dim 2 = complex 1
+   pattern (-1, 1, -1) real dim 2 = complex 1
+   pattern (1, -1, -1) real dim 2 = complex 1
+   pattern (1, 1, 1) real dim 2 = complex 1
+   opposite on all three : impossible
+   same on all three : states 1  average = +cos, worst miss 1.0e-15  one-site averages max 0.0e+00  four-setting sum 2.8284
+K2 anticommuting sites: triple product central? False  site writes commute? False
