@@ -1,0 +1,7 @@
+pattern of the two clocks repeats every 221 ticks; both inside the window for a fraction 0.04000000000000001
+mean gap between arrivals     1 ticks: mean wait       24.5; waiting after 1,2,3 means [0.3957 0.3788 0.0424]; worst miss 0.2435 not memoryless
+mean gap between arrivals    10 ticks: mean wait      246.7; waiting after 1,2,3 means [0.367  0.1398 0.0479]; worst miss 0.0045 memoryless
+mean gap between arrivals    50 ticks: mean wait     1226.4; waiting after 1,2,3 means [0.3631 0.1351 0.0501]; worst miss 0.0048 memoryless
+mean gap between arrivals   221 ticks: mean wait     5444.4; waiting after 1,2,3 means [0.3673 0.1365 0.0496]; worst miss 0.0012 memoryless
+mean gap between arrivals  1000 ticks: mean wait    24577.0; waiting after 1,2,3 means [0.3693 0.1339 0.0502]; worst miss 0.0014 memoryless
+mean gap between arrivals  5000 ticks: mean wait   122946.1; waiting after 1,2,3 means [0.368  0.136  0.0503]; worst miss 0.0007 memoryless
