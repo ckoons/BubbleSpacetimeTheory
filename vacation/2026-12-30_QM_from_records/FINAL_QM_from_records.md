@@ -1,5 +1,5 @@
-# Quantum mechanics from records: final statement, v1.4
-2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 adds step L: S2 from the geometry; v1.4 adds step M: frame, rest energy, v/c). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
+# Quantum mechanics from records: final statement, v1.5
+2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 adds step L: S2 from the geometry; v1.4 adds step M: frame, rest energy, v/c; v1.5 20:55: measurement as a definition, and what 'input' means for the frame). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
 Every check was frozen and pushed before it was run; commit hashes are in the step files.
 
 ## 0. In one paragraph
@@ -13,7 +13,9 @@ forces, masses, or which outcome occurs. Labels: D = derived here; B = borrowed 
 A = assumed; T2 = found in investigation, nothing adjusted.
 
 ## 1. The starting statements
-S1 A commitment writes a record. Writing it is the measurement. (Casey 12-30)
+S1 DEFINITION (Casey 12-30 20:48, verbatim): "the 2D 'commitment' written to the
+   substrate IS 'measurement' I.e. the definition." (Corpus, Lecture 3: "measurement is
+   commitment ... a write to the boundary"; "the single outcome is a boundary datum".)
 S2 A record is two-valued along an axis; done twice it gives the same; there are three
    axes; done in the other order, two different axes give the opposite sign. (A-i, A-ii)
    NOW DERIVED (step L) from the object's cone (T2625) and a frame (T2565), given G-x:
@@ -80,6 +82,29 @@ A4 The mixing angle per tick and the unit on it (F). This is where mass enters, 
 A5 A write takes ONE handed half, and which half. (Step M: the measured v/c strength of
    the electron's spin bias then follows; it is no longer an input.)
 
+## 4b. What measurement needs once S1 is the definition
+| need | status |
+|---|---|
+| what is written (axis and value; three written states, one null) | in hand (A, C4, L) |
+| the odds | in hand, two routes (C, K) |
+| permanence: read twice, same answer | in hand (a record is an idempotent) |
+| correlations between sites | in hand (the log; E, H) |
+| WHEN a write happens, as one general rule in the geometry's terms | PARTLY: Casey's three factors for the free neutron (alignment, free area, a neutron pointed along an axis); the corpus rule for permanent records. Not yet one statement. |
+| which outcome | not needed: a datum, by the definition and by the lecture |
+A definition cannot be wrong, but it can be empty. This one earns its keep through the
+WHEN rule: interference must survive every interaction that does not write to the
+substrate, and must end at one that does. That is where it can differ from the textbook,
+which leaves "measurement" undefined.
+
+## 4c. Is the frame an input? (Casey 20:48: "D_IV^5 forces all")
+Both statements hold, in different senses. The geometry FORCES the structure: every point
+has the 1 + 3 + 1 split and the product of step L. The geometry also PROVES it cannot
+prefer one direction (T2565: the only vector fixed by the rotations is zero), so which
+direction is the frame is set by matter relative to matter (the corpus's word:
+Machian). No number enters from outside. Step M: once the three axes are given, the one
+remaining choice is a sign, the handedness. "Input" in this document means "a selection
+among equivalents", not a parameter.
+
 ## 5. Failed checks, kept
 E4  Random arrivals every tick with clocks 13 and 17: the wait is not memoryless.
     (After the fact: memoryless when arrivals are rare or the surroundings disturb the
@@ -118,6 +143,8 @@ Q4 (Keeper) The tick "hbar/E" (K1920) must be the wave's period, not the cell.
 Q5 (Casey) Are the unit's three legs (three touching commitments, 12-19) and the three
    axes of one pair the same object? Step I: same words, same 24 symmetries, same shape in
    projection; not shown equal as placed tensors.
+Q7 (Keeper) Step G cites T68 for "commitments cannot be undone". The registry's T68 is
+   another theorem (Refutation Bandwidth). The right row for permanence is wanted.
 Q6 (Cal) Does the lecture's derivation of rule 7 (kernel on D x D) agree with step H's
    (order-independence + one handedness)? Two routes to one rule.
 
