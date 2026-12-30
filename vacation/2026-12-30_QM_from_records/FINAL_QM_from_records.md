@@ -1,5 +1,5 @@
-# Quantum mechanics from records: final statement, v1.9
-2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 adds step L: S2 from the geometry; v1.4 adds step M: frame, rest energy, v/c; v1.5: measurement as a definition, and what 'input' means for the frame; v1.6 adds step N: a record registers on two axes; v1.7: what the WHEN rule needs, and a correction to 4b; v1.8: Casey's answer on which event is a write; v1.9 21:15 adds step O: the write as information). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
+# Quantum mechanics from records: final statement, v1.10
+2026-12-30 (v1.0 19:45; v1.1 adds step K; v1.2 keeps both routes to the squares rule; v1.3 adds step L: S2 from the geometry; v1.4 adds step M: frame, rest energy, v/c; v1.5: measurement as a definition, and what 'input' means for the frame; v1.6 adds step N: a record registers on two axes; v1.7: what the WHEN rule needs, and a correction to 4b; v1.8: Casey's answer on which event is a write; v1.9 adds step O: the write as information; v1.10 21:28 adds step P: position and count). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
 Every check was frozen and pushed before it was run; commit hashes are in the step files.
 
 ## 0. In one paragraph
@@ -32,6 +32,7 @@ S7 The unwritten state is not counted: three written states, one null. (Casey 12
 |---|---|---|---|
 | L | T2625, T2565, G-x | The cone in R^{1,4} has one product (the spin factor). Around a frame its middle space has three directions; each squares to the identity, different ones multiply to zero: that is S2. Three axes because 5 - 2 = 3. The frame direction is a fourth such element; it needs 4 components (two handed halves) and exchanges them. (p.e + m e4)^2 = p.p + m^2. | D given G-x; B (Jordan-von Neumann-Wigner 1934; Dirac 1928) |
 | N | H, I | A record is a comparison between the two sites. The handedness ties the three comparisons, so the number of axes that register is 0 (the null) or 2 (a written word), never 1 or 3: a written record lives on two axes, an area; the third is the parity. For opposite handedness an axis registers where the motions are opposite along it. (Casey 21:00: "2 axies measure a difference.") | D |
+| P | P-a: position is a place on a circle of N places (Casey 21:07); the count is what is written | Clock x shift = w x shift x clock; S2 is the case N = 2. One transform exchanges position and count; a definite count is flat over places. Entropy of position + entropy of count >= log2 N. For prime p: places occupied + counts used >= p + 1. The transform's trace gives p mod 4 and its ratios give squares mod p: quadratic reciprocity (Casey 21:20: whole numbers and waves). | D given P-a; B (Weyl 1927; Schwinger 1960; Gauss; Schur 1921; Maassen-Uffink 1988; Tao 2005) |
 | O | H, N | Information: each site alone is 1 bit; the pair's entropy is that of the answer to "what changed"; entropy + mutual information = 2 bits. Answer known: 2 bits of mutual information, 1 per axis compared. Per axis the mutual information is 1 - h(odds of agreeing). (Casey 21:10.) | D |
 | M | L, S3 | The frame direction = -(handedness)(4D orientation): fixed, sign included (Casey: from 4D, chosen by handedness). At rest energy = mass and the state is half in each handed half (Casey: two halves squared to one value). Moving: half weights (1 +- h v/c)/2, so what one half takes has spin against the motion with strength v/c. | D; Dirac 1928 restated |
 | A | S2 | Three axes generate 8 independent elements (1+3+3+1). Their ordered product commutes with everything and squares to minus one: the imaginary unit IS the handedness. Works for 3 and 7 axes, no other count from 2 to 7. | D |
@@ -54,7 +55,8 @@ S7 The unwritten state is not counted: three written states, one null. (Casey 12
 4 odds are squares: two routes. Gleason, with the three axes as the reason it applies
   (C); and the pair's symmetry plus the log (K). The square, not another power, because
   the allowed operations keep the sum of squares.
-5 uncertainty: no two axes sharp together (A). Position and momentum NOT done.
+5 uncertainty: no two axes sharp together (A); position and count on a circle of N places
+  (P), in entropy form, with S2 as the case N = 2. N and three dimensions not fixed.
 6 arrow of time: not rebuilt. On file: the log only grows.
 7 composites: derived for two sites (H); checked for three and four (K1).
 8 measurement: a write is the measurement; a sufficient mechanism exists (E); which
@@ -133,9 +135,9 @@ Cost found, not a failure: the fixed axis order gives a direction-dependent spee
 order (F3d); an out-and-back order moves it to second order (after the fact).
 
 ## 6. Not derived
-Forces and couplings. The value of any mass. Which outcome occurs. Position and momentum
-(candidate route, not run: position as a point on a circle and momentum as a whole-number
-record are Fourier partners; Weyl 1927, Schwinger 1960; S2 is its two-point case).
+Forces and couplings. The value of any mass. Which outcome occurs. The number N of
+places on the position circle, hence the unit of action; position and count in three
+dimensions.
 A tick rule for motion with mass in three dimensions (the energy relation is in hand, L5).
 Identical particles. More than four sites (by the same argument, unchecked). The five writes of the
 lecture against three written plus a null (Q1).
@@ -177,5 +179,5 @@ have. By Casey's standard it is a hypothesis that has survived its own checks so
 with three misses kept.
 
 ## Files
-PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J, K, L, M, N, O in this folder;
+PREREG_* and RESULT_* for steps A-B, C-D, E, F, G, H, I, J, K, L, M, N, O, P in this folder;
 NOTE_ATG_bearing_on_the_QM_build; vacation/CALLS_LOG.md (call 3).
