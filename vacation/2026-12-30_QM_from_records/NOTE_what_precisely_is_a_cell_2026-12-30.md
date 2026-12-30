@@ -34,3 +34,31 @@ has area 0.9069 x 1.0986 = 0.9963 Planck areas: one Planck area to 0.4%.
 ## Owed
 The Planck area itself from the object (the ruler); rotation; whether the object's disc
 (step Q) carries a natural area measure that gives ln 3 per commitment.
+
+## Casey 22:08 (verbatim)
+"I laugh, when 'time stops' at the surface of a black hole it's not rotating - yet it has
+'spin' just like D_IV^5."
+"Yes, remember we write 'three commitments' as one 'unit'."
+
+### On spin (my "owed: rotating holes" was the wrong worry)
+ - Nothing has to rotate. Spin is a recorded quantity, as in step A (three two-valued
+   axes, no motion). For a hole it is one of the three numbers that are all it keeps
+   (mass, spin, charge), each read at a distance.
+ - The disc reading does not need a round hole: Cauchy's quarter holds for every convex
+   surface. (Known limit: above about 87% of the maximum spin the horizon's own geometry
+   can no longer be drawn as a convex surface in flat space; Smarr 1973.)
+ - A known fact that fits Casey's sentence (Carter 1968): a spinning charged hole has
+   magnetic ratio g = 2, the same as Dirac's electron. Step L found Dirac's four elements
+   in the object's product. NOT derived here: the build has no coupling to fields yet, so
+   it has not produced the 2 itself.
+### On the unit (CORRECTION to Sections 1 and 3 above)
+ The three states belong to the UNIT of three commitments, not to one circle: each
+ commitment is one two-valued axis; three written with parity give the words 000, 011,
+ 101, 110 (12-19; steps C, H). So a cell = one unit = three commitment circles, carrying
+ ln 3. On the disc one unit takes ln 3 = 1.0986 Planck areas. Per circle: area 0.366,
+ radius 0.341 Planck lengths (0.325 with hexagonal gaps). Still just below Planck.
+ Per commitment: 0.528 bits.
+ ASSUMED, to be confirmed by Casey: each commitment belongs to exactly one unit (it is
+ one axis of one unit), not to several overlapping triangles.
+ T3 (same coincidence as Section 4, no weight): with hexagonal gaps the three circles of
+ a unit together come to 0.9963 Planck areas.

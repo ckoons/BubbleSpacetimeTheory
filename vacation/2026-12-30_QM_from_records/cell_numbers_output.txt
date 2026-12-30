@@ -3,3 +3,7 @@ per commitment (ln 3): on the sphere 4 ln 3 = 4.3944 ; on the disc ln 3 = 1.0986
 if the cell on the disc is a circle of that area: radius 0.5914, diameter 1.1827 Planck lengths
 circles with gaps: hexagonal fill 0.9069 -> circle area 0.9963 (radius 0.5632) ; square fill 0.7854 -> circle area 0.8628 (radius 0.5241)
 pi ln 3 = 3.4514 ; 2 sqrt 3 = 3.4641 ; ratio 0.9963
+one unit = three commitments; on the disc one unit takes ln 3 = 1.0986 Planck areas
+per commitment circle, no gaps: area 0.3662, radius 0.3414, diameter 0.6828 Planck lengths
+per commitment circle, hexagonal gaps: area 0.3321, radius 0.3251 ; three circles together 0.9963 Planck areas
+information: per unit log2(3) = 1.5850 bits ; per commitment 0.5283 bits
