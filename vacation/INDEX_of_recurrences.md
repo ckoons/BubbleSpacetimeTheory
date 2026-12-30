@@ -67,3 +67,4 @@ control has yet been run on the readings of 12-26 to 12-28 specifically.
 - 137 = 4 x 34 + 1 (12-30 step P): eigenvalue counts of the position-count transform on 137 places are 35, 34, 34, 34 for 1, -1, i, -i; trace 1. True of every N = 4m+1. Compare '136 modes + 1 port'. 136 = 8 x 17.
 - 9 = 7 + 2 and 1 + 3 + 1 (12-30 step Q): the object's edge is a 7-parameter family of 2D discs; around each, weights 1, 1/2 x 3, 0. 2D disc + 3 across = 'ln 3 per cell of area'.
 - 4 = sphere / its disc (12-30): hole entropy = pi r^2 Planck areas = area of the flat disc; Cauchy's quarter. ln 3 per commitment on the disc; circle radius 0.591. T3: pi ln 3 = 3.4513 vs 2 sqrt 3 = 3.4641 (hexagonal circle area 0.9963 Planck areas).
+- 24 = 1 + 1 + 8 + 6 + 8 (12-30 step R): the group made by 'compare two axes' and 'copy three axes' (x^2 = y^3 = -1). 6 = plus and minus the three areas. Different group from step H's 24 = 6 x 4.

@@ -62,3 +62,10 @@ The Planck area itself from the object (the ruler); rotation; whether the object
  one axis of one unit), not to several overlapping triangles.
  T3 (same coincidence as Section 4, no weight): with hexagonal gaps the three circles of
  a unit together come to 0.9963 Planck areas.
+
+## Casey 22:12 and step R (PASS): the unit and the record, settled
+Unit = the three axes (quarks) of one object, copied to the boundary. Record = the
+comparison of two of them = an oriented area (three possible) = handedness x the third
+axis. Trefoil: compare twice = copy three times = -1. See RESULT_step_R.
+The assumption flagged at 22:09 (each commitment in exactly one unit) is taken as
+answered: yes.
