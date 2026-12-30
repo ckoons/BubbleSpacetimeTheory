@@ -1,0 +1,24 @@
+STEP C
+ C1/C2 three perpendicular alternatives, 20000 random orientations: smallest and largest sum of odds
+    cos^2 (squares)            1.000000 .. 1.000000   ADDS TO ONE
+    triangle 1 - 2t/pi         1.000007 .. 1.175476   rejected
+    cos^4                      0.333335 .. 0.999947   rejected
+    |cos|                      1.002788 .. 1.732038   rejected
+    cos^2 + 0.05 sin^2(2t)     1.000010 .. 1.133325   rejected
+ C3 two perpendicular alternatives in a plane, 20000 orientations
+    cos^2 (squares)            1.000000 .. 1.000000   ADDS TO ONE
+    triangle 1 - 2t/pi         1.000000 .. 1.000000   ADDS TO ONE
+    cos^4                      0.500000 .. 1.000000   rejected
+    |cos|                      1.000017 .. 1.414214   rejected
+    cos^2 + 0.05 sin^2(2t)     1.000000 .. 1.100000   rejected
+ C4 the three squared pair-sums commute: True
+    joint values (x,y,z) on the four pair states: [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)]
+    parity of each word (sum mod 2): [0, 0, 0, 0]
+ C5 word of the pair state with total zero: (0, 0, 0)
+
+STEP D
+ D1 number of pair states with product -1 on all three axes: 1
+ D2 largest possible value of the sum of the three products: 1.0 (+3 would be needed for +1 on all three)
+ D3 largest difference between E(a,b) and -cos(angle) over 5000 random pairs: 4.44e-16
+    harmonics of E(t) (1st, 2nd, 3rd, 5th): [-1. -0. -0. -0.]
+ D4 S at 45 degree spacing: 2.828427 (2 sqrt 2 = 2.828427)
