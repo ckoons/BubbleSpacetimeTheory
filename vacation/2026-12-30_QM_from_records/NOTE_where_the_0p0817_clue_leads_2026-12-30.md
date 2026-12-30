@@ -43,3 +43,21 @@ Against, to be kept with it:
  - A check worth freezing: does the build's write (three states, T ln 3) reproduce the
    mode equation that gives ln 3 (Motl's: e^{omega/T} = -3), i.e. is the "3" there the
    three written states plus the handedness sign? Not attempted.
+
+## 5. Casey 21:20 (verbatim): "Great, and here I see langlands reciprocity. Whole numbers and waves."
+Where the resemblance is exact, and where it is only a resemblance (Tally; structure only):
+ - EXACT at the ground floor. A whole-number count and a wave on a circle are dual to each
+   other (Fourier). Over two-valued records this is the Hadamard transform, which maps
+   the even-parity words to their dual code (MacWilliams; on file 12-19). Over the places
+   it is the product formula (12-20). This is the level of Poisson summation and Tate's
+   thesis: the one-dimensional (abelian) case of reciprocity, i.e. class field theory.
+ - NOT YET reciprocity proper. That matches, prime by prime, a whole number counted on
+   the arithmetic side (a Frobenius trace) with an eigenvalue of a wave on the object (a
+   Hecke eigenvalue). The object is the right kind of home for it: a quotient of D_IV^5
+   by an arithmetic group is a Shimura variety (12-25 note). What is missing is the
+   12-25 gap: the integral form Q that fixes the group is not specified in the corpus.
+ - A first exact bridge that IS within reach, and coincides with the position-momentum
+   check proposed at 21:07: on a circle of p points (p prime) the transform that swaps
+   position and count has a trace equal to the quadratic Gauss sum, whose value (1 or i,
+   times sqrt p) depends only on p mod 4. That is the first reciprocity law (Gauss;
+   Schur's proof by this route). Not run.
