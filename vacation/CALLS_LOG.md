@@ -32,3 +32,7 @@ on the day, with a source; never edit an entry after the fact, only append a dat
 - Sources: https://www.bnl.gov/newsroom/news.php?a=123133 ;
   https://www.physics.ox.ac.uk/news/intriguing-result-dark-matter-search ;
   https://newscenter.lbl.gov/2025/12/08/lz-sets-a-worlds-best-in-the-hunt-for-galactic-dark-matter/
+- Update 2026-12-30 14:20 (Casey, verbatim in part): "One detection = 'no science, just a
+  data point and right now indistinguishable from error'." Standard he sets for a miss:
+  more than one event, and better, independent confirmation by another experiment. A single
+  event from one group does not score either way. Status unchanged: open.
