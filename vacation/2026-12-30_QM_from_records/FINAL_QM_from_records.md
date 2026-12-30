@@ -1,5 +1,5 @@
-# Quantum mechanics from records: final statement, v1.1
-2026-12-30 (v1.0 19:45; v1.1 20:05 adds step K). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
+# Quantum mechanics from records: final statement, v1.2
+2026-12-30 (v1.0 19:45; v1.1 20:05 adds step K; v1.2 20:15 keeps both routes to the squares rule). Tally with Casey. A proposal for Lyra, Cal and Keeper. Not corpus.
 Every check was frozen and pushed before it was run; commit hashes are in the step files.
 
 ## 0. In one paragraph
@@ -27,8 +27,8 @@ S7 The unwritten state is not counted: three written states, one null. (Casey 12
 |---|---|---|---|
 | A | S2 | Three axes generate 8 independent elements (1+3+3+1). Their ordered product commutes with everything and squares to minus one: the imaginary unit IS the handedness. Works for 3 and 7 axes, no other count from 2 to 7. | D |
 | H | S2, S3, S5 | Two sites: 64 elements, split by handedness into two halves. With one handedness the pair has 4 = 2 x 2 states. The product rule is no longer assumed. Real numbers only. | D |
-| C | S2 + Gleason | Three perpendicular alternatives force odds = squared direction cosines. With two alternatives the classical rule also works. | B; a second route, needing Z1 only, is step K |
-| K | H, S2, S5 + Zurek | Squares from the pair: an exchange of two records at one site is undone at the other, so shared equal pieces have equal odds; unequal cases split into equal pieces by operations elsewhere; counting gives the square. Sharing is what forces it (unequal: best undoing 2 a0 a1 < 1). Product rule checked for 3 and 4 sites. | D given Z1, Z4, Z5 |
+| C | S2 + Gleason | Three perpendicular alternatives force odds = squared direction cosines. With two alternatives the classical rule also works. | B, needs A1; primary route |
+| K | H, S2, S5 + Zurek | Squares from the pair: an exchange of two records at one site is undone at the other, so shared equal pieces have equal odds; unequal cases split into equal pieces by operations elsewhere; counting gives the square. Sharing is what forces it (unequal: best undoing 2 a0 a1 < 1). Product rule checked for 3 and 4 sites. | D given Z1, Z4, Z5; cross-check route |
 | C4, H4 | S3, S4 | The three joint records of a pair multiply to the handedness. Allowed words: 000, 011, 101, 110 (zero parity). 000 = opposite on all three = the null. | D |
 | D, H5 | above | Exactly one pair state is opposite on all three axes. Its correlation is minus the cosine (to 1e-15) and the four-setting sum is 2.8284, the quantum maximum. "Same on all three" is impossible. | D |
 | B | Bell | Records fixed locally at each site give the triangle correlation and a sum of 2. They cannot reach 2.8284. | B, checked |
@@ -54,10 +54,20 @@ S7 The unwritten state is not counted: three written states, one null. (Casey 12
 10 fermions: records are idempotents; identical particles not treated.
 
 ## 4. Assumptions still carried
-Z1 Records at a site have definite odds, fixed by the state alone. (Replaces A1 and A2
-   of v1.0 via step K. Critics of Zurek's route put its weight here.)
-Z4 Odds of exclusive records add and total one. Z5 Odds do not jump as the state varies.
-   (Kochen-Specker still applies: the OUTCOMES must depend on the surroundings.)
+The squares rule has TWO independent routes; it needs only one set to hold. (v1.2,
+Casey 20:12: keep both; the first set reads better.)
+ Route 1, primary (step C, Gleason): A1 odds for an alternative do not depend on which
+   other alternatives accompany it; plus at least three alternatives (the three axes).
+   A theorem with no standing objection.
+ Route 2, cross-check (step K, Zurek): Z1 records at a site have definite odds fixed by
+   the state alone; Z4 exclusive odds add and total one; Z5 no jumps. Critics put this
+   route's weight in Z1.
+ Both sets hold SIMULTANEOUSLY on the same object (rule of 12-25): the squares rule itself
+   satisfies A1, Z1, Z4 and Z5 at once, so neither set is empty and they do not conflict.
+   Each route makes the other's assumptions into consequences.
+ The comparator's threshold (A2 of v1.0) is not a separate assumption about nature: once
+   the rule holds by either route, a mechanism that reproduces it must use that threshold.
+ (Kochen-Specker still applies: the OUTCOMES must depend on the surroundings.)
 A3 S2 itself: twice = same, and opposite sign on reordering.
 A4 The mixing angle per tick and the unit on it (F). This is where mass enters, as a number
    put in.
