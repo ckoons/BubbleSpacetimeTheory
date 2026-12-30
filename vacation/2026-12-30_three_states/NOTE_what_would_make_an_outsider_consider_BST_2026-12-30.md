@@ -80,3 +80,36 @@ not a ruler alone; and the freedom that remains is not a parameter but the CHOIC
 formula, so the falsifier has full force only where the formula was fixed before the
 number was looked at (tier 1; the Derived third of the register), and less where a formula
 was found by search (count of readings tried).
+
+## Addendum — Casey 14:31, the ladder as a verifier
+Verbatim: "One verifier is can a theory derive GR, then QM (actually physicists seem to
+want to find the simplest framework to derive QM because its derivable), and then the
+standard Model. Bst does the first two, explains some open questions without adding any
+machinery, and even gets the first two elements tight, the masses are tricky for the rest
+and I suspect we will do better on several 'magic numbers' which means there is more
+physics than meets the eye to composing heavier nuclei."
+
+Scorecard from the corpus's own tier lines (Spine INDEX state block; Lectures 3, 5, 9),
+read today:
+- QM: rules 1-4, 6, 7, 8, 10 Derived on the Hardy space; rule 5 proved with a caveat;
+  rule 9 structure-derived (Lecture 3). The corpus claims this rung.
+- GR: Derived: the descent's structure, the (3,1) signature, the causal order. Input: the
+  frame (T2565). "Not claimed: G from nothing; Lambda derived; the mass gap; an Einstein
+  equation on the object; the descent as predicted" (Lecture 9 tier line). So the register
+  does NOT claim the field equation. This week's thermodynamic route (12-26 note; 12-29
+  section 25: momentum per area recorded, entropy = circles, T ln 3 per commitment) is the
+  candidate to close that line; it has not been through the register or Cal.
+- SM: gauge skeleton, one generation with its hypercharges, single chirality, three
+  generations at the floor, conserved charges, the mixing mechanism: Derived. Five of 26
+  parameters. "Forces the kinematics ... and none of the dynamics"; no mass gap.
+- Light nuclei on file: helium-4 binding 28.34 against 28.296 MeV (0.16%), helion and
+  triton at 0.10 to 0.15%, all tier I (identified). The deuteron row has NO BST value.
+- Magic numbers: all seven reproduced with spin-orbit ratio 6/5 (first three D, rest PD);
+  184 predicted. The standard shell model also expects 184 for neutrons, so that row does
+  not separate the two.
+Suggestion (Tally): the place where "more physics than meets the eye" is already measured
+is far from stability: 20 and 28 stop being magic in neutron-rich nuclei and 16, 32, 34
+appear. A two-lattice account (Casey 12-24, 12-29) that gave THOSE would separate BST from
+the simple shell model. Not attempted.
+FLAG for Lyra/Cal: Lecture 9 "not claimed: an Einstein equation on the object" against the
+12-26 and 12-29 thermodynamic assembly.
