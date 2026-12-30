@@ -11,6 +11,7 @@ work. Keep this brief under one page.
 4. vacation/2026-12-26_action_and_field_equation/AGENDA_open_items_as_of_2026-12-26_evening.md
 5. vacation/2026-12-28_ledger_and_dispersion/NOTE_unused_lines_of_attack_2026-12-28.md
 6. vacation/INDEX_of_recurrences.md — look numbers up here BEFORE judging a match.
+   Also vacation/CALLS_LOG.md — Casey's dated calls on other results; append, never edit.
 7. vacation/2026-12-29_recount/RECOUNT_commitment_levels_2026-12-29.md (sections 5 to 14:
    the commitment at each level, as Casey settled it on 12-29).
 
