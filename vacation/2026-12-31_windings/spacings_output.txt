@@ -1,0 +1,7 @@
+Spacings from measured radii (each radius = root-mean-square distance from the centre; treated as a length; crude)
+deuteron (1 link):   proton-neutron 3.95 fm = 4.69 proton radii
+tritium  (2 links):  proton-neutron 2.89 fm = 3.43 ; neutron-neutron 3.22 fm = 3.83 ; proton to the line joining the neutrons 2.40 fm = 2.85 proton radii
+helium-4 (4 links):  every pair 2.41 fm = 2.86 proton radii ; distance between the proton pair and the neutron pair (opposite edges) 1.70 fm = 2.03 proton radii
+heavy nuclei (density 0.16 per fm^3): nearest neighbours if close-packed 2.07 fm = 2.46 proton radii ; cube-root spacing 1.84 fm
+binding energy per link (MeV): deuteron 2.22 ; tritium 4.24 ; helium-4 7.07
+size a loosely bound pair must have from its binding alone, hbar/sqrt(m E): deuteron 4.32 fm
