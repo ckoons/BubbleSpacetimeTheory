@@ -1,0 +1,7 @@
+A =   4: radius 1.90 fm ; share of nucleons within one proton diameter of the surface = 1.00
+A =  12: radius 2.75 fm ; share of nucleons within one proton diameter of the surface = 0.94
+A =  16: radius 3.02 fm ; share of nucleons within one proton diameter of the surface = 0.91
+A =  40: radius 4.10 fm ; share of nucleons within one proton diameter of the surface = 0.79
+A =  56: radius 4.59 fm ; share of nucleons within one proton diameter of the surface = 0.75
+A = 120: radius 5.92 fm ; share of nucleons within one proton diameter of the surface = 0.63
+A = 208: radius 7.11 fm ; share of nucleons within one proton diameter of the surface = 0.56
