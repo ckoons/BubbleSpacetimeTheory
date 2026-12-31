@@ -70,3 +70,5 @@ control has yet been run on the readings of 12-26 to 12-28 specifically.
 - 24 = 1 + 1 + 8 + 6 + 8 (12-30 step R): the group made by 'compare two axes' and 'copy three axes' (x^2 = y^3 = -1). 6 = plus and minus the three areas. Different group from step H's 24 = 6 x 4.
 - 3 again (12-31 windings): most neutrons per proton in any bound nucleus = exactly 3 (He-8); trefoil diagram determinant = 3. 1 to 1.55: stable nuclei (three to two links per neutron). Tensor operator on the four words: 0, -4, +2, +2. 109.47 deg = the four zero-parity words as signs.
 - 0.4150 bits = log2(4/3) again (12-31): shared information of a bonded pair whose direction is unknown. One proton diameter: floor of nucleon spacing; He-4 layer gap 1.013 D; T3 He-4 pair distance 1.432 D vs sqrt 2.
+
+- 2026-12-31: 3 and 8 as N^2-1 for N = 2, 3 places (clock-and-shift products other than identity) = counts of weak carriers and gluons. Textbook. See 2026-12-31_windings/NOTE_table_of_carriers_and_operations.

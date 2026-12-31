@@ -1,0 +1,2 @@
+N=2 places: clock-and-shift products other than identity = 3 ; independent = 3 ; all traceless = True ; N^2-1 = 3
+N=3 places: clock-and-shift products other than identity = 8 ; independent = 8 ; all traceless = True ; N^2-1 = 8
