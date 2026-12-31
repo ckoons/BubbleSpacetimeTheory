@@ -32,3 +32,17 @@ thickness should follow from the number of excess neutrons and the spacing found
 midday (1.09 to 1.23 proton diameters between neighbours), with nothing fitted.
 Compare with lead-208 and calcium-48. Disclosure: both measured values are already in
 my memory (above), so this would be tier 2.
+
+## Addendum 20:11: Casey (verbatim)
+"Tell me do neutrons when near a nucleus show ant attraction? Simply to lower their
+potential energy."
+Reply given (standard physics, all from memory, nothing looked up or computed):
+- Yes. Within about 1 to 2 fm of the surface a neutron feels a well about 50 MeV deep.
+  No electric barrier, so even very slow neutrons are captured; the capture releases
+  the binding energy as light (2.22 MeV on hydrogen, typically 6 to 8 MeV on heavier
+  nuclei). Beyond a few fm: nothing (short range).
+- The well a neutron feels is shallower in neutron-rich nuclei and deeper in
+  proton-rich ones (textbook form, depth about 51 - 33 (N - Z)/A MeV for a neutron):
+  a neutron is drawn more strongly to protons than to neutrons. Taken to the two
+  extremes the formula gives 84 against 18 MeV. Same direction as Casey's strong and
+  weak bonds; the size is a different measure from W6's 0.4 and is not compared.
