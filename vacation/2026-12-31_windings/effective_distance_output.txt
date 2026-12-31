@@ -1,0 +1,4 @@
+electron: length that grows with mass G m/c^2 = 6.765e-58 m ; length that shrinks with mass hbar/(m c) = 3.862e-13 m ; product = 2.6123e-70 m^2
+proton  : length that grows with mass G m/c^2 = 1.242e-54 m ; length that shrinks with mass hbar/(m c) = 2.103e-16 m ; product = 2.6123e-70 m^2
+Planck length squared G hbar/c^3 = 2.6123e-70 m^2
+units: distance x acceleration = m^2/s^2 = energy per unit of mass ; force = mass x acceleration

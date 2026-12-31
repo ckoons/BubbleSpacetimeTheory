@@ -186,3 +186,16 @@ Reply given (nothing computed beyond hbar/Mc^2 = 6.582e-22 MeV s / 80377 MeV = 8
 - STD caveat: the W stage lasts about 8e-27 s, against 878 s for the neutron. At a
   collider with enough energy the W is resolved as a thing in itself. Same matrix,
   seen with a finer clock: consistent with Casey's statement, not against it.
+
+## Addendum 15:01: Casey (verbatim)
+"Effective-Distance * acceleration = force"
+Reply given (output: effective_distance_output.txt). NOT settled; question asked.
+- As ordinary units: distance x acceleration is energy per unit of mass, not force.
+  Force = mass x acceleration. So the sentence is exactly Newton's law IF mass is being
+  written as a length ("effective distance").
+- Two standard ways to write a mass as a length: G m/c^2 (grows with mass) and
+  hbar/(m c) (shrinks with mass). Their product is the Planck length squared for every
+  mass (checked for electron and proton) - the corpus's boundary ruler.
+- Only the first is PROPORTIONAL to mass, which is what the sentence needs.
+- ASKED Casey: which length is the effective distance, or is something else meant
+  (for example the range of a carrier)?
