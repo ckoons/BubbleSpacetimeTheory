@@ -1,0 +1,16 @@
+units not recognised: [] ; entries with neither half-life nor abundance (left out): 473 e.g. ['Li-3', 'Li-12', 'Be-5', 'B-6', 'B-16', 'B-18', 'B-20', 'B-21']
+bound nuclei (A >= 2): 3051 ; of them not radioactive with a listed abundance: 252
+W1a neutrons per proton: least 0.5000 (He-3) ; most 3.0000 (He-8) ; any outside [1/3, 3]: False
+    six most neutron-rich: ['He-8 3.000', 'B-19 2.800', 'C-22 2.667', 'Li-11 2.667', 'Be-14 2.500', 'B-17 2.400']
+    six most proton-rich: ['He-3 0.500', 'C-9 0.500', 'Si-22 0.571', 'Mg-19 0.583', 'B-8 0.600', 'O-13 0.625']
+    H bound: ['H-2', 'H-3']
+    He bound: ['He-3', 'He-4', 'He-6', 'He-8']
+    Li bound: ['Li-6', 'Li-7', 'Li-8', 'Li-9', 'Li-11']
+    Be bound: ['Be-7', 'Be-9', 'Be-10', 'Be-11', 'Be-12', 'Be-14']
+W1c entries with no protons in the table: [] (the table starts at hydrogen; looked up separately)
+W1d not-radioactive: least 0.500 (He-3) ; most 1.550 (Hg-204) ; above 1.5: 14 of 252: ['Tl-203 1.506', 'Ir-193 1.506', 'Pb-206 1.512', 'Hg-201 1.512', 'Pt-196 1.513', 'W-186 1.514', 'Yb-176 1.514', 'Pb-207 1.524', 'Hg-202 1.525', 'Os-192 1.526', 'Tl-205 1.531', 'Pb-208 1.537', 'Pt-198 1.538', 'Hg-204 1.550']
+    protons 2-20: mean neutrons per proton 1.094 ; links used per neutron if every proton uses three: 2.74
+    protons 21-40: mean neutrons per proton 1.233 ; links used per neutron if every proton uses three: 2.43
+    protons 41-60: mean neutrons per proton 1.347 ; links used per neutron if every proton uses three: 2.23
+    protons 61-83: mean neutrons per proton 1.468 ; links used per neutron if every proton uses three: 2.04
+    not-radioactive nuclei with exactly one neutron per proton: ['H-2', 'He-4', 'Li-6', 'B-10', 'C-12', 'N-14', 'O-16', 'Ne-20', 'Mg-24', 'Si-28', 'S-32', 'Ar-36', 'Ca-40']

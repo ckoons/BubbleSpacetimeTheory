@@ -1,0 +1,26 @@
+=== W4: topology ===
+W4a loop of +1 turns round the point, 200 random deformations: count min 1.000000 max 1.000000
+W4a loop of +2 turns round the point, 200 random deformations: count min 2.000000 max 2.000000
+W4a loop of -3 turns round the point, 200 random deformations: count min -3.000000 max -3.000000
+    point outside the loop: 0.000000
+W4b linking count: linked once -1.0000 ; apart 0.0000 ; second loop going round twice -2.0000
+    trefoil diagram determinant 3 ; round loop 1
+=== W2: tensor operator on the words ===
+W2a identity 3(s1.r)(s2.r) - s1.s2 = 2 J_r - J_a - J_b, worst miss over 500 directions: 8.9e-16
+    line along axis 3: value on null 0 ; word with odd axis 3: 2 ; odd axis 1: 2 ; odd axis 2: -4
+    joint record on the line (axis 3) for those four: [-1, 1, 1, -1]
+=== W1: counting against the table ===
+    half-life units not recognised (treated as not bound): ['Eyear', 'Gyear', 'Myear', 'Pyear', 'Tyear', 'Yyear', 'Zyear', 'asec', 'day', 'hour', 'kyear', 'minute', 'msec', 'nsec', 'psec', 'sec', 'usec', 'year', 'ysec', 'zsec']
+    bound nuclei in the table (A >= 2): 336 ; not radioactive: 336
+W1a neutrons per proton: least 0.4444 (F-13) ; most 3.0000 (Li-12)
+    six most neutron-rich: ['Li-12 3.000', 'C-23 2.833', 'B-18 2.600', 'N-25 2.571', 'O-28 2.500', 'C-21 2.500']
+    six most proton-rich: ['F-13 0.444', 'He-3 0.500', 'Na-17 0.545', 'P-24 0.600', 'Ar-29 0.611', 'Al-21 0.615']
+    hydrogen, bound: ['H-2'] ; helium: ['He-3', 'He-4']
+W1d not-radioactive nuclei: least 0.444 (F-13) most 3.000 (Li-12) ; count above 1.5: 36 of 336
+    protons 1-20: mean neutrons per proton 1.277  -> links used per neutron if every proton uses three: 2.35
+    protons 21-40: mean neutrons per proton 1.099  -> links used per neutron if every proton uses three: 2.73
+    protons 41-60: mean neutrons per proton 1.320  -> links used per neutron if every proton uses three: 2.27
+    protons 61-83: mean neutrons per proton 1.464  -> links used per neutron if every proton uses three: 2.05
+W2b deuteron quadrupole moment in the table: 0.002857800107449293 +- 3.000000106112566e-07 (barn) ; spin 1
+=== W3: tetrahedron of words ===
+W3b the four zero-parity sign patterns: all six angles [109.4712, 109.4712, 109.4712, 109.4712, 109.4712, 109.4712] ; arccos(-1/3) = 109.4712
