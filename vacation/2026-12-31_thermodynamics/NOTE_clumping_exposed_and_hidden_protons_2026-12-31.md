@@ -10,9 +10,10 @@ surface neutrons and accept a weak bond"
 ## What fits (standard facts)
 - Liquid: nuclei have nearly constant density and no crystal order.
 - Everything is surface in light nuclei. Share of nucleons within one proton diameter
-  of the surface (uniform sphere, radius 1.2 A^(1/3) fm): 1.00 up to A = 16, 0.80 at
-  40, 0.75 at 56, 0.63 at 120, 0.55 at 208. So in light nuclei every proton is
-  "exposed", and that is where equal numbers rule (stable N = Z ends at calcium-40).
+  of the surface (uniform sphere, radius 1.2 A^(1/3) fm): 1.00 at A = 4, 0.94 at 12,
+  0.91 at 16, 0.79 at 40, 0.75 at 56, 0.63 at 120, 0.56 at 208. (First written from an
+  estimate before the output was read; corrected.) So in light nuclei nearly every
+  proton is "exposed", and that is where equal numbers rule (stable N = Z ends at calcium-40).
 - Neutrons on the outside: neutron-rich nuclei have a neutron skin (lead-208 about
   0.28 fm, calcium-48 about 0.12 fm), and the lightest neutron-rich ones have halos
   (lithium-11, helium-6): loosely held outer neutrons = weak bonds at the surface.
