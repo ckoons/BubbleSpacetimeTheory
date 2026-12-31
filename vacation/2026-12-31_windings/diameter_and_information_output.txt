@@ -1,0 +1,10 @@
+proton diameter 1.6824 fm
+centre-to-centre spacings in proton diameters: deuteron 2.35 ; tritium p-n 1.72, n-n 1.91 ; helium-4 1.43 ; heavy nuclei 1.09 (cube root) to 1.23 (close-packed)
+helium-4: pair distance 2.410 fm = 1.432 D (sqrt 2 = 1.414) ; proton pair to neutron pair 1.704 fm = 1.013 D
+four nucleons on alternate corners of a cube of side D: radius from centre 1.4570 fm ; measured helium-4 structure radius 1.4758 (point-proton, from charge radius: 1.4918)
+volume filled by nucleons of radius 0.8412 at 0.16 per fm^3: 0.40 (touching spheres: 0.34 diamond, 0.52 simple cubic, 0.68 body-centred, 0.74 close-packed)
+spin of a bonded pair, direction unknown (three written words equally)   mutual information 0.4150 bits ; entangled: False
+one loop, spins both along the line                                      mutual information 0.0000 bits ; entangled: False
+a single word (closed pair)                                              mutual information 2.0000 bits ; entangled: True
+the opposite pair (commitment record of the deuteron)                    mutual information 2.0000 bits ; entangled: True
+2 - log2(3) = log2(4/3) = 0.4150 bits
