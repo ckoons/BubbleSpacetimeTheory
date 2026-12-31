@@ -102,3 +102,27 @@ Reply given (output: neutrino_flatten_output.txt; masses 0.01-0.1 eV are ASSUMED
   (3): the third carrier takes away the handedness that the write did not use (A5: a
   write takes ONE handed half).
 - ASKED: is "flatten" this loss of one handed half, or something else?
+
+## Addendum 14:47: Casey (verbatim)
+"Let's really speculate. Mass is in 3D 'energy = mass & momentum' . I think all three
+stay in 3D, what 4D 'uses' is the 'handedness' to balance the 4D rotation. I'm
+speculating that rotation in 4D showed 2 mass 'planes' and one 'massless when the mass
+planes are edge on."
+Reply given (output: four_d_rotation_output.txt; first run of the script had a sign slip
+in the right-handed part, corrected, both noted):
+- Standard mathematics: a rotation in 4D turns TWO planes at once (angles a, b) and
+  splits exactly into a left-handed part (a+b)/2 and a right-handed part (a-b)/2.
+  Checked. Equal turns = one handed part only. So "4D uses handedness to balance the
+  rotation" is literally how 4D rotations are built. In our build mass needs BOTH handed
+  halves (steps L, M), so one-handed = massless.
+- THE CORPUS ALREADY SAYS "two masses and one zero": data/bst_predictions.json,
+  "Lightest neutrino exactly massless": m_nu1 = 0 exactly, the null vector of the RANK-2
+  Majorana matrix (T2563/T2524), normal ordering, sum 0.0588-0.0590 eV. A 3x3 matrix
+  built from two planes has two non-zero values and one zero (checked). Casey's two mass
+  planes = that rank 2 (rank = 2 is one of the five integers).
+- Edge-on: a plane tilted fully out of 3D shows zero area there (cos of the tilt).
+- Live test already in the corpus: double-beta decay band 1.52-3.70 meV; a detection
+  well above 3.7 meV kills m_1 = 0. Cosmological sum of masses is the other test (no
+  number looked up today).
+- NOT shown: that the two planes of a 4D rotation ARE the two rows of the corpus's
+  rank-2 matrix. That identification is the open step. For Lyra/Cal.

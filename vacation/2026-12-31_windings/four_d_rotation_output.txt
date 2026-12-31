@@ -1,0 +1,13 @@
+a 4D rotation turns two planes at once, by angles a and b; it splits into a left-handed and a right-handed part (first run had a sign slip in the right part; this is the corrected run)
+  planes turn by +0.70 and +0.20 : left part +0.45 , right part +0.25 ; product reproduces the rotation: True
+  planes turn by +0.70 and +0.70 : left part +0.70 , right part +0.00 ; product reproduces the rotation: True   <- one handed part only
+  planes turn by +0.70 and -0.70 : left part +0.00 , right part +0.70 ; product reproduces the rotation: True   <- one handed part only
+  planes turn by +0.70 and +0.00 : left part +0.35 , right part +0.35 ; product reproduces the rotation: True
+  planes turn by +1.30 and -0.40 : left part +0.45 , right part +0.85 ; product reproduces the rotation: True
+all reproduced: True
+  plane tilted  0 deg out of the 3D space: its area seen in 3D = 1.000
+  plane tilted 30 deg out of the 3D space: its area seen in 3D = 0.866
+  plane tilted 60 deg out of the 3D space: its area seen in 3D = 0.500
+  plane tilted 90 deg out of the 3D space: its area seen in 3D = 0.000
+a 3x3 matrix built from two planes (rank 2) has values [-0.0, 0.802116, 2.818696]
+if the lightest mass is zero (splittings from memory 7.5e-05, 2.5e-03 eV^2): masses 0, 0.0087, 0.0500 eV ; sum 0.0587 eV
