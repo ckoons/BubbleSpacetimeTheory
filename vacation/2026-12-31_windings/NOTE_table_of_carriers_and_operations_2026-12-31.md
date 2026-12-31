@@ -199,3 +199,27 @@ Reply given (output: effective_distance_output.txt). NOT settled; question asked
 - Only the first is PROPORTIONAL to mass, which is what the sentence needs.
 - ASKED Casey: which length is the effective distance, or is something else meant
   (for example the range of a carrier)?
+
+## Addendum 15:08: Casey (verbatim; the message ends with a stray "v")
+"Correct, in natural units everything simplifies and we lose some complexity. I think
+'mass' lets us observe a 5D process slowed down in 3D. For me, effective-distance is
+related to the probability of an event and the 'acceleration increasing the probability'
+initiates an energy transfer v"
+Reply given (output: distance_probability_output.txt; references from memory, not
+looked up today):
+- Distance as probability (STD form): where a probability falls off over a range R,
+  P = exp(-d/R), so d = R x ln(1/P): distance = range x surprise. ln(1/P) is Shannon's
+  measure. So an "effective distance" IS an amount of information, in units of a range.
+- Acceleration as probability of events (STD): an accelerated charge radiates, at a rate
+  that grows as acceleration squared (Larmor); an accelerated observer sees a
+  temperature proportional to the acceleration (Unruh). Jacobson's derivation of the
+  field equation, which Casey's 12-26 note follows, uses that temperature.
+- The sentence itself, in that language, exists: Verlinde 2010. Force x distance =
+  temperature x entropy change; temperature = hbar a/(2 pi c k); entropy change =
+  2 pi k per wave length hbar/(m c) moved. Product = m a exactly (checked, electron and
+  proton, two accelerations). So the effective distance is the WAVE length: one fixed
+  amount of information per wave length moved; mass = information per distance.
+  This answers the 15:01 question: the length that shrinks with mass, used as the
+  distance per unit of information.
+- Caveat (STD): Verlinde's proposal is disputed; it is not established physics.
+- Fits Casey: gravity as boundary condition, not a carrier; ln 3 per unit.

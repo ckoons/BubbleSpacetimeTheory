@@ -1,0 +1,8 @@
+electron a=9.81e+00 m/s^2: temperature seen = 3.978e-20 K ; entropy per wave length moved = 2 pi k ; T x dS / wave length = 8.936305e-30 N ; m a = 8.936305e-30 N
+electron a=1.00e+20 m/s^2: temperature seen = 4.055e-01 K ; entropy per wave length moved = 2 pi k ; T x dS / wave length = 9.109384e-11 N ; m a = 9.109384e-11 N
+proton   a=9.81e+00 m/s^2: temperature seen = 3.978e-20 K ; entropy per wave length moved = 2 pi k ; T x dS / wave length = 1.640842e-26 N ; m a = 1.640842e-26 N
+proton   a=1.00e+20 m/s^2: temperature seen = 4.055e-01 K ; entropy per wave length moved = 2 pi k ; T x dS / wave length = 1.672622e-07 N ; m a = 1.672622e-07 N
+probability falling with distance d over a range R: P = exp(-d/R)  ->  d = R x ln(1/P): distance = range x surprise (in natural units of information)
+  P = 0.5000 : d/R = 0.6931
+  P = 0.3333 : d/R = 1.0986
+  P = 0.0100 : d/R = 4.6052
