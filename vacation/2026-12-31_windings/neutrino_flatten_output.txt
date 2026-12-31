@@ -1,0 +1,9 @@
+mass 0.01 eV, energy 0.100 MeV: 1 - v/c = 5.00e-15 ; weight of the other handed half (1 - v/c)/2 = 2.50e-15 ; mass as a share of the energy = 1.0e-07
+mass 0.01 eV, energy 0.400 MeV: 1 - v/c = 3.12e-16 ; weight of the other handed half (1 - v/c)/2 = 1.56e-16 ; mass as a share of the energy = 2.5e-08
+mass 0.01 eV, energy 0.782 MeV: 1 - v/c = 8.18e-17 ; weight of the other handed half (1 - v/c)/2 = 4.09e-17 ; mass as a share of the energy = 1.3e-08
+mass 0.05 eV, energy 0.100 MeV: 1 - v/c = 1.25e-13 ; weight of the other handed half (1 - v/c)/2 = 6.25e-14 ; mass as a share of the energy = 5.0e-07
+mass 0.05 eV, energy 0.400 MeV: 1 - v/c = 7.81e-15 ; weight of the other handed half (1 - v/c)/2 = 3.91e-15 ; mass as a share of the energy = 1.2e-07
+mass 0.05 eV, energy 0.782 MeV: 1 - v/c = 2.04e-15 ; weight of the other handed half (1 - v/c)/2 = 1.02e-15 ; mass as a share of the energy = 6.4e-08
+mass 0.10 eV, energy 0.100 MeV: 1 - v/c = 5.00e-13 ; weight of the other handed half (1 - v/c)/2 = 2.50e-13 ; mass as a share of the energy = 1.0e-06
+mass 0.10 eV, energy 0.400 MeV: 1 - v/c = 3.13e-14 ; weight of the other handed half (1 - v/c)/2 = 1.56e-14 ; mass as a share of the energy = 2.5e-07
+mass 0.10 eV, energy 0.782 MeV: 1 - v/c = 8.18e-15 ; weight of the other handed half (1 - v/c)/2 = 4.09e-15 ; mass as a share of the energy = 1.3e-07

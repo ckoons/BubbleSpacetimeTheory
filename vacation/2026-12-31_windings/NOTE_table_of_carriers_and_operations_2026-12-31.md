@@ -82,3 +82,22 @@ Reply given (output: set_a_phase_output.txt):
   electron settling into an atom) it is the photon, and there is no W. READ: neutrino
   and photon play the same role, "takes away the old count", in the weak and the
   electromagnetic write. Casey's earlier "neutrino as shed insulation" fits role (3).
+
+## Addendum 14:43: Casey (verbatim)
+"It's interesting. The neutrino is 'excess energy' of the neutron that converts to a
+tiny mass and spends its energy nearly completely on distance the neutrino remains a 5D
+object showing different mass faces. Yes the neutrino IS carying a handless. I believe
+the neutrino might 'flatten' on the 4D boundary."
+Reply given (output: neutrino_flatten_output.txt; masses 0.01-0.1 eV are ASSUMED sizes):
+- STD: the decay's 0.782 MeV is shared between electron and neutrino; the neutrino's
+  mass is under a millionth of its energy; it shows three mass states in turn
+  (oscillation); it carries one handedness (measured).
+- OURS step M: weights of the two handed halves are (1 +- v/c)/2. For a neutrino from
+  this decay 1 - v/c is about 1e-14 to 1e-16, so the other half has weight ~1e-14 or
+  less. READ of "flatten": as v -> c one handed half vanishes; the object keeps one
+  half only. Step S: the share that could turn into the third state goes as 1 - v^2,
+  the same small number.
+- Consistent with Casey's standing position (no right-handed neutrinos) and with role
+  (3): the third carrier takes away the handedness that the write did not use (A5: a
+  write takes ONE handed half).
+- ASKED: is "flatten" this loss of one handed half, or something else?
