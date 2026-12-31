@@ -126,3 +126,22 @@ in the right-handed part, corrected, both noted):
   number looked up today).
 - NOT shown: that the two planes of a 4D rotation ARE the two rows of the corpus's
   rank-2 matrix. That identification is the open step. For Lyra/Cal.
+
+## Addendum 14:51: Casey (verbatim)
+"So why such a complex process for neutron decay. I suspect a 'single' matrix
+multiplication actually describes the full decay/commitment."
+Reply given (output: one_matrix_decay_output.txt):
+- STD: at these energies it IS one matrix. Fermi's contact form: one matrix element,
+  (nucleon step) x (lepton step); the W's range (0.0025 fm) is far below anything the
+  decay can resolve, so the W never appears as a separate stage.
+- Checked: ONE matrix M = 1x1 + lam sum sigma_i x sigma_i on (nucleon spin) x (lepton
+  pair spin) gives 1 + 3 lam^2, the route shares 0.170 / 0.830, and step J's correlation
+  -0.10657. Cut between nucleon and leptons, it is a sum of exactly 4 products with
+  weights in ratio 1 : lam : lam : lam = the no-axis route and the three axis routes.
+- So the "complex process" (W, electron, neutrino; three roles) is that one matrix
+  FACTORED into pieces that each act on one carrier. The carriers are the factors.
+- Shape: one object in, three out, so the matrix is not square. It is an isometry
+  (keeps everything; V^dagger V = 1) and cannot be undone from outside. Same shape as
+  the corpus write tuple (T2630) and as "setting a phase with a third carrier" (14:37).
+- What the one matrix does NOT contain: lam itself and the overall strength (inputs;
+  our A4), and the sharing of energy among the three (a sum over the allowed momenta).

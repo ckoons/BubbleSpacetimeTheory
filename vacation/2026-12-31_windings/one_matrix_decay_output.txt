@@ -1,0 +1,6 @@
+ONE matrix on (nucleon spin) x (lepton pair spin): M = 1x1 + lam * sum_i sigma_i x sigma_i , lam = 1.2754
+  sum of squared entries / 4 = 5.8799 ; 1 + 3 lam^2 = 5.8799
+  share of the no-axis route = 0.1701 ; share of the three axis routes = 0.8299
+  electron-neutrino correlation (1 - lam^2)/(1 + 3 lam^2) = -0.10657 (step J: -0.10657)
+  cut between nucleon and leptons: the one matrix is a sum of 4 products, weights [2.5508, 2.5508, 2.5508, 2.0] (ratio to the first: [1.0, 1.0, 1.0, 0.7841])
+  a map from one two-state object into three (2 -> 8 dims) can keep everything: V^dagger V = identity: True ; but V V^dagger is not the identity (rank 2 of 8): it cannot be undone from the outside alone
