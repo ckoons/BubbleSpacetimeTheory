@@ -72,3 +72,5 @@ control has yet been run on the readings of 12-26 to 12-28 specifically.
 - 0.4150 bits = log2(4/3) again (12-31): shared information of a bonded pair whose direction is unknown. One proton diameter: floor of nucleon spacing; He-4 layer gap 1.013 D; T3 He-4 pair distance 1.432 D vs sqrt 2.
 
 - 2026-12-31: 3 and 8 as N^2-1 for N = 2, 3 places (clock-and-shift products other than identity) = counts of weak carriers and gluons. Textbook. See 2026-12-31_windings/NOTE_table_of_carriers_and_operations.
+
+- 2026-12-31: pair-bond ratio at equal numbers R = 2.35 (medians 2.47, 2.67, 2.28), 1/R = 0.43; NOT a match to 0.4150. See 2026-12-31_windings/RESULT_W6.
