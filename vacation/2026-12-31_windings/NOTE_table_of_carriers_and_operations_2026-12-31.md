@@ -145,3 +145,30 @@ Reply given (output: one_matrix_decay_output.txt):
   the corpus write tuple (T2630) and as "setting a phase with a third carrier" (14:37).
 - What the one matrix does NOT contain: lam itself and the overall strength (inputs;
   our A4), and the sharing of energy among the three (a sum over the allowed momenta).
+
+## Addendum 14:55: Casey (verbatim)
+"The axial strengths are a vector multiplied. Just the information recorded via
+comparison.
+
+Is there a 'quasi-information-theory' algebra for all nuclear phenomena"
+Reply given (output: nuclear_algebra_output.txt; one paper looked up today):
+- Agreed and exact: the axial term is the dot product of two spin vectors, and
+  swap of two objects = (1 + sigma.sigma)/2 (Dirac's exchange identity; checked). So
+  "comparison" and "exchange" are ONE operator. Its values: one "opposite" (-3), three
+  "same" (+1): the null word and the three written words.
+- An algebra exists (STD): Wigner 1937 treats a nucleon as 4 places (2 spin x 2 kind);
+  operators other than identity = 15 = 4^2 - 1 = 3 spin + 3 kind + 9 spin-and-kind
+  (checked). Kind operators = the no-axis decays; spin-and-kind = the axis decays. The
+  modern nuclear force is written with a short fixed list of such two-nucleon operators
+  (identity, comparison of spins, comparison of kinds, both, the tensor operator of W3,
+  spin-orbit).
+- An information-theory version exists and is recent (STD, looked up): Beane, Kaplan,
+  Klco, Savage, Phys. Rev. Lett. 122, 102001 (2019): the nuclear force's low-energy
+  symmetries (Wigner's 4-place symmetry) go with the force creating as little
+  entanglement between nucleons as possible. A conjecture, not a theorem.
+- NOT "all nuclear phenomena": the operator list is fixed, but the strength of each
+  operator as a function of distance is fitted to data, not derived; and collective
+  motion (rotation, fission) needs more than pair operators.
+- Fit to our model: bond = comparison = exchange; the pion carries it; 0.4150 bits per
+  bond. A candidate rule from the 2019 work: nuclei arrange to SHARE AS LITTLE AS
+  POSSIBLE. Not tested by us.
