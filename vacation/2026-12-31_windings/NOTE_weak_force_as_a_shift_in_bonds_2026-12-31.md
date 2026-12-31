@@ -49,3 +49,19 @@ From the leg count: the fraction of a bonded neutron's legs still free, as a pre
 for the in-nucleus factor (measured about 0.75 to 0.8). Needs the rule for how many legs
 are bonded on average. For example two of three legs bonded leaves... not computed; no
 number is claimed here.
+
+## Addendum 13:25: Casey (verbatim)
+"Ok, I don't expect to have new physics, just 'unreasonably good' fit by D_IV^5. So tell
+me , might the weak force be 'communicated information' via a bond or other mechanism."
+Reply given (numbers from memory except where computed; not looked up today):
+- The weak step itself is a contact event: range hbar c/M_W = 0.0025 fm, about 1/700 of
+  a proton diameter. It cannot travel along a 1.7 fm bond.
+- What it CHANGES (which nucleon is the proton) is information that the bond already
+  carries back and forth: a charged pion passing between neutron and proton swaps them.
+  Pion range 1.41 fm.
+- The axis part of the weak force couples to that same carrier (Goldberger-Treiman:
+  f_pi g / m_N = 1.288 against the measured 1.2754, 1%). The no-axis part does not.
+- So: seating = local write; axis part = partly a write on the shared bond (the
+  "two-nucleon" action of the 2019 paper). Matches step O: bonded pair shares 0.415 bits,
+  so a write on one is partly a write about the other. T2 reading, one reading.
+- Open: Casey's number of bonded legs per neutron, needed to freeze the in-nucleus factor.
