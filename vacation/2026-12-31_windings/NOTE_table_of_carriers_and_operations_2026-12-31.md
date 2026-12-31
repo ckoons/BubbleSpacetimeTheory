@@ -61,3 +61,24 @@ Reply given (output: counting_label_output.txt):
   commute (checked). They fail to commute only where one carrier does both.
 - Whole-number complex numbers: 137 = 11^2 + 4^2 = (11+4i)(11-4i). Arithmetic fact; not
   checked against the corpus; no weight.
+
+## Addendum 14:37: Casey (verbatim)
+"Interesting. So let's suppose, in 2D we commit information to a ring and set a phase?
+Is that an operator? Commitment is a process and I see two operators a W and an
+electron. Actually there may be a third the photon"
+Reply given (output: set_a_phase_output.txt):
+- TURNING a phase (clock, shift) is a reversible operator. SETTING a phase is not, on
+  the ring alone: every earlier count goes to the same place (rank 1 of N). It becomes
+  a proper operation only when a second carrier takes the old count away; then nothing
+  is lost (checked N = 2, 3, 5: an isometry). The carrier takes log2 N bits; for three
+  places that is ln 3 in natural units (recurrence, no weight).
+- Corpus T2630 already has this shape: the write is a TUPLE of five operators whose
+  squares sum to the identity (a spherical isometry), not one reversible operator.
+- So a commitment needs three roles: (1) the substitution (W: changes the kind),
+  (2) the record (electron: adds one to the winding count), (3) the carrier that takes
+  away what was there before. Casey's third.
+- Which carrier is the third (STD): in neutron decay it is the neutrino (the photon
+  appears only in a small fraction of decays). In an electromagnetic commitment (an
+  electron settling into an atom) it is the photon, and there is no W. READ: neutrino
+  and photon play the same role, "takes away the old count", in the weak and the
+  electromagnetic write. Casey's earlier "neutrino as shed insulation" fits role (3).
