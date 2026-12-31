@@ -65,3 +65,22 @@ Reply given (numbers from memory except where computed; not looked up today):
   "two-nucleon" action of the 2019 paper). Matches step O: bonded pair shares 0.415 bits,
   so a write on one is partly a write about the other. T2 reading, one reading.
 - Open: Casey's number of bonded legs per neutron, needed to freeze the in-nucleus factor.
+
+## Addendum 13:28: Casey (verbatim)
+"Muons are fermions. No quarks I'd again say 'communicated information' like a quantum
+of energy. The pion is your operator/carrier, like the electron is an operator.carrier/
+writer."
+Reply given (T2 reading, one reading; nothing computed):
+- Every charged weak process hands ONE unit of charge from one carrier to another:
+  neutron -> proton + electron; muon -> electron; charged pion -> muon. Read with corpus
+  K1732 ("permanence is a property of the charge, not the particle"; the record sits on
+  its lightest carrier): the weak step = the record being handed toward a lighter
+  carrier. Muon decay needs no bond: the muon's charge record passes to the electron.
+- Pion as carrier inside the nucleus, electron as carrier/writer outside: same role.
+  The pion's own weak decay strength is the number that appears in the 1% relation for
+  the axial strength (13:25 addendum).
+- What separates it from ordinary EM communication (standard facts): it can change the
+  KIND of carrier, and it uses one handed half only (our assumption A5).
+- Not covered by "handing a charge": the neutral weak processes (neutrino scattering
+  with no charge passed). There only energy and momentum pass, which fits Casey's
+  "like a quantum of energy".
