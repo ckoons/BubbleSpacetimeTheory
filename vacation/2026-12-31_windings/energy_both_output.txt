@@ -1,0 +1,4 @@
+one component, energy 5                         : mean energy 5.0 ; time to first fully distinct state: never (smallest overlap 1.000) ; pi/(difference) = -
+two components, energies 0 and 1, equal weights : mean energy 0.5 ; time to first fully distinct state: 3.1414 ; pi/(difference) = 3.1416
+two components, energies 5 and 6, equal weights : mean energy 5.5 ; time to first fully distinct state: 3.1414 ; pi/(difference) = 3.1416
+two components, energies 0 and 4, equal weights : mean energy 2.0 ; time to first fully distinct state: 0.7854 ; pi/(difference) = 0.7854

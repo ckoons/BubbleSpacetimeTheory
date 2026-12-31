@@ -237,3 +237,20 @@ Reply given (output: energy_as_rate_output.txt; theorems from memory, not looked
   choice.
 - Precision: energy is the MAXIMUM rate, not the flow itself. A system can hold energy
   and change nothing that anyone records.
+
+## Addendum 15:13: Casey (verbatim)
+"Isn't energy 'both' the measure of information flow and when components are summed the
+total / maximal energy?"
+Reply given (output: energy_both_output.txt; units hbar = 1):
+- Yes; my 15:10 wording ("the maximum, not the flow") was too narrow. Per component,
+  energy IS the rate at which that component's phase count advances. Summed over
+  components (with their weights) it is the total.
+- What is checked: a state with ONE component never becomes a distinct state, whatever
+  its energy (overlap stays 1). With two components the first distinct state comes at
+  pi/(difference of the two energies): energies 0,1 and 5,6 give the same time 3.1416;
+  0,4 gives 0.7854. So the flow that can be RECORDED is set by differences between
+  components, i.e. by comparison; the total sets the ceiling.
+- Same shape as the null word: one count alone, like two sites seeing the same
+  direction, records nothing. A comparison is needed.
+- STD: the one thing that responds to the TOTAL, not to differences, is gravity.
+  Fits Casey: gravity is the boundary condition.
