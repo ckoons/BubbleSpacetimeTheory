@@ -223,3 +223,17 @@ looked up today):
   distance per unit of information.
 - Caveat (STD): Verlinde's proposal is disputed; it is not established physics.
 - Fits Casey: gravity as boundary condition, not a carrier; ln 3 per unit.
+
+## Addendum 15:10: Casey (verbatim)
+"Energy ~ flow of information in Shannon terms."
+Reply given (output: energy_as_rate_output.txt; theorems from memory, not looked up):
+- STD, and exact as a LIMIT: an object with energy E can pass through at most
+  2E/(pi hbar) distinct states per second (Margolus-Levitin 1998). Energy is the
+  ceiling on the rate of change, i.e. a channel capacity in Shannon's sense.
+- STD: energy = hbar x rate of phase turning (Planck). Corpus T2624 says the same from
+  inside: the only energy variable it allows is the circle-quantum count, "Planck's
+  relation as a definition". Casey's earlier "energy = time".
+- STD: erasing information costs k T ln 2 per bit (Landauer); ln 3 for a three-way
+  choice.
+- Precision: energy is the MAXIMUM rate, not the flow itself. A system can hold energy
+  and change nothing that anyone records.
