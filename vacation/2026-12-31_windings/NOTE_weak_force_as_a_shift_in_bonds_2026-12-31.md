@@ -20,9 +20,11 @@ A. In a nucleus, YES in this sense: when a neutron becomes a proton the bonds re
    and almost all the energy comes from that. Free neutron: 0.782 MeV. In nuclei the
    same step releases 3.5 to 20 MeV (helium-6 3.5, helium-8 10.7, lithium-11 20.6,
    boron-12 13.4), all but 0.78 of it from the change in binding. And the bonds can
-   forbid it: a neutron in helium-4 turning into a proton would cost about 22 MeV, so
+   forbid it: a neutron in helium-4 turning into a proton would cost about 23 MeV (22.9), so
    bound neutrons do not decay. (Corpus K1732: bound nucleons record; the free neutron
-   dies.) "A proton is seated or it becomes a neutron" is this step run both ways.
+   dies.) In tritium, beryllium-10 and carbon-14 the bonds OPPOSE the step (-0.76,
+   -0.23, -0.63 MeV) and leave only 0.019, 0.56 and 0.16 MeV: those are the famously
+   slow decays. "A proton is seated or it becomes a neutron" is this step run both ways.
 B. But the weak force is not ONLY a bond shift, and measurement separates the two parts
    the way step J separated them (the no-axis route and the three axis routes):
    - The NO-AXIS part is the same in every nucleus. In decays where no spin changes, the
