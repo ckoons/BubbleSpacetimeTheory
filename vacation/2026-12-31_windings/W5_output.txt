@@ -1,0 +1,15 @@
+W5a registrations add to 2: worst miss 1.8e-15 ; largest on any one axis 0.999950
+W5b states with a certain link along the line (axis 3):
+   up-up                  joint-record averages (axes 1,2,3) [0.0, 0.0, 1.0] ; sharp and +1 on: [3] ; each nucleon alone: -0.000 bits undetermined
+   down-down              joint-record averages (axes 1,2,3) [0.0, 0.0, 1.0] ; sharp and +1 on: [3] ; each nucleon alone: -0.000 bits undetermined
+   word, odd axis 1       joint-record averages (axes 1,2,3) [-1.0, 1.0, 1.0] ; sharp and +1 on: [2, 3] ; each nucleon alone: 1.000 bits undetermined
+   word, odd axis 2       joint-record averages (axes 1,2,3) [1.0, -1.0, 1.0] ; sharp and +1 on: [1, 3] ; each nucleon alone: 1.000 bits undetermined
+   for comparison:
+   word, odd axis 3       joint-record averages (axes 1,2,3) [1.0, 1.0, -1.0] ; sharp and +1 on: [1, 2] ; each nucleon alone: 1.000 bits undetermined
+   null                   joint-record averages (axes 1,2,3) [-1.0, -1.0, -1.0] ; sharp and +1 on: [] ; each nucleon alone: 1.000 bits undetermined
+   states with all three axes sharp and +1: space of dimension 0
+W5c nucleons 1,2 in a word state: largest joint-record average either can have with a third: 0.0e+00
+    nucleons 1,2 up-up: nucleon 1 can still agree with a third with certainty: 1.000
+    (a word is a pure state of the pair, so the third is necessarily independent of it)
+W5d one leg: squares of its three axis averages add to at most 1.000000 (so sharp on one line means nothing on the others)
+    three legs, one along each axis, each with a partner leg along the same axis: all three links certain at once: True
