@@ -1,0 +1,49 @@
+# NOTE: is the weak force a "shift" in the nuclear bonds?
+(2026-12-31 13:10 by the clock, Tally. Output: weak_as_bond_shift_output.txt. Groundwork;
+nothing frozen. Two results looked up today: Gysbers et al. 2019; Hardy and Towner.)
+
+## Casey 12:59 (verbatim)
+"Pairing may simply be quark alignment. When electric repulsion is countered two protons
+or three could form bonds, but the exkectric field mayb'interferr' with a nuclear bond
+limiting its effective radius. If a neutron has a leg/quark pointing straight at another
+quark the wave extends a bond. One question , might the weak force be a 'shift' in the
+nuclear bonds?"
+
+## The rule this gives (replaces my "Rule 1 or Rule 2" question)
+A bond forms wherever a leg of one nucleon points straight at a quark of another:
+proton-neutron, neutron-neutron, and proton-proton too once the electric repulsion is
+overcome. Pairing = two legs aligned. That treats protons and neutrons alike, as the
+mirror-pair data require (fact F1 of the 13:00 note).
+
+## Answer in two parts
+A. In a nucleus, YES in this sense: when a neutron becomes a proton the bonds re-form,
+   and almost all the energy comes from that. Free neutron: 0.782 MeV. In nuclei the
+   same step releases 3.5 to 20 MeV (helium-6 3.5, helium-8 10.7, lithium-11 20.6,
+   boron-12 13.4), all but 0.78 of it from the change in binding. And the bonds can
+   forbid it: a neutron in helium-4 turning into a proton would cost about 22 MeV, so
+   bound neutrons do not decay. (Corpus K1732: bound nucleons record; the free neutron
+   dies.) "A proton is seated or it becomes a neutron" is this step run both ways.
+B. But the weak force is not ONLY a bond shift, and measurement separates the two parts
+   the way step J separated them (the no-axis route and the three axis routes):
+   - The NO-AXIS part is the same in every nucleus. In decays where no spin changes, the
+     corrected strength is constant across a dozen nuclei from carbon-10 to cobalt-54
+     (3072 s). The bonds do not touch it. It is the seating itself.
+   - The AXIS part IS shifted by the bonds. Inside nuclei the axial strength is smaller
+     than for a free neutron by a factor of about 0.75, a 50-year puzzle; the 2019
+     first-principles account attributes it to the weak force acting on TWO nucleons at
+     once and to strong correlations between them. 1.2754 x 0.75 = 0.96, close to 1.
+   - The weak force also acts with no nucleon present (muon decay), so it cannot be
+     defined as a bond shift.
+   So the measured statement is the converse of Casey's question for the axis part: the
+   nuclear bonds shift the weak force. And it is exactly the part of the weak force that
+   writes an axis (step J) that the bonds change; the part that writes none is untouched.
+## Reading (T2; one reading)
+Seating a leg is universal (the no-axis part). Which axis gets written depends on what
+that nucleon's legs are already aligned with (the axis part), so a bonded neutron's
+axial strength differs from a free one's. A leg already used in a bond is not free to be
+written: that would LOWER the axis strength in nuclei, as observed.
+## Could be frozen
+From the leg count: the fraction of a bonded neutron's legs still free, as a prediction
+for the in-nucleus factor (measured about 0.75 to 0.8). Needs the rule for how many legs
+are bonded on average. For example two of three legs bonded leaves... not computed; no
+number is claimed here.
