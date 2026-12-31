@@ -1,0 +1,11 @@
+one step on a circle of 137 places: w = 0.998948 + 0.045847 i ; first-order form 1 + i*step = 1 + 0.045863 i ; difference 1.1e-03
+  count   1: w^k = +0.998948 +0.045847 i ; real + count*i*step = 1 +0.045863 i ; size of the second = 1.0011
+  count   2: w^k = +0.995796 +0.091597 i ; real + count*i*step = 1 +0.091725 i ; size of the second = 1.0042
+  count   5: w^k = +0.973823 +0.227309 i ; real + count*i*step = 1 +0.229313 i ; size of the second = 1.0260
+  count  34: w^k = +0.011465 +0.999934 i ; real + count*i*step = 1 +1.559331 i ; size of the second = 1.8524
+  count 137: w^k = +1.000000 -0.000000 i ; real + count*i*step = 1 +6.283185 i ; size of the second = 6.3623
+N=2: shift moves the count by one: X K X^-1 - K = diag[1, -1] ; ZX = wXZ: True
+N=3: shift moves the count by one: X K X^-1 - K = diag[2, -1, -1] ; ZX = wXZ: True
+N=5: shift moves the count by one: X K X^-1 - K = diag[4, -1, -1, -1, -1] ; ZX = wXZ: True
+reading the count (3 places) and changing the kind (2 places) commute: True
+137 = 11^2 + 4^2 = 137 ; (11+4i)(11-4i) = (137+0j)

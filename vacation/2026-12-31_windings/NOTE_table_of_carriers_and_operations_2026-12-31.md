@@ -41,3 +41,23 @@ The count N^2 - 1 is textbook; it is NOT evidence for BST.
   questions. Step P showed the entropy bound (never below log2 N) holds there.
 ## Not done
 No coupling strengths, no masses, no rates come from this table.
+
+## Addendum 14:31: Casey (verbatim)
+"Thanks. For phases, those are perhaps 'counting labels' . Instead of identity changing
+'counting labels' changes order. The phases/counts are 'one' label and you are right,
+phases and identities don't commute. Might they be real + count * i 'complex numbers'"
+Reply given (output: counting_label_output.txt):
+- Yes, a phase is a counting label: the place k on a circle of N places. Shift adds one
+  to the count; clock reads it. Checked N = 2, 3, 5.
+- "real + count x i" is exact for ONE small step and is the first-order form in general:
+  one step = 1 + i x (step); k steps = that number multiplied by itself k times, which
+  stays on the circle. The plain sum 1 + i k (step) leaves the circle (size grows). So
+  the count belongs in the EXPONENT: the count is how many times one fixed complex
+  number has been multiplied in.
+- In our build the i is the handedness unit V (step A). So count x i = a count of turns
+  with a sense: a winding count.
+- Correction to Casey's wording of what does not commute: reading a count and changing
+  THAT count do not commute; reading a count and changing a KIND on a separate label do
+  commute (checked). They fail to commute only where one carrier does both.
+- Whole-number complex numbers: 137 = 11^2 + 4^2 = (11+4i)(11-4i). Arithmetic fact; not
+  checked against the corpus; no weight.
