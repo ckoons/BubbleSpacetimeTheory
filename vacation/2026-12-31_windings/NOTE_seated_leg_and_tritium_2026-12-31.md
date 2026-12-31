@@ -20,11 +20,17 @@ proton keeps one seated: two links, two neutrons. That removes the "hydrogen sto
 two" item from the kept-against list, as an explanation offered after the fact (T2).
 
 ## What the table says (post hoc; I knew the light end)
-Of 3051 bound nuclei only 13 have more than two neutrons per proton; all have two to
-eight protons, none is hydrogen: helium-8, boron-19, carbon-22, lithium-11, beryllium-14,
-boron-17 and a few more (list in the output). On Casey's reading those are the nuclei in
-which protons have been "pried out" and give their third winding. Every one of them is a
-known loosely bound, neutron-halo-type nucleus.
+CORRECTION: I first wrote "13, with two to eight protons" here before the count had run.
+The count is 17, with two to twelve protons (list in the output). One of them, oxygen-26,
+is in only because its half-life (a few picoseconds, by two-neutron emission) is just
+over my 1e-12 s line; it is not bound in the usual sense. So 16.
+None is hydrogen. They are helium-8, boron-19, lithium-11, carbon-22, beryllium-14,
+boron-17 and ten more at the neutron-rich edge. On Casey's reading these are the nuclei
+in which some protons have been "pried out" and give their third winding: at least 2 of
+2 in helium-8, 4 of 5 in boron-19, 1 or 2 in the others. Several are well-known
+loosely bound halo nuclei (lithium-11, beryllium-14, boron-17 and -19, carbon-19 and -22).
+Eleven elements have a bound nucleus at EXACTLY two neutrons per proton, hydrogen-3 to
+sodium-33 (output).
 
 ## 1. Tritium's shape (crude; from measured radii, treating them as lengths)
 Measured: the proton in tritium sits 1.598 fm from the centre; by mirror symmetry each
