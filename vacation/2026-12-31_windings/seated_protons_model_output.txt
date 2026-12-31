@@ -1,0 +1,20 @@
+Rule: every proton is seated (two free legs); every neutron has three; a proton-neutron bond takes one leg of each.
+Directly linked neutrons can number at most 2Z. Bound = half-life over 1e-9 s (stricter than this morning, to drop oxygen-26).
+ Z  el  bound neutron counts                              N=Z bound?  most N  2Z   beyond 2Z (excess, parity)
+ 1  H   [1, 2]                                            yes          2      2   []
+ 2  He  [1, 2, 4, 6]                                      yes          6      4   ['+2']
+ 3  Li  [3, 4, 5, 6, 8]                                   yes          8      6   ['+2']
+ 4  Be  [3, 5, 6, 7, 8, 10]                               NO          10      8   ['+2']
+ 5  B   [3, 5, 6, 7, 8, 9, 10, 12, 14]                    yes         14     10   ['+2', '+4']
+ 6  C   [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16]     yes         16     12   ['+1', '+2', '+4']
+ 7  N   [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]       yes         16     14   ['+1', '+2']
+ 8  O   [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]       yes         16     16   []
+ 9  F   [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20]    yes         20     18   ['+2']
+10  Ne  [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]  yes         22     20   ['+1', '+2']
+11  Na  [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]  yes         24     22   ['+1', '+2']
+12  Mg  [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]  yes         25     24   ['+1']
+bound nuclei beyond 2Z (Z <= 12): 16 ; with an ODD excess: ['C-19', 'N-22', 'Ne-31', 'Na-34', 'Mg-37']
+helium by the rule "beyond the directly linked ones, neutrons attach only as opposite pairs, one pair per doubly-bonded neutron":
+   square (2 protons, 2 neutrons, every nucleon two bonds) = helium-4 ; +1 pair = helium-6 ; +2 pairs = helium-8 ; no third doubly-bonded neutron -> no helium-10
+   measured bound: helium [3, 4, 6, 8]
+beryllium-8 (4 protons, 4 neutrons): bound? False  ; beryllium-9: True
