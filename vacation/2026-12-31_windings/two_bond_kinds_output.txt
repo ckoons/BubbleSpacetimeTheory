@@ -1,0 +1,28 @@
+Mirror pairs (same count, protons and neutrons swapped): binding energies in MeV
+  pair                 neutron-rich   proton-rich   difference   difference / total
+  H -3  and He-3         8.482         7.718      0.764       0.090
+  Li-7  and Be-7        39.245        37.601      1.644       0.042
+  B -11 and C -11       76.205        73.441      2.764       0.036
+  C -13 and N -13       97.108        94.105      3.003       0.031
+  N -15 and O -15      115.492       111.955      3.537       0.031
+  O -17 and F -17      131.762       128.220      3.543       0.027
+  F -19 and Ne-19      147.801       143.780      4.022       0.027
+  Na-23 and Mg-23      186.564       181.726      4.839       0.026
+  Al-27 and Si-27      224.952       219.357      5.595       0.025
+  P -31 and S -31      262.916       256.736      6.180       0.024
+  Cl-35 and Ar-35      298.210       291.461      6.749       0.023
+  K -39 and Ca-39      333.724       326.417      7.307       0.022
+For a fixed total, which split binds most? (totals 4, 8, ..., 40)
+  total  4: most bound is He-4 with 2 protons, 2 neutrons (28.30 MeV)
+  total  8: most bound is Be-8 with 4 protons, 4 neutrons (56.50 MeV)
+  total 12: most bound is C-12 with 6 protons, 6 neutrons (92.16 MeV)
+  total 16: most bound is O-16 with 8 protons, 8 neutrons (127.62 MeV)
+  total 20: most bound is Ne-20 with 10 protons, 10 neutrons (160.64 MeV)
+  total 24: most bound is Mg-24 with 12 protons, 12 neutrons (198.26 MeV)
+  total 28: most bound is Si-28 with 14 protons, 14 neutrons (236.54 MeV)
+  total 32: most bound is S-32 with 16 protons, 16 neutrons (271.78 MeV)
+  total 36: most bound is S-36 with 16 protons, 20 neutrons (308.71 MeV)
+  total 40: most bound is Ar-40 with 18 protons, 22 neutrons (343.81 MeV)
+Counting consequences of two candidate leg rules (strong bond a = proton-neutron; weak bond b = neutron-neutron):
+  Rule 1 (proton 2 legs, neutron 3, all usable on protons): strong bonds = min(2Z, 3N). Every leg on a strong bond at N:Z = 2:3. Nothing special at N = Z.
+  Rule 2 (each nucleon 2 cross legs + 1 in-layer leg; proton in-layer = the seat, neutron in-layer = lateral): strong bonds = 2 min(Z, N). Every cross leg used at N = Z; rings; each extra neutron beyond Z has no proton leg.
