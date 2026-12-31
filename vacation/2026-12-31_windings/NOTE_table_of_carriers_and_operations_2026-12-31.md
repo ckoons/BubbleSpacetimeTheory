@@ -254,3 +254,16 @@ Reply given (output: energy_both_output.txt; units hbar = 1):
   direction, records nothing. A comparison is needed.
 - STD: the one thing that responds to the TOTAL, not to differences, is gravity.
   Fits Casey: gravity is the boundary condition.
+
+## Addendum 15:14: Casey (verbatim)
+"I just assume nature doesn't waste energy."
+Reply given (nothing computed):
+- STD forms of that assumption: energy is conserved exactly; motion follows least
+  action; a bound system settles to its lowest energy. What does degrade is usability:
+  entropy rises.
+- In today's terms: phase turning that nobody compares costs nothing and loses nothing;
+  a recorded comparison (a commitment) has a fixed cost and its old count leaves on the
+  third carrier. "No waste" would then read: no energy leaves except as the carrier of
+  a record. Candidate selection rule, not tested.
+- Where it could be made testable: the neutron lattice (Casey 12:42: neutrons shift to
+  minimise total energy) and the 2019 "share as little as possible" conjecture.
