@@ -1,0 +1,7 @@
+ONE number per point (the potential -M/r). Its second derivatives at the point (1,0,0), M = 1:
+   along the line to the mass: -2 ; across it: 1 and 1 ; sum: 0
+   -> stretch one way, squeeze the other two, and the sum is zero everywhere outside the mass
+spacetime made from ONE function N (clock rate): its tidal curvature is N times the second derivatives of N, direction by direction: exact?  True
+   2 dimensions: curvature numbers per point  1 ; of which tied to matter on the spot (Ricci)  1 ; free in empty space  0
+   3 dimensions: curvature numbers per point  6 ; of which tied to matter on the spot (Ricci)  6 ; free in empty space  0
+   4 dimensions: curvature numbers per point 20 ; of which tied to matter on the spot (Ricci) 10 ; free in empty space 10

@@ -58,3 +58,25 @@ statement (11).
 - Lyra / Keeper: Sec. 3.2 of notes/BST_Field_Equation.md, two formula slips (above).
 - Cal: the March note's Sec. 10 "BST derives it" against Lecture 9's "Not claimed: an
   Einstein equation on the object".
+
+## CORRECTION 13:1x, after Casey's question (output: direction_from_one_number_output.txt)
+Casey 13:11 (verbatim): "Why a direction for gravity? It's curvature"
+My "What P3 means" above overstated. Corrected statement:
+- ONE number per point is enough to produce direction, through how that number changes
+  from place to place. Newton's potential is one number per point; its second
+  derivatives give the tides: -2 along the line to the mass, +1 and +1 across it, sum
+  zero outside the mass (checked). A spacetime built from ONE function N (the clock
+  rate) has tidal curvature N x (second derivatives of N), exactly (checked). So the
+  March note's single clock-rate formula CAN carry tides. P3 itself says the same:
+  direction enters through the second derivatives of the one varying quantity.
+- So "the 2+1 substrate cannot encode gravity" is WITHDRAWN as stated. What stands:
+  (a) curvature is 1 number per point in 2 dimensions, 6 in 3, 20 in 4; in 4 dimensions
+      10 are tied to the matter on the spot and 10 are free in empty space (counted).
+      Outside a mass the first 10 are zero, so gravity there is entirely the second 10.
+  (b) One function supplies SOME of those 10 (the tides). Three observed things need
+      more than one function: the factor 2 in the bending of light (needs the spatial
+      part as well), frame dragging (needs the shift), and gravitational waves with two
+      states (one function gives one "breathing" state).
+  (c) The gap in the March note is therefore narrower than I said: not "no gravity",
+      but "the rule Pi that turns one number per point into the full 3+1 metric is not
+      given". Audit rows 6-8 stand with that wording.
