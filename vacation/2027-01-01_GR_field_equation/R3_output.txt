@@ -1,0 +1,7 @@
+P1  used/capacity = 2*G*M/(c**2*r)   ; equals 2GM/(r c^2): True
+P2  G^t_t = -(r x)'/r^2 : True ; G^r_r = G^t_t : True ; G^th_th = -(r x)''/(2r) : True ; G^ph_ph = G^th_th : True ; off-diagonal all zero : True
+P3  with x = used/capacity, every component of the Einstein tensor is zero : True ; horizon (x = 1) at r = [2*G*M/c**2]
+P4  spread-out mass m(r): -G^t_t / (8 pi G rho/c^2) = 1
+P5  same case: G^r_r - G^t_t = 0  -> radial pressure forced to equal minus the energy density
+P6  uniform filling: used/capacity = 8*pi*G*epsilon*r**2/(3*c**4)  ; with Lambda = 8 pi G eps/c^4 this is Lambda r^2/3 : True ; G^mu_nu = -Lambda delta : True
+Sun, at the limb: used = 2.4709e+82 ; capacity = 5.8207e+87 ; ratio = 4.2450e-06 (natural units of information)
