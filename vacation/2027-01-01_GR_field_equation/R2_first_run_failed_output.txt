@@ -1,0 +1,8 @@
+Sun: m = GM/c^2 = 1476.625 m ; U at the limb = 2.1225e-6
+rule                          bending arcsec  (vs 1.751)   Mercury arcsec/century (vs 42.98)   survives
+(a) clock only                0.875599      (-49.99%)       13246.4               (+30719.90%)          no
+Traceback (most recent call last):
+  File "/home/claude/bubblespacetimetheory/vacation/2027-01-01_GR_field_equation/R2.py", line 41, in <module>
+    print('%-28s  %8s      (%+6.2f%%)      %8s               (%+6.2f%%)          %s'%(name,mp.nstr(b,6),float((b/meas_b-1)*100),mp.nstr(p,6),float((p/meas_p-1)*100),'YES' if ok else 'no'))
+                                                                                                        ~~~~~^^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'mpc'

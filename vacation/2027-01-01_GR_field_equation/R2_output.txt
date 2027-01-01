@@ -1,0 +1,7 @@
+Sun: m = GM/c^2 = 1476.625 m ; U at the limb = 2.1225e-6
+rule                          bending arcsec  (vs 1.751)   Mercury arcsec/century (vs 42.98)   survives
+(a) clock only                0.875599      (-49.99%)       28.6538               (-33.33%)          no
+(b) clock + equal stretch     (1.7512 - 5.70816e-16j)      ( +0.01%)       57.3076               (+33.34%)          no
+(c) clock + radial stretch      1.7512      ( +0.01%)       42.9807               ( +0.00%)          YES
+(d) exponential                 1.7512      ( +0.01%)       42.9807               ( +0.00%)          YES
+rule (c): clock part x radial part = 1.0 at the limb (exactly 1 means what the clock loses the radial ruler gains)
